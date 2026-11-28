@@ -1,20 +1,20 @@
 {
- "updated": "2026-11-28T22:15:38+00:00",
+ "updated": "2026-11-28T22:20:40+00:00",
  "counts": {
-  "year": 376358,
-  "upstream_day": 539,
-  "day": 776,
+  "year": 376366,
+  "upstream_day": 547,
+  "day": 784,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 20,
  "incidents": [
   {
-   "id": "9834929",
-   "sequence": "2026-11-39661",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-28T22:13:07Z",
+   "id": "9834939",
+   "sequence": "2026-11-39669",
+   "type": "Noise Complaint",
+   "status": "Queued",
+   "status_at": "2026-11-28T22:17:26Z",
+   "created": "2026-11-28T22:17:26Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,143 @@
    "agency_types": [
     "Law"
    ],
-   "address": "7710 LEE HWY",
-   "cross": "BONNY OAKS DR/No Cross Street",
+   "address": "6292 RIVOLI DR",
+   "cross": "HIXSON PIKE/HIXSON PIKE",
    "city": "CHATTANOOGA",
-   "zone": "C9",
+   "zone": "A2",
    "priority": "PRI 3",
-   "lat": 35.061233,
-   "lon": -85.131847,
+   "lat": 35.147621,
+   "lon": -85.200588,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9834937",
+   "sequence": "2026-11-39666",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-28T22:15:49Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1160 TOWNE HILLS DR",
+   "cross": "WINDING LN/TOWNE HILLS LN",
+   "city": "CHATTANOOGA",
+   "zone": "1902",
+   "priority": "PRI 1",
+   "lat": 35.148062,
+   "lon": -85.246932,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9834936",
+   "sequence": "2026-11-39665",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-28T22:15:49Z",
+   "created": "2026-11-28T22:15:49Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1160 TOWNE HILLS DR",
+   "cross": "WINDING LN/TOWNE HILLS LN",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 3",
+   "lat": 35.148062,
+   "lon": -85.246932,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9834935",
+   "sequence": "2026-11-39663",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-28T22:15:47Z",
+   "created": "2026-11-28T22:15:47Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5911 SNOW HILL RD",
+   "cross": "MOUNTAIN VIEW RD/MITCHELL MILL RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 4 HC F",
+   "priority": "PRI 2",
+   "lat": 35.09006,
+   "lon": -85.066629,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9834933",
+   "sequence": "2026-11-39664",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-28T22:15:31Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1160 TOWNE HILLS DR",
+   "cross": "WINDING LN/TOWNE HILLS LN",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 04 CH A",
+   "priority": "PRI 1",
+   "lat": 35.148062,
+   "lon": -85.246932,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9834930",
+   "sequence": "2026-11-39662",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-28T22:15:04Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5911 SNOW HILL RD",
+   "cross": "MOUNTAIN VIEW RD/MITCHELL MILL RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 15 HC",
+   "priority": "PRI 1",
+   "lat": 35.09006,
+   "lon": -85.066629,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -56,32 +186,6 @@
    "priority": "PRI 2",
    "lat": 35.257608,
    "lon": -85.184507,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9834921",
-   "sequence": "2026-11-39653",
-   "type": "Well Being Check",
-   "status": "On Scene",
-   "status_at": "2026-11-28T22:10:28Z",
-   "created": "2026-11-28T22:03:54Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "201 W 17TH ST",
-   "cross": "WILLIAMS ST/COWART ST",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 3",
-   "lat": 35.035298,
-   "lon": -85.310222,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -298,8 +402,8 @@
    "id": "9834874",
    "sequence": "2026-11-39619",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-11-28T22:02:46Z",
+   "status": "At Hospital",
+   "status_at": "2026-11-28T22:19:50Z",
    "created": "2026-11-28T21:30:56Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -371,58 +475,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9834855",
-   "sequence": "2026-11-39602",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-11-28T21:53:08Z",
-   "created": "2026-11-28T21:18:45Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6698 PALMS CT",
-   "cross": "GREENWAY DR/N CONCORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.021295,
-   "lon": -85.174428,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9834851",
-   "sequence": "2026-11-39598",
-   "type": "Deceptive Practice",
-   "status": "Enroute",
-   "status_at": "2026-11-28T22:03:53Z",
-   "created": "2026-11-28T21:14:56Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1208 KING ST",
-   "cross": "E 11TH ST/MARKET ST",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 4",
-   "lat": 35.040938,
-   "lon": -85.306758,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9834848",
