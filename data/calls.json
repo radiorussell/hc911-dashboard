@@ -1,20 +1,46 @@
 {
- "updated": "2026-11-28T18:05:37+00:00",
+ "updated": "2026-11-28T18:10:37+00:00",
  "counts": {
-  "year": 376181,
-  "upstream_day": 362,
-  "day": 521,
+  "year": 376184,
+  "upstream_day": 365,
+  "day": 525,
   "day_basis": "midnight"
  },
- "raw_rows": 20,
+ "raw_rows": 21,
  "incidents": [
   {
-   "id": "9834571",
-   "sequence": "2026-11-39406",
-   "type": "AFA Commercial",
+   "id": "9834575",
+   "sequence": "2026-11-39409",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-11-28T18:05:01Z",
-   "created": "2026-11-28T18:04:11Z",
+   "status_at": "2026-11-28T18:08:03Z",
+   "created": "2026-11-28T18:08:03Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5764 HIGHWAY 153",
+   "cross": "CARMACK RD/GWYN RD",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 3",
+   "lat": 35.152975,
+   "lon": -85.24562,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9834576",
+   "sequence": "2026-11-39410",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-28T18:08:03Z",
+   "created": "2026-11-28T18:08:03Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
     "Chattanooga FD"
@@ -23,13 +49,65 @@
    "agency_types": [
     "Fire"
    ],
-   "address": "3510 N ORCHARD KNOB AVE",
-   "cross": "ALLIN ST/No Cross Street",
+   "address": "5764 HIGHWAY 153",
+   "cross": "CARMACK RD/GWYN RD",
    "city": "CHATTANOOGA",
-   "zone": "1003",
+   "zone": "2202",
+   "priority": "PRI 2",
+   "lat": 35.152975,
+   "lon": -85.24562,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9834573",
+   "sequence": "2026-11-39408",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-28T18:07:59Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5764 HIGHWAY 153",
+   "cross": "CARMACK RD/GWYN RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 04 CH A",
    "priority": "PRI 1",
-   "lat": 35.078684,
-   "lon": -85.249915,
+   "lat": 35.152975,
+   "lon": -85.24562,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9834572",
+   "sequence": "2026-11-39407",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-11-28T18:06:22Z",
+   "created": "2026-11-28T18:05:57Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "17800 INTERSTATE 24 WB",
+   "cross": "EXIT 175 OFF RAMP WB/EXIT INTERSTATE 24 W OFF RAMP SB",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
+   "priority": "PRI 3",
+   "lat": 35.027469,
+   "lon": -85.323336,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +116,8 @@
    "id": "9834569",
    "sequence": "2026-11-39405",
    "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-11-28T18:04:57Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-28T18:04:09Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +168,8 @@
    "id": "9834566",
    "sequence": "2026-11-39402",
    "type": "Commercial Fire",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-28T18:06:29Z",
    "created": "2026-11-28T18:02:54Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -143,7 +221,7 @@
    "sequence": "2026-11-39398",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-11-28T18:08:47Z",
    "created": "2026-11-28T17:49:35Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -191,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9834558",
-   "sequence": "2026-11-39395",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-28T17:57:26Z",
-   "created": "2026-11-28T17:48:01Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4605 COLONIAL DR",
-   "cross": "N PARKDALE AVE/PARKVIEW DR",
-   "city": "CHATTANOOGA",
-   "zone": "1301 A",
-   "priority": "PRI 1",
-   "lat": 35.020981,
-   "lon": -85.227937,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9834555",
    "sequence": "2026-11-39393",
    "type": "EMS CALL",
@@ -246,8 +298,8 @@
    "id": "9834553",
    "sequence": "2026-11-39392",
    "type": "Backup EMS Unit",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-28T18:08:40Z",
    "created": "2026-11-28T17:46:31Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -324,8 +376,8 @@
    "id": "9834550",
    "sequence": "2026-11-39388",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-28T18:09:15Z",
    "created": "2026-11-28T17:44:04Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -423,32 +475,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9834519",
-   "sequence": "2026-11-39368",
-   "type": "Theft From a Vehicle",
-   "status": "Enroute",
-   "status_at": "2026-11-28T17:22:05Z",
-   "created": "2026-11-28T17:11:29Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "838 PALMETTO ST",
-   "cross": "FLYNN ST/E MARTIN LUTHER KING BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "A8",
-   "priority": "PRI 4",
-   "lat": 35.04214,
-   "lon": -85.297024,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9834513",
