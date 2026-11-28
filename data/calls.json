@@ -1,20 +1,46 @@
 {
- "updated": "2026-11-28T18:35:38+00:00",
+ "updated": "2026-11-28T18:40:40+00:00",
  "counts": {
-  "year": 376197,
-  "upstream_day": 378,
-  "day": 548,
+  "year": 376207,
+  "upstream_day": 388,
+  "day": 554,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 16,
  "incidents": [
   {
-   "id": "9834610",
-   "sequence": "2026-11-39433",
-   "type": "Animal Call",
+   "id": "9834625",
+   "sequence": "2026-11-39439",
+   "type": "Unknown 911",
    "status": "Queued",
-   "status_at": "2026-11-28T18:32:40Z",
-   "created": "2026-11-28T18:32:40Z",
+   "status_at": "2026-11-28T18:40:11Z",
+   "created": "2026-11-28T18:40:08Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "200 - 242 SHALLOWFORD RD",
+   "cross": "RIDGESIDE RD/SHEPHERD AVE",
+   "city": "RIDGESIDE",
+   "zone": "ERPD WEST-R",
+   "priority": "PRI 3",
+   "lat": 35.035783,
+   "lon": -85.252814,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9834620",
+   "sequence": "2026-11-39437",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-28T18:38:18Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +49,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "300 HIGHWAY 153 SB",
-   "cross": "EXIT SHALLOWFORD RD OFF RAMP SB/EXIT JERSEY PIKE ON RAMP SB",
+   "address": "17500 INTERSTATE 24 WB",
+   "cross": "EXIT 175 ON RAMP WB/EXIT 175 OFF RAMP WB",
    "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 4",
-   "lat": 35.06148,
-   "lon": -85.193674,
+   "zone": "A13 A",
+   "priority": "PRI 3",
+   "lat": 35.027022,
+   "lon": -85.366703,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9834619",
+   "sequence": "2026-11-39435",
+   "type": "AFA Commercial",
+   "status": "On Scene",
+   "status_at": "2026-11-28T18:38:38Z",
+   "created": "2026-11-28T18:36:44Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "500 DODDS AVE",
+   "cross": "CHAMBERLAIN AVE/BURKETT MILLER DR",
+   "city": "CHATTANOOGA",
+   "zone": "502 A",
+   "priority": "PRI 1",
+   "lat": 35.029113,
+   "lon": -85.264604,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -61,32 +113,6 @@
    "notable": false
   },
   {
-   "id": "9834600",
-   "sequence": "2026-11-39425",
-   "type": "MVC No Response",
-   "status": "Queued",
-   "status_at": "2026-11-28T18:25:05Z",
-   "created": "2026-11-28T18:24:26Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2038 S WILLOW ST",
-   "cross": "E 20TH ST/E 23RD ST",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 0",
-   "lat": 35.018994,
-   "lon": -85.279976,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9834591",
    "sequence": "2026-11-39422",
    "type": "Domestic Disorder",
@@ -108,58 +134,6 @@
    "priority": "PRI 2",
    "lat": 35.014597,
    "lon": -85.192063,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9834588",
-   "sequence": "2026-11-39421",
-   "type": "Property",
-   "status": "Queued",
-   "status_at": "2026-11-28T18:20:19Z",
-   "created": "2026-11-28T18:19:18Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5067 HULL CIR",
-   "cross": "HELM LN/STERN LN",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 4",
-   "lat": 35.106671,
-   "lon": -85.162248,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9834590",
-   "sequence": "2026-11-39419",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-28T18:31:14Z",
-   "created": "2026-11-28T18:19:16Z",
-   "jurisdiction": "Sequoyah VFD",
-   "agencies": [
-    "Sequoyah VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "10873 CALLIE MARIE DR",
-   "cross": "OLD THATCHER RD/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "SEQUOYAH FD",
-   "priority": "PRI 2",
-   "lat": 35.257619,
-   "lon": -85.139894,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -194,8 +168,8 @@
    "id": "9834573",
    "sequence": "2026-11-39408",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-11-28T18:26:42Z",
+   "status": "At Hospital",
+   "status_at": "2026-11-28T18:38:53Z",
    "created": "2026-11-28T18:07:59Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -243,32 +217,6 @@
    "notable": false
   },
   {
-   "id": "9834567",
-   "sequence": "2026-11-39403",
-   "type": "Backup Fire Unit",
-   "status": "On Scene",
-   "status_at": "2026-11-28T18:13:53Z",
-   "created": "2026-11-28T18:03:00Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3510 N ORCHARD KNOB AVE",
-   "cross": "ALLIN ST/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "B1 A",
-   "priority": "PRI 2",
-   "lat": 35.078684,
-   "lon": -85.249915,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9834566",
    "sequence": "2026-11-39402",
    "type": "Commercial Fire",
@@ -293,32 +241,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9834562",
-   "sequence": "2026-11-39401",
-   "type": "Property",
-   "status": "On Scene",
-   "status_at": "2026-11-28T18:01:08Z",
-   "created": "2026-11-28T17:56:08Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1406 BOY SCOUT RD",
-   "cross": "STERLING RD/OUTDOOR LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 3 B",
-   "priority": "PRI 4",
-   "lat": 35.173332,
-   "lon": -85.213075,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9834555",
@@ -347,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9834550",
-   "sequence": "2026-11-39388",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-11-28T18:33:12Z",
-   "created": "2026-11-28T17:44:04Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "657 FULLER GLEN CIR",
-   "cross": "FULLER RD/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 07 HC B",
-   "priority": "PRI 1",
-   "lat": 34.996423,
-   "lon": -85.123464,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9834548",
    "sequence": "2026-11-39391",
    "type": "Harrassing Threats",
@@ -394,6 +290,32 @@
    "priority": "PRI 3",
    "lat": 35.079997,
    "lon": -85.20594,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9834550",
+   "sequence": "2026-11-39388",
+   "type": "EMS CALL",
+   "status": "At Hospital",
+   "status_at": "2026-11-28T18:33:12Z",
+   "created": "2026-11-28T17:44:04Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "657 FULLER GLEN CIR",
+   "cross": "FULLER RD/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 07 HC B",
+   "priority": "PRI 1",
+   "lat": 34.996423,
+   "lon": -85.123464,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -474,6 +396,32 @@
    "lon": -85.228879,
    "units": 1,
    "stacked": true,
+   "notable": false
+  },
+  {
+   "id": "9834362",
+   "sequence": "2026-11-39247",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-11-28T18:37:42Z",
+   "created": "2026-11-28T15:17:47Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "911 PINEVILLE RD",
+   "cross": "W ELMWOOD DR/BOX TURTLE LN",
+   "city": "CHATTANOOGA",
+   "zone": "A5",
+   "priority": "PRI 3",
+   "lat": 35.069999,
+   "lon": -85.330248,
+   "units": 1,
+   "stacked": false,
    "notable": false
   }
  ]
