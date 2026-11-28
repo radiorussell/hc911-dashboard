@@ -1,13 +1,39 @@
 {
- "updated": "2026-11-28T19:20:38+00:00",
+ "updated": "2026-11-28T19:25:37+00:00",
  "counts": {
   "year": 376230,
   "upstream_day": 411,
-  "day": 591,
+  "day": 593,
   "day_basis": "midnight"
  },
- "raw_rows": 17,
+ "raw_rows": 15,
  "incidents": [
+  {
+   "id": "9834678",
+   "sequence": "2026-11-39478",
+   "type": "Theft",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-28T19:20:00Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3201 THROUGH ST",
+   "cross": "GREENWOOD RD/MOSS DR",
+   "city": "CHATTANOOGA",
+   "zone": "C1",
+   "priority": "PRI 4",
+   "lat": 35.046028,
+   "lon": -85.243841,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9834676",
    "sequence": "2026-11-39476",
@@ -23,91 +49,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "2102 HAMILTON PLACE BLVD",
+   "address": "2100 HAMILTON PLACE BLVD",
    "cross": "EXIT 4A ON RAMP SB/BAMS DR",
    "city": "CHATTANOOGA",
    "zone": "C7",
    "priority": "PRI 4",
-   "lat": 35.032135,
-   "lon": -85.156746,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9834673",
-   "sequence": "2026-11-39473",
-   "type": "Gas Leak",
-   "status": "Queued",
-   "status_at": "2026-11-28T19:09:40Z",
-   "created": "2026-11-28T19:09:40Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7435 RED POPPY DR",
-   "cross": "No Cross Street/TROUT LILY DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 8 A",
-   "priority": "PRI 2",
-   "lat": 35.127597,
-   "lon": -85.056796,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9834672",
-   "sequence": "2026-11-39472",
-   "type": "Gas Leak",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-28T19:09:14Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7435 RED POPPY DR",
-   "cross": "No Cross Street/TROUT LILY DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 4 HC F",
-   "priority": "PRI 2",
-   "lat": 35.127597,
-   "lon": -85.056796,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9834670",
-   "sequence": "2026-11-39471",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-28T19:08:16Z",
-   "created": "2026-11-28T19:08:16Z",
-   "jurisdiction": "Soddy Daisy FD",
-   "agencies": [
-    "Soddy Daisy FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "701 SEQUOYAH RD",
-   "cross": "SUNSET VALLEY DR/W RIDGE TRAIL RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY FD 1",
-   "priority": "PRI 2",
-   "lat": 35.233251,
-   "lon": -85.174425,
+   "lat": 35.035828,
+   "lon": -85.15925,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -139,11 +87,37 @@
    "notable": false
   },
   {
+   "id": "9834670",
+   "sequence": "2026-11-39471",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-28T19:08:16Z",
+   "created": "2026-11-28T19:08:16Z",
+   "jurisdiction": "Soddy Daisy FD",
+   "agencies": [
+    "Soddy Daisy FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "701 SEQUOYAH RD",
+   "cross": "SUNSET VALLEY DR/W RIDGE TRAIL RD",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY FD 1",
+   "priority": "PRI 2",
+   "lat": 35.233251,
+   "lon": -85.174425,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9834668",
    "sequence": "2026-11-39469",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-28T19:16:32Z",
+   "status": "Transporting",
+   "status_at": "2026-11-28T19:25:31Z",
    "created": "2026-11-28T19:07:54Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -295,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9834641",
-   "sequence": "2026-11-39453",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-11-28T18:56:49Z",
-   "created": "2026-11-28T18:47:45Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "600 - 699 ASHLAND TER",
-   "cross": "THRUSHWOOD DR/SANDERS DR",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 3",
-   "lat": 35.117931,
-   "lon": -85.279539,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9834637",
    "sequence": "2026-11-39449",
    "type": "EMS CALL",
@@ -376,8 +324,8 @@
    "id": "9834630",
    "sequence": "2026-11-39445",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-11-28T19:03:32Z",
+   "status": "At Hospital",
+   "status_at": "2026-11-28T19:22:35Z",
    "created": "2026-11-28T18:43:06Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
