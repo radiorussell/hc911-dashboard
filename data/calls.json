@@ -1,19 +1,45 @@
 {
- "updated": "2026-11-28T22:45:36+00:00",
+ "updated": "2026-11-28T22:50:40+00:00",
  "counts": {
-  "year": 376385,
-  "upstream_day": 566,
-  "day": 814,
+  "year": 376393,
+  "upstream_day": 574,
+  "day": 818,
   "day_basis": "midnight"
  },
- "raw_rows": 20,
+ "raw_rows": 19,
  "incidents": [
+  {
+   "id": "9834978",
+   "sequence": "2026-11-39703",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-11-28T22:46:06Z",
+   "created": "2026-11-28T22:46:04Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3102 WILSON AVE",
+   "cross": "ST SIMON TRL/BRANTLEY LN",
+   "city": "WALDEN",
+   "zone": "WEST 2 WALDEN",
+   "priority": "PRI 3",
+   "lat": 35.156753,
+   "lon": -85.311301,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9834974",
    "sequence": "2026-11-39699",
    "type": "Brush Fire",
-   "status": "Queued",
-   "status_at": "2026-11-28T22:41:35Z",
+   "status": "On Scene",
+   "status_at": "2026-11-28T22:49:12Z",
    "created": "2026-11-28T22:41:35Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +116,8 @@
    "id": "9834964",
    "sequence": "2026-11-39698",
    "type": "Brush Fire",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-28T22:48:00Z",
    "created": "2026-11-28T22:39:37Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -142,8 +168,8 @@
    "id": "9834961",
    "sequence": "2026-11-39688",
    "type": "Civil Matter",
-   "status": "Queued",
-   "status_at": "2026-11-28T22:38:29Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-28T22:38:16Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -168,7 +194,7 @@
    "id": "9834951",
    "sequence": "2026-11-39682",
    "type": "Harassment",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-11-28T22:30:22Z",
    "created": "2026-11-28T22:30:14Z",
    "jurisdiction": "Chattanooga PD",
@@ -187,7 +213,7 @@
    "lat": 35.001543,
    "lon": -85.308907,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -295,37 +321,11 @@
    "notable": false
   },
   {
-   "id": "9834945",
-   "sequence": "2026-11-39673",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-28T22:25:43Z",
-   "created": "2026-11-28T22:25:43Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "30 TUNNEL BLVD",
-   "cross": "BRAINERD RD/MONTVIEW DR",
-   "city": "CHATTANOOGA",
-   "zone": "1508",
-   "priority": "PRI 2",
-   "lat": 35.02707,
-   "lon": -85.247018,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9834943",
    "sequence": "2026-11-39672",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-28T22:37:35Z",
+   "status": "Transporting",
+   "status_at": "2026-11-28T22:46:21Z",
    "created": "2026-11-28T22:25:35Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -376,8 +376,8 @@
    "id": "9834930",
    "sequence": "2026-11-39662",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-28T22:25:07Z",
+   "status": "Transporting",
+   "status_at": "2026-11-28T22:47:56Z",
    "created": "2026-11-28T22:15:04Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -399,37 +399,11 @@
    "notable": false
   },
   {
-   "id": "9834926",
-   "sequence": "2026-11-39659",
-   "type": "Domestic Disorder",
-   "status": "On Scene",
-   "status_at": "2026-11-28T22:21:18Z",
-   "created": "2026-11-28T22:12:21Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "309 WALMART DR",
-   "cross": "DAYTON PIKE/No Cross Street",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 2",
-   "lat": 35.257608,
-   "lon": -85.184507,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9834917",
    "sequence": "2026-11-39650",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-28T22:14:15Z",
+   "status": "At Hospital",
+   "status_at": "2026-11-28T22:50:02Z",
    "created": "2026-11-28T22:01:20Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
