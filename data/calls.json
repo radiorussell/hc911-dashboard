@@ -1,20 +1,20 @@
 {
- "updated": "2026-11-28T21:55:36+00:00",
+ "updated": "2026-11-28T22:00:36+00:00",
  "counts": {
-  "year": 376347,
-  "upstream_day": 528,
-  "day": 757,
+  "year": 376352,
+  "upstream_day": 533,
+  "day": 763,
   "day_basis": "midnight"
  },
- "raw_rows": 19,
+ "raw_rows": 16,
  "incidents": [
   {
-   "id": "9834908",
-   "sequence": "2026-11-39642",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-11-28T21:54:55Z",
-   "created": "2026-11-28T21:54:50Z",
+   "id": "9834914",
+   "sequence": "2026-11-39648",
+   "type": "Theft From a Vehicle",
+   "status": "Enroute",
+   "status_at": "2026-11-28T21:58:53Z",
+   "created": "2026-11-28T21:58:53Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,65 @@
    "agency_types": [
     "Law"
    ],
-   "address": "503 - 699 NORTHGATE MALL DR",
-   "cross": "MEADOW LN/TRINITY LN",
+   "address": "3725 DORRIS ST",
+   "cross": "E 37TH ST/E 38TH ST",
    "city": "CHATTANOOGA",
-   "zone": "A2",
+   "zone": "A11",
+   "priority": "PRI 4",
+   "lat": 35.005758,
+   "lon": -85.309424,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9834911",
+   "sequence": "2026-11-39645",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-28T21:56:48Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "6639 RAPIDAN RIVER RD",
+   "cross": "JACKSON MILL DR/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 12 HC C",
+   "priority": "PRI 1",
+   "lat": 35.174322,
+   "lon": -85.186041,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9834912",
+   "sequence": "2026-11-39646",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-28T21:56:48Z",
+   "created": "2026-11-28T21:56:48Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6639 RAPIDAN RIVER RD",
+   "cross": "JACKSON MILL DR/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 4",
    "priority": "PRI 3",
-   "lat": 35.127777,
-   "lon": -85.241499,
+   "lat": 35.174322,
+   "lon": -85.186041,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -82,58 +134,6 @@
    "priority": "PRI 4",
    "lat": 34.986072,
    "lon": -85.290636,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9834897",
-   "sequence": "2026-11-39635",
-   "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-28T21:44:29Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2100 HAMILTON PLACE BLVD",
-   "cross": "EXIT 4A ON RAMP SB/BAMS DR",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 3",
-   "lat": 35.034557,
-   "lon": -85.158496,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9834884",
-   "sequence": "2026-11-39626",
-   "type": "Harassment",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-28T21:34:11Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6734 JORDAN RUN",
-   "cross": "No Cross Street/EADS ST",
-   "city": "EAST RIDGE",
-   "zone": "ERPD EAST",
-   "priority": "PRI 4",
-   "lat": 35.004463,
-   "lon": -85.190841,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -269,32 +269,6 @@
    "notable": true
   },
   {
-   "id": "9834858",
-   "sequence": "2026-11-39607",
-   "type": "Child Found",
-   "status": "Enroute",
-   "status_at": "2026-11-28T21:26:49Z",
-   "created": "2026-11-28T21:20:38Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3730 DORRIS ST",
-   "cross": "E 37TH ST/E 38TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A11",
-   "priority": "PRI 3",
-   "lat": 35.005375,
-   "lon": -85.309162,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9834855",
    "sequence": "2026-11-39602",
    "type": "EMS CALL",
@@ -342,58 +316,6 @@
    "priority": "PRI 4",
    "lat": 35.040938,
    "lon": -85.306758,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9834849",
-   "sequence": "2026-11-39596",
-   "type": "Backup EMS Unit",
-   "status": "On Scene",
-   "status_at": "2026-11-28T21:27:10Z",
-   "created": "2026-11-28T21:14:45Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7008 SHALLOWFORD RD",
-   "cross": "CENTER ST/SHALLOWFORD VILLAGE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 2",
-   "lat": 35.043263,
-   "lon": -85.15949,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9834850",
-   "sequence": "2026-11-39597",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-28T21:14:45Z",
-   "created": "2026-11-28T21:14:45Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7008 SHALLOWFORD RD",
-   "cross": "CENTER ST/SHALLOWFORD VILLAGE DR",
-   "city": "CHATTANOOGA",
-   "zone": "802 A",
-   "priority": "PRI 1",
-   "lat": 35.043263,
-   "lon": -85.15949,
    "units": 1,
    "stacked": false,
    "notable": false
