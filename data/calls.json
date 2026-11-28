@@ -1,17 +1,17 @@
 {
- "updated": "2026-11-28T17:20:39+00:00",
+ "updated": "2026-11-28T17:25:37+00:00",
  "counts": {
   "year": 376149,
   "upstream_day": 330,
   "day": 487,
   "day_basis": "midnight"
  },
- "raw_rows": 20,
+ "raw_rows": 19,
  "incidents": [
   {
    "id": "9834525",
    "sequence": "2026-11-39372",
-   "type": "Not Endangered",
+   "type": "Missing Endangered",
    "status": "Queued",
    "status_at": "2026-11-28T17:20:24Z",
    "created": "2026-11-28T17:20:05Z",
@@ -27,7 +27,7 @@
    "cross": "ST ELMO AVE/ST ELMO AVE",
    "city": "CHATTANOOGA",
    "zone": "A11",
-   "priority": "PRI 2",
+   "priority": "PRI 1",
    "lat": 35.017273,
    "lon": -85.326743,
    "units": 1,
@@ -35,37 +35,11 @@
    "notable": true
   },
   {
-   "id": "9834521",
-   "sequence": "2026-11-39370",
-   "type": "Deceptive Practice",
-   "status": "Queued",
-   "status_at": "2026-11-28T17:17:59Z",
-   "created": "2026-11-28T17:17:45Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4525 LAKE HAVEN DR",
-   "cross": "MURRAY HILLS DR/LAKE HAVEN LN",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 4",
-   "lat": 35.08947,
-   "lon": -85.202342,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9834519",
    "sequence": "2026-11-39368",
    "type": "Theft From a Vehicle",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-11-28T17:22:05Z",
    "created": "2026-11-28T17:11:29Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -195,7 +169,7 @@
    "sequence": "2026-11-39360",
    "type": "Disorder",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-11-28T17:21:06Z",
    "created": "2026-11-28T17:04:16Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -212,32 +186,6 @@
    "priority": "PRI 3",
    "lat": 35.063008,
    "lon": -85.310268,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9834504",
-   "sequence": "2026-11-39357",
-   "type": "Theft",
-   "status": "On Scene",
-   "status_at": "2026-11-28T17:10:15Z",
-   "created": "2026-11-28T17:01:37Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "13802 EICKHOFF LN",
-   "cross": "PARTRIDGE LN/FINEOUT DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 6",
-   "priority": "PRI 4",
-   "lat": 35.325939,
-   "lon": -85.088191,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -283,13 +231,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "2100 HAMILTON PLACE BLVD",
-   "cross": "EXIT 4A ON RAMP SB/BAMS DR",
+   "address": "7200 SHALLOWFORD RD",
+   "cross": "EXIT 5 ON RAMP NB/NAPIER DR",
    "city": "CHATTANOOGA",
    "zone": "C7",
    "priority": "PRI 3",
-   "lat": 35.033372,
-   "lon": -85.159309,
+   "lat": 35.041554,
+   "lon": -85.15481,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -298,8 +246,8 @@
    "id": "9834478",
    "sequence": "2026-11-39336",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-11-28T17:04:17Z",
+   "status": "At Hospital",
+   "status_at": "2026-11-28T17:24:15Z",
    "created": "2026-11-28T16:49:01Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -428,8 +376,8 @@
    "id": "9834446",
    "sequence": "2026-11-39311",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-11-28T17:06:43Z",
+   "status": "At Hospital",
+   "status_at": "2026-11-28T17:23:24Z",
    "created": "2026-11-28T16:34:19Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -446,6 +394,32 @@
    "priority": "PRI 1",
    "lat": 35.008334,
    "lon": -85.390573,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9834411",
+   "sequence": "2026-11-39285",
+   "type": "Noise Complaint",
+   "status": "Queued",
+   "status_at": "2026-11-28T17:22:15Z",
+   "created": "2026-11-28T16:01:10Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4025 OAKWOOD DR",
+   "cross": "WEBB RD/HIGHWAY 58",
+   "city": "CHATTANOOGA",
+   "zone": "C5",
+   "priority": "PRI 3",
+   "lat": 35.089428,
+   "lon": -85.190258,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -477,27 +451,27 @@
    "notable": false
   },
   {
-   "id": "9834384",
-   "sequence": "2026-11-39263",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-11-28T16:53:14Z",
-   "created": "2026-11-28T15:36:20Z",
-   "jurisdiction": "Hamilton Co EMS",
+   "id": "9834406",
+   "sequence": "2026-11-39281",
+   "type": "Auto Theft",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-28T15:51:41Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Hamilton Co EMS"
+    "Chattanooga PD"
    ],
-   "agency_type": "EMS",
+   "agency_type": "Law",
    "agency_types": [
-    "EMS"
+    "Law"
    ],
-   "address": "908 CROWN POINT RD W",
-   "cross": "FERNCLIFF DR/ECHO WAY",
-   "city": "SIGNAL MOUNTAIN",
-   "zone": "MEDIC 08 SM G",
-   "priority": "PRI 1",
-   "lat": 35.137309,
-   "lon": -85.342148,
+   "address": "SUNBEAM AVE / S MOORE RD",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "C3 A",
+   "priority": "PRI 4",
+   "lat": 35.011763,
+   "lon": -85.228879,
    "units": 1,
    "stacked": false,
    "notable": false
