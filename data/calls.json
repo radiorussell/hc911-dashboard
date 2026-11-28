@@ -1,19 +1,45 @@
 {
- "updated": "2026-11-28T23:20:36+00:00",
+ "updated": "2026-11-28T23:25:36+00:00",
  "counts": {
   "year": 376415,
   "upstream_day": 596,
-  "day": 860,
+  "day": 865,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 22,
  "incidents": [
+  {
+   "id": "9835043",
+   "sequence": "2026-11-39750",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-11-28T23:24:51Z",
+   "created": "2026-11-28T23:24:31Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "18460 - 18520 INTERSTATE 24 EB",
+   "cross": "EXIT 184 ON RAMP EB/EXIT 185B OFF RAMP EB",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 3",
+   "lat": 35.005349,
+   "lon": -85.228571,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9835038",
    "sequence": "2026-11-39745",
    "type": "MVC Unknown Injuries",
-   "status": "Queued",
-   "status_at": "2026-11-28T23:20:01Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-28T23:19:31Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +64,8 @@
    "id": "9835034",
    "sequence": "2026-11-39744",
    "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-11-28T23:19:14Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-28T23:18:37Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -65,7 +91,7 @@
    "sequence": "2026-11-39741",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-11-28T23:23:18Z",
    "created": "2026-11-28T23:17:57Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +116,8 @@
    "id": "9835032",
    "sequence": "2026-11-39742",
    "type": "Domestic Disorder",
-   "status": "Queued",
-   "status_at": "2026-11-28T23:18:06Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-28T23:17:26Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -142,8 +168,8 @@
    "id": "9835023",
    "sequence": "2026-11-39733",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-28T23:25:15Z",
    "created": "2026-11-28T23:12:09Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -194,8 +220,8 @@
    "id": "9835020",
    "sequence": "2026-11-39731",
    "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-28T23:25:17Z",
    "created": "2026-11-28T23:11:45Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -212,58 +238,6 @@
    "priority": "PRI 3",
    "lat": 35.081783,
    "lon": -85.26321,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9835017",
-   "sequence": "2026-11-39732",
-   "type": "AFA Commercial",
-   "status": "On Scene",
-   "status_at": "2026-11-28T23:16:39Z",
-   "created": "2026-11-28T23:11:01Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3536 CUMMINGS HWY",
-   "cross": "MYRTLE AVE/HEMLOCK CIR",
-   "city": "CHATTANOOGA",
-   "zone": "2002",
-   "priority": "PRI 1",
-   "lat": 35.016838,
-   "lon": -85.373815,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9835010",
-   "sequence": "2026-11-39729",
-   "type": "Smoke Investigation",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-28T23:09:44Z",
-   "jurisdiction": "Soddy Daisy FD",
-   "agencies": [
-    "Soddy Daisy FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "BACK VALLEY RD / DURHAM ST",
-   "cross": "",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY FD 2",
-   "priority": "PRI 1",
-   "lat": 35.289849,
-   "lon": -85.166033,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -290,32 +264,6 @@
    "priority": "PRI 4",
    "lat": 35.027702,
    "lon": -85.165113,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9835009",
-   "sequence": "2026-11-39726",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-28T23:09:16Z",
-   "created": "2026-11-28T23:09:16Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "122 MANNING COLE RD",
-   "cross": "BIRMINGHAM HWY/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 1 F",
-   "priority": "PRI 3",
-   "lat": 34.988266,
-   "lon": -85.392395,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -451,32 +399,6 @@
    "notable": false
   },
   {
-   "id": "9834978",
-   "sequence": "2026-11-39703",
-   "type": "Unknown 911",
-   "status": "On Scene",
-   "status_at": "2026-11-28T23:14:22Z",
-   "created": "2026-11-28T22:46:04Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3102 WILSON AVE",
-   "cross": "ST SIMON TRL/BRANTLEY LN",
-   "city": "WALDEN",
-   "zone": "WEST 2 WALDEN",
-   "priority": "PRI 3",
-   "lat": 35.156753,
-   "lon": -85.311301,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9834963",
    "sequence": "2026-11-39696",
    "type": "EMS CALL",
@@ -498,32 +420,6 @@
    "priority": "PRI 1",
    "lat": 35.08874,
    "lon": -85.065878,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9834961",
-   "sequence": "2026-11-39688",
-   "type": "Civil Matter",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-28T22:38:16Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "10335 WALDEN ST",
-   "cross": "DAYTON PIKE/COX LN",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 4",
-   "lat": 35.256949,
-   "lon": -85.178973,
    "units": 1,
    "stacked": false,
    "notable": false
