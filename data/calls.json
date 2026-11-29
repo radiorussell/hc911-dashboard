@@ -1,20 +1,46 @@
 {
- "updated": "2026-11-29T08:05:37+00:00",
+ "updated": "2026-11-29T08:10:37+00:00",
  "counts": {
   "year": null,
   "upstream_day": null,
-  "day": 137,
+  "day": 144,
   "day_basis": "midnight"
  },
- "raw_rows": 12,
+ "raw_rows": 15,
  "incidents": [
   {
-   "id": "9835669",
-   "sequence": "2026-11-40264",
+   "id": "9835681",
+   "sequence": "2026-11-40270",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-29T08:08:21Z",
+   "jurisdiction": "Waldens Ridge Emergency Srv",
+   "agencies": [
+    "Waldens Ridge Emergency Srv"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2821 KELL RD",
+   "cross": "CONNER CREEK DR/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "WALDEN FD HC B",
+   "priority": "PRI 2",
+   "lat": 35.180095,
+   "lon": -85.357824,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9835680",
+   "sequence": "2026-11-40271",
    "type": "MVC Unknown Injuries",
-   "status": "Queued",
-   "status_at": "2026-11-29T08:05:18Z",
-   "created": "2026-11-29T08:05:10Z",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-29T08:08:07Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,24 +49,50 @@
    "agency_types": [
     "Law"
    ],
-   "address": "E MAIN ST / MARKET ST",
-   "cross": "",
+   "address": "1 - 9 EXIT 3A OFF RAMP NB",
+   "cross": "INTERSTATE 75 NB/E BRAINERD RD",
    "city": "CHATTANOOGA",
-   "zone": "A10",
+   "zone": "C8",
    "priority": "PRI 1",
-   "lat": 35.036137,
-   "lon": -85.307324,
+   "lat": 35.013861,
+   "lon": -85.182017,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9835668",
-   "sequence": "2026-11-40263",
-   "type": "MVC Entrapment",
-   "status": "Queued",
-   "status_at": "2026-11-29T08:04:54Z",
-   "created": "2026-11-29T08:04:54Z",
+   "id": "9835679",
+   "sequence": "2026-11-40269",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-29T08:07:41Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2821 KELL RD",
+   "cross": "CONNER CREEK DR/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 08 HC B",
+   "priority": "PRI 1",
+   "lat": 35.180095,
+   "lon": -85.357824,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9835677",
+   "sequence": "2026-11-40268",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-29T08:06:10Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
     "Chattanooga FD"
@@ -49,10 +101,36 @@
    "agency_types": [
     "Fire"
    ],
+   "address": "26 E MAIN ST",
+   "cross": "MARKET ST/MITCHELL AVE",
+   "city": "CHATTANOOGA",
+   "zone": "201 A",
+   "priority": "PRI 1",
+   "lat": 35.03583,
+   "lon": -85.307225,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9835676",
+   "sequence": "2026-11-40267",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-29T08:06:10Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
    "address": "MARKET ST / E MAIN ST",
    "cross": "",
    "city": "CHATTANOOGA",
-   "zone": "201 A",
+   "zone": "MEDIC 09 + 13 CH",
    "priority": "PRI 1",
    "lat": 35.036137,
    "lon": -85.307324,
@@ -63,9 +141,9 @@
   {
    "id": "9835666",
    "sequence": "2026-11-40261",
-   "type": "MVC Unknown Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "type": "MVC Injuries",
+   "status": "On Scene",
+   "status_at": "2026-11-29T08:06:10Z",
    "created": "2026-11-29T08:04:44Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -84,14 +162,14 @@
    "lon": -85.307324,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9835665",
    "sequence": "2026-11-40260",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-29T08:07:21Z",
    "created": "2026-11-29T08:01:20Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +194,8 @@
    "id": "9835663",
    "sequence": "2026-11-40259",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-29T08:09:18Z",
    "created": "2026-11-29T07:59:03Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
