@@ -1,19 +1,45 @@
 {
- "updated": "2026-11-29T04:35:36+00:00",
+ "updated": "2026-11-29T04:40:42+00:00",
  "counts": {
-  "year": 376673,
+  "year": 376688,
   "upstream_day": 0,
-  "day": 1208,
+  "day": 1219,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 17,
  "incidents": [
+  {
+   "id": "9835474",
+   "sequence": "2026-11-40104",
+   "type": "Theft",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-29T04:39:56Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4340 RINGGOLD RD",
+   "cross": "S MOORE RD/CHOATE RD",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 4",
+   "lat": 34.994151,
+   "lon": -85.236662,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9835461",
    "sequence": "2026-11-40093",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-11-29T04:26:46Z",
    "created": "2026-11-29T04:26:23Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -31,7 +57,7 @@
    "lat": 35.08675,
    "lon": -85.069572,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -90,8 +116,8 @@
    "id": "9835454",
    "sequence": "2026-11-40086",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-29T04:38:59Z",
    "created": "2026-11-29T04:24:24Z",
    "jurisdiction": "Dallas Bay VFD",
    "agencies": [
@@ -116,8 +142,8 @@
    "id": "9835452",
    "sequence": "2026-11-40084",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-29T04:36:34Z",
    "created": "2026-11-29T04:24:18Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -209,32 +235,6 @@
    "cross": "AMIN DR/MCCUTCHEON RD",
    "city": "CHATTANOOGA",
    "zone": "C9",
-   "priority": "PRI 2",
-   "lat": 35.044405,
-   "lon": -85.157299,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9835438",
-   "sequence": "2026-11-40071",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-29T04:21:24Z",
-   "created": "2026-11-29T04:16:34Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2341 SHALLOWFORD VILLAGE DR",
-   "cross": "AMIN DR/MCCUTCHEON RD",
-   "city": "CHATTANOOGA",
-   "zone": "802 A",
    "priority": "PRI 2",
    "lat": 35.044405,
    "lon": -85.157299,
@@ -342,32 +342,6 @@
    "priority": "PRI 1",
    "lat": 34.987093,
    "lon": -85.205825,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9835325",
-   "sequence": "2026-11-39981",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-11-29T03:54:34Z",
-   "created": "2026-11-29T03:10:05Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1435 CYPRESS STREET CT",
-   "cross": "W 14TH STREET CT/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.040692,
-   "lon": -85.318826,
    "units": 1,
    "stacked": false,
    "notable": false
