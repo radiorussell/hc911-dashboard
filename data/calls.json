@@ -1,38 +1,116 @@
 {
- "updated": "2026-11-29T23:20:41+00:00",
+ "updated": "2026-11-29T23:25:36+00:00",
  "counts": {
-  "year": 377412,
-  "upstream_day": 700,
-  "day": 920,
+  "year": 377424,
+  "upstream_day": 712,
+  "day": 928,
   "day_basis": "midnight"
  },
  "raw_rows": 24,
  "incidents": [
   {
-   "id": "9836735",
-   "sequence": "2026-11-41046",
+   "id": "9836745",
+   "sequence": "2026-11-41055",
    "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-11-29T23:16:42Z",
-   "created": "2026-11-29T23:16:42Z",
-   "jurisdiction": "Soddy Daisy PD",
+   "status_at": "2026-11-29T23:23:15Z",
+   "created": "2026-11-29T23:23:15Z",
+   "jurisdiction": "Chattanooga FD",
    "agencies": [
-    "Soddy Daisy PD"
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "526 E MARTIN LUTHER KING BLVD",
+   "cross": "DOUGLAS ST/UNIVERSITY ST",
+   "city": "CHATTANOOGA",
+   "zone": "102",
+   "priority": "PRI 1",
+   "lat": 35.043222,
+   "lon": -85.302106,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9836744",
+   "sequence": "2026-11-41054",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-29T23:23:14Z",
+   "created": "2026-11-29T23:23:14Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "6530 OLD DAYTON PIKE",
-   "cross": "PITTS RD/DAYTON PIKE",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 13",
+   "address": "526 E MARTIN LUTHER KING BLVD",
+   "cross": "DOUGLAS ST/UNIVERSITY ST",
+   "city": "CHATTANOOGA",
+   "zone": "A9",
    "priority": "PRI 3",
-   "lat": 35.187423,
-   "lon": -85.250929,
+   "lat": 35.043222,
+   "lon": -85.302106,
    "units": 1,
    "stacked": false,
    "notable": false
+  },
+  {
+   "id": "9836743",
+   "sequence": "2026-11-41053",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-29T23:22:57Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "526 E MARTIN LUTHER KING BLVD",
+   "cross": "DOUGLAS ST/UNIVERSITY ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.043222,
+   "lon": -85.302106,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9836741",
+   "sequence": "2026-11-41052",
+   "type": "Assault PD Only",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-29T23:22:17Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3110 6TH AVE",
+   "cross": "E 31ST ST/E 32ND ST",
+   "city": "CHATTANOOGA",
+   "zone": "B8",
+   "priority": "PRI 3",
+   "lat": 35.006442,
+   "lon": -85.283002,
+   "units": 1,
+   "stacked": false,
+   "notable": true
   },
   {
    "id": "9836736",
@@ -61,11 +139,37 @@
    "notable": false
   },
   {
+   "id": "9836735",
+   "sequence": "2026-11-41046",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-29T23:16:42Z",
+   "created": "2026-11-29T23:16:42Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6530 OLD DAYTON PIKE",
+   "cross": "PITTS RD/DAYTON PIKE",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 13",
+   "priority": "PRI 3",
+   "lat": 35.187423,
+   "lon": -85.250929,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9836734",
    "sequence": "2026-11-41045",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-29T23:21:07Z",
    "created": "2026-11-29T23:16:23Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -165,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9836723",
-   "sequence": "2026-11-41037",
-   "type": "Shots Fired",
-   "status": "Enroute",
-   "status_at": "2026-11-29T23:08:18Z",
-   "created": "2026-11-29T23:08:18Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "S LOVELL AVE / ANDERSON AVE",
-   "cross": "",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 1",
-   "lat": 35.00486,
-   "lon": -85.231242,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9836714",
    "sequence": "2026-11-41034",
    "type": "Domestic Disorder",
@@ -272,8 +350,8 @@
    "id": "9836693",
    "sequence": "2026-11-41016",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-11-29T23:06:58Z",
+   "status": "At Hospital",
+   "status_at": "2026-11-29T23:25:24Z",
    "created": "2026-11-29T22:40:47Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -321,37 +399,11 @@
    "notable": true
   },
   {
-   "id": "9836689",
-   "sequence": "2026-11-41012",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-29T22:39:54Z",
-   "created": "2026-11-29T22:39:54Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4634 SABLE DR",
-   "cross": "FALL CREEK RD/NORTHLAND LN",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 3",
-   "lat": 35.088126,
-   "lon": -85.195038,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9836688",
    "sequence": "2026-11-41011",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-29T22:53:15Z",
+   "status": "Transporting",
+   "status_at": "2026-11-29T23:22:05Z",
    "created": "2026-11-29T22:39:28Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -529,32 +581,6 @@
    "notable": false
   },
   {
-   "id": "9836624",
-   "sequence": "2026-11-40967",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-29T22:07:25Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4209 10TH AVE",
-   "cross": "E 42ND ST/E 43RD ST",
-   "city": "CHATTANOOGA",
-   "zone": "B9",
-   "priority": "PRI 4",
-   "lat": 34.993766,
-   "lon": -85.286465,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9836613",
    "sequence": "2026-11-40961",
    "type": "EMS CALL",
@@ -602,32 +628,6 @@
    "priority": "PRI 1",
    "lat": 35.147786,
    "lon": -85.200867,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836577",
-   "sequence": "2026-11-40940",
-   "type": "CON Transport",
-   "status": "On Scene",
-   "status_at": "2026-11-29T22:30:42Z",
-   "created": "2026-11-29T21:41:33Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "413 SPRING ST",
-   "cross": "HARPER ST/DAVENPORT ST",
-   "city": "CHATTANOOGA",
-   "zone": "A4 A",
-   "priority": "PRI 3",
-   "lat": 35.067892,
-   "lon": -85.314477,
    "units": 1,
    "stacked": false,
    "notable": false
