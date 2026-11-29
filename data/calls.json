@@ -1,19 +1,19 @@
 {
- "updated": "2026-11-29T19:30:37+00:00",
+ "updated": "2026-11-29T19:35:37+00:00",
  "counts": {
-  "year": 377225,
-  "upstream_day": 513,
+  "year": 377236,
+  "upstream_day": 524,
   "day": 686,
   "day_basis": "midnight"
  },
- "raw_rows": 37,
+ "raw_rows": 27,
  "incidents": [
   {
    "id": "9836391",
    "sequence": "2026-11-40813",
    "type": "Auto Broken Down Road",
-   "status": "Queued",
-   "status_at": "2026-11-29T19:28:31Z",
+   "status": "Enroute",
+   "status_at": "2026-11-29T19:34:56Z",
    "created": "2026-11-29T19:28:11Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -61,32 +61,6 @@
    "notable": false
   },
   {
-   "id": "9836387",
-   "sequence": "2026-11-40811",
-   "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-11-29T19:26:04Z",
-   "created": "2026-11-29T19:25:49Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1283 GLENWOOD DR",
-   "cross": "LAURA ST/N CHAMBERLAIN AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B3",
-   "priority": "PRI 3",
-   "lat": 35.049283,
-   "lon": -85.25741,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9836376",
    "sequence": "2026-11-40808",
    "type": "MVC No Injuries",
@@ -101,13 +75,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "N CHAMBERLAIN AVE / GLENWOOD DR",
-   "cross": "",
+   "address": "1200 GLENWOOD DR",
+   "cross": "LAURA ST/N CHAMBERLAIN AVE",
    "city": "CHATTANOOGA",
    "zone": "B3",
    "priority": "PRI 3",
-   "lat": 35.049439,
-   "lon": -85.25775,
+   "lat": 35.047846,
+   "lon": -85.256584,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -116,8 +90,8 @@
    "id": "9836373",
    "sequence": "2026-11-40806",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-29T19:20:39Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-29T19:20:39Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -139,37 +113,11 @@
    "notable": false
   },
   {
-   "id": "9836372",
-   "sequence": "2026-11-40805",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-29T19:20:39Z",
-   "created": "2026-11-29T19:20:39Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1520 GREENWOOD RD",
-   "cross": "SEVERIN RD/PLUMWOOD RD",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 3",
-   "lat": 35.052396,
-   "lon": -85.241531,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9836371",
    "sequence": "2026-11-40804",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-29T19:35:05Z",
    "created": "2026-11-29T19:20:19Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -217,6 +165,32 @@
    "notable": false
   },
   {
+   "id": "9836369",
+   "sequence": "2026-11-40801",
+   "type": "MVC Injuries",
+   "status": "On Scene",
+   "status_at": "2026-11-29T19:33:34Z",
+   "created": "2026-11-29T19:19:51Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "6725 RINGGOLD RD",
+   "cross": "ST THOMAS ST/FRAWLEY RD",
+   "city": "EAST RIDGE",
+   "zone": "MEDIC 16 ER",
+   "priority": "PRI 1",
+   "lat": 34.99071,
+   "lon": -85.19763,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
    "id": "9836370",
    "sequence": "2026-11-40802",
    "type": "MVC Injuries",
@@ -235,32 +209,6 @@
    "cross": "ST THOMAS ST/FRAWLEY RD",
    "city": "EAST RIDGE",
    "zone": "EAST RIDGE FD 2",
-   "priority": "PRI 1",
-   "lat": 34.99071,
-   "lon": -85.19763,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9836369",
-   "sequence": "2026-11-40801",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-29T19:19:51Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6725 RINGGOLD RD",
-   "cross": "ST THOMAS ST/FRAWLEY RD",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
    "priority": "PRI 1",
    "lat": 34.99071,
    "lon": -85.19763,
@@ -321,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9836354",
-   "sequence": "2026-11-40793",
-   "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": "2026-11-29T19:28:46Z",
-   "created": "2026-11-29T19:14:35Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2000 E 23RD ST",
-   "cross": "S ORCHARD KNOB AVE/S WILLOW ST",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 3",
-   "lat": 35.01856,
-   "lon": -85.28253,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9836351",
    "sequence": "2026-11-40792",
    "type": "MVC Injuries",
@@ -399,37 +321,11 @@
    "notable": false
   },
   {
-   "id": "9836350",
-   "sequence": "2026-11-40788",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-29T19:13:24Z",
-   "created": "2026-11-29T19:13:24Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5310 CLEMONS RD",
-   "cross": "MCBRIEN RD/No Cross Street",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 1",
-   "priority": "PRI 2",
-   "lat": 34.992245,
-   "lon": -85.235222,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9836348",
    "sequence": "2026-11-40786",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-29T19:17:59Z",
+   "status": "Transporting",
+   "status_at": "2026-11-29T19:33:05Z",
    "created": "2026-11-29T19:13:18Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -527,84 +423,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9836332",
-   "sequence": "2026-11-40775",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-29T18:56:46Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "18110 INTERSTATE 24 WB",
-   "cross": "EXIT 181 ON RAMP WB/EXIT 181 OFF RAMP WB",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 3",
-   "lat": 35.016377,
-   "lon": -85.279785,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836328",
-   "sequence": "2026-11-40771",
-   "type": "Assault EMS Needed",
-   "status": "On Scene",
-   "status_at": "2026-11-29T19:14:53Z",
-   "created": "2026-11-29T18:55:37Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "9607 BARBEE RD",
-   "cross": "BURNETT RD/FALCON RUN DR",
-   "city": "SODDY DAISY",
-   "zone": "MEDIC 12 SD F",
-   "priority": "PRI 1",
-   "lat": 35.23672,
-   "lon": -85.1579,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9836329",
-   "sequence": "2026-11-40772",
-   "type": "Assault EMS Needed",
-   "status": "Queued",
-   "status_at": "2026-11-29T18:55:37Z",
-   "created": "2026-11-29T18:55:37Z",
-   "jurisdiction": "Soddy Daisy FD",
-   "agencies": [
-    "Soddy Daisy FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "9607 BARBEE RD",
-   "cross": "BURNETT RD/FALCON RUN DR",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY FD 1",
-   "priority": "PRI 1",
-   "lat": 35.23672,
-   "lon": -85.1579,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9836324",
@@ -789,32 +607,6 @@
    "notable": false
   },
   {
-   "id": "9836286",
-   "sequence": "2026-11-40736",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-11-29T19:09:23Z",
-   "created": "2026-11-29T18:28:49Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "961 BEASON DR",
-   "cross": "No Cross Street/HENDERSON AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.072353,
-   "lon": -85.325804,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9836283",
    "sequence": "2026-11-40734",
    "type": "MVC Injuries",
@@ -893,32 +685,6 @@
    "notable": false
   },
   {
-   "id": "9836266",
-   "sequence": "2026-11-40720",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-11-29T18:56:39Z",
-   "created": "2026-11-29T18:13:20Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "500 W MARTIN LUTHER KING BLVD",
-   "cross": "GATEWAY AVE/BOYNTON DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.047866,
-   "lon": -85.319039,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9836251",
    "sequence": "2026-11-40710",
    "type": "Abandoned Auto",
@@ -943,32 +709,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9836230",
-   "sequence": "2026-11-40697",
-   "type": "Missing Juv Not 21",
-   "status": "Stacked",
-   "status_at": "2026-11-29T17:49:46Z",
-   "created": "2026-11-29T17:47:49Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4028 DORRIS ST",
-   "cross": "E 41ST ST/E 42ND ST",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 1",
-   "lat": 35.002972,
-   "lon": -85.310099,
-   "units": 1,
-   "stacked": true,
-   "notable": true
   }
  ]
 }
