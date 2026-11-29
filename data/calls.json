@@ -1,35 +1,35 @@
 {
- "updated": "2026-11-29T23:25:36+00:00",
+ "updated": "2026-11-29T23:30:38+00:00",
  "counts": {
   "year": 377424,
   "upstream_day": 712,
-  "day": 928,
+  "day": 932,
   "day_basis": "midnight"
  },
- "raw_rows": 24,
+ "raw_rows": 20,
  "incidents": [
   {
-   "id": "9836745",
-   "sequence": "2026-11-41055",
-   "type": "EMS CALL",
+   "id": "9836750",
+   "sequence": "2026-11-41059",
+   "type": "Unknown 911",
    "status": "Queued",
-   "status_at": "2026-11-29T23:23:15Z",
-   "created": "2026-11-29T23:23:15Z",
-   "jurisdiction": "Chattanooga FD",
+   "status_at": "2026-11-29T23:29:03Z",
+   "created": "2026-11-29T23:28:59Z",
+   "jurisdiction": "Hamilton Co SO",
    "agencies": [
-    "Chattanooga FD"
+    "Hamilton Co SO"
    ],
-   "agency_type": "Fire",
+   "agency_type": "Law",
    "agency_types": [
-    "Fire"
+    "Law"
    ],
-   "address": "526 E MARTIN LUTHER KING BLVD",
-   "cross": "DOUGLAS ST/UNIVERSITY ST",
-   "city": "CHATTANOOGA",
-   "zone": "102",
-   "priority": "PRI 1",
-   "lat": 35.043222,
-   "lon": -85.302106,
+   "address": "9235 ROCKY COVE DR",
+   "cross": "CANDLEWOOD TRL/STONEY MOUNTAIN DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 1",
+   "priority": "PRI 3",
+   "lat": 35.017541,
+   "lon": -85.097886,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -37,9 +37,9 @@
   {
    "id": "9836744",
    "sequence": "2026-11-41054",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-29T23:23:14Z",
+   "type": "Backup EMS Unit",
+   "status": "On Scene",
+   "status_at": "2026-11-29T23:29:34Z",
    "created": "2026-11-29T23:23:14Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -53,7 +53,7 @@
    "cross": "DOUGLAS ST/UNIVERSITY ST",
    "city": "CHATTANOOGA",
    "zone": "A9",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 35.043222,
    "lon": -85.302106,
    "units": 1,
@@ -61,56 +61,30 @@
    "notable": false
   },
   {
-   "id": "9836743",
-   "sequence": "2026-11-41053",
-   "type": "EMS CALL",
+   "id": "9836738",
+   "sequence": "2026-11-41049",
+   "type": "Traffic Control",
    "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-29T23:22:57Z",
-   "jurisdiction": "Hamilton Co EMS",
+   "status_at": "2026-11-29T23:18:10Z",
+   "created": "2026-11-29T23:18:10Z",
+   "jurisdiction": "Collegedale PD",
    "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "526 E MARTIN LUTHER KING BLVD",
-   "cross": "DOUGLAS ST/UNIVERSITY ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.043222,
-   "lon": -85.302106,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836741",
-   "sequence": "2026-11-41052",
-   "type": "Assault PD Only",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-29T23:22:17Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
+    "Collegedale PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "3110 6TH AVE",
-   "cross": "E 31ST ST/E 32ND ST",
-   "city": "CHATTANOOGA",
-   "zone": "B8",
-   "priority": "PRI 3",
-   "lat": 35.006442,
-   "lon": -85.283002,
+   "address": "5700 MAIN ST",
+   "cross": "OCOEE ST/FACTORY ST",
+   "city": "COLLEGEDALE",
+   "zone": "COLLEGEDALE WEST",
+   "priority": "PRI 4",
+   "lat": 35.075012,
+   "lon": -85.06174,
    "units": 1,
    "stacked": false,
-   "notable": true
+   "notable": false
   },
   {
    "id": "9836736",
@@ -186,84 +160,6 @@
    "priority": "PRI 1",
    "lat": 35.187423,
    "lon": -85.250929,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836730",
-   "sequence": "2026-11-41044",
-   "type": "Unknown 911",
-   "status": "On Scene",
-   "status_at": "2026-11-29T23:20:20Z",
-   "created": "2026-11-29T23:11:34Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1904 S BEECH ST",
-   "cross": "E 19TH ST/E 20TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 3",
-   "lat": 35.02162,
-   "lon": -85.28138,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836731",
-   "sequence": "2026-11-41043",
-   "type": "Odor Investigate",
-   "status": "Queued",
-   "status_at": "2026-11-29T23:11:25Z",
-   "created": "2026-11-29T23:11:25Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "254 WATER ST",
-   "cross": "KIRKLAND AVE/HIGHLAND AVE",
-   "city": "CHATTANOOGA",
-   "zone": "A11",
-   "priority": "PRI 3",
-   "lat": 35.006929,
-   "lon": -85.312774,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836729",
-   "sequence": "2026-11-41042",
-   "type": "AFA Residential",
-   "status": "On Scene",
-   "status_at": "2026-11-29T23:15:54Z",
-   "created": "2026-11-29T23:11:19Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "254 WATER ST",
-   "cross": "KIRKLAND AVE/HIGHLAND AVE",
-   "city": "CHATTANOOGA",
-   "zone": "1402",
-   "priority": "PRI 1",
-   "lat": 35.006929,
-   "lon": -85.312774,
    "units": 1,
    "stacked": false,
    "notable": false
