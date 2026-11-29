@@ -1,20 +1,20 @@
 {
- "updated": "2026-11-29T13:50:38+00:00",
+ "updated": "2026-11-29T13:55:37+00:00",
  "counts": {
   "year": 376934,
   "upstream_day": 222,
-  "day": 301,
+  "day": 306,
   "day_basis": "midnight"
  },
- "raw_rows": 9,
+ "raw_rows": 13,
  "incidents": [
   {
-   "id": "9835892",
-   "sequence": "2026-11-40428",
-   "type": "Unknown 911",
+   "id": "9835895",
+   "sequence": "2026-11-40432",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-11-29T13:49:21Z",
-   "created": "2026-11-29T13:48:56Z",
+   "status_at": "2026-11-29T13:51:43Z",
+   "created": "2026-11-29T13:51:43Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,91 @@
    "agency_types": [
     "Law"
    ],
-   "address": "5798 HIXSON HOME PL",
-   "cross": "OLD HIXSON PIKE/No Cross Street",
+   "address": "4804 RENEZET DR",
+   "cross": "WINNIESPAN RD/KENYON RD",
    "city": "CHATTANOOGA",
-   "zone": "A1",
+   "zone": "C5",
    "priority": "PRI 3",
-   "lat": 35.152001,
-   "lon": -85.226459,
+   "lat": 35.086044,
+   "lon": -85.171174,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9835896",
+   "sequence": "2026-11-40433",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-29T13:51:43Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4804 RENEZET DR",
+   "cross": "WINNIESPAN RD/KENYON RD",
+   "city": "CHATTANOOGA",
+   "zone": "601 A",
+   "priority": "PRI 3",
+   "lat": 35.086044,
+   "lon": -85.171174,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9835894",
+   "sequence": "2026-11-40431",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-29T13:50:56Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "4804 RENEZET DR",
+   "cross": "WINNIESPAN RD/KENYON RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 03 CH A",
+   "priority": "PRI 1",
+   "lat": 35.086044,
+   "lon": -85.171174,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9835893",
+   "sequence": "2026-11-40430",
+   "type": "Animal Call",
+   "status": "Queued",
+   "status_at": "2026-11-29T13:50:49Z",
+   "created": "2026-11-29T13:50:34Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "N MOORE RD / OLD MISSION RD",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "C3 A",
+   "priority": "PRI 4",
+   "lat": 35.016658,
+   "lon": -85.226225,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -61,11 +139,37 @@
    "notable": false
   },
   {
+   "id": "9835884",
+   "sequence": "2026-11-40429",
+   "type": "Miscellaneous Complaint",
+   "status": "Queued",
+   "status_at": "2026-11-29T13:50:45Z",
+   "created": "2026-11-29T13:45:42Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2329 JENKINS RD",
+   "cross": "SHALLOWFORD RD/SHALLOWMEADE LN",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 4",
+   "lat": 35.037401,
+   "lon": -85.132658,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9835871",
    "sequence": "2026-11-40420",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-29T13:55:08Z",
    "created": "2026-11-29T13:30:11Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -90,8 +194,8 @@
    "id": "9835870",
    "sequence": "2026-11-40419",
    "type": "Property",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-29T13:52:33Z",
    "created": "2026-11-29T13:29:16Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -142,8 +246,8 @@
    "id": "9835867",
    "sequence": "2026-11-40416",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-29T13:41:06Z",
+   "status": "Transporting",
+   "status_at": "2026-11-29T13:54:09Z",
    "created": "2026-11-29T13:25:26Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
