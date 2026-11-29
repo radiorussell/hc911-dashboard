@@ -1,13 +1,91 @@
 {
- "updated": "2026-11-29T02:25:37+00:00",
+ "updated": "2026-11-29T02:29:33+00:00",
  "counts": {
-  "year": 376568,
+  "year": 376577,
   "upstream_day": 0,
-  "day": 1050,
+  "day": 1059,
   "day_basis": "midnight"
  },
  "raw_rows": 23,
  "incidents": [
+  {
+   "id": "9835280",
+   "sequence": "2026-11-39944",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-29T02:28:41Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2702 E 39TH ST",
+   "cross": "10TH AVE/DODDS AVE",
+   "city": "CHATTANOOGA",
+   "zone": "902",
+   "priority": "PRI 1",
+   "lat": 34.997554,
+   "lon": -85.283911,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9835279",
+   "sequence": "2026-11-39943",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-29T02:28:41Z",
+   "created": "2026-11-29T02:28:41Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2702 E 39TH ST",
+   "cross": "10TH AVE/DODDS AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B9",
+   "priority": "PRI 3",
+   "lat": 34.997554,
+   "lon": -85.283911,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9835277",
+   "sequence": "2026-11-39942",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-29T02:28:27Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2702 E 39TH ST",
+   "cross": "10TH AVE/DODDS AVE",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 34.997554,
+   "lon": -85.283911,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9835267",
    "sequence": "2026-11-39935",
@@ -33,32 +111,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9835264",
-   "sequence": "2026-11-39929",
-   "type": "Assault PD Only",
-   "status": "Queued",
-   "status_at": "2026-11-29T02:20:00Z",
-   "created": "2026-11-29T02:19:54Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1425 E MAIN ST",
-   "cross": "S GREENWOOD AVE/S HIGHLAND PARK AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 3",
-   "lat": 35.028215,
-   "lon": -85.285669,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9835266",
@@ -142,8 +194,8 @@
    "id": "9835253",
    "sequence": "2026-11-39920",
    "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-29T02:27:23Z",
    "created": "2026-11-29T02:13:59Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -215,32 +267,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9835237",
-   "sequence": "2026-11-39905",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-11-29T02:08:20Z",
-   "created": "2026-11-29T02:01:29Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4240 LAZARD ST",
-   "cross": "SCHMIDT RD/TOMBRAS AVE",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 1",
-   "priority": "PRI 3",
-   "lat": 34.991486,
-   "lon": -85.243847,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9835234",
@@ -524,32 +550,6 @@
    "priority": "PRI 3",
    "lat": 34.993116,
    "lon": -85.201026,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9835116",
-   "sequence": "2026-11-39804",
-   "type": "City Shop",
-   "status": "Enroute",
-   "status_at": "2026-11-29T00:32:36Z",
-   "created": "2026-11-29T00:24:11Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1860 COFFEETREE LN",
-   "cross": "No Cross Street/HACKBERRY LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 6",
-   "priority": "PRI 4",
-   "lat": 35.221837,
-   "lon": -85.143362,
    "units": 1,
    "stacked": false,
    "notable": false
