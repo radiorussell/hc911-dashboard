@@ -1,35 +1,113 @@
 {
- "updated": "2026-11-29T23:30:38+00:00",
+ "updated": "2026-11-29T23:35:37+00:00",
  "counts": {
-  "year": 377424,
-  "upstream_day": 712,
-  "day": 932,
+  "year": 377427,
+  "upstream_day": 715,
+  "day": 936,
   "day_basis": "midnight"
  },
- "raw_rows": 20,
+ "raw_rows": 21,
  "incidents": [
   {
-   "id": "9836750",
-   "sequence": "2026-11-41059",
+   "id": "9836754",
+   "sequence": "2026-11-41063",
    "type": "Unknown 911",
    "status": "Queued",
-   "status_at": "2026-11-29T23:29:03Z",
-   "created": "2026-11-29T23:28:59Z",
-   "jurisdiction": "Hamilton Co SO",
+   "status_at": "2026-11-29T23:34:11Z",
+   "created": "2026-11-29T23:34:04Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Hamilton Co SO"
+    "Chattanooga PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "9235 ROCKY COVE DR",
-   "cross": "CANDLEWOOD TRL/STONEY MOUNTAIN DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 1",
+   "address": "1850 LELA LN",
+   "cross": "No Cross Street/HOWELL MILL DR",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
    "priority": "PRI 3",
-   "lat": 35.017541,
-   "lon": -85.097886,
+   "lat": 35.015581,
+   "lon": -85.131347,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9836753",
+   "sequence": "2026-11-41062",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-29T23:33:41Z",
+   "created": "2026-11-29T23:33:41Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5798 HIXSON HOME PL",
+   "cross": "OLD HIXSON PIKE/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "1102",
+   "priority": "PRI 2",
+   "lat": 35.152001,
+   "lon": -85.226459,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9836752",
+   "sequence": "2026-11-41061",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-29T23:32:41Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5798 HIXSON HOME PL",
+   "cross": "OLD HIXSON PIKE/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 04 CH A",
+   "priority": "PRI 1",
+   "lat": 35.152001,
+   "lon": -85.226459,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9836751",
+   "sequence": "2026-11-41060",
+   "type": "Backup Other Agency",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-29T23:31:49Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "E 6TH ST / LOOKOUT ST",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "A7",
+   "priority": "PRI 2",
+   "lat": 35.049735,
+   "lon": -85.306408,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +168,8 @@
    "id": "9836736",
    "sequence": "2026-11-41047",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-29T23:30:56Z",
    "created": "2026-11-29T23:16:42Z",
    "jurisdiction": "Soddy Daisy FD",
    "agencies": [
@@ -217,32 +295,6 @@
    "notable": false
   },
   {
-   "id": "9836707",
-   "sequence": "2026-11-41028",
-   "type": "Animal Call",
-   "status": "On Scene",
-   "status_at": "2026-11-29T23:17:05Z",
-   "created": "2026-11-29T22:48:45Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2487 GOLD POINT CIR N",
-   "cross": "RIDGE BAY DR/GOLD POINT CIR S",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 4",
-   "priority": "PRI 4",
-   "lat": 35.184007,
-   "lon": -85.147474,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9836693",
    "sequence": "2026-11-41016",
    "type": "EMS CALL",
@@ -298,8 +350,8 @@
    "id": "9836688",
    "sequence": "2026-11-41011",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-11-29T23:22:05Z",
+   "status": "At Hospital",
+   "status_at": "2026-11-29T23:31:37Z",
    "created": "2026-11-29T22:39:28Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -472,32 +524,6 @@
    "priority": "PRI 1",
    "lat": 35.075463,
    "lon": -85.239859,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836613",
-   "sequence": "2026-11-40961",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-11-29T22:54:18Z",
-   "created": "2026-11-29T22:01:38Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2620 WALKER RD",
-   "cross": "STANDIFER GAP RD/TYNER RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.054161,
-   "lon": -85.134177,
    "units": 1,
    "stacked": false,
    "notable": false
