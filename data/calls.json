@@ -1,13 +1,65 @@
 {
- "updated": "2026-11-29T19:45:36+00:00",
+ "updated": "2026-11-29T19:50:36+00:00",
  "counts": {
   "year": 377240,
   "upstream_day": 528,
-  "day": 692,
+  "day": 698,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 27,
  "incidents": [
+  {
+   "id": "9836413",
+   "sequence": "2026-11-40825",
+   "type": "Disorder",
+   "status": "Queued",
+   "status_at": "2026-11-29T19:50:31Z",
+   "created": "2026-11-29T19:49:51Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "100 DORROH LN",
+   "cross": "MARGARETA LN/No Cross Street",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 3",
+   "lat": 34.986839,
+   "lon": -85.250965,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9836410",
+   "sequence": "2026-11-40824",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-11-29T19:46:11Z",
+   "created": "2026-11-29T19:46:08Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2000 E 23RD ST",
+   "cross": "S ORCHARD KNOB AVE/S WILLOW ST",
+   "city": "CHATTANOOGA",
+   "zone": "B6A",
+   "priority": "PRI 3",
+   "lat": 35.018553,
+   "lon": -85.282525,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9836402",
    "sequence": "2026-11-40818",
@@ -38,8 +90,8 @@
    "id": "9836401",
    "sequence": "2026-11-40819",
    "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-11-29T19:40:32Z",
+   "status": "Enroute",
+   "status_at": "2026-11-29T19:49:52Z",
    "created": "2026-11-29T19:39:55Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -217,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9836364",
-   "sequence": "2026-11-40803",
-   "type": "Auto Broken Down Road",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-29T19:19:57Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "SIOUX TRL / E MAIN ST",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 2",
-   "lat": 35.021339,
-   "lon": -85.261014,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9836369",
    "sequence": "2026-11-40801",
    "type": "MVC Injuries",
@@ -272,8 +298,8 @@
    "id": "9836363",
    "sequence": "2026-11-40798",
    "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-11-29T19:28:13Z",
+   "status": "Stacked",
+   "status_at": "2026-11-29T19:18:51Z",
    "created": "2026-11-29T19:18:41Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -291,7 +317,7 @@
    "lat": 34.989787,
    "lon": -85.389394,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -350,8 +376,8 @@
    "id": "9836348",
    "sequence": "2026-11-40786",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-11-29T19:33:05Z",
+   "status": "At Hospital",
+   "status_at": "2026-11-29T19:49:47Z",
    "created": "2026-11-29T19:13:18Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -454,8 +480,8 @@
    "id": "9836324",
    "sequence": "2026-11-40768",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-11-29T19:26:25Z",
+   "status": "At Hospital",
+   "status_at": "2026-11-29T19:48:42Z",
    "created": "2026-11-29T18:53:38Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
