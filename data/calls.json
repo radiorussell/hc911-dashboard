@@ -1,49 +1,75 @@
 {
- "updated": "2026-11-29T05:00:36+00:00",
+ "updated": "2026-11-29T05:05:42+00:00",
  "counts": {
   "year": 376705,
   "upstream_day": 0,
-  "day": 0,
+  "day": 9,
   "day_basis": "midnight"
  },
- "raw_rows": 20,
+ "raw_rows": 17,
  "incidents": [
+  {
+   "id": "9835509",
+   "sequence": "2026-11-40136",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-29T05:03:51Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2420 WILLIAMS ST",
+   "cross": "EXIT 178A OFF RAMP EB/W 25TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
+   "priority": "PRI 3",
+   "lat": 35.02876,
+   "lon": -85.31336,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9835507",
+   "sequence": "2026-11-40133",
+   "type": "Domestic Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-29T05:01:18Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2 - 8 EXIT 1 OFF RAMP SB",
+   "cross": "INTERSTATE 75 SB/RINGGOLD RD",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
+   "priority": "PRI 2",
+   "lat": 34.99064,
+   "lon": -85.20538,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9835501",
    "sequence": "2026-11-40126",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-29T05:03:58Z",
    "created": "2026-11-29T04:55:29Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
     "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "8901 - 8935 LEE HWY",
-   "cross": "HUNTER RD/EXIT 11 E ON RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "TRI-COMM FD 23-4 CH",
-   "priority": "PRI 1",
-   "lat": 35.08675,
-   "lon": -85.069572,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9835502",
-   "sequence": "2026-11-40127",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-29T04:55:29Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
    ],
    "agency_type": "Fire",
    "agency_types": [
@@ -113,32 +139,6 @@
    "notable": false
   },
   {
-   "id": "9835498",
-   "sequence": "2026-11-40123",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-11-29T04:54:15Z",
-   "created": "2026-11-29T04:54:05Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7710 E BRAINERD RD",
-   "cross": "RESERVE WAY/JENKINS RD",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 3",
-   "lat": 35.007835,
-   "lon": -85.157453,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9835493",
    "sequence": "2026-11-40120",
    "type": "Harrassing Threats",
@@ -191,32 +191,6 @@
    "notable": false
   },
   {
-   "id": "9835483",
-   "sequence": "2026-11-40110",
-   "type": "Supplemental Reports",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-29T04:42:26Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7710 LEE HWY",
-   "cross": "BONNY OAKS DR/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 4",
-   "lat": 35.061233,
-   "lon": -85.131847,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9835482",
    "sequence": "2026-11-40111",
    "type": "AFA Commercial",
@@ -243,63 +217,11 @@
    "notable": false
   },
   {
-   "id": "9835479",
-   "sequence": "2026-11-40107",
-   "type": "Backup EMS Unit",
-   "status": "On Scene",
-   "status_at": "2026-11-29T04:51:19Z",
-   "created": "2026-11-29T04:40:51Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "270 W 38TH ST",
-   "cross": "KIRKLAND AVE/HIGHLAND AVE",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 2",
-   "lat": 35.00648,
-   "lon": -85.313911,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9835480",
-   "sequence": "2026-11-40108",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-29T04:40:51Z",
-   "created": "2026-11-29T04:40:51Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "270 W 38TH ST",
-   "cross": "KIRKLAND AVE/HIGHLAND AVE",
-   "city": "CHATTANOOGA",
-   "zone": "1402",
-   "priority": "PRI 1",
-   "lat": 35.00648,
-   "lon": -85.313911,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9835476",
    "sequence": "2026-11-40106",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-29T04:47:49Z",
+   "status": "Transporting",
+   "status_at": "2026-11-29T05:02:00Z",
    "created": "2026-11-29T04:40:22Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
