@@ -1,13 +1,65 @@
 {
- "updated": "2026-11-29T01:05:42+00:00",
+ "updated": "2026-11-29T01:10:41+00:00",
  "counts": {
-  "year": 376496,
+  "year": 376502,
   "upstream_day": 0,
-  "day": 956,
+  "day": 959,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 19,
  "incidents": [
+  {
+   "id": "9835170",
+   "sequence": "2026-11-39844",
+   "type": "Domestic Disorder",
+   "status": "Queued",
+   "status_at": "2026-11-29T01:08:32Z",
+   "created": "2026-11-29T01:08:10Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7962 BORK MEMORIAL DR",
+   "cross": "FANNON DR/ROSEMARY LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 2 A",
+   "priority": "PRI 2",
+   "lat": 35.064747,
+   "lon": -85.109011,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9835168",
+   "sequence": "2026-11-39842",
+   "type": "Shots Fired",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-29T01:05:48Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2811 LIGHTFOOT MILL RD",
+   "cross": "CAMPBELL ST/N CREST RD",
+   "city": "CHATTANOOGA",
+   "zone": "B1 A",
+   "priority": "PRI 1",
+   "lat": 35.065878,
+   "lon": -85.24112,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9835166",
    "sequence": "2026-11-39841",
@@ -38,8 +90,8 @@
    "id": "9835163",
    "sequence": "2026-11-39837",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-29T01:02:44Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-29T01:02:44Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -64,8 +116,8 @@
    "id": "9835164",
    "sequence": "2026-11-39838",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-29T01:06:47Z",
    "created": "2026-11-29T01:02:44Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -116,8 +168,8 @@
    "id": "9835158",
    "sequence": "2026-11-39835",
    "type": "Disorder",
-   "status": "Queued",
-   "status_at": "2026-11-29T01:01:16Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-29T01:00:02Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -142,8 +194,8 @@
    "id": "9835156",
    "sequence": "2026-11-39832",
    "type": "Theft",
-   "status": "Stacked",
-   "status_at": "2026-11-29T00:58:15Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-29T00:58:15Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -161,7 +213,7 @@
    "lat": 35.109143,
    "lon": -85.25521,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -186,58 +238,6 @@
    "priority": "PRI 3",
    "lat": 34.995,
    "lon": -85.261575,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9835148",
-   "sequence": "2026-11-39827",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-29T00:52:33Z",
-   "created": "2026-11-29T00:52:33Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1814 S HOLLY ST",
-   "cross": "E 18TH ST/E 19TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 3",
-   "lat": 35.024022,
-   "lon": -85.286281,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9835149",
-   "sequence": "2026-11-39828",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-29T00:59:43Z",
-   "created": "2026-11-29T00:52:33Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1814 S HOLLY ST",
-   "cross": "E 18TH ST/E 19TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "504",
-   "priority": "PRI 3",
-   "lat": 35.024022,
-   "lon": -85.286281,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -324,8 +324,8 @@
    "id": "9835117",
    "sequence": "2026-11-39805",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-11-29T00:58:47Z",
+   "status": "At Hospital",
+   "status_at": "2026-11-29T01:06:03Z",
    "created": "2026-11-29T00:26:27Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -475,6 +475,32 @@
    "units": 1,
    "stacked": false,
    "notable": false
+  },
+  {
+   "id": "9835071",
+   "sequence": "2026-11-39771",
+   "type": "Not Endangered",
+   "status": "Queued",
+   "status_at": "2026-11-29T01:10:15Z",
+   "created": "2026-11-28T23:48:32Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "975 E 3RD ST",
+   "cross": "HAMPTON ST/WIEHL ST",
+   "city": "CHATTANOOGA",
+   "zone": "A8",
+   "priority": "PRI 2",
+   "lat": 35.048719,
+   "lon": -85.290431,
+   "units": 1,
+   "stacked": false,
+   "notable": true
   }
  ]
 }
