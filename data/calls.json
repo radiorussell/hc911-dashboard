@@ -1,13 +1,65 @@
 {
- "updated": "2026-11-29T20:10:38+00:00",
+ "updated": "2026-11-29T20:15:38+00:00",
  "counts": {
-  "year": 377251,
-  "upstream_day": 539,
-  "day": 723,
+  "year": 377262,
+  "upstream_day": 550,
+  "day": 728,
   "day_basis": "midnight"
  },
- "raw_rows": 27,
+ "raw_rows": 24,
  "incidents": [
+  {
+   "id": "9836461",
+   "sequence": "2026-11-40855",
+   "type": "AFA Residential",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-29T20:14:12Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4227 FOREST PLAZA DR",
+   "cross": "DANA AVE/PLAZA DR",
+   "city": "CHATTANOOGA",
+   "zone": "1602 A",
+   "priority": "PRI 1",
+   "lat": 35.119216,
+   "lon": -85.256922,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9836458",
+   "sequence": "2026-11-40854",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-11-29T20:12:16Z",
+   "created": "2026-11-29T20:11:52Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6708 RINGGOLD RD",
+   "cross": "CAMP JORDAN PKWY/FRAWLEY RD",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
+   "priority": "PRI 3",
+   "lat": 34.989554,
+   "lon": -85.198923,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9836453",
    "sequence": "2026-11-40850",
@@ -38,8 +90,8 @@
    "id": "9836443",
    "sequence": "2026-11-40843",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-29T20:10:56Z",
    "created": "2026-11-29T20:01:05Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -53,32 +105,6 @@
    "cross": "BRADMORE LN/KINGSHEDGE CT",
    "city": "CHATTANOOGA",
    "zone": "C9",
-   "priority": "PRI 1",
-   "lat": 35.083323,
-   "lon": -85.055957,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836444",
-   "sequence": "2026-11-40844",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-29T20:09:25Z",
-   "created": "2026-11-29T20:01:05Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6062 ARBURY WAY",
-   "cross": "BRADMORE LN/KINGSHEDGE CT",
-   "city": "CHATTANOOGA",
-   "zone": "TRI-COMM FD 23-4 CH",
    "priority": "PRI 1",
    "lat": 35.083323,
    "lon": -85.055957,
@@ -108,32 +134,6 @@
    "priority": "PRI 1",
    "lat": 35.083323,
    "lon": -85.055957,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836438",
-   "sequence": "2026-11-40838",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-11-29T19:59:21Z",
-   "created": "2026-11-29T19:59:14Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1125 COLLINS CIR",
-   "cross": "SANFORD AVE/DRUMMOND DR",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 3",
-   "lat": 35.032418,
-   "lon": -85.225076,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -220,8 +220,8 @@
    "id": "9836431",
    "sequence": "2026-11-40833",
    "type": "Assault EMS Needed",
-   "status": "Queued",
-   "status_at": "2026-11-29T19:56:18Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-29T19:56:18Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -373,32 +373,6 @@
    "notable": false
   },
   {
-   "id": "9836397",
-   "sequence": "2026-11-40816",
-   "type": "Deceptive Practice",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-29T19:35:06Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9227 LAWFORD WAY",
-   "cross": "OOLTEWAH GEORGETOWN RD/OOLTEWAH GEORGETOWN RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 3 A",
-   "priority": "PRI 4",
-   "lat": 35.087986,
-   "lon": -85.057464,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9836388",
    "sequence": "2026-11-40812",
    "type": "Police Assist Citizen",
@@ -529,32 +503,6 @@
    "notable": false
   },
   {
-   "id": "9836347",
-   "sequence": "2026-11-40789",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-11-29T19:51:25Z",
-   "created": "2026-11-29T19:12:55Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "181 INTEGRA VISTAS DR",
-   "cross": "CHAPEL HL/CHAPEL HL",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.179471,
-   "lon": -85.242253,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9836341",
    "sequence": "2026-11-40780",
    "type": "EMS CALL",
@@ -602,32 +550,6 @@
    "priority": "PRI 1",
    "lat": 35.043555,
    "lon": -85.044465,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836321",
-   "sequence": "2026-11-40767",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": "2026-11-29T18:56:11Z",
-   "created": "2026-11-29T18:51:15Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1249 POPLAR STREET CT",
-   "cross": "No Cross Street/POPLAR ST",
-   "city": "CHATTANOOGA",
-   "zone": "A6",
-   "priority": "PRI 3",
-   "lat": 35.042648,
-   "lon": -85.316886,
    "units": 1,
    "stacked": false,
    "notable": false
