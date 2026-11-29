@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-29T16:55:38+00:00",
+ "updated": "2026-11-29T17:00:42+00:00",
  "counts": {
-  "year": 377088,
-  "upstream_day": 376,
+  "year": 377096,
+  "upstream_day": 384,
   "day": 509,
   "day_basis": "midnight"
  },
- "raw_rows": 29,
+ "raw_rows": 25,
  "incidents": [
   {
    "id": "9836154",
@@ -38,8 +38,8 @@
    "id": "9836153",
    "sequence": "2026-11-40635",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-29T16:54:16Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-29T16:54:16Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -53,6 +53,32 @@
    "cross": "W 12TH ST/W 13TH ST",
    "city": "CHATTANOOGA",
    "zone": "A9",
+   "priority": "PRI 1",
+   "lat": 35.040629,
+   "lon": -85.309825,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9836149",
+   "sequence": "2026-11-40634",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-29T16:54:04Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1201 BROAD ST",
+   "cross": "W 12TH ST/W 13TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
    "priority": "PRI 1",
    "lat": 35.040629,
    "lon": -85.309825,
@@ -82,32 +108,6 @@
    "priority": "PRI 2",
    "lat": 35.015299,
    "lon": -85.244892,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836149",
-   "sequence": "2026-11-40634",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-29T16:54:04Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1201 BROAD ST",
-   "cross": "W 12TH ST/W 13TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.040629,
-   "lon": -85.309825,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -169,7 +169,7 @@
    "sequence": "2026-11-40621",
    "type": "Alarm Holdup",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-11-29T16:58:37Z",
    "created": "2026-11-29T16:46:17Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -581,58 +581,6 @@
    "notable": false
   },
   {
-   "id": "9836096",
-   "sequence": "2026-11-40594",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": "2026-11-29T16:30:42Z",
-   "created": "2026-11-29T16:25:43Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2000 E 23RD ST",
-   "cross": "S ORCHARD KNOB AVE/S WILLOW ST",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 3",
-   "lat": 35.018553,
-   "lon": -85.282525,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836090",
-   "sequence": "2026-11-40588",
-   "type": "Shoplifter",
-   "status": "On Scene",
-   "status_at": "2026-11-29T16:23:04Z",
-   "created": "2026-11-29T16:16:31Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "490 GREENWAY VIEW DR",
-   "cross": "SKURLOCK RD/CORNELISON RD",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 4",
-   "lat": 35.008709,
-   "lon": -85.205213,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9836064",
    "sequence": "2026-11-40571",
    "type": "EMS CALL",
@@ -654,58 +602,6 @@
    "priority": "PRI 1",
    "lat": 35.022109,
    "lon": -85.280926,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836038",
-   "sequence": "2026-11-40552",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-11-29T16:15:12Z",
-   "created": "2026-11-29T15:47:46Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "433 OAK ST",
-   "cross": "LINDSAY ST/HOUSTON ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.048179,
-   "lon": -85.30403,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836020",
-   "sequence": "2026-11-40539",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-11-29T16:24:33Z",
-   "created": "2026-11-29T15:43:38Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2629 TUNNEL BLVD",
-   "cross": "COGSWELL ST/ACUFF ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.063998,
-   "lon": -85.228137,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -740,7 +636,7 @@
    "id": "9835981",
    "sequence": "2026-11-40502",
    "type": "Auto Theft",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-11-29T15:08:01Z",
    "created": "2026-11-29T15:07:31Z",
    "jurisdiction": "Chattanooga PD",
@@ -759,7 +655,7 @@
    "lat": 35.022722,
    "lon": -85.248023,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   }
  ]
