@@ -1,20 +1,20 @@
 {
- "updated": "2026-11-29T16:05:36+00:00",
+ "updated": "2026-11-29T16:10:38+00:00",
  "counts": {
-  "year": 377050,
-  "upstream_day": 338,
-  "day": 452,
+  "year": 377057,
+  "upstream_day": 345,
+  "day": 453,
   "day_basis": "midnight"
  },
- "raw_rows": 25,
+ "raw_rows": 20,
  "incidents": [
   {
-   "id": "9836079",
-   "sequence": "2026-11-40578",
-   "type": "MVC Unknown Injuries",
+   "id": "9836081",
+   "sequence": "2026-11-40580",
+   "type": "Backup Other Agency",
    "status": "Enroute",
    "status_at": null,
-   "created": "2026-11-29T16:02:25Z",
+   "created": "2026-11-29T16:05:56Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "17870 - 17939 INTERSTATE 24 WB",
-   "cross": "EXIT 178 S ON RAMP WB/EXIT 178 OFF RAMP WB",
+   "address": "941 - 1129 INTERSTATE 75 NB",
+   "cross": "EXIT 9 W ON RAMP NB/EXIT 11 OFF RAMP NB",
    "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 1",
-   "lat": 35.031369,
-   "lon": -85.315968,
+   "zone": "C9",
+   "priority": "PRI 2",
+   "lat": 35.082446,
+   "lon": -85.079245,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +38,8 @@
    "id": "9836080",
    "sequence": "2026-11-40579",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-11-29T16:02:44Z",
    "created": "2026-11-29T16:02:25Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -57,7 +57,7 @@
    "lat": 35.060567,
    "lon": -85.135205,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -116,8 +116,8 @@
    "id": "9836069",
    "sequence": "2026-11-40574",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-29T16:10:12Z",
    "created": "2026-11-29T15:58:24Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -134,32 +134,6 @@
    "priority": "PRI 1",
    "lat": 35.037251,
    "lon": -85.263392,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836067",
-   "sequence": "2026-11-40572",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-29T15:57:23Z",
-   "created": "2026-11-29T15:57:23Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1814 S BEECH ST",
-   "cross": "E 18TH ST/E 19TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 3",
-   "lat": 35.022109,
-   "lon": -85.280926,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -184,6 +158,32 @@
    "city": "CHATTANOOGA",
    "zone": "504",
    "priority": "PRI 2",
+   "lat": 35.022109,
+   "lon": -85.280926,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9836067",
+   "sequence": "2026-11-40572",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-29T15:57:23Z",
+   "created": "2026-11-29T15:57:23Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1814 S BEECH ST",
+   "cross": "E 18TH ST/E 19TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "B6A",
+   "priority": "PRI 3",
    "lat": 35.022109,
    "lon": -85.280926,
    "units": 1,
@@ -321,37 +321,11 @@
    "notable": false
   },
   {
-   "id": "9836025",
-   "sequence": "2026-11-40541",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-29T15:49:53Z",
-   "created": "2026-11-29T15:43:43Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2629 TUNNEL BLVD",
-   "cross": "COGSWELL ST/ACUFF ST",
-   "city": "CHATTANOOGA",
-   "zone": "1503",
-   "priority": "PRI 1",
-   "lat": 35.063998,
-   "lon": -85.228137,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9836020",
    "sequence": "2026-11-40539",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-29T15:54:35Z",
+   "status": "Transporting",
+   "status_at": "2026-11-29T16:07:22Z",
    "created": "2026-11-29T15:43:38Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -368,32 +342,6 @@
    "priority": "PRI 1",
    "lat": 35.063998,
    "lon": -85.228137,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836012",
-   "sequence": "2026-11-40532",
-   "type": "Miscellaneous Complaint",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-29T15:34:04Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4417 HIGHWAY 58",
-   "cross": "MURRAY HILLS DR/SHELBORNE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 4",
-   "lat": 35.084699,
-   "lon": -85.202247,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -425,63 +373,11 @@
    "notable": false
   },
   {
-   "id": "9835998",
-   "sequence": "2026-11-40519",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-29T15:20:24Z",
-   "created": "2026-11-29T15:20:24Z",
-   "jurisdiction": "Soddy Daisy FD",
-   "agencies": [
-    "Soddy Daisy FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "247 COX LN",
-   "cross": "NISSI WAY/No Cross Street",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY FD 1",
-   "priority": "PRI 2",
-   "lat": 35.26027,
-   "lon": -85.1845,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9835997",
-   "sequence": "2026-11-40518",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-29T15:20:24Z",
-   "created": "2026-11-29T15:20:24Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "247 COX LN",
-   "cross": "NISSI WAY/No Cross Street",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 3",
-   "lat": 35.26027,
-   "lon": -85.1845,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9835996",
    "sequence": "2026-11-40517",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-29T15:35:04Z",
+   "status": "Transporting",
+   "status_at": "2026-11-29T16:08:57Z",
    "created": "2026-11-29T15:19:50Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -532,8 +428,8 @@
    "id": "9835984",
    "sequence": "2026-11-40505",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-11-29T15:51:07Z",
+   "status": "At Hospital",
+   "status_at": "2026-11-29T16:09:51Z",
    "created": "2026-11-29T15:10:41Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -628,32 +524,6 @@
    "priority": "PRI 4",
    "lat": 35.222434,
    "lon": -85.226104,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9835904",
-   "sequence": "2026-11-40441",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-11-29T14:54:24Z",
-   "created": "2026-11-29T13:56:37Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "973 ELAINE TRL",
-   "cross": "GUNBARREL RD/SYLVIA TRL",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.007576,
-   "lon": -85.169134,
    "units": 1,
    "stacked": false,
    "notable": false
