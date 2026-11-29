@@ -1,72 +1,46 @@
 {
- "updated": "2026-11-29T04:00:37+00:00",
+ "updated": "2026-11-29T04:15:37+00:00",
  "counts": {
-  "year": 376644,
+  "year": 376653,
   "upstream_day": 0,
-  "day": 1165,
+  "day": 1180,
   "day_basis": "midnight"
  },
- "raw_rows": 16,
+ "raw_rows": 14,
  "incidents": [
   {
-   "id": "9835414",
-   "sequence": "2026-11-40050",
-   "type": "Private Property Tow",
-   "status": "Queued",
-   "status_at": "2026-11-29T04:00:44Z",
-   "created": "2026-11-29T04:00:44Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "901 E MAIN ST",
-   "cross": "CENTRAL AVE/FAGAN ST",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 0",
-   "lat": 35.031998,
-   "lon": -85.295693,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9835408",
-   "sequence": "2026-11-40045",
-   "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2026-11-29T03:59:19Z",
-   "created": "2026-11-29T03:59:19Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7710 LEE HWY",
-   "cross": "BONNY OAKS DR/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 4",
-   "lat": 35.061233,
-   "lon": -85.131847,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9835398",
-   "sequence": "2026-11-40042",
-   "type": "Alarm Distress",
+   "id": "9835432",
+   "sequence": "2026-11-40065",
+   "type": "Elevator Emergency",
    "status": "Enroute",
    "status_at": null,
-   "created": "2026-11-29T03:55:47Z",
+   "created": "2026-11-29T04:12:17Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "627 BROAD ST",
+   "cross": "W 6TH ST/W 7TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "101 B",
+   "priority": "PRI 3",
+   "lat": 35.0493,
+   "lon": -85.310568,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9835431",
+   "sequence": "2026-11-40064",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-29T04:11:33Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -75,13 +49,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "2455 5TH AVENUE CT",
-   "cross": "E 24TH STREET CT/No Cross Street",
+   "address": "24 STATION ST",
+   "cross": "MARKET ST/ROSSVILLE AVE",
    "city": "CHATTANOOGA",
-   "zone": "B8",
+   "zone": "A9",
+   "priority": "PRI 3",
+   "lat": 35.03661,
+   "lon": -85.306148,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9835419",
+   "sequence": "2026-11-40055",
+   "type": "Domestic Disorder",
+   "status": "On Scene",
+   "status_at": "2026-11-29T04:10:39Z",
+   "created": "2026-11-29T04:02:50Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3 FRANKLIN PL",
+   "cross": "POINDEXTER AVE/SUMMIT AVE",
+   "city": "EAST RIDGE",
+   "zone": "ERPD WEST",
    "priority": "PRI 2",
-   "lat": 35.014639,
-   "lon": -85.28087,
+   "lat": 35.010101,
+   "lon": -85.260937,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -165,37 +165,11 @@
    "notable": false
   },
   {
-   "id": "9835366",
-   "sequence": "2026-11-40019",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-29T03:36:23Z",
-   "created": "2026-11-29T03:36:23Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6609 HILTON DR",
-   "cross": "MCDONALD RD/JENNINGS LN",
-   "city": "EAST RIDGE",
-   "zone": "ERPD EAST",
-   "priority": "PRI 3",
-   "lat": 34.987093,
-   "lon": -85.205825,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9835365",
    "sequence": "2026-11-40018",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-29T03:47:18Z",
+   "status": "Transporting",
+   "status_at": "2026-11-29T04:05:54Z",
    "created": "2026-11-29T03:35:56Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -316,32 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.126442,
    "lon": -85.245255,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9835267",
-   "sequence": "2026-11-39935",
-   "type": "Miscellaneous Complaint",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-29T02:22:34Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9794 BERRY MEADOW WAY",
-   "cross": "No Cross Street/GREEN POND RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 4",
-   "lat": 35.236919,
-   "lon": -85.165729,
    "units": 1,
    "stacked": false,
    "notable": false
