@@ -1,13 +1,91 @@
 {
- "updated": "2026-11-29T21:25:37+00:00",
+ "updated": "2026-11-29T21:30:37+00:00",
  "counts": {
   "year": 377318,
   "upstream_day": 606,
-  "day": 796,
+  "day": 801,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 24,
  "incidents": [
+  {
+   "id": "9836565",
+   "sequence": "2026-11-40928",
+   "type": "Deceptive Practice",
+   "status": "Queued",
+   "status_at": "2026-11-29T21:27:35Z",
+   "created": "2026-11-29T21:27:35Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1325 CLEARPOINT DR",
+   "cross": "CLOVERDALE LOOP/CLEARPOINT CIR",
+   "city": "CHATTANOOGA",
+   "zone": "A3 A",
+   "priority": "PRI 4",
+   "lat": 35.133078,
+   "lon": -85.252804,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9836564",
+   "sequence": "2026-11-40927",
+   "type": "MVC Injuries",
+   "status": "On Scene",
+   "status_at": "2026-11-29T21:30:10Z",
+   "created": "2026-11-29T21:25:55Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "AMIN DR / SHALLOWFORD RD",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "802 A",
+   "priority": "PRI 1",
+   "lat": 35.043319,
+   "lon": -85.158106,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9836563",
+   "sequence": "2026-11-40926",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-29T21:25:55Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "AMIN DR / SHALLOWFORD RD",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.043319,
+   "lon": -85.158106,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9836560",
    "sequence": "2026-11-40921",
@@ -61,35 +139,9 @@
    "notable": false
   },
   {
-   "id": "9836556",
-   "sequence": "2026-11-40922",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-11-29T21:22:37Z",
-   "created": "2026-11-29T21:21:42Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1001 BIRMINGHAM HWY",
-   "cross": "BUSINESS PARK DR/MCGILL CEMETERY RD",
-   "city": "CHATTANOOGA",
-   "zone": "A13 A",
-   "priority": "PRI 2",
-   "lat": 34.994402,
-   "lon": -85.393367,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9836553",
    "sequence": "2026-11-40923",
-   "type": "MVC Unknown Injuries",
+   "type": "MVC Injuries",
    "status": "On Scene",
    "status_at": "2026-11-29T21:25:01Z",
    "created": "2026-11-29T21:20:05Z",
@@ -110,59 +162,7 @@
    "lon": -85.158106,
    "units": 1,
    "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836552",
-   "sequence": "2026-11-40918",
-   "type": "Wires Down",
-   "status": "On Scene",
-   "status_at": "2026-11-29T21:24:39Z",
-   "created": "2026-11-29T21:16:36Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "STANDIFER GAP RD / RUNNING BROOK LN",
-   "cross": "",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 5 F",
-   "priority": "PRI 2",
-   "lat": 35.008175,
-   "lon": -85.076791,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836551",
-   "sequence": "2026-11-40917",
-   "type": "Wires Down",
-   "status": "Queued",
-   "status_at": "2026-11-29T21:16:35Z",
-   "created": "2026-11-29T21:16:35Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "STANDIFER GAP RD / RUNNING BROOK LN",
-   "cross": "",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 1",
-   "priority": "PRI 2",
-   "lat": 35.008175,
-   "lon": -85.076791,
-   "units": 1,
-   "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9836549",
@@ -246,8 +246,8 @@
    "id": "9836546",
    "sequence": "2026-11-40912",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-29T21:28:19Z",
    "created": "2026-11-29T21:15:00Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -321,32 +321,6 @@
    "notable": false
   },
   {
-   "id": "9836537",
-   "sequence": "2026-11-40904",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-29T21:24:44Z",
-   "created": "2026-11-29T21:06:44Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2604 DODSON AVE",
-   "cross": "APPLING ST/FAIRLEIGH ST",
-   "city": "CHATTANOOGA",
-   "zone": "404",
-   "priority": "PRI 2",
-   "lat": 35.067757,
-   "lon": -85.252281,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9836535",
    "sequence": "2026-11-40905",
    "type": "Theft",
@@ -402,8 +376,8 @@
    "id": "9836523",
    "sequence": "2026-11-40894",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-29T21:09:38Z",
+   "status": "Transporting",
+   "status_at": "2026-11-29T21:26:07Z",
    "created": "2026-11-29T20:54:15Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -454,8 +428,8 @@
    "id": "9836519",
    "sequence": "2026-11-40891",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-29T21:11:47Z",
+   "status": "Transporting",
+   "status_at": "2026-11-29T21:29:37Z",
    "created": "2026-11-29T20:52:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -472,32 +446,6 @@
    "priority": "PRI 1",
    "lat": 34.989949,
    "lon": -85.305673,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836505",
-   "sequence": "2026-11-40884",
-   "type": "Property",
-   "status": "Enroute",
-   "status_at": "2026-11-29T21:05:03Z",
-   "created": "2026-11-29T20:45:34Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1805 S LYERLY ST",
-   "cross": "E 18TH ST/E 19TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 4",
-   "lat": 35.020239,
-   "lon": -85.275756,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -532,8 +480,8 @@
    "id": "9836497",
    "sequence": "2026-11-40876",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-11-29T21:05:48Z",
+   "status": "At Hospital",
+   "status_at": "2026-11-29T21:27:43Z",
    "created": "2026-11-29T20:42:22Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
