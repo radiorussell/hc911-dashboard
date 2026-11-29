@@ -1,20 +1,46 @@
 {
- "updated": "2026-11-29T01:55:39+00:00",
+ "updated": "2026-11-29T02:00:37+00:00",
  "counts": {
-  "year": 376531,
+  "year": 376546,
   "upstream_day": 0,
-  "day": 1007,
+  "day": 1017,
   "day_basis": "midnight"
  },
- "raw_rows": 33,
+ "raw_rows": 29,
  "incidents": [
   {
-   "id": "9835224",
-   "sequence": "2026-11-39892",
-   "type": "Unknown Fire",
+   "id": "9835233",
+   "sequence": "2026-11-39901",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-11-29T01:54:57Z",
-   "created": "2026-11-29T01:54:57Z",
+   "status_at": "2026-11-29T02:00:22Z",
+   "created": "2026-11-29T02:00:22Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2090 HAMILTON PLACE BLVD",
+   "cross": "EXIT 4A OFF RAMP NB/EXIT 4A ON RAMP SB",
+   "city": "CHATTANOOGA",
+   "zone": "C7",
+   "priority": "PRI 3",
+   "lat": 35.032761,
+   "lon": -85.16041,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9835234",
+   "sequence": "2026-11-39902",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-29T02:00:22Z",
+   "created": "2026-11-29T02:00:22Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
     "Chattanooga FD"
@@ -23,23 +49,75 @@
    "agency_types": [
     "Fire"
    ],
-   "address": "W 33RD ST / TARLTON AVE",
-   "cross": "",
+   "address": "2090 HAMILTON PLACE BLVD",
+   "cross": "EXIT 4A OFF RAMP NB/EXIT 4A ON RAMP SB",
    "city": "CHATTANOOGA",
-   "zone": "1402",
-   "priority": "PRI 2",
-   "lat": 35.01609,
-   "lon": -85.317868,
+   "zone": "802 B",
+   "priority": "PRI 1",
+   "lat": 35.032761,
+   "lon": -85.16041,
    "units": 1,
    "stacked": false,
-   "notable": true
+   "notable": false
+  },
+  {
+   "id": "9835231",
+   "sequence": "2026-11-39900",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-29T02:00:22Z",
+   "created": "2026-11-29T01:59:52Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2090 HAMILTON PLACE BLVD",
+   "cross": "EXIT 4A OFF RAMP NB/EXIT 4A ON RAMP SB",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.032761,
+   "lon": -85.16041,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9835230",
+   "sequence": "2026-11-39898",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-11-29T01:59:12Z",
+   "created": "2026-11-29T01:59:12Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "975 E 3RD ST",
+   "cross": "HAMPTON ST/WIEHL ST",
+   "city": "CHATTANOOGA",
+   "zone": "A8",
+   "priority": "PRI 3",
+   "lat": 35.048719,
+   "lon": -85.290431,
+   "units": 1,
+   "stacked": false,
+   "notable": false
   },
   {
    "id": "9835222",
    "sequence": "2026-11-39891",
    "type": "Unknown Fire",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-29T01:57:33Z",
    "created": "2026-11-29T01:53:34Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +194,8 @@
    "id": "9835218",
    "sequence": "2026-11-39885",
    "type": "AFA Commercial",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-29T01:59:48Z",
    "created": "2026-11-29T01:51:04Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -243,58 +321,6 @@
    "notable": false
   },
   {
-   "id": "9835212",
-   "sequence": "2026-11-39880",
-   "type": "Smoke Investigation",
-   "status": "On Scene",
-   "status_at": "2026-11-29T01:50:45Z",
-   "created": "2026-11-29T01:44:38Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "N MARKET ST / FRAZIER AVE",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "101 B",
-   "priority": "PRI 1",
-   "lat": 35.062637,
-   "lon": -85.308522,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9835210",
-   "sequence": "2026-11-39878",
-   "type": "Auto Broken Down Road",
-   "status": "Queued",
-   "status_at": "2026-11-29T01:42:47Z",
-   "created": "2026-11-29T01:42:40Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "18150 INTERSTATE 24 WB",
-   "cross": "EXIT 181A ON RAMP WB/EXIT 183 ON RAMP WB",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 2",
-   "lat": 35.014556,
-   "lon": -85.272971,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9835207",
    "sequence": "2026-11-39874",
    "type": "EMS CALL",
@@ -342,32 +368,6 @@
    "priority": "PRI 3",
    "lat": 34.996897,
    "lon": -85.26818,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9835204",
-   "sequence": "2026-11-39876",
-   "type": "MVC Unknown Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-29T01:41:28Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "18100 INTERSTATE 24 WB",
-   "cross": "EXIT 181 ON RAMP WB/EXIT 181 OFF RAMP WB",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 1",
-   "lat": 35.016772,
-   "lon": -85.281113,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -428,8 +428,8 @@
    "id": "9835203",
    "sequence": "2026-11-39871",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-29T01:58:12Z",
    "created": "2026-11-29T01:41:04Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -503,32 +503,6 @@
    "notable": false
   },
   {
-   "id": "9835198",
-   "sequence": "2026-11-39866",
-   "type": "Not Endangered",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-29T01:35:41Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "12114 CLIFT MILL RD",
-   "cross": "HANKINS RD/EQUESTRIAN DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 6",
-   "priority": "PRI 2",
-   "lat": 35.294004,
-   "lon": -85.119381,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9835195",
    "sequence": "2026-11-39863",
    "type": "Fire Assist Citizen",
@@ -553,32 +527,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9835191",
-   "sequence": "2026-11-39861",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-29T01:27:21Z",
-   "created": "2026-11-29T01:27:21Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1005 MOUNTAIN CREEK RD",
-   "cross": "W RD/N RUNYAN DR",
-   "city": "CHATTANOOGA",
-   "zone": "1701 A",
-   "priority": "PRI 2",
-   "lat": 35.110028,
-   "lon": -85.326104,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9835192",
@@ -610,8 +558,8 @@
    "id": "9835190",
    "sequence": "2026-11-39860",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-29T01:37:18Z",
+   "status": "Transporting",
+   "status_at": "2026-11-29T01:58:28Z",
    "created": "2026-11-29T01:26:46Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -706,58 +654,6 @@
    "priority": "PRI 1",
    "lat": 35.139,
    "lon": -85.24209,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9835158",
-   "sequence": "2026-11-39835",
-   "type": "Disorder",
-   "status": "Stacked",
-   "status_at": "2026-11-29T01:01:16Z",
-   "created": "2026-11-29T01:00:02Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "601 W 13TH STREET CT",
-   "cross": "POPLAR ST/CYPRESS STREET CT",
-   "city": "CHATTANOOGA",
-   "zone": "A6",
-   "priority": "PRI 3",
-   "lat": 35.042058,
-   "lon": -85.316418,
-   "units": 1,
-   "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9835156",
-   "sequence": "2026-11-39832",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-29T00:58:15Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3831 ATLANTA DR",
-   "cross": "ELM ST/N ACCESS RD",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 4",
-   "lat": 35.109143,
-   "lon": -85.25521,
    "units": 1,
    "stacked": false,
    "notable": false
