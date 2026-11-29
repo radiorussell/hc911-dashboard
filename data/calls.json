@@ -1,13 +1,91 @@
 {
- "updated": "2026-11-29T02:05:36+00:00",
+ "updated": "2026-11-29T02:10:39+00:00",
  "counts": {
-  "year": 376546,
+  "year": 376557,
   "upstream_day": 0,
-  "day": 1021,
+  "day": 1030,
   "day_basis": "midnight"
  },
  "raw_rows": 24,
  "incidents": [
+  {
+   "id": "9835249",
+   "sequence": "2026-11-39915",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-11-29T02:10:33Z",
+   "created": "2026-11-29T02:10:29Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1529 TOMBRAS AVE",
+   "cross": "DUVAL ST/DUPONT ST",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 3",
+   "lat": 34.994017,
+   "lon": -85.241874,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9835248",
+   "sequence": "2026-11-39913",
+   "type": "Vehicle Fire",
+   "status": "Queued",
+   "status_at": "2026-11-29T02:09:29Z",
+   "created": "2026-11-29T02:09:29Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5595 HIGHWAY 153",
+   "cross": "O HENRY DR/WINDING LN",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 2",
+   "lat": 35.147974,
+   "lon": -85.249905,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9835247",
+   "sequence": "2026-11-39912",
+   "type": "Vehicle Fire",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-29T02:08:58Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5595 HIGHWAY 153",
+   "cross": "O HENRY DR/WINDING LN",
+   "city": "CHATTANOOGA",
+   "zone": "2202",
+   "priority": "PRI 1",
+   "lat": 35.147974,
+   "lon": -85.249905,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9835238",
    "sequence": "2026-11-39906",
@@ -38,8 +116,8 @@
    "id": "9835237",
    "sequence": "2026-11-39905",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-29T02:08:20Z",
    "created": "2026-11-29T02:01:29Z",
    "jurisdiction": "East Ridge FD",
    "agencies": [
@@ -116,8 +194,8 @@
    "id": "9835231",
    "sequence": "2026-11-39900",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-29T02:08:41Z",
    "created": "2026-11-29T01:59:52Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -347,37 +425,11 @@
    "notable": false
   },
   {
-   "id": "9835205",
-   "sequence": "2026-11-39872",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-29T01:41:26Z",
-   "created": "2026-11-29T01:41:26Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1164 TOWNE HILLS DR",
-   "cross": "WINDING LN/TOWNE HILLS LN",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 3",
-   "lat": 35.147974,
-   "lon": -85.246909,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9835203",
    "sequence": "2026-11-39871",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-29T01:58:12Z",
+   "status": "Transporting",
+   "status_at": "2026-11-29T02:08:03Z",
    "created": "2026-11-29T01:41:04Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -477,32 +529,6 @@
    "notable": false
   },
   {
-   "id": "9835174",
-   "sequence": "2026-11-39846",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-11-29T01:43:56Z",
-   "created": "2026-11-29T01:14:26Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "950 SISKIN DR",
-   "cross": "E 4TH ST/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 14 CH",
-   "priority": "PRI 1",
-   "lat": 35.050662,
-   "lon": -85.291613,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9835166",
    "sequence": "2026-11-39841",
    "type": "Sex Offense",
@@ -524,32 +550,6 @@
    "priority": "PRI 3",
    "lat": 34.993116,
    "lon": -85.201026,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9835161",
-   "sequence": "2026-11-39836",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-11-29T01:28:36Z",
-   "created": "2026-11-29T01:02:16Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1949 NORTHPOINT BLVD",
-   "cross": "HIGHWAY 153/PRESCHOOL LN",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.139,
-   "lon": -85.24209,
    "units": 1,
    "stacked": false,
    "notable": false
