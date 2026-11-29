@@ -1,35 +1,113 @@
 {
- "updated": "2026-11-29T16:10:38+00:00",
+ "updated": "2026-11-29T16:15:37+00:00",
  "counts": {
   "year": 377057,
   "upstream_day": 345,
-  "day": 453,
+  "day": 460,
   "day_basis": "midnight"
  },
  "raw_rows": 20,
  "incidents": [
   {
-   "id": "9836081",
-   "sequence": "2026-11-40580",
-   "type": "Backup Other Agency",
+   "id": "9836089",
+   "sequence": "2026-11-40587",
+   "type": "Auto Broken Down",
    "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-29T16:05:56Z",
-   "jurisdiction": "Chattanooga PD",
+   "status_at": "2026-11-29T16:15:10Z",
+   "created": "2026-11-29T16:15:10Z",
+   "jurisdiction": "Hamilton Co SO",
    "agencies": [
-    "Chattanooga PD"
+    "Hamilton Co SO"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "941 - 1129 INTERSTATE 75 NB",
-   "cross": "EXIT 9 W ON RAMP NB/EXIT 11 OFF RAMP NB",
+   "address": "9200 HIGHWAY 58",
+   "cross": "CROWES NEST DR/CHAD RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 4",
+   "priority": "PRI 4",
+   "lat": 35.18828,
+   "lon": -85.052798,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9836086",
+   "sequence": "2026-11-40584",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-29T16:13:47Z",
+   "created": "2026-11-29T16:13:47Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5103 N MOORE LN",
+   "cross": "PEPPERMILL RD/No Cross Street",
    "city": "CHATTANOOGA",
-   "zone": "C9",
+   "zone": "1302 A",
+   "priority": "PRI 3",
+   "lat": 35.024035,
+   "lon": -85.217218,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9836085",
+   "sequence": "2026-11-40583",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-29T16:13:47Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5103 N MOORE LN",
+   "cross": "PEPPERMILL RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 11 CH",
    "priority": "PRI 2",
-   "lat": 35.082446,
-   "lon": -85.079245,
+   "lat": 35.024035,
+   "lon": -85.217218,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9836083",
+   "sequence": "2026-11-40585",
+   "type": "AFA Apartment",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-29T16:13:09Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "915 S SEMINOLE DR",
+   "cross": "DUNLAP AVE/OLD RINGGOLD RD",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 1",
+   "priority": "PRI 1",
+   "lat": 35.009127,
+   "lon": -85.265449,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +116,8 @@
    "id": "9836080",
    "sequence": "2026-11-40579",
    "type": "MVC No Injuries",
-   "status": "Stacked",
-   "status_at": "2026-11-29T16:02:44Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-29T16:02:25Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -57,7 +135,7 @@
    "lat": 35.060567,
    "lon": -85.135205,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -79,32 +157,6 @@
    "cross": "DERBY ST/KILMER ST",
    "city": "CHATTANOOGA",
    "zone": "B4",
-   "priority": "PRI 1",
-   "lat": 35.037251,
-   "lon": -85.263392,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836073",
-   "sequence": "2026-11-40576",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-29T16:04:36Z",
-   "created": "2026-11-29T15:59:03Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2424 E 3RD ST",
-   "cross": "DERBY ST/KILMER ST",
-   "city": "CHATTANOOGA",
-   "zone": "503",
    "priority": "PRI 1",
    "lat": 35.037251,
    "lon": -85.263392,
@@ -139,32 +191,6 @@
    "notable": false
   },
   {
-   "id": "9836068",
-   "sequence": "2026-11-40573",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-29T15:57:23Z",
-   "created": "2026-11-29T15:57:23Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1814 S BEECH ST",
-   "cross": "E 18TH ST/E 19TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "504",
-   "priority": "PRI 2",
-   "lat": 35.022109,
-   "lon": -85.280926,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9836067",
    "sequence": "2026-11-40572",
    "type": "EMS CALL",
@@ -184,6 +210,32 @@
    "city": "CHATTANOOGA",
    "zone": "B6A",
    "priority": "PRI 3",
+   "lat": 35.022109,
+   "lon": -85.280926,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9836068",
+   "sequence": "2026-11-40573",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-29T15:57:23Z",
+   "created": "2026-11-29T15:57:23Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1814 S BEECH ST",
+   "cross": "E 18TH ST/E 19TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "504",
+   "priority": "PRI 2",
    "lat": 35.022109,
    "lon": -85.280926,
    "units": 1,
@@ -243,63 +295,11 @@
    "notable": false
   },
   {
-   "id": "9836041",
-   "sequence": "2026-11-40554",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-29T15:47:57Z",
-   "created": "2026-11-29T15:47:57Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "433 OAK ST",
-   "cross": "LINDSAY ST/HOUSTON ST",
-   "city": "CHATTANOOGA",
-   "zone": "102",
-   "priority": "PRI 1",
-   "lat": 35.048247,
-   "lon": -85.304795,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836040",
-   "sequence": "2026-11-40553",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": "2026-11-29T15:50:03Z",
-   "created": "2026-11-29T15:47:57Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "433 OAK ST",
-   "cross": "LINDSAY ST/HOUSTON ST",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 3",
-   "lat": 35.048179,
-   "lon": -85.30403,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9836038",
    "sequence": "2026-11-40552",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-29T15:55:43Z",
+   "status": "At Hospital",
+   "status_at": "2026-11-29T16:15:12Z",
    "created": "2026-11-29T15:47:46Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
