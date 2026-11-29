@@ -1,20 +1,20 @@
 {
- "updated": "2026-11-29T16:15:37+00:00",
+ "updated": "2026-11-29T16:20:38+00:00",
  "counts": {
-  "year": 377057,
-  "upstream_day": 345,
-  "day": 460,
+  "year": 377061,
+  "upstream_day": 349,
+  "day": 465,
   "day_basis": "midnight"
  },
- "raw_rows": 20,
+ "raw_rows": 19,
  "incidents": [
   {
-   "id": "9836089",
-   "sequence": "2026-11-40587",
-   "type": "Auto Broken Down",
-   "status": "Enroute",
-   "status_at": "2026-11-29T16:15:10Z",
-   "created": "2026-11-29T16:15:10Z",
+   "id": "9836093",
+   "sequence": "2026-11-40591",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-29T16:20:08Z",
+   "created": "2026-11-29T16:20:08Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
     "Hamilton Co SO"
@@ -23,13 +23,91 @@
    "agency_types": [
     "Law"
    ],
-   "address": "9200 HIGHWAY 58",
-   "cross": "CROWES NEST DR/CHAD RD",
+   "address": "4890 PATTENTOWN RD",
+   "cross": "BORK MEMORIAL DR/WOODLAND DR",
    "city": "HAMILTON COUNTY",
-   "zone": "EAST 4",
+   "zone": "EAST 2 A",
+   "priority": "PRI 3",
+   "lat": 35.063913,
+   "lon": -85.099705,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9836094",
+   "sequence": "2026-11-40592",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-29T16:20:08Z",
+   "created": "2026-11-29T16:20:08Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4890 PATTENTOWN RD",
+   "cross": "BORK MEMORIAL DR/WOODLAND DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 5 F",
+   "priority": "PRI 1",
+   "lat": 35.063913,
+   "lon": -85.099705,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9836092",
+   "sequence": "2026-11-40590",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-29T16:20:08Z",
+   "created": "2026-11-29T16:19:33Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "4890 PATTENTOWN RD",
+   "cross": "BORK MEMORIAL DR/WOODLAND DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 05 HC C",
+   "priority": "PRI 1",
+   "lat": 35.063913,
+   "lon": -85.099705,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9836090",
+   "sequence": "2026-11-40588",
+   "type": "Shoplifter",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-29T16:16:31Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "490 GREENWAY VIEW DR",
+   "cross": "SKURLOCK RD/CORNELISON RD",
+   "city": "CHATTANOOGA",
+   "zone": "C3 A",
    "priority": "PRI 4",
-   "lat": 35.18828,
-   "lon": -85.052798,
+   "lat": 35.008709,
+   "lon": -85.205213,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -37,9 +115,9 @@
   {
    "id": "9836086",
    "sequence": "2026-11-40584",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-29T16:13:47Z",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-29T16:13:47Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -54,44 +132,18 @@
    "city": "CHATTANOOGA",
    "zone": "1302 A",
    "priority": "PRI 3",
-   "lat": 35.024035,
-   "lon": -85.217218,
+   "lat": 35.02401,
+   "lon": -85.216558,
    "units": 1,
    "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836085",
-   "sequence": "2026-11-40583",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-29T16:13:47Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5103 N MOORE LN",
-   "cross": "PEPPERMILL RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 2",
-   "lat": 35.024035,
-   "lon": -85.217218,
-   "units": 1,
-   "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9836083",
    "sequence": "2026-11-40585",
    "type": "AFA Apartment",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-29T16:18:53Z",
    "created": "2026-11-29T16:13:09Z",
    "jurisdiction": "East Ridge FD",
    "agencies": [
@@ -116,8 +168,8 @@
    "id": "9836080",
    "sequence": "2026-11-40579",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-29T16:16:30Z",
    "created": "2026-11-29T16:02:25Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -134,32 +186,6 @@
    "priority": "PRI 3",
    "lat": 35.060567,
    "lon": -85.135205,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836072",
-   "sequence": "2026-11-40575",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-29T16:02:44Z",
-   "created": "2026-11-29T15:59:03Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2424 E 3RD ST",
-   "cross": "DERBY ST/KILMER ST",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 1",
-   "lat": 35.037251,
-   "lon": -85.263392,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -217,37 +243,11 @@
    "notable": false
   },
   {
-   "id": "9836068",
-   "sequence": "2026-11-40573",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-29T15:57:23Z",
-   "created": "2026-11-29T15:57:23Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1814 S BEECH ST",
-   "cross": "E 18TH ST/E 19TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "504",
-   "priority": "PRI 2",
-   "lat": 35.022109,
-   "lon": -85.280926,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9836064",
    "sequence": "2026-11-40571",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-29T16:05:20Z",
+   "status": "Transporting",
+   "status_at": "2026-11-29T16:19:47Z",
    "created": "2026-11-29T15:57:05Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -472,32 +472,6 @@
    "priority": "PRI 4",
    "lat": 35.022722,
    "lon": -85.248023,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9835952",
-   "sequence": "2026-11-40481",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-11-29T15:41:58Z",
-   "created": "2026-11-29T14:35:51Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4586 FORSYTHIA WAY",
-   "cross": "ILENE CT/SWINYAR DR",
-   "city": "COLLEGEDALE",
-   "zone": "MEDIC 05 CO B",
-   "priority": "PRI 1",
-   "lat": 35.054723,
-   "lon": -85.073041,
    "units": 1,
    "stacked": false,
    "notable": false
