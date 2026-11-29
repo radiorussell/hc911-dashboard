@@ -1,20 +1,72 @@
 {
- "updated": "2026-11-29T10:30:38+00:00",
+ "updated": "2026-11-29T10:35:37+00:00",
  "counts": {
   "year": 376878,
   "upstream_day": 166,
-  "day": 222,
+  "day": 226,
   "day_basis": "midnight"
  },
  "raw_rows": 18,
  "incidents": [
   {
-   "id": "9835780",
-   "sequence": "2026-11-40349",
-   "type": "MVC Unknown Injuries",
+   "id": "9835786",
+   "sequence": "2026-11-40352",
+   "type": "Fire Assist Citizen",
    "status": "Queued",
-   "status_at": "2026-11-29T10:30:05Z",
-   "created": "2026-11-29T10:29:44Z",
+   "status_at": "2026-11-29T10:32:29Z",
+   "created": "2026-11-29T10:32:29Z",
+   "jurisdiction": "Signal Mountain PD",
+   "agencies": [
+    "Signal Mountain PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "908 CROWN POINT RD W",
+   "cross": "FERNCLIFF DR/ECHO WAY",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN 1",
+   "priority": "PRI 3",
+   "lat": 35.137309,
+   "lon": -85.342148,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9835785",
+   "sequence": "2026-11-40351",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-29T10:32:21Z",
+   "jurisdiction": "Signal Mountain FD",
+   "agencies": [
+    "Signal Mountain FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "908 CROWN POINT RD W",
+   "cross": "FERNCLIFF DR/ECHO WAY",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN FD 1",
+   "priority": "PRI 3",
+   "lat": 35.137309,
+   "lon": -85.342148,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9835784",
+   "sequence": "2026-11-40353",
+   "type": "Miscellaneous Complaint",
+   "status": "Queued",
+   "status_at": "2026-11-29T10:32:38Z",
+   "created": "2026-11-29T10:32:10Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +75,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "351 - 379 HIGHWAY 27 NB",
-   "cross": "EXIT SIGNAL MOUNTAIN RD OFF RAMP NB/EXIT SIGNAL MOUNTAIN RD ON RAMP NB",
+   "address": "1944 LYNNBROOK AVE",
+   "cross": "E 19TH ST/E 21ST ST",
    "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 1",
-   "lat": 35.08121,
-   "lon": -85.32243,
+   "zone": "B6A",
+   "priority": "PRI 4",
+   "lat": 35.021399,
+   "lon": -85.283483,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +90,8 @@
    "id": "9835775",
    "sequence": "2026-11-40346",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-29T10:33:11Z",
    "created": "2026-11-29T10:22:41Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -56,58 +108,6 @@
    "priority": "PRI 3",
    "lat": 35.074633,
    "lon": -85.32145,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9835773",
-   "sequence": "2026-11-40344",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-29T10:21:17Z",
-   "created": "2026-11-29T10:21:17Z",
-   "jurisdiction": "Red Bank PD",
-   "agencies": [
-    "Red Bank PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "110 E NEWBERRY ST",
-   "cross": "REDDING RD/GREENWICH AVE",
-   "city": "RED BANK",
-   "zone": "RED BANK 2",
-   "priority": "PRI 3",
-   "lat": 35.105905,
-   "lon": -85.295675,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9835774",
-   "sequence": "2026-11-40345",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-29T10:27:52Z",
-   "created": "2026-11-29T10:21:17Z",
-   "jurisdiction": "Red Bank FD",
-   "agencies": [
-    "Red Bank FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "110 E NEWBERRY ST",
-   "cross": "REDDING RD/GREENWICH AVE",
-   "city": "RED BANK",
-   "zone": "RED BANK FD 1",
-   "priority": "PRI 3",
-   "lat": 35.105905,
-   "lon": -85.295675,
    "units": 1,
    "stacked": false,
    "notable": false
