@@ -1,35 +1,113 @@
 {
- "updated": "2026-11-30T00:45:38+00:00",
+ "updated": "2026-11-30T00:50:37+00:00",
  "counts": {
   "year": 377497,
   "upstream_day": 0,
-  "day": 1028,
+  "day": 1033,
   "day_basis": "midnight"
  },
- "raw_rows": 33,
+ "raw_rows": 29,
  "incidents": [
   {
-   "id": "9836878",
-   "sequence": "2026-11-41155",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-11-30T00:44:17Z",
-   "created": "2026-11-30T00:44:11Z",
-   "jurisdiction": "Hamilton Co SO",
+   "id": "9836885",
+   "sequence": "2026-11-41159",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-30T00:49:43Z",
+   "jurisdiction": "Chattanooga FD",
    "agencies": [
-    "Hamilton Co SO"
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1800 REPUBLIC LN",
+   "cross": "DECLARATION DR/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "1101",
+   "priority": "PRI 2",
+   "lat": 35.141021,
+   "lon": -85.195661,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9836886",
+   "sequence": "2026-11-41160",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-30T00:49:43Z",
+   "created": "2026-11-30T00:49:43Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "10017 HUNTER TRACE DR",
-   "cross": "VIOLETTE DR/WILD TURKEY LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 5 D",
+   "address": "1800 REPUBLIC LN",
+   "cross": "DECLARATION DR/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "A2",
    "priority": "PRI 3",
-   "lat": 35.2218,
-   "lon": -85.11248,
+   "lat": 35.141021,
+   "lon": -85.195661,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9836884",
+   "sequence": "2026-11-41158",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-30T00:49:13Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1800 REPUBLIC LN",
+   "cross": "DECLARATION DR/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 04 CH A",
+   "priority": "PRI 1",
+   "lat": 35.141021,
+   "lon": -85.195661,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9836883",
+   "sequence": "2026-11-41157",
+   "type": "Auto Broken Down Road",
+   "status": "Queued",
+   "status_at": "2026-11-30T00:48:37Z",
+   "created": "2026-11-30T00:47:58Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "GADD RD / DEANNE LN",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "A3 A",
+   "priority": "PRI 2",
+   "lat": 35.140804,
+   "lon": -85.253617,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +116,8 @@
    "id": "9836876",
    "sequence": "2026-11-41154",
    "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-11-30T00:43:44Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-30T00:43:19Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -108,32 +186,6 @@
    "priority": "PRI 3",
    "lat": 34.9933,
    "lon": -85.399306,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836869",
-   "sequence": "2026-11-41150",
-   "type": "Check For A Hazard",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-30T00:37:48Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1817 BROAD ST",
-   "cross": "W 18TH ST/W 19TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 2",
-   "lat": 35.03467,
-   "lon": -85.313221,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -298,8 +350,8 @@
    "id": "9836853",
    "sequence": "2026-11-41140",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-30T00:47:55Z",
    "created": "2026-11-30T00:31:35Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -350,8 +402,8 @@
    "id": "9836851",
    "sequence": "2026-11-41136",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Transporting",
+   "status_at": "2026-11-30T00:49:58Z",
    "created": "2026-11-30T00:30:46Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -368,58 +420,6 @@
    "priority": "PRI 1",
    "lat": 35.063253,
    "lon": -85.3083,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836850",
-   "sequence": "2026-11-41135",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-30T00:29:50Z",
-   "created": "2026-11-30T00:29:43Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "110 N MARKET ST",
-   "cross": "CHEROKEE BLVD/E KENT ST",
-   "city": "CHATTANOOGA",
-   "zone": "A4 A",
-   "priority": "PRI 3",
-   "lat": 35.063253,
-   "lon": -85.3083,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836841",
-   "sequence": "2026-11-41129",
-   "type": "Narcotics Violation",
-   "status": "On Scene",
-   "status_at": "2026-11-30T00:40:21Z",
-   "created": "2026-11-30T00:23:58Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "484 NORTHGATE MALL DR",
-   "cross": "EXECUTIVE DR/MEADOW LN",
-   "city": "CHATTANOOGA",
-   "zone": "A2",
-   "priority": "PRI 3",
-   "lat": 35.126903,
-   "lon": -85.241037,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -475,32 +475,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9836832",
-   "sequence": "2026-11-41122",
-   "type": "Unknown Trouble",
-   "status": "On Scene",
-   "status_at": "2026-11-30T00:21:42Z",
-   "created": "2026-11-30T00:18:49Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1206 POPLAR ST",
-   "cross": "W 12TH ST/POPLAR STREET CT",
-   "city": "CHATTANOOGA",
-   "zone": "A6",
-   "priority": "PRI 1",
-   "lat": 35.042304,
-   "lon": -85.315504,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9836821",
@@ -581,37 +555,11 @@
    "notable": false
   },
   {
-   "id": "9836800",
-   "sequence": "2026-11-41096",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-30T00:01:22Z",
-   "created": "2026-11-30T00:01:22Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4856 HIGHWAY 58",
-   "cross": "GOLD WING WAY/JERSEY PIKE",
-   "city": "CHATTANOOGA",
-   "zone": "602",
-   "priority": "PRI 3",
-   "lat": 35.092294,
-   "lon": -85.180538,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9836799",
    "sequence": "2026-11-41097",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-11-30T00:33:44Z",
+   "status": "At Hospital",
+   "status_at": "2026-11-30T00:49:29Z",
    "created": "2026-11-30T00:01:09Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -633,37 +581,11 @@
    "notable": false
   },
   {
-   "id": "9836796",
-   "sequence": "2026-11-41095",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-30T00:18:18Z",
-   "created": "2026-11-30T00:00:30Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4856 HIGHWAY 58",
-   "cross": "GOLD WING WAY/JERSEY PIKE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 03 CH A",
-   "priority": "PRI 1",
-   "lat": 35.092294,
-   "lon": -85.180538,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9836794",
    "sequence": "2026-11-41092",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-11-30T00:27:20Z",
+   "status": "At Hospital",
+   "status_at": "2026-11-30T00:47:51Z",
    "created": "2026-11-29T23:59:33Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -836,32 +758,6 @@
    "priority": "PRI 2",
    "lat": 35.049735,
    "lon": -85.306408,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836680",
-   "sequence": "2026-11-41006",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-11-29T23:39:32Z",
-   "created": "2026-11-29T22:36:30Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5901 SNOW HILL RD",
-   "cross": "MOUNTAIN VIEW RD/MITCHELL MILL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 15 HC",
-   "priority": "PRI 1",
-   "lat": 35.08874,
-   "lon": -85.065878,
    "units": 1,
    "stacked": false,
    "notable": false
