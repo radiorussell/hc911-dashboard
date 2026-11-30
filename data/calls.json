@@ -1,19 +1,71 @@
 {
- "updated": "2026-11-30T15:35:39+00:00",
+ "updated": "2026-11-30T15:40:39+00:00",
  "counts": {
   "year": 377979,
   "upstream_day": 312,
-  "day": 455,
+  "day": 459,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 33,
  "incidents": [
+  {
+   "id": "9837828",
+   "sequence": "2026-11-41833",
+   "type": "Commercial Bldg Fire",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-30T15:38:31Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1622 DODDS AVE",
+   "cross": "E 16TH ST/E 17TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "B6A",
+   "priority": "PRI 1",
+   "lat": 35.019868,
+   "lon": -85.270611,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9837827",
+   "sequence": "2026-11-41832",
+   "type": "Commercial Fire",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-30T15:38:18Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1622 DODDS AVE",
+   "cross": "E 16TH ST/E 17TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "502 A",
+   "priority": "PRI 1",
+   "lat": 35.019868,
+   "lon": -85.270611,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9837823",
    "sequence": "2026-11-41829",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-30T15:39:52Z",
    "created": "2026-11-30T15:34:48Z",
    "jurisdiction": "East Ridge FD",
    "agencies": [
@@ -38,8 +90,8 @@
    "id": "9837821",
    "sequence": "2026-11-41826",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-30T15:34:42Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-30T15:34:42Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -90,8 +142,8 @@
    "id": "9837820",
    "sequence": "2026-11-41828",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-30T15:34:48Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-30T15:34:30Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -108,32 +160,6 @@
    "priority": "PRI 1",
    "lat": 34.992552,
    "lon": -85.217749,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9837818",
-   "sequence": "2026-11-41822",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-30T15:33:46Z",
-   "created": "2026-11-30T15:33:46Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "620 E 11TH ST",
-   "cross": "DOUGLAS ST/BALDWIN ST",
-   "city": "CHATTANOOGA",
-   "zone": "203",
-   "priority": "PRI 2",
-   "lat": 35.040766,
-   "lon": -85.302175,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -165,37 +191,11 @@
    "notable": false
   },
   {
-   "id": "9837809",
-   "sequence": "2026-11-41821",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-30T15:32:52Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "620 E 11TH ST",
-   "cross": "DOUGLAS ST/BALDWIN ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.040766,
-   "lon": -85.302175,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9837807",
    "sequence": "2026-11-41815",
    "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-30T15:40:18Z",
    "created": "2026-11-30T15:32:26Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -272,8 +272,8 @@
    "id": "9837798",
    "sequence": "2026-11-41807",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-30T15:35:40Z",
    "created": "2026-11-30T15:31:09Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -347,37 +347,11 @@
    "notable": false
   },
   {
-   "id": "9837790",
-   "sequence": "2026-11-41813",
-   "type": "Sex Offense",
-   "status": "Queued",
-   "status_at": "2026-11-30T15:32:04Z",
-   "created": "2026-11-30T15:29:26Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3410 AMNICOLA HWY",
-   "cross": "RIVERPORT RD/JUDD RD",
-   "city": "CHATTANOOGA",
-   "zone": "B1 A",
-   "priority": "PRI 3",
-   "lat": 35.081783,
-   "lon": -85.26321,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9837782",
    "sequence": "2026-11-41797",
    "type": "Alarm Distress",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-30T15:35:50Z",
    "created": "2026-11-30T15:21:58Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -633,32 +607,6 @@
    "notable": false
   },
   {
-   "id": "9837719",
-   "sequence": "2026-11-41768",
-   "type": "City Shop",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-30T14:50:45Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2717 ROSSVILLE BLVD",
-   "cross": "EXIT 180B OFF RAMP EB/E 27TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B7A",
-   "priority": "PRI 4",
-   "lat": 35.016146,
-   "lon": -85.293538,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9837716",
    "sequence": "2026-11-41763",
    "type": "EMS CALL",
@@ -732,32 +680,6 @@
    "priority": "PRI 1",
    "lat": 35.074055,
    "lon": -85.239474,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9837680",
-   "sequence": "2026-11-41741",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-11-30T15:10:12Z",
-   "created": "2026-11-30T14:24:41Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "900 AIRPORT RD",
-   "cross": "HANCOCK RD/APPROACH PATH",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.029604,
-   "lon": -85.194709,
    "units": 1,
    "stacked": false,
    "notable": false
