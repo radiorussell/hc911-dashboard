@@ -1,13 +1,143 @@
 {
- "updated": "2026-11-30T02:00:36+00:00",
+ "updated": "2026-11-30T02:05:36+00:00",
  "counts": {
-  "year": 377548,
-  "upstream_day": 0,
-  "day": 1093,
+  "year": null,
+  "upstream_day": null,
+  "day": 1103,
   "day_basis": "midnight"
  },
- "raw_rows": 19,
+ "raw_rows": 22,
  "incidents": [
+  {
+   "id": "9836990",
+   "sequence": "2026-11-41230",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-30T02:03:39Z",
+   "created": "2026-11-30T02:03:39Z",
+   "jurisdiction": "Soddy Daisy FD",
+   "agencies": [
+    "Soddy Daisy FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "11241 WALL ST",
+   "cross": "PICKETT ST/HOGUE ST",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY FD 2",
+   "priority": "PRI 1",
+   "lat": 35.285242,
+   "lon": -85.168702,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9836989",
+   "sequence": "2026-11-41229",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-30T02:03:39Z",
+   "created": "2026-11-30T02:03:39Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "11241 WALL ST",
+   "cross": "PICKETT ST/HOGUE ST",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 12",
+   "priority": "PRI 3",
+   "lat": 35.285242,
+   "lon": -85.168702,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9836987",
+   "sequence": "2026-11-41227",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2026-11-30T02:03:16Z",
+   "created": "2026-11-30T02:03:16Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "AIRPORT RD / SHALLOWFORD RD",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 2",
+   "lat": 35.051096,
+   "lon": -85.21276,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9836985",
+   "sequence": "2026-11-41228",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-30T02:02:52Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "11241 WALL ST",
+   "cross": "PICKETT ST/HOGUE ST",
+   "city": "SODDY DAISY",
+   "zone": "MEDIC 02 SD B",
+   "priority": "PRI 1",
+   "lat": 35.285242,
+   "lon": -85.168702,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9836982",
+   "sequence": "2026-11-41225",
+   "type": "Theft",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-30T02:01:23Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "118 EVENINGSIDE DR",
+   "cross": "E MAIN ST/E 17TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "B6A",
+   "priority": "PRI 4",
+   "lat": 35.02575,
+   "lon": -85.284129,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9836977",
    "sequence": "2026-11-41220",
@@ -38,8 +168,8 @@
    "id": "9836976",
    "sequence": "2026-11-41219",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-30T02:04:32Z",
    "created": "2026-11-30T01:49:58Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -64,8 +194,8 @@
    "id": "9836975",
    "sequence": "2026-11-41218",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-30T02:01:36Z",
    "created": "2026-11-30T01:49:18Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -101,13 +231,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "6940 - 6999 LEE HWY",
-   "cross": "PARK DR/SHALLOWFORD RD",
+   "address": "LEE HWY / SHALLOWFORD RD",
+   "cross": "",
    "city": "CHATTANOOGA",
    "zone": "C6",
    "priority": "PRI 3",
-   "lat": 35.043802,
-   "lon": -85.164167,
+   "lat": 35.044878,
+   "lon": -85.16246,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -134,58 +264,6 @@
    "priority": "PRI 2",
    "lat": 35.126173,
    "lon": -85.333,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836962",
-   "sequence": "2026-11-41209",
-   "type": "Backup EMS Unit",
-   "status": "On Scene",
-   "status_at": "2026-11-30T01:48:39Z",
-   "created": "2026-11-30T01:41:48Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7255 LEE HWY",
-   "cross": "ROBIN DR/STANDIFER GAP RD",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 2",
-   "lat": 35.052548,
-   "lon": -85.153082,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9836963",
-   "sequence": "2026-11-41210",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-30T01:47:58Z",
-   "created": "2026-11-30T01:41:48Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7255 LEE HWY",
-   "cross": "ROBIN DR/STANDIFER GAP RD",
-   "city": "CHATTANOOGA",
-   "zone": "801 A",
-   "priority": "PRI 1",
-   "lat": 35.052548,
-   "lon": -85.153082,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -246,8 +324,8 @@
    "id": "9836943",
    "sequence": "2026-11-41197",
    "type": "MVC Injuries",
-   "status": "Transporting",
-   "status_at": "2026-11-30T01:58:00Z",
+   "status": "At Hospital",
+   "status_at": "2026-11-30T02:05:00Z",
    "created": "2026-11-30T01:32:56Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
