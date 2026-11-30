@@ -1,20 +1,20 @@
 {
- "updated": "2026-11-30T20:40:38+00:00",
+ "updated": "2026-11-30T20:45:38+00:00",
  "counts": {
-  "year": null,
-  "upstream_day": null,
-  "day": 884,
+  "year": 378342,
+  "upstream_day": 674,
+  "day": 889,
   "day_basis": "midnight"
  },
- "raw_rows": 39,
+ "raw_rows": 34,
  "incidents": [
   {
-   "id": "9838458",
-   "sequence": "2026-11-42258",
-   "type": "MVC Delayed",
-   "status": "Queued",
-   "status_at": "2026-11-30T20:40:25Z",
-   "created": "2026-11-30T20:40:25Z",
+   "id": "9838464",
+   "sequence": "2026-11-42263",
+   "type": "Backup EMS Unit",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-30T20:43:49Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,23 +23,75 @@
    "agency_types": [
     "Law"
    ],
-   "address": "5929 HIGHWAY 153",
-   "cross": "GRUBB RD/STONE RIDGE DR",
+   "address": "1115 PERRY ST",
+   "cross": "NELSON RD/WHIRLAWAY DR",
    "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 4",
-   "lat": 35.164597,
-   "lon": -85.250384,
+   "zone": "C4",
+   "priority": "PRI 2",
+   "lat": 35.0214,
+   "lon": -85.19479,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
+   "id": "9838463",
+   "sequence": "2026-11-42262",
+   "type": "Auto Broken Down",
+   "status": "Queued",
+   "status_at": "2026-11-30T20:43:23Z",
+   "created": "2026-11-30T20:43:23Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "100 HIGHWAY 153 NB",
+   "cross": "EXIT 4 OFF RAMP NB/EXIT LEE HWY ON RAMP NB",
+   "city": "CHATTANOOGA",
+   "zone": "C6",
+   "priority": "PRI 4",
+   "lat": 35.034431,
+   "lon": -85.183251,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9838462",
+   "sequence": "2026-11-42261",
+   "type": "Missing Juv Not 21",
+   "status": "Queued",
+   "status_at": "2026-11-30T20:42:50Z",
+   "created": "2026-11-30T20:41:38Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3905 VICTORY CIR",
+   "cross": "No Cross Street/HEMPHILL AVE",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
+   "priority": "PRI 1",
+   "lat": 35.029882,
+   "lon": -85.235716,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
    "id": "9838456",
    "sequence": "2026-11-42256",
-   "type": "Domestic Disorder",
-   "status": "Queued",
-   "status_at": "2026-11-30T20:39:50Z",
+   "type": "Harassment",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-30T20:39:24Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -53,61 +105,9 @@
    "cross": "E 17TH ST/E 18TH STREET PL",
    "city": "CHATTANOOGA",
    "zone": "B6A",
-   "priority": "PRI 2",
+   "priority": "PRI 4",
    "lat": 35.02174,
    "lon": -85.275361,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9838455",
-   "sequence": "2026-11-42255",
-   "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-11-30T20:38:56Z",
-   "created": "2026-11-30T20:38:31Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4214 RINGGOLD RD",
-   "cross": "MARLBORO AVE/TOMBRAS AVE",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
-   "lat": 34.996637,
-   "lon": -85.242414,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9838453",
-   "sequence": "2026-11-42254",
-   "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-11-30T20:38:36Z",
-   "created": "2026-11-30T20:38:10Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "25 S GERMANTOWN RD",
-   "cross": "N GERMANTOWN RD/CHATEAU LN",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 3",
-   "lat": 35.023049,
-   "lon": -85.247486,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -116,8 +116,8 @@
    "id": "9838449",
    "sequence": "2026-11-42252",
    "type": "MVC Delayed",
-   "status": "Queued",
-   "status_at": "2026-11-30T20:35:54Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-30T20:34:32Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -134,32 +134,6 @@
    "priority": "PRI 4",
    "lat": 35.041291,
    "lon": -85.264558,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9838450",
-   "sequence": "2026-11-42250",
-   "type": "MVC Delayed",
-   "status": "Queued",
-   "status_at": "2026-11-30T20:34:29Z",
-   "created": "2026-11-30T20:34:29Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2220 HAMILTON PLACE BLVD",
-   "cross": "BAMS DR/PINE GROVE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 4",
-   "lat": 35.03851,
-   "lon": -85.15428,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -269,32 +243,6 @@
    "notable": false
   },
   {
-   "id": "9838443",
-   "sequence": "2026-11-42246",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-30T20:39:40Z",
-   "created": "2026-11-30T20:32:34Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4001 ROSSVILLE BLVD",
-   "cross": "E 40TH ST/E 41ST ST",
-   "city": "CHATTANOOGA",
-   "zone": "903",
-   "priority": "PRI 2",
-   "lat": 34.997326,
-   "lon": -85.291694,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9838442",
    "sequence": "2026-11-42245",
    "type": "EMS CALL",
@@ -324,8 +272,8 @@
    "id": "9838437",
    "sequence": "2026-11-42242",
    "type": "Assault PD Only",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-30T20:40:48Z",
    "created": "2026-11-30T20:28:19Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -403,7 +351,7 @@
    "sequence": "2026-11-42235",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-11-30T20:44:55Z",
    "created": "2026-11-30T20:23:53Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -420,32 +368,6 @@
    "priority": "PRI 3",
    "lat": 35.020213,
    "lon": -85.201876,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9838425",
-   "sequence": "2026-11-42234",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-11-30T20:23:47Z",
-   "created": "2026-11-30T20:23:40Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1708 TUNNEL BLVD",
-   "cross": "MILTON AVE/HILLWOOD DR",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 3",
-   "lat": 35.048103,
-   "lon": -85.236537,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -477,37 +399,11 @@
    "notable": false
   },
   {
-   "id": "9838405",
-   "sequence": "2026-11-42221",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-30T20:11:28Z",
-   "created": "2026-11-30T20:11:28Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2626 WALKER RD",
-   "cross": "STANDIFER GAP RD/TYNER RD",
-   "city": "CHATTANOOGA",
-   "zone": "701 B",
-   "priority": "PRI 2",
-   "lat": 35.056528,
-   "lon": -85.13274,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9838400",
    "sequence": "2026-11-42220",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-30T20:22:16Z",
+   "status": "Transporting",
+   "status_at": "2026-11-30T20:43:54Z",
    "created": "2026-11-30T20:10:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -529,37 +425,11 @@
    "notable": false
   },
   {
-   "id": "9838384",
-   "sequence": "2026-11-42212",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-30T20:00:46Z",
-   "created": "2026-11-30T20:00:46Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6401 SHALLOWFORD RD",
-   "cross": "STANDIFER GAP RD/TETON TRL",
-   "city": "CHATTANOOGA",
-   "zone": "801 A",
-   "priority": "PRI 3",
-   "lat": 35.052227,
-   "lon": -85.174917,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9838382",
    "sequence": "2026-11-42210",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-11-30T20:30:10Z",
+   "status": "At Hospital",
+   "status_at": "2026-11-30T20:43:12Z",
    "created": "2026-11-30T20:00:10Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -628,32 +498,6 @@
    "priority": "PRI 4",
    "lat": 35.032214,
    "lon": -85.305593,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9838363",
-   "sequence": "2026-11-42200",
-   "type": "Civil Matter",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-30T19:55:14Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1613 DODSON AVE",
-   "cross": "CAMDEN ST/CAMDEN OAKS DR",
-   "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 4",
-   "lat": 35.054673,
-   "lon": -85.25994,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -992,6 +836,32 @@
    "priority": "PRI 4",
    "lat": 35.06845,
    "lon": -85.10178,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9838091",
+   "sequence": "2026-11-42016",
+   "type": "MVC Delayed",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-30T17:41:06Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "31 - 89 INTERSTATE 75 NB",
+   "cross": "EXIT 1A ON RAMP NB/EXIT 2 OFF RAMP NB",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
+   "priority": "PRI 4",
+   "lat": 34.993795,
+   "lon": -85.206287,
    "units": 1,
    "stacked": false,
    "notable": false
