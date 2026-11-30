@@ -1,13 +1,39 @@
 {
- "updated": "2026-11-30T03:40:38+00:00",
+ "updated": "2026-11-30T03:45:37+00:00",
  "counts": {
-  "year": 377614,
+  "year": 377624,
   "upstream_day": 0,
-  "day": 1189,
+  "day": 1193,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 17,
  "incidents": [
+  {
+   "id": "9837095",
+   "sequence": "2026-11-41320",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-11-30T03:44:14Z",
+   "created": "2026-11-30T03:44:07Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3620 MIMBRO LN",
+   "cross": "S GERMANTOWN RD/INDIAN TRL",
+   "city": "EAST RIDGE",
+   "zone": "ERPD WEST",
+   "priority": "PRI 3",
+   "lat": 35.003254,
+   "lon": -85.253984,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9837091",
    "sequence": "2026-11-41315",
@@ -30,32 +56,6 @@
    "priority": "PRI 3",
    "lat": 34.998857,
    "lon": -85.218956,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9837090",
-   "sequence": "2026-11-41316",
-   "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-11-30T03:39:20Z",
-   "created": "2026-11-30T03:37:17Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6276 RIVOLI DR",
-   "cross": "HIXSON PIKE/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "A2",
-   "priority": "PRI 3",
-   "lat": 35.14803,
-   "lon": -85.200602,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +90,8 @@
    "id": "9837087",
    "sequence": "2026-11-41312",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-30T03:41:24Z",
    "created": "2026-11-30T03:34:33Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -142,8 +142,8 @@
    "id": "9837084",
    "sequence": "2026-11-41310",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-30T03:42:50Z",
    "created": "2026-11-30T03:33:42Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -295,37 +295,11 @@
    "notable": false
   },
   {
-   "id": "9837050",
-   "sequence": "2026-11-41282",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-30T03:04:26Z",
-   "created": "2026-11-30T03:04:26Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7008 SHALLOWFORD RD",
-   "cross": "CENTER ST/SHALLOWFORD VILLAGE DR",
-   "city": "CHATTANOOGA",
-   "zone": "802 A",
-   "priority": "PRI 2",
-   "lat": 35.043005,
-   "lon": -85.159548,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9837047",
    "sequence": "2026-11-41281",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-30T03:14:08Z",
+   "status": "Transporting",
+   "status_at": "2026-11-30T03:42:21Z",
    "created": "2026-11-30T03:03:36Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
