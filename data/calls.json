@@ -1,13 +1,39 @@
 {
- "updated": "2026-11-30T22:25:42+00:00",
+ "updated": "2026-11-30T22:30:37+00:00",
  "counts": {
   "year": 378450,
   "upstream_day": 782,
-  "day": 1031,
+  "day": 1032,
   "day_basis": "midnight"
  },
- "raw_rows": 35,
+ "raw_rows": 34,
  "incidents": [
+  {
+   "id": "9838666",
+   "sequence": "2026-11-42406",
+   "type": "Animal Call",
+   "status": "Queued",
+   "status_at": "2026-11-30T22:29:48Z",
+   "created": "2026-11-30T22:29:42Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "BOYD ST / RINGGOLD RD",
+   "cross": "",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 4",
+   "lat": 34.996118,
+   "lon": -85.239183,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9838665",
    "sequence": "2026-11-42405",
@@ -30,32 +56,6 @@
    "priority": "PRI 4",
    "lat": 35.176001,
    "lon": -85.330352,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9838660",
-   "sequence": "2026-11-42401",
-   "type": "AFA Residential",
-   "status": "On Scene",
-   "status_at": "2026-11-30T22:24:27Z",
-   "created": "2026-11-30T22:18:03Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4312 KEMP DR",
-   "cross": "TALLEY RD/HARGRAVES AVE",
-   "city": "CHATTANOOGA",
-   "zone": "1301 A",
-   "priority": "PRI 1",
-   "lat": 35.027704,
-   "lon": -85.232714,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +90,8 @@
    "id": "9838652",
    "sequence": "2026-11-42396",
    "type": "Deceptive Practice",
-   "status": "Queued",
-   "status_at": "2026-11-30T22:12:35Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-30T22:12:35Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -246,8 +246,8 @@
    "id": "9838635",
    "sequence": "2026-11-42383",
    "type": "MVC Delayed",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Queued",
+   "status_at": "2026-11-30T22:05:20Z",
    "created": "2026-11-30T22:04:33Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -264,32 +264,6 @@
    "priority": "PRI 4",
    "lat": 35.131595,
    "lon": -85.237056,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9838623",
-   "sequence": "2026-11-42372",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-30T22:06:27Z",
-   "created": "2026-11-30T21:56:38Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5207 HOWARDSVILLE RD",
-   "cross": "THAXTON LN/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 3 HC C",
-   "priority": "PRI 1",
-   "lat": 35.026777,
-   "lon": -84.989978,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -313,6 +287,32 @@
    "cross": "THAXTON LN/No Cross Street",
    "city": "HAMILTON COUNTY",
    "zone": "EAST 3 B",
+   "priority": "PRI 1",
+   "lat": 35.026777,
+   "lon": -84.989978,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9838623",
+   "sequence": "2026-11-42372",
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2026-11-30T22:06:27Z",
+   "created": "2026-11-30T21:56:38Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5207 HOWARDSVILLE RD",
+   "cross": "THAXTON LN/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 3 HC C",
    "priority": "PRI 1",
    "lat": 35.026777,
    "lon": -84.989978,
@@ -862,32 +862,6 @@
    "priority": "PRI 1",
    "lat": 35.056528,
    "lon": -85.13274,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9838315",
-   "sequence": "2026-11-42168",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-11-30T21:21:07Z",
-   "created": "2026-11-30T19:38:57Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "9522 IMPERIAL DR",
-   "cross": "MAJESTIC DR/FOX RIDGE RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 05 HC C",
-   "priority": "PRI 1",
-   "lat": 35.024394,
-   "lon": -85.082915,
    "units": 1,
    "stacked": false,
    "notable": false
