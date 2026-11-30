@@ -1,19 +1,45 @@
 {
- "updated": "2026-11-30T13:35:38+00:00",
+ "updated": "2026-11-30T13:40:38+00:00",
  "counts": {
   "year": 377857,
   "upstream_day": 190,
-  "day": 295,
+  "day": 298,
   "day_basis": "midnight"
  },
- "raw_rows": 34,
+ "raw_rows": 33,
  "incidents": [
+  {
+   "id": "9837581",
+   "sequence": "2026-11-41672",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-11-30T13:40:17Z",
+   "created": "2026-11-30T13:38:31Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5604 HIXSON PIKE",
+   "cross": "LONGVIEW DR/MIDDLE VALLEY RD",
+   "city": "CHATTANOOGA",
+   "zone": "A2",
+   "priority": "PRI 3",
+   "lat": 35.144917,
+   "lon": -85.22042,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9837578",
    "sequence": "2026-11-41669",
    "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2026-11-30T13:35:36Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-30T13:35:12Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +64,8 @@
    "id": "9837577",
    "sequence": "2026-11-41666",
    "type": "MVC Unknown Injuries",
-   "status": "Queued",
-   "status_at": "2026-11-30T13:35:00Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-30T13:34:45Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -64,8 +90,8 @@
    "id": "9837575",
    "sequence": "2026-11-41668",
    "type": "Harassment",
-   "status": "Queued",
-   "status_at": "2026-11-30T13:35:30Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-30T13:34:41Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +116,8 @@
    "id": "9837569",
    "sequence": "2026-11-41663",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-11-30T13:33:52Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-30T13:33:23Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -243,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9837548",
-   "sequence": "2026-11-41654",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-11-30T13:29:34Z",
-   "created": "2026-11-30T13:29:07Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3100 RINGGOLD RD",
-   "cross": "WESTSIDE DR/S SEMINOLE DR",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 2",
-   "lat": 35.009051,
-   "lon": -85.267961,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9837542",
    "sequence": "2026-11-41652",
    "type": "MVC No Injuries",
@@ -402,8 +402,8 @@
    "id": "9837535",
    "sequence": "2026-11-41646",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-30T13:38:29Z",
    "created": "2026-11-30T13:20:07Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -532,8 +532,8 @@
    "id": "9837529",
    "sequence": "2026-11-41643",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-30T13:38:14Z",
    "created": "2026-11-30T13:17:51Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -555,37 +555,11 @@
    "notable": false
   },
   {
-   "id": "9837528",
-   "sequence": "2026-11-41639",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-30T13:17:00Z",
-   "created": "2026-11-30T13:17:00Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5911 SNOW HILL RD",
-   "cross": "MOUNTAIN VIEW RD/MITCHELL MILL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 4 HC F",
-   "priority": "PRI 2",
-   "lat": 35.09006,
-   "lon": -85.066629,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9837527",
    "sequence": "2026-11-41638",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-30T13:25:06Z",
+   "status": "Transporting",
+   "status_at": "2026-11-30T13:38:12Z",
    "created": "2026-11-30T13:16:21Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
