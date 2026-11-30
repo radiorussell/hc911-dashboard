@@ -1,19 +1,123 @@
 {
- "updated": "2026-11-30T16:35:38+00:00",
+ "updated": "2026-11-30T16:40:37+00:00",
  "counts": {
   "year": 378055,
   "upstream_day": 388,
-  "day": 534,
+  "day": 543,
   "day_basis": "midnight"
  },
  "raw_rows": 35,
  "incidents": [
   {
+   "id": "9837954",
+   "sequence": "2026-11-41916",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-30T16:39:53Z",
+   "created": "2026-11-30T16:39:53Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1223 S SEMINOLE DR",
+   "cross": "BENNETT RD/SHADOWLAWN DR",
+   "city": "EAST RIDGE",
+   "zone": "ERPD WEST",
+   "priority": "PRI 3",
+   "lat": 34.996857,
+   "lon": -85.266904,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9837955",
+   "sequence": "2026-11-41917",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-30T16:39:53Z",
+   "created": "2026-11-30T16:39:53Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1223 S SEMINOLE DR",
+   "cross": "BENNETT RD/SHADOWLAWN DR",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 1",
+   "priority": "PRI 2",
+   "lat": 34.996857,
+   "lon": -85.266904,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9837953",
+   "sequence": "2026-11-41915",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-30T16:39:40Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1223 S SEMINOLE DR",
+   "cross": "BENNETT RD/SHADOWLAWN DR",
+   "city": "EAST RIDGE",
+   "zone": "MEDIC 16 ER",
+   "priority": "PRI 1",
+   "lat": 34.996857,
+   "lon": -85.266904,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9837948",
+   "sequence": "2026-11-41913",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-11-30T16:38:47Z",
+   "created": "2026-11-30T16:37:48Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1114 MCCALLIE FERRY RD",
+   "cross": "MAY RD/LILLARD RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 6",
+   "priority": "PRI 3",
+   "lat": 35.33895,
+   "lon": -85.09549,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9837939",
    "sequence": "2026-11-41908",
    "type": "Auto Broken Down",
-   "status": "Queued",
-   "status_at": "2026-11-30T16:35:32Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-30T16:35:16Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -299,7 +403,7 @@
    "sequence": "2026-11-41887",
    "type": "Theft",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-11-30T16:37:46Z",
    "created": "2026-11-30T16:17:16Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -451,58 +555,6 @@
    "notable": true
   },
   {
-   "id": "9837887",
-   "sequence": "2026-11-41874",
-   "type": "Unknown Fire",
-   "status": "On Scene",
-   "status_at": "2026-11-30T16:16:54Z",
-   "created": "2026-11-30T16:10:19Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7717 LEE HWY",
-   "cross": "BONNY OAKS DR/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "701 A",
-   "priority": "PRI 2",
-   "lat": 35.06237,
-   "lon": -85.132835,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9837873",
-   "sequence": "2026-11-41865",
-   "type": "Gas Leak",
-   "status": "On Scene",
-   "status_at": "2026-11-30T16:12:19Z",
-   "created": "2026-11-30T16:06:16Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "929 SPRING CREEK RD",
-   "cross": "S TERRACE/N MACK SMITH RD",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 1",
-   "priority": "PRI 2",
-   "lat": 34.99999,
-   "lon": -85.218849,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9837871",
    "sequence": "2026-11-41862",
    "type": "Vehicle Fire",
@@ -602,32 +654,6 @@
    "priority": "PRI 4",
    "lat": 34.987764,
    "lon": -85.293557,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9837850",
-   "sequence": "2026-11-41848",
-   "type": "Civil Matter",
-   "status": "Enroute",
-   "status_at": "2026-11-30T16:13:05Z",
-   "created": "2026-11-30T15:50:17Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8644 DAYTON PIKE",
-   "cross": "MONTLAKE RD/MIMOSA DR",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 13",
-   "priority": "PRI 4",
-   "lat": 35.223842,
-   "lon": -85.217772,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -735,32 +761,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9837794",
-   "sequence": "2026-11-41811",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-11-30T16:07:19Z",
-   "created": "2026-11-30T15:30:04Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6936 JESSE CONNER RD",
-   "cross": "ELMAR DR/N CONCORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.033578,
-   "lon": -85.167218,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9837790",
