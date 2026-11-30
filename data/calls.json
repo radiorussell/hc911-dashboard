@@ -1,19 +1,45 @@
 {
- "updated": "2026-11-30T02:10:37+00:00",
+ "updated": "2026-11-30T02:15:38+00:00",
  "counts": {
   "year": null,
   "upstream_day": null,
-  "day": 1112,
+  "day": 1116,
   "day_basis": "midnight"
  },
- "raw_rows": 24,
+ "raw_rows": 25,
  "incidents": [
+  {
+   "id": "9837003",
+   "sequence": "2026-11-41243",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-30T02:10:23Z",
+   "jurisdiction": "Dallas Bay VFD",
+   "agencies": [
+    "Dallas Bay VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "8276 CARLITOS LN",
+   "cross": "No Cross Street/BALLEW LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "DALLAS BAY FD 2",
+   "priority": "PRI 3",
+   "lat": 35.216658,
+   "lon": -85.175683,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9836998",
    "sequence": "2026-11-41239",
    "type": "Harassment",
-   "status": "Queued",
-   "status_at": "2026-11-30T02:09:26Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-30T02:08:26Z",
    "jurisdiction": "Red Bank PD",
    "agencies": [
@@ -64,8 +90,8 @@
    "id": "9836994",
    "sequence": "2026-11-41232",
    "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-11-30T02:06:00Z",
    "created": "2026-11-30T02:06:00Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -83,7 +109,7 @@
    "lat": 35.063253,
    "lon": -85.3083,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -168,8 +194,8 @@
    "id": "9836985",
    "sequence": "2026-11-41228",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-30T02:12:08Z",
    "created": "2026-11-30T02:02:52Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -246,8 +272,8 @@
    "id": "9836976",
    "sequence": "2026-11-41219",
    "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-11-30T02:04:32Z",
+   "status": "Transporting",
+   "status_at": "2026-11-30T02:14:08Z",
    "created": "2026-11-30T01:49:58Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
