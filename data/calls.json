@@ -1,13 +1,169 @@
 {
- "updated": "2026-11-30T11:55:37+00:00",
+ "updated": "2026-11-30T12:00:40+00:00",
  "counts": {
   "year": 377785,
   "upstream_day": 118,
-  "day": 186,
+  "day": 197,
   "day_basis": "midnight"
  },
- "raw_rows": 17,
+ "raw_rows": 22,
  "incidents": [
+  {
+   "id": "9837440",
+   "sequence": "2026-11-41570",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-30T11:59:24Z",
+   "created": "2026-11-30T11:59:24Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5605 N ELM ST",
+   "cross": "MIMOSA DR/E MORGAN LN",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 3",
+   "lat": 35.152314,
+   "lon": -85.266521,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9837441",
+   "sequence": "2026-11-41571",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-30T11:59:24Z",
+   "created": "2026-11-30T11:59:24Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5605 N ELM ST",
+   "cross": "MIMOSA DR/E MORGAN LN",
+   "city": "CHATTANOOGA",
+   "zone": "2202",
+   "priority": "PRI 1",
+   "lat": 35.152314,
+   "lon": -85.266521,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9837438",
+   "sequence": "2026-11-41567",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-30T11:59:18Z",
+   "created": "2026-11-30T11:59:18Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1002 SHERIDAN AVE",
+   "cross": "PORTLAND ST/WILSON ST",
+   "city": "CHATTANOOGA",
+   "zone": "B3",
+   "priority": "PRI 3",
+   "lat": 35.050472,
+   "lon": -85.268982,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9837439",
+   "sequence": "2026-11-41568",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-30T11:59:18Z",
+   "created": "2026-11-30T11:59:18Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1002 SHERIDAN AVE",
+   "cross": "PORTLAND ST/WILSON ST",
+   "city": "CHATTANOOGA",
+   "zone": "401",
+   "priority": "PRI 1",
+   "lat": 35.050472,
+   "lon": -85.268982,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9837436",
+   "sequence": "2026-11-41569",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-30T11:58:47Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5605 N ELM ST",
+   "cross": "MIMOSA DR/E MORGAN LN",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 04 CH A",
+   "priority": "PRI 1",
+   "lat": 35.152314,
+   "lon": -85.266521,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9837435",
+   "sequence": "2026-11-41566",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-30T11:58:38Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1002 SHERIDAN AVE",
+   "cross": "PORTLAND ST/WILSON ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 14 CH",
+   "priority": "PRI 1",
+   "lat": 35.050472,
+   "lon": -85.268982,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9837425",
    "sequence": "2026-11-41560",
@@ -90,8 +246,8 @@
    "id": "9837421",
    "sequence": "2026-11-41559",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-30T11:56:20Z",
    "created": "2026-11-30T11:41:39Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -288,32 +444,6 @@
    "city": "CHATTANOOGA",
    "zone": "C9",
    "priority": "PRI 3",
-   "lat": 35.051373,
-   "lon": -85.150741,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9837410",
-   "sequence": "2026-11-41547",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-30T11:42:02Z",
-   "created": "2026-11-30T11:34:59Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7230 LEE HWY",
-   "cross": "ROBIN DR/STANDIFER GAP RD",
-   "city": "CHATTANOOGA",
-   "zone": "802 A",
-   "priority": "PRI 1",
    "lat": 35.051373,
    "lon": -85.150741,
    "units": 1,
