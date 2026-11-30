@@ -1,13 +1,65 @@
 {
- "updated": "2026-11-30T22:15:38+00:00",
+ "updated": "2026-11-30T22:20:37+00:00",
  "counts": {
   "year": 378441,
   "upstream_day": 773,
-  "day": 1025,
+  "day": 1031,
   "day_basis": "midnight"
  },
- "raw_rows": 48,
+ "raw_rows": 39,
  "incidents": [
+  {
+   "id": "9838665",
+   "sequence": "2026-11-42405",
+   "type": "Property",
+   "status": "Queued",
+   "status_at": "2026-11-30T22:20:16Z",
+   "created": "2026-11-30T22:20:16Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3804 TAFT HWY",
+   "cross": "HOLLISTER RD/MOURNING DOVE LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 2 A",
+   "priority": "PRI 4",
+   "lat": 35.176001,
+   "lon": -85.330352,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9838660",
+   "sequence": "2026-11-42401",
+   "type": "AFA Residential",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-30T22:18:03Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4312 KEMP DR",
+   "cross": "TALLEY RD/HARGRAVES AVE",
+   "city": "CHATTANOOGA",
+   "zone": "1301 A",
+   "priority": "PRI 1",
+   "lat": 35.027704,
+   "lon": -85.232714,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9838657",
    "sequence": "2026-11-42399",
@@ -38,8 +90,8 @@
    "id": "9838653",
    "sequence": "2026-11-42397",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-11-30T22:14:52Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-30T22:13:50Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -84,32 +136,6 @@
    "lon": -85.065597,
    "units": 1,
    "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9838651",
-   "sequence": "2026-11-42395",
-   "type": "Backup Other Agency",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-30T22:11:14Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "18461 - 18519 INTERSTATE 24 EB",
-   "cross": "EXIT 184 ON RAMP EB/EXIT 185B OFF RAMP EB",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 2",
-   "lat": 35.004261,
-   "lon": -85.221048,
-   "units": 1,
-   "stacked": true,
    "notable": false
   },
   {
@@ -167,7 +193,7 @@
   {
    "id": "9838645",
    "sequence": "2026-11-42391",
-   "type": "Unknown Trouble",
+   "type": "Disorder",
    "status": "Enroute",
    "status_at": "2026-11-30T22:15:29Z",
    "created": "2026-11-30T22:08:48Z",
@@ -183,35 +209,9 @@
    "cross": "BROWNS ALY/DODSON AVE",
    "city": "CHATTANOOGA",
    "zone": "B2",
-   "priority": "PRI 1",
+   "priority": "PRI 3",
    "lat": 35.067468,
    "lon": -85.25347,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9838642",
-   "sequence": "2026-11-42387",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-11-30T22:05:57Z",
-   "created": "2026-11-30T22:05:57Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "SHALLOWFORD RD / HICKORY VALLEY RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 2",
-   "lat": 35.046268,
-   "lon": -85.166278,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -269,58 +269,6 @@
    "notable": true
   },
   {
-   "id": "9838641",
-   "sequence": "2026-11-42382",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-11-30T22:05:08Z",
-   "created": "2026-11-30T22:05:08Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "OOLTEWAH GEORGETOWN RD / LEE HWY",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 2",
-   "lat": 35.082742,
-   "lon": -85.058535,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9838637",
-   "sequence": "2026-11-42386",
-   "type": "Auto Broken Down Road",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-30T22:04:39Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1 - 9 EXIT HIGHWAY 153 S ON RAMP SB",
-   "cross": "HIXSON PIKE/HIGHWAY 153",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 2",
-   "lat": 35.129696,
-   "lon": -85.245175,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9838635",
    "sequence": "2026-11-42383",
    "type": "MVC Delayed",
@@ -347,79 +295,27 @@
    "notable": false
   },
   {
-   "id": "9838636",
-   "sequence": "2026-11-42388",
-   "type": "Smoke Investigation",
+   "id": "9838623",
+   "sequence": "2026-11-42372",
+   "type": "EMS CALL",
    "status": "On Scene",
-   "status_at": "2026-11-30T22:13:16Z",
-   "created": "2026-11-30T22:04:30Z",
-   "jurisdiction": "Chattanooga FD",
+   "status_at": "2026-11-30T22:06:27Z",
+   "created": "2026-11-30T21:56:38Z",
+   "jurisdiction": "Tri-Community FD",
    "agencies": [
-    "Chattanooga FD"
+    "Tri-Community FD"
    ],
    "agency_type": "Fire",
    "agency_types": [
     "Fire"
    ],
-   "address": "3594 KINGS RD",
-   "cross": "LAKE VISTA DR/QUEENS RD",
-   "city": "CHATTANOOGA",
-   "zone": "603 A",
+   "address": "5207 HOWARDSVILLE RD",
+   "cross": "THAXTON LN/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 3 HC C",
    "priority": "PRI 1",
-   "lat": 35.096428,
-   "lon": -85.206822,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9838633",
-   "sequence": "2026-11-42379",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-11-30T22:02:42Z",
-   "created": "2026-11-30T22:02:18Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "N TERRACE / MCBRIEN RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 2",
-   "lat": 35.00544,
-   "lon": -85.226633,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9838632",
-   "sequence": "2026-11-42381",
-   "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-11-30T22:02:55Z",
-   "created": "2026-11-30T22:01:38Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7609 STANDIFER GAP RD",
-   "cross": "WALKER RD/JUSTICE WAY",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.049984,
-   "lon": -85.132902,
+   "lat": 35.026777,
+   "lon": -84.989978,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -443,32 +339,6 @@
    "cross": "THAXTON LN/No Cross Street",
    "city": "HAMILTON COUNTY",
    "zone": "EAST 3 B",
-   "priority": "PRI 1",
-   "lat": 35.026777,
-   "lon": -84.989978,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9838623",
-   "sequence": "2026-11-42372",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-30T22:06:27Z",
-   "created": "2026-11-30T21:56:38Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5207 HOWARDSVILLE RD",
-   "cross": "THAXTON LN/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 3 HC C",
    "priority": "PRI 1",
    "lat": 35.026777,
    "lon": -84.989978,
@@ -610,8 +480,8 @@
    "id": "9838606",
    "sequence": "2026-11-42359",
    "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-11-30T21:55:53Z",
+   "status": "Transporting",
+   "status_at": "2026-11-30T22:17:37Z",
    "created": "2026-11-30T21:51:39Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -685,58 +555,6 @@
    "notable": true
   },
   {
-   "id": "9838590",
-   "sequence": "2026-11-42348",
-   "type": "Vehicle Fire",
-   "status": "On Scene",
-   "status_at": "2026-11-30T21:48:45Z",
-   "created": "2026-11-30T21:45:47Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5400 MARION AVE",
-   "cross": "ALTAMAHA ST/W END AVE",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 2",
-   "lat": 34.995767,
-   "lon": -85.230364,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9838589",
-   "sequence": "2026-11-42347",
-   "type": "Vehicle Fire",
-   "status": "On Scene",
-   "status_at": "2026-11-30T21:49:19Z",
-   "created": "2026-11-30T21:45:03Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5400 MARION AVE",
-   "cross": "ALTAMAHA ST/W END AVE",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 1",
-   "priority": "PRI 1",
-   "lat": 34.995767,
-   "lon": -85.230364,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9838581",
    "sequence": "2026-11-42342",
    "type": "Theft From a Vehicle",
@@ -784,32 +602,6 @@
    "priority": "PRI 3",
    "lat": 35.09006,
    "lon": -85.066629,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9838577",
-   "sequence": "2026-11-42339",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": "2026-11-30T21:52:24Z",
-   "created": "2026-11-30T21:39:16Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3929 MANOR RD",
-   "cross": "BRAINERD RD/N TUXEDO AVE",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 3",
-   "lat": 35.020152,
-   "lon": -85.23911,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -933,13 +725,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1251 CARTER LAKE RD",
-   "cross": "MCDADE LN/No Cross Street",
+   "address": "1615 WOODLAND RD",
+   "cross": "MINNEKAHDA RD/No Cross Street",
    "city": "CHATTANOOGA",
    "zone": "A4 A",
    "priority": "PRI 4",
-   "lat": 35.085662,
-   "lon": -85.283952,
+   "lat": 35.078507,
+   "lon": -85.282969,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -1021,32 +813,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9838526",
-   "sequence": "2026-11-42312",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-11-30T21:31:17Z",
-   "created": "2026-11-30T21:18:32Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "9764 COBBLECREEK WAY",
-   "cross": "SEDGEFIELD DR/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 5-3-CATOOSA B",
-   "priority": "PRI 3",
-   "lat": 34.994328,
-   "lon": -85.098547,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9838520",
