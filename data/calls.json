@@ -1,46 +1,46 @@
 {
- "updated": "2026-11-30T11:40:37+00:00",
+ "updated": "2026-11-30T11:45:37+00:00",
  "counts": {
-  "year": 377770,
-  "upstream_day": 103,
-  "day": 179,
+  "year": 377776,
+  "upstream_day": 109,
+  "day": 186,
   "day_basis": "midnight"
  },
- "raw_rows": 19,
+ "raw_rows": 21,
  "incidents": [
   {
-   "id": "9837419",
-   "sequence": "2026-11-41553",
-   "type": "AFA School",
+   "id": "9837425",
+   "sequence": "2026-11-41560",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-11-30T11:40:29Z",
-   "created": "2026-11-30T11:40:29Z",
-   "jurisdiction": "Chattanooga PD",
+   "status_at": "2026-11-30T11:42:24Z",
+   "created": "2026-11-30T11:42:24Z",
+   "jurisdiction": "Highway 58 VFD",
    "agencies": [
-    "Chattanooga PD"
+    "Highway 58 VFD"
    ],
-   "agency_type": "Law",
+   "agency_type": "Fire",
    "agency_types": [
-    "Law"
+    "Fire"
    ],
-   "address": "1950 MCDADE LN",
-   "cross": "WINDING OAKS WAY/CARTER LAKE RD",
-   "city": "CHATTANOOGA",
-   "zone": "A4 A",
+   "address": "5465 HIGHWAY 58",
+   "cross": "CLAUDE RAMSEY PKWY/JEWELL RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 1",
    "priority": "PRI 3",
-   "lat": 35.085517,
-   "lon": -85.289039,
+   "lat": 35.107019,
+   "lon": -85.157878,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9837416",
-   "sequence": "2026-11-41552",
-   "type": "AFA School",
-   "status": "Queued",
-   "status_at": "2026-11-30T11:40:29Z",
-   "created": "2026-11-30T11:39:44Z",
+   "id": "9837424",
+   "sequence": "2026-11-41558",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-30T11:41:59Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
     "Chattanooga FD"
@@ -49,13 +49,117 @@
    "agency_types": [
     "Fire"
    ],
-   "address": "1950 MCDADE LN",
-   "cross": "WINDING OAKS WAY/CARTER LAKE RD",
+   "address": "5300 BRAINERD RD",
+   "cross": "TACOA AVE/MCBRIEN RD",
    "city": "CHATTANOOGA",
-   "zone": "1201",
+   "zone": "1302 A",
    "priority": "PRI 1",
-   "lat": 35.085517,
-   "lon": -85.289039,
+   "lat": 35.01036,
+   "lon": -85.222508,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9837423",
+   "sequence": "2026-11-41557",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-30T11:41:59Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5300 BRAINERD RD",
+   "cross": "TACOA AVE/MCBRIEN RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 11 CH",
+   "priority": "PRI 1",
+   "lat": 35.01036,
+   "lon": -85.222508,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9837421",
+   "sequence": "2026-11-41559",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-30T11:41:39Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5465 HIGHWAY 58",
+   "cross": "CLAUDE RAMSEY PKWY/JEWELL RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 03 HC B",
+   "priority": "PRI 2",
+   "lat": 35.107019,
+   "lon": -85.157878,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9837417",
+   "sequence": "2026-11-41554",
+   "type": "MVC Injuries",
+   "status": "On Scene",
+   "status_at": "2026-11-30T11:45:13Z",
+   "created": "2026-11-30T11:40:40Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5300 BRAINERD RD",
+   "cross": "TACOA AVE/MCBRIEN RD",
+   "city": "CHATTANOOGA",
+   "zone": "C3 A",
+   "priority": "PRI 1",
+   "lat": 35.01036,
+   "lon": -85.222508,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9837418",
+   "sequence": "2026-11-41555",
+   "type": "Theft",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-30T11:40:32Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "248 NORTHGATE MALL DR",
+   "cross": "NORTHGATE PARK LN/EXECUTIVE DR",
+   "city": "CHATTANOOGA",
+   "zone": "A2",
+   "priority": "PRI 4",
+   "lat": 35.132877,
+   "lon": -85.238307,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -142,8 +246,8 @@
    "id": "9837411",
    "sequence": "2026-11-41548",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-30T11:44:04Z",
    "created": "2026-11-30T11:36:49Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -194,8 +298,8 @@
    "id": "9837410",
    "sequence": "2026-11-41547",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-30T11:42:02Z",
    "created": "2026-11-30T11:34:59Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -243,63 +347,11 @@
    "notable": false
   },
   {
-   "id": "9837393",
-   "sequence": "2026-11-41533",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-30T11:16:02Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7144 LEA RD",
-   "cross": "N CONCORD RD/RIDGE TOP DR",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 3",
-   "lat": 35.007207,
-   "lon": -85.172983,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9837388",
-   "sequence": "2026-11-41530",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-30T11:11:39Z",
-   "created": "2026-11-30T11:11:39Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3502 RINGGOLD RD",
-   "cross": "DONALDSON RD/S GERMANTOWN RD",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 3",
-   "lat": 35.004344,
-   "lon": -85.261241,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9837387",
    "sequence": "2026-11-41529",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-30T11:20:52Z",
+   "status": "Transporting",
+   "status_at": "2026-11-30T11:43:47Z",
    "created": "2026-11-30T11:11:21Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -324,8 +376,8 @@
    "id": "9837384",
    "sequence": "2026-11-41527",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-11-30T11:28:45Z",
+   "status": "At Hospital",
+   "status_at": "2026-11-30T11:43:55Z",
    "created": "2026-11-30T11:05:29Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
