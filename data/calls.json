@@ -1,20 +1,20 @@
 {
- "updated": "2026-11-30T14:30:39+00:00",
+ "updated": "2026-11-30T14:35:39+00:00",
  "counts": {
-  "year": 377919,
-  "upstream_day": 252,
-  "day": 370,
+  "year": 377934,
+  "upstream_day": 267,
+  "day": 377,
   "day_basis": "midnight"
  },
  "raw_rows": 39,
  "incidents": [
   {
-   "id": "9837681",
-   "sequence": "2026-11-41742",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-30T14:24:48Z",
-   "created": "2026-11-30T14:24:48Z",
+   "id": "9837697",
+   "sequence": "2026-11-41751",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-30T14:33:18Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,16 +23,68 @@
    "agency_types": [
     "Law"
    ],
-   "address": "900 AIRPORT RD",
-   "cross": "HANCOCK RD/APPROACH PATH",
+   "address": "2717 ROSSVILLE BLVD",
+   "cross": "EXIT 180B OFF RAMP EB/E 27TH ST",
    "city": "CHATTANOOGA",
-   "zone": "C4",
+   "zone": "B7A",
    "priority": "PRI 3",
-   "lat": 35.029604,
-   "lon": -85.194709,
+   "lat": 35.016146,
+   "lon": -85.293538,
    "units": 1,
    "stacked": false,
    "notable": false
+  },
+  {
+   "id": "9837690",
+   "sequence": "2026-11-41748",
+   "type": "Fire Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-11-30T14:31:10Z",
+   "created": "2026-11-30T14:31:10Z",
+   "jurisdiction": "Signal Mountain PD",
+   "agencies": [
+    "Signal Mountain PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "20 MAJESTIC OAKS DR",
+   "cross": "JAMES BLVD/No Cross Street",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN 1",
+   "priority": "PRI 3",
+   "lat": 35.147454,
+   "lon": -85.327274,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9837686",
+   "sequence": "2026-11-41747",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-30T14:29:42Z",
+   "jurisdiction": "Signal Mountain FD",
+   "agencies": [
+    "Signal Mountain FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "20 MAJESTIC OAKS DR",
+   "cross": "JAMES BLVD/No Cross Street",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN FD 1",
+   "priority": "PRI 3",
+   "lat": 35.147454,
+   "lon": -85.327274,
+   "units": 1,
+   "stacked": false,
+   "notable": true
   },
   {
    "id": "9837682",
@@ -61,11 +113,37 @@
    "notable": false
   },
   {
+   "id": "9837681",
+   "sequence": "2026-11-41742",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-30T14:24:48Z",
+   "created": "2026-11-30T14:24:48Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "900 AIRPORT RD",
+   "cross": "HANCOCK RD/APPROACH PATH",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 3",
+   "lat": 35.029604,
+   "lon": -85.194709,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9837680",
    "sequence": "2026-11-41741",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-30T14:34:59Z",
    "created": "2026-11-30T14:24:41Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -90,8 +168,8 @@
    "id": "9837679",
    "sequence": "2026-11-41744",
    "type": "Burglary",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-30T14:31:40Z",
    "created": "2026-11-30T14:24:17Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -142,8 +220,8 @@
    "id": "9837676",
    "sequence": "2026-11-41737",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-30T14:34:09Z",
    "created": "2026-11-30T14:22:55Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -269,32 +347,6 @@
    "notable": false
   },
   {
-   "id": "9837668",
-   "sequence": "2026-11-41730",
-   "type": "Well Being Check",
-   "status": "On Scene",
-   "status_at": "2026-11-30T14:26:39Z",
-   "created": "2026-11-30T14:19:28Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6808 DEERWOOD DR",
-   "cross": "BUCK TRAIL DR/ANTLER LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 8 A",
-   "priority": "PRI 3",
-   "lat": 35.114627,
-   "lon": -85.126667,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9837665",
    "sequence": "2026-11-41729",
    "type": "Theft From a Vehicle",
@@ -347,37 +399,11 @@
    "notable": false
   },
   {
-   "id": "9837663",
-   "sequence": "2026-11-41723",
-   "type": "AFA Commercial",
-   "status": "On Scene",
-   "status_at": "2026-11-30T14:19:02Z",
-   "created": "2026-11-30T14:15:53Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3435 AMNICOLA HWY",
-   "cross": "RIVERPORT RD/JUDD RD",
-   "city": "CHATTANOOGA",
-   "zone": "1003",
-   "priority": "PRI 1",
-   "lat": 35.083124,
-   "lon": -85.263911,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9837660",
    "sequence": "2026-11-41724",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-30T14:34:27Z",
    "created": "2026-11-30T14:15:24Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -636,8 +662,8 @@
    "id": "9837621",
    "sequence": "2026-11-41693",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-11-30T14:19:18Z",
+   "status": "At Hospital",
+   "status_at": "2026-11-30T14:33:01Z",
    "created": "2026-11-30T13:53:34Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -688,8 +714,8 @@
    "id": "9837587",
    "sequence": "2026-11-41677",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": "2026-11-30T14:29:36Z",
+   "status": "Queued",
+   "status_at": "2026-11-30T14:18:28Z",
    "created": "2026-11-30T13:43:18Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -699,13 +725,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1103 QUEENS DR",
-   "cross": "ELENA DR/DELANO DR",
+   "address": "7604 STANDIFER GAP RD",
+   "cross": "WALKER RD/JUSTICE WAY",
    "city": "CHATTANOOGA",
-   "zone": "B2",
+   "zone": "C9",
    "priority": "PRI 3",
-   "lat": 35.068306,
-   "lon": -85.267435,
+   "lat": 35.050019,
+   "lon": -85.133653,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -740,8 +766,8 @@
    "id": "9837581",
    "sequence": "2026-11-41672",
    "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-11-30T13:40:17Z",
+   "status": "Enroute",
+   "status_at": "2026-11-30T14:34:43Z",
    "created": "2026-11-30T13:38:31Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -862,32 +888,6 @@
    "priority": "PRI 1",
    "lat": 35.138736,
    "lon": -85.263754,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9837529",
-   "sequence": "2026-11-41643",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-11-30T14:05:31Z",
-   "created": "2026-11-30T13:17:51Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "510 CENTRAL DR",
-   "cross": "WHIRLAWAY DR/CHARLES DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.02245,
-   "lon": -85.195197,
    "units": 1,
    "stacked": false,
    "notable": false
