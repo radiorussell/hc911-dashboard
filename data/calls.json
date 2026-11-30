@@ -1,13 +1,117 @@
 {
- "updated": "2026-11-30T17:50:38+00:00",
+ "updated": "2026-11-30T17:55:39+00:00",
  "counts": {
-  "year": 378142,
-  "upstream_day": 474,
-  "day": 659,
+  "year": 378158,
+  "upstream_day": 490,
+  "day": 668,
   "day_basis": "midnight"
  },
- "raw_rows": 40,
+ "raw_rows": 38,
  "incidents": [
+  {
+   "id": "9838121",
+   "sequence": "2026-11-42041",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-11-30T17:53:31Z",
+   "created": "2026-11-30T17:53:31Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8505 HORSESHOE BEND LN",
+   "cross": "SNOW HILL RD/LANES END",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 8 A",
+   "priority": "PRI 3",
+   "lat": 35.122166,
+   "lon": -85.069137,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9838122",
+   "sequence": "2026-11-42042",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-30T17:53:31Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "8505 HORSESHOE BEND LN",
+   "cross": "SNOW HILL RD/LANES END",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 4 HC F",
+   "priority": "PRI 3",
+   "lat": 35.122166,
+   "lon": -85.069137,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9838119",
+   "sequence": "2026-11-42039",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-11-30T17:53:25Z",
+   "created": "2026-11-30T17:53:10Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "637 MUNDY ST",
+   "cross": "SIGNAL MOUNTAIN RD/RUNYAN DR",
+   "city": "CHATTANOOGA",
+   "zone": "A5",
+   "priority": "PRI 3",
+   "lat": 35.097801,
+   "lon": -85.325747,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9838120",
+   "sequence": "2026-11-42040",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-11-30T17:53:07Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "8505 HORSESHOE BEND LN",
+   "cross": "SNOW HILL RD/LANES END",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 15 HC",
+   "priority": "PRI 1",
+   "lat": 35.122166,
+   "lon": -85.069137,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9838113",
    "sequence": "2026-11-42033",
@@ -38,8 +142,8 @@
    "id": "9838110",
    "sequence": "2026-11-42032",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-30T17:55:11Z",
    "created": "2026-11-30T17:45:43Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -90,8 +194,8 @@
    "id": "9838103",
    "sequence": "2026-11-42025",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-30T17:51:06Z",
    "created": "2026-11-30T17:44:13Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -116,8 +220,8 @@
    "id": "9838102",
    "sequence": "2026-11-42024",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-11-30T17:53:28Z",
    "created": "2026-11-30T17:43:57Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -168,8 +272,8 @@
    "id": "9838097",
    "sequence": "2026-11-42021",
    "type": "Theft From a Vehicle",
-   "status": "Stacked",
-   "status_at": "2026-11-30T17:42:43Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-30T17:42:43Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -187,7 +291,7 @@
    "lat": 35.031998,
    "lon": -85.295693,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -347,32 +451,6 @@
    "notable": false
   },
   {
-   "id": "9838071",
-   "sequence": "2026-11-42002",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-11-30T17:35:16Z",
-   "created": "2026-11-30T17:28:53Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5117 APISON VILLAS CIR",
-   "cross": "APISON PIKE/APISON PIKE",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 3",
-   "lat": 35.065947,
-   "lon": -85.080097,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9838070",
    "sequence": "2026-11-42003",
    "type": "Residential Fire",
@@ -402,8 +480,8 @@
    "id": "9838069",
    "sequence": "2026-11-42000",
    "type": "Theft",
-   "status": "Stacked",
-   "status_at": "2026-11-30T17:28:47Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-30T17:28:21Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -420,110 +498,6 @@
    "priority": "PRI 4",
    "lat": 35.099416,
    "lon": -85.16945,
-   "units": 1,
-   "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9838068",
-   "sequence": "2026-11-42001",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-11-30T17:38:03Z",
-   "created": "2026-11-30T17:28:10Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5117 APISON VILLAS CIR",
-   "cross": "APISON PIKE/APISON PIKE",
-   "city": "COLLEGEDALE",
-   "zone": "TRI-COMM FD 1-4 CO B",
-   "priority": "PRI 3",
-   "lat": 35.065947,
-   "lon": -85.080097,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9838062",
-   "sequence": "2026-11-41997",
-   "type": "Property",
-   "status": "On Scene",
-   "status_at": "2026-11-30T17:35:02Z",
-   "created": "2026-11-30T17:26:15Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5588 LITTLE DEBBIE PKWY",
-   "cross": "JAC CATE RD/OLD LEE HWY",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 4",
-   "lat": 35.08082,
-   "lon": -85.06329,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9838056",
-   "sequence": "2026-11-41992",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-30T17:24:42Z",
-   "created": "2026-11-30T17:24:42Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "151 OAKWOOD DR",
-   "cross": "HOOD CIR/DAISY DALLAS RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 3",
-   "lat": 35.243864,
-   "lon": -85.186456,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9838057",
-   "sequence": "2026-11-41993",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-30T17:24:42Z",
-   "created": "2026-11-30T17:24:42Z",
-   "jurisdiction": "Soddy Daisy FD",
-   "agencies": [
-    "Soddy Daisy FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "151 OAKWOOD DR",
-   "cross": "HOOD CIR/DAISY DALLAS RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY FD 1",
-   "priority": "PRI 3",
-   "lat": 35.243864,
-   "lon": -85.186456,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -558,8 +532,8 @@
    "id": "9838054",
    "sequence": "2026-11-41991",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-30T17:38:16Z",
+   "status": "At Hospital",
+   "status_at": "2026-11-30T17:55:32Z",
    "created": "2026-11-30T17:23:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -654,32 +628,6 @@
    "priority": "PRI 1",
    "lat": 34.986973,
    "lon": -85.322221,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9838045",
-   "sequence": "2026-11-41982",
-   "type": "Theft",
-   "status": "On Scene",
-   "status_at": "2026-11-30T17:33:43Z",
-   "created": "2026-11-30T17:21:35Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2303 E 23RD ST",
-   "cross": "S LYERLY ST/S WATKINS ST",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 4",
-   "lat": 35.017328,
-   "lon": -85.276601,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -870,8 +818,8 @@
    "id": "9837973",
    "sequence": "2026-11-41937",
    "type": "Sex Offense",
-   "status": "Stacked",
-   "status_at": "2026-11-30T16:47:25Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-30T16:45:20Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -889,7 +837,7 @@
    "lat": 35.021927,
    "lon": -85.154125,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
