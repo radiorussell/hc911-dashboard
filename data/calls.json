@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-01T21:30:41+00:00",
+ "updated": "2026-12-01T21:35:39+00:00",
  "counts": {
-  "year": 379503,
-  "upstream_day": 757,
+  "year": 379511,
+  "upstream_day": 765,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 31,
+ "raw_rows": 28,
  "incidents": [
+  {
+   "id": "9840670",
+   "sequence": "2026-12-01014",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-01T21:34:44Z",
+   "created": "2026-12-01T21:33:21Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "TENNESSEE AVE / BROAD ST",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "A11",
+   "priority": "PRI 3",
+   "lat": 35.014491,
+   "lon": -85.325183,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9840663",
    "sequence": "2026-12-01011",
@@ -116,8 +142,8 @@
    "id": "9840634",
    "sequence": "2026-12-01002",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-01T21:32:46Z",
    "created": "2026-12-01T21:18:38Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -134,32 +160,6 @@
    "priority": "PRI 3",
    "lat": 35.025666,
    "lon": -85.201568,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9840633",
-   "sequence": "2026-12-01001",
-   "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-01T21:18:35Z",
-   "created": "2026-12-01T21:18:05Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1707 FOUST ST",
-   "cross": "S HICKORY ST/S HAWTHORNE ST",
-   "city": "CHATTANOOGA",
-   "zone": "B7A",
-   "priority": "PRI 3",
-   "lat": 35.015668,
-   "lon": -85.288907,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -273,7 +273,7 @@
    "sequence": "2026-12-00990",
    "type": "Property",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-01T21:31:36Z",
    "created": "2026-12-01T21:09:24Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -298,8 +298,8 @@
    "id": "9840605",
    "sequence": "2026-12-00987",
    "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2026-12-01T21:09:24Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-01T21:09:12Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -321,89 +321,11 @@
    "notable": false
   },
   {
-   "id": "9840611",
-   "sequence": "2026-12-00986",
-   "type": "Property",
-   "status": "On Scene",
-   "status_at": "2026-12-01T21:24:44Z",
-   "created": "2026-12-01T21:08:34Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8008 BIRCH DR",
-   "cross": "No Cross Street/HICKORY RIDGE DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 1",
-   "priority": "PRI 4",
-   "lat": 35.038445,
-   "lon": -85.120676,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9840607",
-   "sequence": "2026-12-00988",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-01T21:23:15Z",
-   "created": "2026-12-01T21:06:23Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "91 - 199 NORTHGATE MALL DR",
-   "cross": "TRINITY LN/NORTHGATE PARK LN",
-   "city": "CHATTANOOGA",
-   "zone": "A2",
-   "priority": "PRI 3",
-   "lat": 35.13266,
-   "lon": -85.240776,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9840604",
-   "sequence": "2026-12-00978",
-   "type": "Property",
-   "status": "On Scene",
-   "status_at": "2026-12-01T21:13:26Z",
-   "created": "2026-12-01T21:03:28Z",
-   "jurisdiction": "Red Bank PD",
-   "agencies": [
-    "Red Bank PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3505 OAKLAND TER",
-   "cross": "W EUCLID AVE/CLINE ST",
-   "city": "RED BANK",
-   "zone": "RED BANK 1",
-   "priority": "PRI 4",
-   "lat": 35.113244,
-   "lon": -85.295971,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9840602",
    "sequence": "2026-12-00977",
    "type": "Property",
-   "status": "Stacked",
-   "status_at": "2026-12-01T21:01:48Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-01T21:01:26Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -421,7 +343,7 @@
    "lat": 35.003,
    "lon": -85.314337,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -480,8 +402,8 @@
    "id": "9840573",
    "sequence": "2026-12-00959",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-01T21:17:46Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-01T21:31:52Z",
    "created": "2026-12-01T20:50:03Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -659,32 +581,6 @@
    "notable": false
   },
   {
-   "id": "9840451",
-   "sequence": "2026-12-00872",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-01T20:18:33Z",
-   "created": "2026-12-01T19:41:26Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2700 PARKWOOD AVE",
-   "cross": "DE SALES AVE/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 14 CH",
-   "priority": "PRI 1",
-   "lat": 35.039157,
-   "lon": -85.257754,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9840377",
    "sequence": "2026-12-00818",
    "type": "Fire Mutual Aid",
@@ -813,6 +709,32 @@
    "units": 1,
    "stacked": false,
    "notable": true
+  },
+  {
+   "id": "9832107",
+   "sequence": "2026-11-37570",
+   "type": "Well Being Check",
+   "status": "On Scene",
+   "status_at": "2026-11-27T01:25:44Z",
+   "created": "2026-11-27T01:16:40Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7015 SHALLOWFORD RD",
+   "cross": "CENTER ST/SHALLOWFORD VILLAGE DR",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.044177,
+   "lon": -85.158575,
+   "units": 1,
+   "stacked": false,
+   "notable": false
   }
  ]
 }
