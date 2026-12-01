@@ -1,35 +1,87 @@
 {
- "updated": "2026-12-01T16:30:39+00:00",
+ "updated": "2026-12-01T16:35:39+00:00",
  "counts": {
-  "year": 379155,
-  "upstream_day": 409,
+  "year": 379168,
+  "upstream_day": 422,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 30,
+ "raw_rows": 31,
  "incidents": [
   {
-   "id": "9840020",
-   "sequence": "2026-12-00562",
-   "type": "Repossessed Auto",
+   "id": "9840033",
+   "sequence": "2026-12-00568",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-01T16:29:13Z",
-   "created": "2026-12-01T16:29:13Z",
-   "jurisdiction": "East Ridge PD",
+   "status_at": "2026-12-01T16:34:43Z",
+   "created": "2026-12-01T16:34:43Z",
+   "jurisdiction": "Hamilton Co EMS",
    "agencies": [
-    "East Ridge PD"
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "OCHS HWY / GUILD TRL",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 10 CH A",
+   "priority": "PRI 1",
+   "lat": 35.004298,
+   "lon": -85.331921,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9840023",
+   "sequence": "2026-12-00567",
+   "type": "Supplemental Reports",
+   "status": "Queued",
+   "status_at": "2026-12-01T16:32:25Z",
+   "created": "2026-12-01T16:32:06Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "5330 RINGGOLD RD",
-   "cross": "REBECCA DR/KARWILL LN",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 0",
-   "lat": 34.993671,
-   "lon": -85.232811,
+   "address": "3429 WILLOW LAKE CIR",
+   "cross": "BROWNS FERRY RD/BROWNS FERRY RD",
+   "city": "CHATTANOOGA",
+   "zone": "A13 A",
+   "priority": "PRI 4",
+   "lat": 35.036202,
+   "lon": -85.362336,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9840019",
+   "sequence": "2026-12-00564",
+   "type": "Deceptive Practice",
+   "status": "Queued",
+   "status_at": "2026-12-01T16:31:38Z",
+   "created": "2026-12-01T16:29:32Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1816 GUNBARREL RD",
+   "cross": "CRANE RD/IGOU GAP RD",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 4",
+   "lat": 35.024501,
+   "lon": -85.155628,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +90,8 @@
    "id": "9840017",
    "sequence": "2026-12-00559",
    "type": "Vehicle Fire",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-01T16:34:22Z",
    "created": "2026-12-01T16:27:46Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -64,8 +116,8 @@
    "id": "9840014",
    "sequence": "2026-12-00558",
    "type": "Vehicle Fire",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-01T16:31:58Z",
    "created": "2026-12-01T16:27:36Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -295,32 +347,6 @@
    "notable": false
   },
   {
-   "id": "9839994",
-   "sequence": "2026-12-00542",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-01T16:26:23Z",
-   "created": "2026-12-01T16:20:15Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7102 ELMBROOK LN",
-   "cross": "BIRCHWOOD PIKE/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 6",
-   "priority": "PRI 3",
-   "lat": 35.18275,
-   "lon": -85.067163,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9839995",
    "sequence": "2026-12-00543",
    "type": "EMS CALL",
@@ -340,6 +366,32 @@
    "city": "HAMILTON COUNTY",
    "zone": "HIGHWAY 58 FD 2",
    "priority": "PRI 1",
+   "lat": 35.18275,
+   "lon": -85.067163,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9839994",
+   "sequence": "2026-12-00542",
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2026-12-01T16:26:23Z",
+   "created": "2026-12-01T16:20:15Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7102 ELMBROOK LN",
+   "cross": "BIRCHWOOD PIKE/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 6",
+   "priority": "PRI 3",
    "lat": 35.18275,
    "lon": -85.067163,
    "units": 1,
@@ -428,8 +480,8 @@
    "id": "9839926",
    "sequence": "2026-12-00505",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-01T16:19:03Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-01T16:35:21Z",
    "created": "2026-12-01T15:46:45Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -524,32 +576,6 @@
    "priority": "PRI 3",
    "lat": 34.989803,
    "lon": -85.204985,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839850",
-   "sequence": "2026-12-00450",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-01T16:15:05Z",
-   "created": "2026-12-01T15:11:09Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2015 OOLTEWAH RINGGOLD RD",
-   "cross": "FROST CREEK DR/LESLIE SANDIDGE DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 05 HC C",
-   "priority": "PRI 1",
-   "lat": 35.005729,
-   "lon": -85.096785,
    "units": 1,
    "stacked": false,
    "notable": false
