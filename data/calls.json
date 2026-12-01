@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-01T22:45:37+00:00",
+ "updated": "2026-12-01T22:50:39+00:00",
  "counts": {
   "year": 379576,
   "upstream_day": 829,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 30,
+ "raw_rows": 33,
  "incidents": [
+  {
+   "id": "9840821",
+   "sequence": "2026-12-01114",
+   "type": "Carbon Monoxide Alarm",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-01T22:46:17Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1705 BUTTONWOOD LOOP",
+   "cross": "E BRAINERD RD/E BRAINERD RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 5-3-CATOOSA B",
+   "priority": "PRI 1",
+   "lat": 34.998425,
+   "lon": -85.098658,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9840819",
+   "sequence": "2026-12-01113",
+   "type": "Animal Call",
+   "status": "Queued",
+   "status_at": "2026-12-01T22:46:26Z",
+   "created": "2026-12-01T22:45:55Z",
+   "jurisdiction": "Signal Mountain PD",
+   "agencies": [
+    "Signal Mountain PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "849 ARDEN WAY",
+   "cross": "WHISPERING PINES DR/BIG ROCK RD",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN 1",
+   "priority": "PRI 4",
+   "lat": 35.145048,
+   "lon": -85.347344,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9840817",
+   "sequence": "2026-12-01110",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-01T22:45:40Z",
+   "created": "2026-12-01T22:45:40Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4117 AUBURN HILLS DR",
+   "cross": "EMERYWOOD TRL/HICKORY GROVE LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 5 F",
+   "priority": "PRI 2",
+   "lat": 35.046885,
+   "lon": -85.094939,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9840814",
    "sequence": "2026-12-01108",
@@ -30,6 +108,58 @@
    "priority": "PRI 2",
    "lat": 35.04489,
    "lon": -85.317668,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9840809",
+   "sequence": "2026-12-01111",
+   "type": "Miscellaneous Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-01T22:45:48Z",
+   "created": "2026-12-01T22:45:22Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "13423 ARLEN WAY",
+   "cross": "No Cross Street/DOSS SKILES LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 7",
+   "priority": "PRI 4",
+   "lat": 35.349998,
+   "lon": -85.146532,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9840815",
+   "sequence": "2026-12-01109",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-01T22:45:14Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "4117 AUBURN HILLS DR",
+   "cross": "EMERYWOOD TRL/HICKORY GROVE LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 05 HC C",
+   "priority": "PRI 1",
+   "lat": 35.046885,
+   "lon": -85.094939,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -116,8 +246,8 @@
    "id": "9840801",
    "sequence": "2026-12-01102",
    "type": "AFA Commercial",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-01T22:45:56Z",
    "created": "2026-12-01T22:40:46Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -142,8 +272,8 @@
    "id": "9840799",
    "sequence": "2026-12-01101",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-01T22:45:43Z",
    "created": "2026-12-01T22:40:31Z",
    "jurisdiction": "Highway 58 VFD",
    "agencies": [
@@ -157,32 +287,6 @@
    "cross": "WATER TOWER RD/ELBERMAET LN",
    "city": "HAMILTON COUNTY",
    "zone": "HIGHWAY 58 FD 2",
-   "priority": "PRI 3",
-   "lat": 35.185651,
-   "lon": -85.021929,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9840793",
-   "sequence": "2026-12-01099",
-   "type": "Fire Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-01T22:39:55Z",
-   "created": "2026-12-01T22:39:49Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9306 OOLTEWAH GEORGETOWN RD",
-   "cross": "WATER TOWER RD/ELBERMAET LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 4",
    "priority": "PRI 3",
    "lat": 35.185651,
    "lon": -85.021929,
@@ -298,8 +402,8 @@
    "id": "9840784",
    "sequence": "2026-12-01092",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-01T22:49:47Z",
    "created": "2026-12-01T22:33:52Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -342,32 +446,6 @@
    "priority": "PRI 4",
    "lat": 35.046461,
    "lon": -85.159916,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9840777",
-   "sequence": "2026-12-01087",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-01T22:29:28Z",
-   "created": "2026-12-01T22:29:28Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "11111 APISON PIKE",
-   "cross": "MCDONALD RD/JACKSON RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 3 HC C",
-   "priority": "PRI 1",
-   "lat": 35.026363,
-   "lon": -85.02443,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -532,8 +610,8 @@
    "id": "9840742",
    "sequence": "2026-12-01065",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-01T22:48:34Z",
    "created": "2026-12-01T22:13:46Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -610,8 +688,8 @@
    "id": "9840710",
    "sequence": "2026-12-01041",
    "type": "Disorder Weapon Involve",
-   "status": "Queued",
-   "status_at": "2026-12-01T21:56:25Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-01T21:55:47Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -714,8 +792,8 @@
    "id": "9840348",
    "sequence": "2026-12-00797",
    "type": "Property",
-   "status": "Queued",
-   "status_at": "2026-12-01T22:43:06Z",
+   "status": "On Scene",
+   "status_at": "2026-12-01T19:24:18Z",
    "created": "2026-12-01T18:58:32Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
