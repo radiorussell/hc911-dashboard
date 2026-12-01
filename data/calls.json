@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-01T03:00:38+00:00",
+ "updated": "2026-12-01T03:05:41+00:00",
  "counts": {
-  "year": 378671,
+  "year": 378682,
   "upstream_day": 0,
-  "day": 1331,
+  "day": 1334,
   "day_basis": "midnight"
  },
- "raw_rows": 24,
+ "raw_rows": 23,
  "incidents": [
+  {
+   "id": "9839051",
+   "sequence": "2026-11-42708",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-01T03:03:13Z",
+   "created": "2026-12-01T03:03:05Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2418 TUNNEL BLVD",
+   "cross": "NORTHBRIER CIR/MCARTHUR AVE",
+   "city": "CHATTANOOGA",
+   "zone": "C1",
+   "priority": "PRI 3",
+   "lat": 35.059635,
+   "lon": -85.229664,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9839042",
    "sequence": "2026-11-42705",
@@ -38,8 +64,8 @@
    "id": "9839040",
    "sequence": "2026-11-42704",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-01T02:59:45Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-01T02:58:40Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -160,58 +186,6 @@
    "priority": "PRI 4",
    "lat": 35.048812,
    "lon": -85.258344,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839010",
-   "sequence": "2026-11-42684",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-01T02:37:24Z",
-   "created": "2026-12-01T02:37:24Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2426 CHAMBERLAIN AVE",
-   "cross": "S WATKINS ST/BUCKLEY ST",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 3",
-   "lat": 35.031033,
-   "lon": -85.267546,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839009",
-   "sequence": "2026-11-42683",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-01T02:42:02Z",
-   "created": "2026-12-01T02:37:07Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2426 CHAMBERLAIN AVE",
-   "cross": "S WATKINS ST/BUCKLEY ST",
-   "city": "CHATTANOOGA",
-   "zone": "502 A",
-   "priority": "PRI 2",
-   "lat": 35.031033,
-   "lon": -85.267546,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -584,8 +558,8 @@
    "id": "9838917",
    "sequence": "2026-11-42606",
    "type": "Not Endangered",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-01T01:35:09Z",
    "created": "2026-12-01T01:34:27Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -603,7 +577,7 @@
    "lat": 35.050831,
    "lon": -85.133053,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": true
   },
   {
