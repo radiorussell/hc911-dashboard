@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-01T21:35:39+00:00",
+ "updated": "2026-12-01T21:40:38+00:00",
  "counts": {
   "year": 379511,
   "upstream_day": 765,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 28,
+ "raw_rows": 26,
  "incidents": [
+  {
+   "id": "9840676",
+   "sequence": "2026-12-01017",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-01T21:40:27Z",
+   "created": "2026-12-01T21:40:13Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "490 GREENWAY VIEW DR",
+   "cross": "SKURLOCK RD/SOFIAS CIR",
+   "city": "CHATTANOOGA",
+   "zone": "C3 A",
+   "priority": "PRI 3",
+   "lat": 35.009147,
+   "lon": -85.204997,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9840672",
+   "sequence": "2026-12-01015",
+   "type": "MVC Delayed",
+   "status": "Queued",
+   "status_at": "2026-12-01T21:36:47Z",
+   "created": "2026-12-01T21:36:47Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5630 HIGHWAY 153",
+   "cross": "OYLER LN/CARMACK RD",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 4",
+   "lat": 35.151199,
+   "lon": -85.248268,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9840670",
    "sequence": "2026-12-01014",
@@ -30,58 +82,6 @@
    "priority": "PRI 3",
    "lat": 35.014491,
    "lon": -85.325183,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9840663",
-   "sequence": "2026-12-01011",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-01T21:30:14Z",
-   "created": "2026-12-01T21:29:39Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3700 - 3899 RINGGOLD RD",
-   "cross": "BALES AVE/KINGWOOD DR",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 3",
-   "lat": 35.001103,
-   "lon": -85.258211,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9840643",
-   "sequence": "2026-12-01009",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": "2026-12-01T21:26:48Z",
-   "created": "2026-12-01T21:23:02Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4214 RINGGOLD RD",
-   "cross": "MARLBORO AVE/TOMBRAS AVE",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
-   "lat": 34.996637,
-   "lon": -85.242414,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -117,7 +117,7 @@
    "sequence": "2026-12-01004",
    "type": "Well Being Check",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-01T21:37:32Z",
    "created": "2026-12-01T21:19:38Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -194,8 +194,8 @@
    "id": "9840622",
    "sequence": "2026-12-00995",
    "type": "Abandoned Auto",
-   "status": "Queued",
-   "status_at": "2026-12-01T21:11:50Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-01T21:11:23Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -299,7 +299,7 @@
    "sequence": "2026-12-00987",
    "type": "Supplemental Reports",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-01T21:39:24Z",
    "created": "2026-12-01T21:09:12Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -342,32 +342,6 @@
    "priority": "PRI 4",
    "lat": 35.003,
    "lon": -85.314337,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9840600",
-   "sequence": "2026-12-00975",
-   "type": "Well Being Check",
-   "status": "On Scene",
-   "status_at": "2026-12-01T21:12:27Z",
-   "created": "2026-12-01T21:00:39Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "728 FRAWLEY RD",
-   "cross": "VILLAGE LAKE CIR/SCRUGGS RD",
-   "city": "EAST RIDGE",
-   "zone": "ERPD EAST",
-   "priority": "PRI 3",
-   "lat": 34.989214,
-   "lon": -85.190676,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -524,32 +498,6 @@
    "priority": "PRI 4",
    "lat": 34.989276,
    "lon": -85.222432,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9840510",
-   "sequence": "2026-12-00915",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-01T21:11:38Z",
-   "created": "2026-12-01T20:10:39Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "N TERRACE / S MOORE RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 3",
-   "lat": 35.00717,
-   "lon": -85.231358,
    "units": 1,
    "stacked": false,
    "notable": false
