@@ -1,61 +1,35 @@
 {
- "updated": "2026-12-01T13:05:38+00:00",
+ "updated": "2026-12-01T13:10:40+00:00",
  "counts": {
   "year": 378932,
   "upstream_day": 186,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 25,
+ "raw_rows": 22,
  "incidents": [
   {
-   "id": "9839552",
-   "sequence": "2026-12-00250",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-01T13:05:34Z",
-   "created": "2026-12-01T13:05:34Z",
-   "jurisdiction": "Chattanooga FD",
+   "id": "9839551",
+   "sequence": "2026-12-00251",
+   "type": "Well Being Check",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-01T13:05:55Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Chattanooga FD"
+    "Chattanooga PD"
    ],
-   "agency_type": "Fire",
+   "agency_type": "Law",
    "agency_types": [
-    "Fire"
+    "Law"
    ],
-   "address": "5535 TRAILHEAD DR",
-   "cross": "LAKE RESORT DR/No Cross Street",
+   "address": "316 - 593 MANUFACTURERS RD",
+   "cross": "MIDDLE RIVER  RD/EXIT MANUFACTURERS RD ON RAMP NB",
    "city": "CHATTANOOGA",
-   "zone": "1602 B",
-   "priority": "PRI 2",
-   "lat": 35.107651,
-   "lon": -85.229771,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839549",
-   "sequence": "2026-12-00249",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-01T13:05:34Z",
-   "created": "2026-12-01T13:04:32Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5535 TRAILHEAD DR",
-   "cross": "LAKE RESORT DR/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.107651,
-   "lon": -85.229771,
+   "zone": "A5",
+   "priority": "PRI 3",
+   "lat": 35.062244,
+   "lon": -85.314585,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -191,32 +165,6 @@
    "notable": false
   },
   {
-   "id": "9839535",
-   "sequence": "2026-12-00238",
-   "type": "Harassment",
-   "status": "Queued",
-   "status_at": "2026-12-01T12:58:43Z",
-   "created": "2026-12-01T12:58:10Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "600 NORTHGATE MALL DR",
-   "cross": "MEADOW LN/TRINITY LN",
-   "city": "CHATTANOOGA",
-   "zone": "A2",
-   "priority": "PRI 4",
-   "lat": 35.130924,
-   "lon": -85.242245,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9839534",
    "sequence": "2026-12-00240",
    "type": "MVC No Injuries",
@@ -238,32 +186,6 @@
    "priority": "PRI 3",
    "lat": 35.053308,
    "lon": -85.048493,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839532",
-   "sequence": "2026-12-00234",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-01T12:56:06Z",
-   "created": "2026-12-01T12:56:06Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6240 AIRPARK DR",
-   "cross": "VANCE RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 3",
-   "lat": 35.036887,
-   "lon": -85.185028,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -295,11 +217,37 @@
    "notable": false
   },
   {
+   "id": "9839532",
+   "sequence": "2026-12-00234",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-01T12:56:06Z",
+   "created": "2026-12-01T12:56:06Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6240 AIRPARK DR",
+   "cross": "VANCE RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 3",
+   "lat": 35.036887,
+   "lon": -85.185028,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9839530",
    "sequence": "2026-12-00233",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-01T13:08:24Z",
    "created": "2026-12-01T12:55:26Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -480,8 +428,8 @@
    "id": "9839500",
    "sequence": "2026-12-00207",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-01T12:49:52Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-01T13:06:44Z",
    "created": "2026-12-01T12:18:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -576,32 +524,6 @@
    "priority": "PRI 4",
    "lat": 35.063196,
    "lon": -85.06418,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839457",
-   "sequence": "2026-12-00168",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-01T12:31:00Z",
-   "created": "2026-12-01T11:30:36Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5231 WOODLAND VIEW CIR",
-   "cross": "EDINGBURG DR/HOOKER RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 34.989926,
-   "lon": -85.302787,
    "units": 1,
    "stacked": false,
    "notable": false
