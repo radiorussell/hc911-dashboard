@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-01T21:40:38+00:00",
+ "updated": "2026-12-01T21:45:38+00:00",
  "counts": {
-  "year": 379511,
-  "upstream_day": 765,
+  "year": 379515,
+  "upstream_day": 768,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 25,
  "incidents": [
+  {
+   "id": "9840681",
+   "sequence": "2026-12-01021",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-01T21:45:33Z",
+   "created": "2026-12-01T21:45:14Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "590 - 699 INTERSTATE 75 SB",
+   "cross": "EXIT 5 OFF RAMP SB/EXIT 7 ON RAMP SB",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.045845,
+   "lon": -85.152457,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9840679",
+   "sequence": "2026-12-01019",
+   "type": "Property",
+   "status": "Queued",
+   "status_at": "2026-12-01T21:44:20Z",
+   "created": "2026-12-01T21:44:20Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1060 PINEVILLE RD",
+   "cross": "HUDSON RD/MCKEEL LN",
+   "city": "CHATTANOOGA",
+   "zone": "A5",
+   "priority": "PRI 4",
+   "lat": 35.077815,
+   "lon": -85.326662,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9840676",
    "sequence": "2026-12-01017",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-01T21:40:27Z",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-01T21:40:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -64,8 +116,8 @@
    "id": "9840670",
    "sequence": "2026-12-01014",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-01T21:34:44Z",
+   "status": "Enroute",
+   "status_at": "2026-12-01T21:42:19Z",
    "created": "2026-12-01T21:33:21Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,7 +142,7 @@
    "id": "9840639",
    "sequence": "2026-12-01005",
    "type": "Shoplifter",
-   "status": "Enroute",
+   "status": "Stacked",
    "status_at": "2026-12-01T21:21:21Z",
    "created": "2026-12-01T21:21:21Z",
    "jurisdiction": "Chattanooga PD",
@@ -109,7 +161,7 @@
    "lat": 35.008709,
    "lon": -85.205213,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -235,32 +287,6 @@
    "cross": "E 37TH ST/E 39TH ST",
    "city": "CHATTANOOGA",
    "zone": "B9",
-   "priority": "PRI 1",
-   "lat": 34.999748,
-   "lon": -85.286913,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9840621",
-   "sequence": "2026-12-00992",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-01T21:20:37Z",
-   "created": "2026-12-01T21:10:44Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3703 6TH AVE",
-   "cross": "E 37TH ST/E 39TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
    "priority": "PRI 1",
    "lat": 34.999748,
    "lon": -85.286913,
@@ -420,58 +446,6 @@
    "priority": "PRI 4",
    "lat": 35.034528,
    "lon": -85.158706,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9840546",
-   "sequence": "2026-12-00937",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-01T20:40:31Z",
-   "created": "2026-12-01T20:28:32Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "8544 JERRY LN",
-   "cross": "RAMSEY FORGEY RD/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 01 HC",
-   "priority": "PRI 1",
-   "lat": 35.178362,
-   "lon": -85.107817,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9840543",
-   "sequence": "2026-12-00934",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-01T20:39:30Z",
-   "created": "2026-12-01T20:26:14Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8544 JERRY LN",
-   "cross": "RAMSEY FORGEY RD/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 5",
-   "priority": "PRI 3",
-   "lat": 35.178362,
-   "lon": -85.107817,
    "units": 1,
    "stacked": false,
    "notable": false
