@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-01T06:55:40+00:00",
+ "updated": "2026-12-01T07:00:39+00:00",
  "counts": {
   "year": 378788,
   "upstream_day": 42,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 19,
+ "raw_rows": 16,
  "incidents": [
+  {
+   "id": "9839275",
+   "sequence": "2026-12-00062",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-01T06:59:56Z",
+   "created": "2026-12-01T06:59:45Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2000 E 23RD ST",
+   "cross": "S ORCHARD KNOB AVE/S WILLOW ST",
+   "city": "CHATTANOOGA",
+   "zone": "B6A",
+   "priority": "PRI 3",
+   "lat": 35.01856,
+   "lon": -85.28253,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9839273",
    "sequence": "2026-12-00061",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-01T06:55:37Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-01T06:55:12Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -165,89 +191,11 @@
    "notable": false
   },
   {
-   "id": "9839264",
-   "sequence": "2026-12-00055",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-01T06:48:57Z",
-   "created": "2026-12-01T06:48:57Z",
-   "jurisdiction": "Red Bank FD",
-   "agencies": [
-    "Red Bank FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "102 SIGNAL MOUNTAIN RD",
-   "cross": "DAYTON BLVD/LULLWATER RD",
-   "city": "RED BANK",
-   "zone": "RED BANK FD 1",
-   "priority": "PRI 2",
-   "lat": 35.083649,
-   "lon": -85.318282,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839261",
-   "sequence": "2026-12-00054",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-01T06:46:08Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "102 SIGNAL MOUNTAIN RD",
-   "cross": "DAYTON BLVD/LULLWATER RD",
-   "city": "RED BANK",
-   "zone": "MEDIC 06 RB C",
-   "priority": "PRI 1",
-   "lat": 35.083649,
-   "lon": -85.318282,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839258",
-   "sequence": "2026-12-00052",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-01T06:52:34Z",
-   "created": "2026-12-01T06:43:14Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "9221 SMOKEWOOD TRL",
-   "cross": "ROCKSHIRE LN/ROYAL SHADOWS DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 5 F",
-   "priority": "PRI 3",
-   "lat": 35.009146,
-   "lon": -85.11338,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9839239",
    "sequence": "2026-12-00042",
    "type": "Assault EMS Needed",
-   "status": "Transporting",
-   "status_at": "2026-12-01T06:48:29Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-01T06:57:01Z",
    "created": "2026-12-01T06:22:34Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -298,8 +246,8 @@
    "id": "9839234",
    "sequence": "2026-12-00037",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-01T06:46:10Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-01T06:56:32Z",
    "created": "2026-12-01T06:09:48Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -368,32 +316,6 @@
    "priority": "PRI 4",
    "lat": 35.048563,
    "lon": -85.309167,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839180",
-   "sequence": "2026-11-42789",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-01T05:20:59Z",
-   "created": "2026-12-01T04:43:29Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4804 RENEZET DR",
-   "cross": "WINNIESPAN RD/KENYON RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 03 CH A",
-   "priority": "PRI 1",
-   "lat": 35.086044,
-   "lon": -85.171174,
    "units": 1,
    "stacked": false,
    "notable": false
