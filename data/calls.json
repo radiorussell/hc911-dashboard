@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-01T00:25:37+00:00",
+ "updated": "2026-12-01T00:30:38+00:00",
  "counts": {
   "year": 378561,
   "upstream_day": 0,
-  "day": 1177,
+  "day": 1183,
   "day_basis": "midnight"
  },
- "raw_rows": 28,
+ "raw_rows": 29,
  "incidents": [
   {
-   "id": "9838850",
-   "sequence": "2026-11-42551",
-   "type": "EMS CALL",
+   "id": "9838856",
+   "sequence": "2026-11-42557",
+   "type": "Deceptive Practice",
    "status": "Queued",
-   "status_at": "2026-12-01T00:22:31Z",
-   "created": "2026-12-01T00:22:31Z",
+   "status_at": "2026-12-01T00:30:00Z",
+   "created": "2026-12-01T00:29:12Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,23 +23,75 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1005 MOUNTAIN CREEK RD",
-   "cross": "W RD/N RUNYAN DR",
+   "address": "5402 BRAINERD RD",
+   "cross": "HUNT AVE/PISGAH AVE",
    "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 3",
-   "lat": 35.110022,
-   "lon": -85.326099,
+   "zone": "C3 A",
+   "priority": "PRI 4",
+   "lat": 35.009734,
+   "lon": -85.221046,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
+   "id": "9838854",
+   "sequence": "2026-11-42556",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-01T00:29:09Z",
+   "created": "2026-12-01T00:28:45Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "18500 INTERSTATE 24 EB",
+   "cross": "EXIT 184 ON RAMP EB/EXIT 185B OFF RAMP EB",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 3",
+   "lat": 35.004333,
+   "lon": -85.222168,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9838853",
+   "sequence": "2026-11-42553",
+   "type": "Missing Juv Not 21",
+   "status": "Queued",
+   "status_at": "2026-12-01T00:26:50Z",
+   "created": "2026-12-01T00:26:24Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3627 HELEN LN",
+   "cross": "FREDERICK DR/No Cross Street",
+   "city": "EAST RIDGE",
+   "zone": "ERPD WEST",
+   "priority": "PRI 1",
+   "lat": 34.995,
+   "lon": -85.261575,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
    "id": "9838848",
    "sequence": "2026-11-42549",
    "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-01T00:27:27Z",
    "created": "2026-12-01T00:17:56Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -64,7 +116,7 @@
    "id": "9838840",
    "sequence": "2026-11-42545",
    "type": "MVC No Injuries",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-01T00:15:08Z",
    "created": "2026-12-01T00:14:34Z",
    "jurisdiction": "Chattanooga PD",
@@ -83,7 +135,7 @@
    "lat": 35.060262,
    "lon": -85.126492,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -142,8 +194,8 @@
    "id": "9838830",
    "sequence": "2026-11-42538",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-01T00:27:59Z",
    "created": "2026-12-01T00:05:28Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -264,32 +316,6 @@
    "priority": "PRI 3",
    "lat": 34.996637,
    "lon": -85.242414,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9838812",
-   "sequence": "2026-11-42525",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-01T00:12:58Z",
-   "created": "2026-11-30T23:58:05Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "222 MORNINGSIDE DR",
-   "cross": "E 17TH ST/EVENINGSIDE DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.023112,
-   "lon": -85.285057,
    "units": 1,
    "stacked": false,
    "notable": false
