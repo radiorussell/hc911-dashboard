@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-01T03:10:40+00:00",
+ "updated": "2026-12-01T03:15:38+00:00",
  "counts": {
-  "year": 378682,
+  "year": 378685,
   "upstream_day": 0,
   "day": 1336,
   "day_basis": "midnight"
  },
- "raw_rows": 23,
+ "raw_rows": 19,
  "incidents": [
   {
    "id": "9839054",
    "sequence": "2026-11-42710",
-   "type": "Interpreter Call",
+   "type": "Auto Theft",
    "status": "Queued",
    "status_at": "2026-12-01T03:09:36Z",
    "created": "2026-12-01T03:09:26Z",
@@ -23,13 +23,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "200 - 210 COMPRESS ST",
-   "cross": "MANUFACTURERS RD/HULSEY ST",
+   "address": "4113 DORRIS ST",
+   "cross": "E 41ST ST/E 42ND ST",
    "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 0",
-   "lat": 35.060403,
-   "lon": -85.321368,
+   "zone": "A12",
+   "priority": "PRI 4",
+   "lat": 35.002405,
+   "lon": -85.310933,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +90,8 @@
    "id": "9839040",
    "sequence": "2026-11-42704",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-01T03:12:53Z",
    "created": "2026-12-01T02:58:40Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -115,7 +115,7 @@
   {
    "id": "9839037",
    "sequence": "2026-11-42702",
-   "type": "Disorder Weapon Involve",
+   "type": "Disorder",
    "status": "Enroute",
    "status_at": "2026-12-01T03:05:55Z",
    "created": "2026-12-01T02:57:12Z",
@@ -131,7 +131,7 @@
    "cross": "PROVENCE ST/MANOR RD",
    "city": "CHATTANOOGA",
    "zone": "C2",
-   "priority": "PRI 1",
+   "priority": "PRI 3",
    "lat": 35.020922,
    "lon": -85.240402,
    "units": 1,
@@ -163,84 +163,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9839030",
-   "sequence": "2026-11-42697",
-   "type": "Auto Broken Down",
-   "status": "On Scene",
-   "status_at": "2026-12-01T03:02:19Z",
-   "created": "2026-12-01T02:52:03Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "DOUGLAS ST / E MARTIN LUTHER KING BLVD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 4",
-   "lat": 35.043744,
-   "lon": -85.302885,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839014",
-   "sequence": "2026-11-42687",
-   "type": "Auto Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-01T02:42:02Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1211 N CHAMBERLAIN AVE",
-   "cross": "JUDSON LN/WILSON ST",
-   "city": "CHATTANOOGA",
-   "zone": "B3",
-   "priority": "PRI 4",
-   "lat": 35.048812,
-   "lon": -85.258344,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839006",
-   "sequence": "2026-11-42681",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-01T02:42:37Z",
-   "created": "2026-12-01T02:35:52Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1815 MULBERRY ST",
-   "cross": "E 18TH ST/E 19TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 3",
-   "lat": 35.021828,
-   "lon": -85.280555,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9839003",
@@ -368,32 +290,6 @@
    "priority": "PRI 2",
    "lat": 35.104934,
    "lon": -85.326319,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9838988",
-   "sequence": "2026-11-42662",
-   "type": "Narcotics Violation",
-   "status": "Enroute",
-   "status_at": "2026-12-01T02:25:29Z",
-   "created": "2026-12-01T02:25:29Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "941 SPRING CREEK RD",
-   "cross": "N MACK SMITH RD/PECK DR",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
-   "lat": 34.998857,
-   "lon": -85.218956,
    "units": 1,
    "stacked": false,
    "notable": false
