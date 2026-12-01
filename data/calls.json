@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T12:15:39+00:00",
+ "updated": "2026-12-01T12:20:36+00:00",
  "counts": {
   "year": 378899,
   "upstream_day": 153,
@@ -8,6 +8,84 @@
  },
  "raw_rows": 15,
  "incidents": [
+  {
+   "id": "9839501",
+   "sequence": "2026-12-00208",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-01T12:19:27Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4700 GLYNDEN DR",
+   "cross": "SHORT ST/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "1402",
+   "priority": "PRI 1",
+   "lat": 34.995871,
+   "lon": -85.325707,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9839500",
+   "sequence": "2026-12-00207",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-01T12:18:53Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "4700 GLYNDEN DR",
+   "cross": "SHORT ST/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 10 CH A",
+   "priority": "PRI 1",
+   "lat": 34.995871,
+   "lon": -85.325707,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9839497",
+   "sequence": "2026-12-00206",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-01T12:15:19Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2504 JENKINS RD",
+   "cross": "PINEWOOD DR/STANDIFER GAP RD",
+   "city": "CHATTANOOGA",
+   "zone": "802 B",
+   "priority": "PRI 3",
+   "lat": 35.043014,
+   "lon": -85.128731,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9839494",
    "sequence": "2026-12-00201",
@@ -90,8 +168,8 @@
    "id": "9839487",
    "sequence": "2026-12-00194",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-01T12:17:39Z",
    "created": "2026-12-01T12:10:54Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -191,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9839458",
-   "sequence": "2026-12-00169",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-01T11:30:59Z",
-   "created": "2026-12-01T11:30:59Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5231 WOODLAND VIEW CIR",
-   "cross": "EDINGBURG DR/HOOKER RD",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 3",
-   "lat": 34.989926,
-   "lon": -85.302787,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9839457",
    "sequence": "2026-12-00168",
    "type": "EMS CALL",
@@ -264,58 +316,6 @@
    "priority": "PRI 1",
    "lat": 35.084963,
    "lon": -85.133251,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839451",
-   "sequence": "2026-12-00162",
-   "type": "Auto Improperly Parked",
-   "status": "On Scene",
-   "status_at": "2026-12-01T11:33:01Z",
-   "created": "2026-12-01T11:22:49Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1125 GROVE ST",
-   "cross": "No Cross Street/W 12TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A6",
-   "priority": "PRI 4",
-   "lat": 35.045536,
-   "lon": -85.317918,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839440",
-   "sequence": "2026-12-00153",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-01T11:36:37Z",
-   "created": "2026-12-01T11:03:25Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6698 PALMS CT",
-   "cross": "GREENWAY DR/N CONCORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.021295,
-   "lon": -85.174428,
    "units": 1,
    "stacked": false,
    "notable": false
