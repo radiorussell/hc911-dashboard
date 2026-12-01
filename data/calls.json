@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-01T14:40:38+00:00",
+ "updated": "2026-12-01T14:45:39+00:00",
  "counts": {
   "year": null,
   "upstream_day": null,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 33,
+ "raw_rows": 29,
  "incidents": [
+  {
+   "id": "9839757",
+   "sequence": "2026-12-00391",
+   "type": "Property",
+   "status": "Queued",
+   "status_at": "2026-12-01T14:44:54Z",
+   "created": "2026-12-01T14:44:32Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2308 NORTHBRIER LN",
+   "cross": "No Cross Street/NORTHBRIER CIR",
+   "city": "CHATTANOOGA",
+   "zone": "C1",
+   "priority": "PRI 4",
+   "lat": 35.062103,
+   "lon": -85.232492,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9839749",
    "sequence": "2026-12-00387",
@@ -116,8 +142,8 @@
    "id": "9839747",
    "sequence": "2026-12-00385",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-01T14:44:33Z",
    "created": "2026-12-01T14:37:28Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -158,32 +184,6 @@
    "city": "CHATTANOOGA",
    "zone": "MEDIC 14 CH",
    "priority": "PRI 1",
-   "lat": 35.044662,
-   "lon": -85.27774,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839742",
-   "sequence": "2026-12-00381",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-01T14:36:24Z",
-   "created": "2026-12-01T14:36:14Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "455 N HIGHLAND PARK AVE",
-   "cross": "E 3RD ST/CLEVELAND AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 3",
    "lat": 35.044662,
    "lon": -85.27774,
    "units": 1,
@@ -272,8 +272,8 @@
    "id": "9839724",
    "sequence": "2026-12-00374",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-01T14:41:27Z",
    "created": "2026-12-01T14:30:33Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -298,8 +298,8 @@
    "id": "9839720",
    "sequence": "2026-12-00365",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-01T14:43:44Z",
    "created": "2026-12-01T14:28:05Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -451,32 +451,6 @@
    "notable": false
   },
   {
-   "id": "9839700",
-   "sequence": "2026-12-00345",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-01T14:21:12Z",
-   "created": "2026-12-01T14:21:12Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2626 WALKER RD",
-   "cross": "STANDIFER GAP RD/TYNER RD",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.056528,
-   "lon": -85.13274,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9839701",
    "sequence": "2026-12-00346",
    "type": "EMS CALL",
@@ -529,37 +503,11 @@
    "notable": false
   },
   {
-   "id": "9839674",
-   "sequence": "2026-12-00331",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-01T14:10:17Z",
-   "created": "2026-12-01T14:10:17Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1321 TERRY LN",
-   "cross": "NORCROSS RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "1903",
-   "priority": "PRI 2",
-   "lat": 35.132958,
-   "lon": -85.257278,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9839673",
    "sequence": "2026-12-00330",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-01T14:28:32Z",
+   "status": "Transporting",
+   "status_at": "2026-12-01T14:44:35Z",
    "created": "2026-12-01T14:09:41Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -680,32 +628,6 @@
    "priority": "PRI 1",
    "lat": 35.061116,
    "lon": -85.154021,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839633",
-   "sequence": "2026-12-00300",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-01T14:19:07Z",
-   "created": "2026-12-01T13:54:27Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "248 NORTHGATE MALL DR",
-   "cross": "NORTHGATE PARK LN/EXECUTIVE DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.132877,
-   "lon": -85.238307,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -839,32 +761,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9839238",
-   "sequence": "2026-12-00041",
-   "type": "Kidnapping",
-   "status": "On Scene",
-   "status_at": "2026-12-01T06:26:29Z",
-   "created": "2026-12-01T06:18:36Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2103 KIRBY AVE",
-   "cross": "S WILLOW ST/S KELLEY ST",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 1",
-   "lat": 35.030731,
-   "lon": -85.273732,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   }
  ]
 }
