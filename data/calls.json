@@ -1,35 +1,61 @@
 {
- "updated": "2026-12-01T13:30:39+00:00",
+ "updated": "2026-12-01T13:35:39+00:00",
  "counts": {
-  "year": 378948,
-  "upstream_day": 202,
+  "year": 378953,
+  "upstream_day": 207,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 16,
  "incidents": [
   {
-   "id": "9839579",
-   "sequence": "2026-12-00272",
-   "type": "Police Assist Citizen",
+   "id": "9839586",
+   "sequence": "2026-12-00275",
+   "type": "MVC No Injuries",
    "status": "Queued",
-   "status_at": "2026-12-01T13:25:55Z",
-   "created": "2026-12-01T13:25:02Z",
-   "jurisdiction": "Chattanooga PD",
+   "status_at": "2026-12-01T13:34:48Z",
+   "created": "2026-12-01T13:34:14Z",
+   "jurisdiction": "East Ridge PD",
    "agencies": [
-    "Chattanooga PD"
+    "East Ridge PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "99 TALLEY RD",
-   "cross": "CORBLY DR/HEMPHILL AVE",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
+   "address": "18300 INTERSTATE 24 WB",
+   "cross": "EXIT 183 ON RAMP WB/EXIT 183A OFF RAMP WB",
+   "city": "EAST RIDGE",
+   "zone": "ERPD WEST",
    "priority": "PRI 3",
-   "lat": 35.021042,
-   "lon": -85.239804,
+   "lat": 35.015203,
+   "lon": -85.253122,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9839588",
+   "sequence": "2026-12-00274",
+   "type": "Alarm Distress",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-01T13:33:13Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "11210 BIRCHWOOD PIKE",
+   "cross": "COOLEY RD/THATCH RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 6",
+   "priority": "PRI 2",
+   "lat": 35.253518,
+   "lon": -85.0681,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +64,8 @@
    "id": "9839582",
    "sequence": "2026-12-00269",
    "type": "Abandoned Auto",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-01T13:32:35Z",
    "created": "2026-12-01T13:24:40Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +116,8 @@
    "id": "9839576",
    "sequence": "2026-12-00267",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-01T13:33:38Z",
    "created": "2026-12-01T13:21:30Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -165,32 +191,6 @@
    "notable": false
   },
   {
-   "id": "9839551",
-   "sequence": "2026-12-00251",
-   "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-01T13:05:55Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "316 - 593 MANUFACTURERS RD",
-   "cross": "MIDDLE RIVER  RD/EXIT MANUFACTURERS RD ON RAMP NB",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 3",
-   "lat": 35.062244,
-   "lon": -85.314585,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9839546",
    "sequence": "2026-12-00246",
    "type": "EMS CALL",
@@ -212,32 +212,6 @@
    "priority": "PRI 1",
    "lat": 35.052927,
    "lon": -85.281245,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839541",
-   "sequence": "2026-12-00243",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-01T13:03:19Z",
-   "created": "2026-12-01T13:00:00Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "404 TUNNEL BLVD",
-   "cross": "RIDGESIDE RD/WINDMERE DR",
-   "city": "CHATTANOOGA",
-   "zone": "1506",
-   "priority": "PRI 1",
-   "lat": 35.033329,
-   "lon": -85.242707,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -394,32 +368,6 @@
    "priority": "PRI 1",
    "lat": 35.093403,
    "lon": -85.083535,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839460",
-   "sequence": "2026-12-00171",
-   "type": "Traffic Control",
-   "status": "Enroute",
-   "status_at": "2026-12-01T11:31:14Z",
-   "created": "2026-12-01T11:31:14Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5100 OOLTEWAH RINGGOLD RD",
-   "cross": "APISON PIKE/DAVID SMITH LN",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 4",
-   "lat": 35.063196,
-   "lon": -85.06418,
    "units": 1,
    "stacked": false,
    "notable": false
