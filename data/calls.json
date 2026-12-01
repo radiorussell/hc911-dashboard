@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-01T00:00:37+00:00",
+ "updated": "2026-12-01T00:05:43+00:00",
  "counts": {
-  "year": 378534,
-  "upstream_day": 866,
-  "day": 1157,
+  "year": 378545,
+  "upstream_day": 0,
+  "day": 1160,
   "day_basis": "midnight"
  },
- "raw_rows": 43,
+ "raw_rows": 42,
  "incidents": [
+  {
+   "id": "9838823",
+   "sequence": "2026-11-42533",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-01T00:02:46Z",
+   "created": "2026-12-01T00:02:41Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7840 MAGNOLIA LAKE DR",
+   "cross": "AVIARA DR/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "C7",
+   "priority": "PRI 3",
+   "lat": 35.022573,
+   "lon": -85.142396,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9838817",
+   "sequence": "2026-11-42534",
+   "type": "Check For A Hazard",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-01T00:00:03Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1100 MOUNTAIN CREEK RD",
+   "cross": "N RUNYAN DR/WELLSTONE DR",
+   "city": "CHATTANOOGA",
+   "zone": "A5",
+   "priority": "PRI 2",
+   "lat": 35.110778,
+   "lon": -85.321604,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9838818",
    "sequence": "2026-11-42528",
@@ -64,8 +116,8 @@
    "id": "9838814",
    "sequence": "2026-11-42531",
    "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-11-30T23:59:23Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-30T23:59:07Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -90,8 +142,8 @@
    "id": "9838815",
    "sequence": "2026-11-42526",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-30T23:58:56Z",
+   "status": "On Scene",
+   "status_at": "2026-12-01T00:05:25Z",
    "created": "2026-11-30T23:58:56Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +168,8 @@
    "id": "9838816",
    "sequence": "2026-11-42527",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-01T00:03:27Z",
    "created": "2026-11-30T23:58:56Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -168,8 +220,8 @@
    "id": "9838811",
    "sequence": "2026-11-42524",
    "type": "Disorder Weapon Involve",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-01T00:03:42Z",
    "created": "2026-11-30T23:56:20Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -195,7 +247,7 @@
    "sequence": "2026-11-42521",
    "type": "Well Being Check",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-01T00:01:45Z",
    "created": "2026-11-30T23:53:01Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -269,6 +321,32 @@
    "notable": false
   },
   {
+   "id": "9838802",
+   "sequence": "2026-11-42516",
+   "type": "MVC Injuries",
+   "status": "On Scene",
+   "status_at": "2026-12-01T00:02:58Z",
+   "created": "2026-11-30T23:49:55Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "10161 - 10199 E BRAINERD RD",
+   "cross": "CHEROKEE VALLEY RD/LONDON LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 3 HC C",
+   "priority": "PRI 1",
+   "lat": 34.987959,
+   "lon": -85.064586,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
    "id": "9838801",
    "sequence": "2026-11-42515",
    "type": "MVC Injuries",
@@ -287,32 +365,6 @@
    "cross": "CHEROKEE VALLEY RD/LONDON LN",
    "city": "HAMILTON COUNTY",
    "zone": "MEDIC 05 HC C",
-   "priority": "PRI 1",
-   "lat": 34.987959,
-   "lon": -85.064586,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9838802",
-   "sequence": "2026-11-42516",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-11-30T23:49:55Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "10161 - 10199 E BRAINERD RD",
-   "cross": "CHEROKEE VALLEY RD/LONDON LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 3 HC C",
    "priority": "PRI 1",
    "lat": 34.987959,
    "lon": -85.064586,
@@ -503,32 +555,6 @@
    "notable": false
   },
   {
-   "id": "9838776",
-   "sequence": "2026-11-42496",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-11-30T23:47:19Z",
-   "created": "2026-11-30T23:35:20Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8601 HIXSON PIKE",
-   "cross": "CAMP COLUMBUS RD/N PRAIRIE CIR",
-   "city": "LAKESITE",
-   "zone": "WEST 5 LAKESITE",
-   "priority": "PRI 3",
-   "lat": 35.201085,
-   "lon": -85.15865,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9838778",
    "sequence": "2026-11-42494",
    "type": "MVC Delayed",
@@ -550,32 +576,6 @@
    "priority": "PRI 4",
    "lat": 35.189919,
    "lon": -85.203004,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9838772",
-   "sequence": "2026-11-42487",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-11-30T23:33:22Z",
-   "created": "2026-11-30T23:33:22Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5730 LEE HWY",
-   "cross": "BRAINERD RD/AIKEN RD",
-   "city": "CHATTANOOGA",
-   "zone": "1303",
-   "priority": "PRI 2",
-   "lat": 35.019169,
-   "lon": -85.202312,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -610,8 +610,8 @@
    "id": "9838770",
    "sequence": "2026-11-42493",
    "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-11-30T23:35:01Z",
    "created": "2026-11-30T23:33:13Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -629,15 +629,15 @@
    "lat": 34.996637,
    "lon": -85.242414,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
    "id": "9838767",
    "sequence": "2026-11-42486",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-11-30T23:46:00Z",
+   "status": "Transporting",
+   "status_at": "2026-12-01T00:04:39Z",
    "created": "2026-11-30T23:31:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -654,32 +654,6 @@
    "priority": "PRI 1",
    "lat": 35.019169,
    "lon": -85.202312,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9838758",
-   "sequence": "2026-11-42479",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-11-30T23:48:31Z",
-   "created": "2026-11-30T23:27:06Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "160 - 309 INTERSTATE 75 SB",
-   "cross": "EXIT 2 OFF RAMP SB/EXIT 3 ON RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 3",
-   "lat": 35.007242,
-   "lon": -85.20401,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -714,8 +688,8 @@
    "id": "9838750",
    "sequence": "2026-11-42473",
    "type": "Supplemental Reports",
-   "status": "Stacked",
-   "status_at": "2026-11-30T23:20:37Z",
+   "status": "On Scene",
+   "status_at": "2026-12-01T00:01:56Z",
    "created": "2026-11-30T23:19:27Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -733,7 +707,7 @@
    "lat": 34.995786,
    "lon": -85.242053,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -766,8 +740,8 @@
    "id": "9838740",
    "sequence": "2026-11-42467",
    "type": "MVC Delayed",
-   "status": "Stacked",
-   "status_at": "2026-11-30T23:15:51Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-30T23:13:46Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -785,7 +759,7 @@
    "lat": 35.0301,
    "lon": -85.307183,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -1000,8 +974,8 @@
    "id": "9838677",
    "sequence": "2026-11-42414",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-11-30T23:56:12Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-11-30T22:38:56Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
