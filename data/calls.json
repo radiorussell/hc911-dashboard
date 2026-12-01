@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-01T20:05:43+00:00",
+ "updated": "2026-12-01T20:10:41+00:00",
  "counts": {
   "year": 379425,
   "upstream_day": 679,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 35,
+ "raw_rows": 33,
  "incidents": [
   {
    "id": "9840495",
@@ -15,21 +15,21 @@
    "status": "Queued",
    "status_at": "2026-12-01T20:04:28Z",
    "created": "2026-12-01T20:03:53Z",
-   "jurisdiction": "Hamilton Co SO",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Hamilton Co SO"
+    "Chattanooga PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "8371 FRONT GATE CIR",
-   "cross": "OOLTEWAH GEORGETOWN RD/OOLTEWAH GEORGETOWN RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 4",
+   "address": "5909 LEE HWY",
+   "cross": "WHIRLAWAY DR/CHARLES DR",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
    "priority": "PRI 4",
-   "lat": 35.142503,
-   "lon": -85.049003,
+   "lat": 35.023986,
+   "lon": -85.196687,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -194,8 +194,8 @@
    "id": "9840490",
    "sequence": "2026-12-00902",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-01T20:08:21Z",
    "created": "2026-12-01T20:01:50Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -272,8 +272,8 @@
    "id": "9840471",
    "sequence": "2026-12-00889",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-01T19:55:18Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-01T19:55:18Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -454,7 +454,7 @@
    "id": "9840456",
    "sequence": "2026-12-00876",
    "type": "Miscellaneous Complaint",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-01T19:45:43Z",
    "created": "2026-12-01T19:45:17Z",
    "jurisdiction": "Chattanooga PD",
@@ -473,41 +473,15 @@
    "lat": 35.042589,
    "lon": -85.27659,
    "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9840455",
-   "sequence": "2026-12-00874",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-01T19:42:06Z",
-   "created": "2026-12-01T19:42:06Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2700 PARKWOOD AVE",
-   "cross": "DE SALES AVE/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "503",
-   "priority": "PRI 1",
-   "lat": 35.039157,
-   "lon": -85.257754,
-   "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
    "id": "9840451",
    "sequence": "2026-12-00872",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-01T19:47:35Z",
+   "status": "Transporting",
+   "status_at": "2026-12-01T20:07:48Z",
    "created": "2026-12-01T19:41:26Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -610,8 +584,8 @@
    "id": "9840405",
    "sequence": "2026-12-00841",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-01T19:43:50Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-01T20:05:57Z",
    "created": "2026-12-01T19:22:13Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -714,7 +688,7 @@
    "id": "9840369",
    "sequence": "2026-12-00811",
    "type": "Assault PD Only",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-01T19:08:40Z",
    "created": "2026-12-01T19:08:10Z",
    "jurisdiction": "Chattanooga PD",
@@ -733,7 +707,7 @@
    "lat": 34.998737,
    "lon": -85.292904,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": true
   },
   {
@@ -864,32 +838,6 @@
    "lon": -85.238444,
    "units": 1,
    "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9840213",
-   "sequence": "2026-12-00693",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-01T18:51:03Z",
-   "created": "2026-12-01T17:49:56Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4831 APPIAN WAY",
-   "cross": "APPIAN CIR/ALPINE DR",
-   "city": "RED BANK",
-   "zone": "MEDIC 04 RB C",
-   "priority": "PRI 1",
-   "lat": 35.137934,
-   "lon": -85.275839,
-   "units": 1,
-   "stacked": false,
    "notable": false
   },
   {
