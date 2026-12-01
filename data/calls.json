@@ -1,20 +1,72 @@
 {
- "updated": "2026-12-01T12:35:42+00:00",
+ "updated": "2026-12-01T12:40:37+00:00",
  "counts": {
   "year": 378912,
   "upstream_day": 166,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 21,
  "incidents": [
   {
-   "id": "9839513",
-   "sequence": "2026-12-00219",
-   "type": "Narcotics Violation",
+   "id": "9839520",
+   "sequence": "2026-12-00226",
+   "type": "Auto Broken Down Road",
    "status": "Queued",
-   "status_at": "2026-12-01T12:34:30Z",
-   "created": "2026-12-01T12:33:54Z",
+   "status_at": "2026-12-01T12:39:38Z",
+   "created": "2026-12-01T12:39:21Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "910 INTERSTATE 75 NB",
+   "cross": "EXIT 9 E ON RAMP NB/EXIT 9 W ON RAMP NB",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 2",
+   "lat": 35.074363,
+   "lon": -85.110085,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9839519",
+   "sequence": "2026-12-00225",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-01T12:37:19Z",
+   "created": "2026-12-01T12:37:19Z",
+   "jurisdiction": "Highway 58 VFD",
+   "agencies": [
+    "Highway 58 VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7309 CARINA TRL",
+   "cross": "VOLANS LN/HYDRUS DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 2",
+   "priority": "PRI 2",
+   "lat": 35.195667,
+   "lon": -85.064725,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9839518",
+   "sequence": "2026-12-00224",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-01T12:37:19Z",
+   "created": "2026-12-01T12:37:19Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
     "Hamilton Co SO"
@@ -23,13 +75,117 @@
    "agency_types": [
     "Law"
    ],
-   "address": "360 BROWN BEAR TRL",
-   "cross": "SHMILY LN/GATES RD",
+   "address": "7309 CARINA TRL",
+   "cross": "VOLANS LN/HYDRUS DR",
    "city": "HAMILTON COUNTY",
-   "zone": "WEST 3 B",
+   "zone": "EAST 6",
    "priority": "PRI 3",
-   "lat": 35.18521,
-   "lon": -85.219144,
+   "lat": 35.195667,
+   "lon": -85.064725,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9839517",
+   "sequence": "2026-12-00223",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-01T12:36:53Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7309 CARINA TRL",
+   "cross": "VOLANS LN/HYDRUS DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 01 HC",
+   "priority": "PRI 1",
+   "lat": 35.195667,
+   "lon": -85.064725,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9839515",
+   "sequence": "2026-12-00221",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-01T12:35:55Z",
+   "created": "2026-12-01T12:35:55Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8276 CARLITOS LN",
+   "cross": "No Cross Street/BALLEW LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 4",
+   "priority": "PRI 3",
+   "lat": 35.216658,
+   "lon": -85.175683,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9839516",
+   "sequence": "2026-12-00222",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-01T12:35:55Z",
+   "jurisdiction": "Dallas Bay VFD",
+   "agencies": [
+    "Dallas Bay VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "8276 CARLITOS LN",
+   "cross": "No Cross Street/BALLEW LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "DALLAS BAY FD 2",
+   "priority": "PRI 3",
+   "lat": 35.216658,
+   "lon": -85.175683,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9839514",
+   "sequence": "2026-12-00220",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-01T12:35:26Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "8276 CARLITOS LN",
+   "cross": "No Cross Street/BALLEW LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 12 HC C",
+   "priority": "PRI 1",
+   "lat": 35.216658,
+   "lon": -85.175683,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -37,9 +193,9 @@
   {
    "id": "9839509",
    "sequence": "2026-12-00218",
-   "type": "Theft",
-   "status": "Queued",
-   "status_at": "2026-12-01T12:33:02Z",
+   "type": "Miscellaneous Complaint",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-01T12:32:56Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -82,32 +238,6 @@
    "priority": "PRI 1",
    "lat": 34.986685,
    "lon": -85.203401,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839511",
-   "sequence": "2026-12-00215",
-   "type": "AFA Residential",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-01T12:30:45Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1226 HIGHLAND DR",
-   "cross": "SUMMER ST/WESTWOOD AVE",
-   "city": "CHATTANOOGA",
-   "zone": "1201",
-   "priority": "PRI 1",
-   "lat": 35.075543,
-   "lon": -85.29112,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -215,32 +345,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9839497",
-   "sequence": "2026-12-00206",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-01T12:30:34Z",
-   "created": "2026-12-01T12:15:19Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2504 JENKINS RD",
-   "cross": "PINEWOOD DR/STANDIFER GAP RD",
-   "city": "CHATTANOOGA",
-   "zone": "802 B",
-   "priority": "PRI 3",
-   "lat": 35.043014,
-   "lon": -85.128731,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9839494",
@@ -399,32 +503,6 @@
    "notable": false
   },
   {
-   "id": "9839452",
-   "sequence": "2026-12-00163",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-01T12:23:00Z",
-   "created": "2026-12-01T11:23:39Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7995 VOLKSWAGEN DR",
-   "cross": "DISCOVERY DR/FERDINAND PIECH WAY",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 03 CH A",
-   "priority": "PRI 1",
-   "lat": 35.084963,
-   "lon": -85.133251,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9839357",
    "sequence": "2026-12-00116",
    "type": "Shooting/Person Shot",
@@ -454,8 +532,8 @@
    "id": "9839238",
    "sequence": "2026-12-00041",
    "type": "Kidnapping",
-   "status": "Queued",
-   "status_at": "2026-12-01T12:35:39Z",
+   "status": "On Scene",
+   "status_at": "2026-12-01T06:26:29Z",
    "created": "2026-12-01T06:18:36Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
