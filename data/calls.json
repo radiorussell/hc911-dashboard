@@ -1,19 +1,97 @@
 {
- "updated": "2026-12-01T16:55:40+00:00",
+ "updated": "2026-12-01T17:00:45+00:00",
  "counts": {
   "year": 379189,
   "upstream_day": 443,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 32,
  "incidents": [
+  {
+   "id": "9840072",
+   "sequence": "2026-12-00596",
+   "type": "Deceptive Practice",
+   "status": "Queued",
+   "status_at": "2026-12-01T16:58:20Z",
+   "created": "2026-12-01T16:56:41Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "132 ISBILL RD",
+   "cross": "CENTERVIEW LN/PARKER LN",
+   "city": "CHATTANOOGA",
+   "zone": "A13 A",
+   "priority": "PRI 4",
+   "lat": 35.026947,
+   "lon": -85.373768,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9840073",
+   "sequence": "2026-12-00594",
+   "type": "AFA Commercial",
+   "status": "Queued",
+   "status_at": "2026-12-01T16:56:21Z",
+   "created": "2026-12-01T16:56:21Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "915 S SEMINOLE DR",
+   "cross": "DUNLAP AVE/OLD RINGGOLD RD",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 1",
+   "priority": "PRI 1",
+   "lat": 35.009134,
+   "lon": -85.265454,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9840069",
+   "sequence": "2026-12-00593",
+   "type": "Backup Other Agency",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-01T16:55:37Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "MOWBRAY PIKE / EVANS RD",
+   "cross": "",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 8",
+   "priority": "PRI 2",
+   "lat": 35.288922,
+   "lon": -85.270861,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9840068",
    "sequence": "2026-12-00592",
    "type": "Theft From a Vehicle",
-   "status": "Queued",
-   "status_at": "2026-12-01T16:49:58Z",
+   "status": "Enroute",
+   "status_at": "2026-12-01T16:59:36Z",
    "created": "2026-12-01T16:49:58Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +116,8 @@
    "id": "9840066",
    "sequence": "2026-12-00590",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-01T16:58:22Z",
    "created": "2026-12-01T16:49:02Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -169,7 +247,7 @@
    "sequence": "2026-12-00587",
    "type": "Burglary",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-01T16:57:30Z",
    "created": "2026-12-01T16:46:04Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -217,63 +295,11 @@
    "notable": false
   },
   {
-   "id": "9840056",
-   "sequence": "2026-12-00584",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-01T16:51:07Z",
-   "created": "2026-12-01T16:45:30Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3886 - 3999 FAIRFAX DR",
-   "cross": "W FAIRFAX DR/HIXSON PIKE",
-   "city": "CHATTANOOGA",
-   "zone": "1602 A",
-   "priority": "PRI 1",
-   "lat": 35.109838,
-   "lon": -85.260652,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9840054",
-   "sequence": "2026-12-00582",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-01T16:53:01Z",
-   "created": "2026-12-01T16:45:17Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3800 FAIRFAX DR",
-   "cross": "JOHNSTON TER/W FAIRFAX DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.107542,
-   "lon": -85.262515,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9840053",
    "sequence": "2026-12-00585",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-01T16:55:43Z",
    "created": "2026-12-01T16:44:58Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -503,89 +529,11 @@
    "notable": true
   },
   {
-   "id": "9840014",
-   "sequence": "2026-12-00558",
-   "type": "Vehicle Fire",
-   "status": "On Scene",
-   "status_at": "2026-12-01T16:31:58Z",
-   "created": "2026-12-01T16:27:36Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "OCHS HWY / GUILD TRL",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "1402",
-   "priority": "PRI 1",
-   "lat": 35.004298,
-   "lon": -85.331921,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9840010",
-   "sequence": "2026-12-00556",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-01T16:26:42Z",
-   "created": "2026-12-01T16:26:42Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1007 TURNER RD",
-   "cross": "PROVIDENCE RD/ANDY THOMAS RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 7",
-   "priority": "PRI 3",
-   "lat": 35.418377,
-   "lon": -85.06715,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9840011",
-   "sequence": "2026-12-00557",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-01T16:26:42Z",
-   "created": "2026-12-01T16:26:42Z",
-   "jurisdiction": "Sale Creek VFD",
-   "agencies": [
-    "Sale Creek VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1007 TURNER RD",
-   "cross": "PROVIDENCE RD/ANDY THOMAS RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "SALE CREEK FD",
-   "priority": "PRI 1",
-   "lat": 35.418377,
-   "lon": -85.06715,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9840006",
    "sequence": "2026-12-00555",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-01T16:48:14Z",
+   "status": "Transporting",
+   "status_at": "2026-12-01T16:56:39Z",
    "created": "2026-12-01T16:25:32Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -610,8 +558,8 @@
    "id": "9839997",
    "sequence": "2026-12-00546",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-01T16:36:04Z",
+   "status": "Transporting",
+   "status_at": "2026-12-01T16:58:17Z",
    "created": "2026-12-01T16:21:30Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -685,32 +633,6 @@
    "notable": false
   },
   {
-   "id": "9839926",
-   "sequence": "2026-12-00505",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-01T16:35:21Z",
-   "created": "2026-12-01T15:46:45Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "629 BARKER RD",
-   "cross": "VANDERGRIFF CEMETERY RD/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 04 HC B",
-   "priority": "PRI 1",
-   "lat": 35.203116,
-   "lon": -85.257801,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9839910",
    "sequence": "2026-12-00491",
    "type": "EMS CALL",
@@ -758,32 +680,6 @@
    "priority": "PRI 3",
    "lat": 34.989803,
    "lon": -85.204985,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839836",
-   "sequence": "2026-12-00442",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-01T15:50:58Z",
-   "created": "2026-12-01T15:07:46Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6653 PALMS CT",
-   "cross": "GREENWAY DR/N CONCORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.022526,
-   "lon": -85.173397,
    "units": 1,
    "stacked": false,
    "notable": false
