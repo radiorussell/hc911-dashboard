@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-01T03:30:38+00:00",
+ "updated": "2026-12-01T03:35:41+00:00",
  "counts": {
-  "year": 378691,
+  "year": 378696,
   "upstream_day": 0,
   "day": 1353,
   "day_basis": "midnight"
  },
- "raw_rows": 22,
+ "raw_rows": 17,
  "incidents": [
   {
    "id": "9839082",
    "sequence": "2026-11-42727",
    "type": "Auto Broken Down Road",
-   "status": "Queued",
-   "status_at": "2026-12-01T03:30:28Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-01T03:29:00Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -30,32 +30,6 @@
    "priority": "PRI 2",
    "lat": 35.291843,
    "lon": -85.16977,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839076",
-   "sequence": "2026-11-42726",
-   "type": "CON Transport",
-   "status": "Queued",
-   "status_at": "2026-12-01T03:30:14Z",
-   "created": "2026-12-01T03:27:02Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2333 MCCALLIE AVE",
-   "cross": "S LYERLY ST/S WATKINS ST",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 3",
-   "lat": 35.034727,
-   "lon": -85.26761,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -165,37 +139,11 @@
    "notable": false
   },
   {
-   "id": "9839062",
-   "sequence": "2026-11-42717",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-01T03:29:52Z",
-   "created": "2026-12-01T03:16:51Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "N BEECH ST / MCCALLIE AVE",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 3",
-   "lat": 35.035357,
-   "lon": -85.273221,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9839054",
    "sequence": "2026-11-42710",
    "type": "Auto Theft",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-01T03:31:15Z",
    "created": "2026-12-01T03:09:26Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -212,32 +160,6 @@
    "priority": "PRI 4",
    "lat": 35.002405,
    "lon": -85.310933,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839051",
-   "sequence": "2026-11-42708",
-   "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": "2026-12-01T03:27:47Z",
-   "created": "2026-12-01T03:03:05Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2418 TUNNEL BLVD",
-   "cross": "NORTHBRIER CIR/MCARTHUR AVE",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 3",
-   "lat": 35.059635,
-   "lon": -85.229664,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -309,42 +231,16 @@
    "agency_types": [
     "Law"
    ],
-   "address": "5418 BEULAH AVE",
-   "cross": "W 54TH ST/W 55TH ST",
+   "address": "LEE AVE / BURNT MILL RD",
+   "cross": "",
    "city": "CHATTANOOGA",
    "zone": "A12",
    "priority": "PRI 1",
-   "lat": 34.988367,
-   "lon": -85.329556,
+   "lat": 34.986633,
+   "lon": -85.327,
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9839003",
-   "sequence": "2026-11-42677",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-01T02:37:39Z",
-   "created": "2026-12-01T02:33:56Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4611 TENNESSEE AVE",
-   "cross": "FLORIDA AVE/SHORT ST",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 1",
-   "lat": 34.997605,
-   "lon": -85.327987,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9839001",
@@ -449,32 +345,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9838970",
-   "sequence": "2026-11-42648",
-   "type": "Pedestrian Struck",
-   "status": "At Hospital",
-   "status_at": "2026-12-01T02:41:04Z",
-   "created": "2026-12-01T02:11:02Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5501 BRAINERD RD",
-   "cross": "SPRING CREEK RD/EASTGATE LOOP",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.010327,
-   "lon": -85.220476,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9838969",
