@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-01T14:55:44+00:00",
+ "updated": "2026-12-01T15:00:38+00:00",
  "counts": {
   "year": 379057,
   "upstream_day": 311,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 34,
+ "raw_rows": 33,
  "incidents": [
+  {
+   "id": "9839811",
+   "sequence": "2026-12-00427",
+   "type": "MVC Delayed",
+   "status": "Queued",
+   "status_at": "2026-12-01T14:57:55Z",
+   "created": "2026-12-01T14:57:48Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1944 NORTHPOINT BLVD",
+   "cross": "HIGHWAY 153/PRESCHOOL LN",
+   "city": "CHATTANOOGA",
+   "zone": "",
+   "priority": "PRI 4",
+   "lat": 35.137205,
+   "lon": -85.243167,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9839810",
+   "sequence": "2026-12-00425",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-01T14:57:36Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "808 FEDERAL ST",
+   "cross": "LIBERTY ST/ENDICOTT ST",
+   "city": "CHATTANOOGA",
+   "zone": "A4 A",
+   "priority": "PRI 3",
+   "lat": 35.07366,
+   "lon": -85.298047,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9839809",
+   "sequence": "2026-12-00426",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-01T14:58:02Z",
+   "created": "2026-12-01T14:57:07Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6601 RIVERGLEN LN",
+   "cross": "ROCKVIEW LN/CASSIE LN",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 3",
+   "lat": 35.185304,
+   "lon": -85.250132,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9839801",
    "sequence": "2026-12-00418",
@@ -64,8 +142,8 @@
    "id": "9839789",
    "sequence": "2026-12-00415",
    "type": "Auto Theft",
-   "status": "Queued",
-   "status_at": "2026-12-01T14:55:14Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-01T14:55:01Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +168,8 @@
    "id": "9839796",
    "sequence": "2026-12-00417",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-01T14:55:23Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-01T14:54:20Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -115,7 +193,7 @@
   {
    "id": "9839790",
    "sequence": "2026-12-00416",
-   "type": "MVC No Response",
+   "type": "MVC No Injuries",
    "status": "Queued",
    "status_at": "2026-12-01T14:55:17Z",
    "created": "2026-12-01T14:54:13Z",
@@ -130,88 +208,10 @@
    "address": "301 W 6TH ST",
    "cross": "PINE ST/GATEWAY AVE",
    "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 0",
+   "zone": "",
+   "priority": "PRI 3",
    "lat": 35.050511,
    "lon": -85.313393,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839786",
-   "sequence": "2026-12-00410",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-01T14:52:53Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3601 ROSSVILLE BLVD",
-   "cross": "E 36TH ST/E 37TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B7A",
-   "priority": "PRI 1",
-   "lat": 35.002343,
-   "lon": -85.292768,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839787",
-   "sequence": "2026-12-00411",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-01T14:52:53Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3601 ROSSVILLE BLVD",
-   "cross": "E 36TH ST/E 37TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "903",
-   "priority": "PRI 1",
-   "lat": 35.002343,
-   "lon": -85.292768,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839783",
-   "sequence": "2026-12-00409",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-01T14:52:50Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3601 ROSSVILLE BLVD",
-   "cross": "E 36TH ST/E 37TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.002343,
-   "lon": -85.292768,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -451,32 +451,6 @@
    "notable": false
   },
   {
-   "id": "9839747",
-   "sequence": "2026-12-00385",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-01T14:44:33Z",
-   "created": "2026-12-01T14:37:28Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "455 N HIGHLAND PARK AVE",
-   "cross": "E 3RD ST/CLEVELAND AVE",
-   "city": "CHATTANOOGA",
-   "zone": "503",
-   "priority": "PRI 1",
-   "lat": 35.044662,
-   "lon": -85.27774,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9839744",
    "sequence": "2026-12-00383",
    "type": "EMS CALL",
@@ -688,8 +662,8 @@
    "id": "9839673",
    "sequence": "2026-12-00330",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-01T14:44:35Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-01T14:56:54Z",
    "created": "2026-12-01T14:09:41Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -714,8 +688,8 @@
    "id": "9839666",
    "sequence": "2026-12-00329",
    "type": "Abandoned Auto",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-01T14:57:20Z",
    "created": "2026-12-01T14:06:32Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -792,8 +766,8 @@
    "id": "9839638",
    "sequence": "2026-12-00305",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-01T14:34:25Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-01T14:59:19Z",
    "created": "2026-12-01T13:55:45Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
