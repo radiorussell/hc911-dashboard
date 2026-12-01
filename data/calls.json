@@ -1,19 +1,123 @@
 {
- "updated": "2026-12-01T12:10:38+00:00",
+ "updated": "2026-12-01T12:15:39+00:00",
  "counts": {
-  "year": 378894,
-  "upstream_day": 148,
+  "year": 378899,
+  "upstream_day": 153,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 16,
+ "raw_rows": 15,
  "incidents": [
+  {
+   "id": "9839494",
+   "sequence": "2026-12-00201",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-01T12:14:04Z",
+   "created": "2026-12-01T12:14:04Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7239 RIDGESTONE DR",
+   "cross": "HUNTER VILLAGE DR/FLAGSTONE DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 8 A",
+   "priority": "PRI 3",
+   "lat": 35.093403,
+   "lon": -85.083535,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9839495",
+   "sequence": "2026-12-00202",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-01T12:14:04Z",
+   "created": "2026-12-01T12:14:04Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7239 RIDGESTONE DR",
+   "cross": "HUNTER VILLAGE DR/FLAGSTONE DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 4 HC F",
+   "priority": "PRI 1",
+   "lat": 35.093403,
+   "lon": -85.083535,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9839492",
+   "sequence": "2026-12-00200",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-01T12:13:29Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7239 RIDGESTONE DR",
+   "cross": "HUNTER VILLAGE DR/FLAGSTONE DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 15 HC",
+   "priority": "PRI 1",
+   "lat": 35.093403,
+   "lon": -85.083535,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9839487",
+   "sequence": "2026-12-00194",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-01T12:10:54Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "705 MOORE ST",
+   "cross": "MIDLAND PIKE/WILSONIA AVE",
+   "city": "CHATTANOOGA",
+   "zone": "1506",
+   "priority": "PRI 3",
+   "lat": 35.0299,
+   "lon": -85.229358,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9839480",
    "sequence": "2026-12-00191",
-   "type": "MVC Unknown Injuries",
+   "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-01T12:14:06Z",
    "created": "2026-12-01T12:04:04Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -27,61 +131,9 @@
    "cross": "",
    "city": "HAMILTON COUNTY",
    "zone": "EAST 4",
-   "priority": "PRI 1",
+   "priority": "PRI 3",
    "lat": 35.159395,
    "lon": -85.05975,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839482",
-   "sequence": "2026-12-00188",
-   "type": "Traffic Control",
-   "status": "Enroute",
-   "status_at": "2026-12-01T12:00:51Z",
-   "created": "2026-12-01T12:00:51Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "618 SEQUOYAH RD",
-   "cross": "SUNSET VALLEY DR/W RIDGE TRAIL RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 13",
-   "priority": "PRI 4",
-   "lat": 35.234563,
-   "lon": -85.17947,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839472",
-   "sequence": "2026-12-00180",
-   "type": "Backup EMS Unit",
-   "status": "On Scene",
-   "status_at": "2026-12-01T11:58:57Z",
-   "created": "2026-12-01T11:46:37Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1020 RUNYAN DR",
-   "cross": "MUNDY ST/N RUNYAN DR",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 2",
-   "lat": 35.108153,
-   "lon": -85.317953,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -108,58 +160,6 @@
    "priority": "PRI 4",
    "lat": 35.004398,
    "lon": -85.314256,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839466",
-   "sequence": "2026-12-00176",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-01T11:40:09Z",
-   "created": "2026-12-01T11:40:09Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1020 RUNYAN DR",
-   "cross": "MUNDY ST/N RUNYAN DR",
-   "city": "CHATTANOOGA",
-   "zone": "1701 A",
-   "priority": "PRI 1",
-   "lat": 35.108153,
-   "lon": -85.317953,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9839463",
-   "sequence": "2026-12-00173",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-01T11:56:16Z",
-   "created": "2026-12-01T11:36:22Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7412 SAWYER PIKE",
-   "cross": "SAWYER CEMETERY RD/ROBERTS MILL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 2 A",
-   "priority": "PRI 3",
-   "lat": 35.210113,
-   "lon": -85.284119,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -217,37 +217,11 @@
    "notable": false
   },
   {
-   "id": "9839459",
-   "sequence": "2026-12-00170",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-01T11:30:59Z",
-   "created": "2026-12-01T11:30:59Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5231 WOODLAND VIEW CIR",
-   "cross": "EDINGBURG DR/HOOKER RD",
-   "city": "CHATTANOOGA",
-   "zone": "903",
-   "priority": "PRI 1",
-   "lat": 34.989926,
-   "lon": -85.302787,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9839457",
    "sequence": "2026-12-00168",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-01T11:50:43Z",
+   "status": "Transporting",
+   "status_at": "2026-12-01T12:13:55Z",
    "created": "2026-12-01T11:30:36Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
