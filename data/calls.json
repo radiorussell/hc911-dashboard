@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-01T23:35:41+00:00",
+ "updated": "2026-12-01T23:40:39+00:00",
  "counts": {
   "year": 379636,
   "upstream_day": 889,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 32,
  "incidents": [
+  {
+   "id": "9840927",
+   "sequence": "2026-12-01187",
+   "type": "Domestic Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-01T23:38:39Z",
+   "created": "2026-12-01T23:38:01Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "751 RUNYAN DR",
+   "cross": "MUNDY ST/N RUNYAN DR",
+   "city": "CHATTANOOGA",
+   "zone": "A5",
+   "priority": "PRI 2",
+   "lat": 35.10003,
+   "lon": -85.323482,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9840928",
+   "sequence": "2026-12-01184",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-01T23:37:54Z",
+   "created": "2026-12-01T23:37:47Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1610 JOHN ROSS RD",
+   "cross": "CHEROKEE AVE/SUNRISE TER",
+   "city": "EAST RIDGE",
+   "zone": "ERPD WEST",
+   "priority": "PRI 3",
+   "lat": 34.98909,
+   "lon": -85.26669,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9840922",
    "sequence": "2026-12-01182",
    "type": "MVC Unknown Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-01T23:35:09Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-01T23:34:53Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -37,7 +89,7 @@
   {
    "id": "9840920",
    "sequence": "2026-12-01181",
-   "type": "Unknown 911",
+   "type": "Civil Matter",
    "status": "Queued",
    "status_at": "2026-12-01T23:34:10Z",
    "created": "2026-12-01T23:33:39Z",
@@ -53,7 +105,7 @@
    "cross": "MACK SMITH RD/SLATER RD",
    "city": "EAST RIDGE",
    "zone": "ERPD EAST",
-   "priority": "PRI 3",
+   "priority": "PRI 4",
    "lat": 34.990531,
    "lon": -85.206105,
    "units": 1,
@@ -90,8 +142,8 @@
    "id": "9840917",
    "sequence": "2026-12-01179",
    "type": "Smoke Investigation",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-01T23:36:46Z",
    "created": "2026-12-01T23:32:45Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -116,8 +168,8 @@
    "id": "9840914",
    "sequence": "2026-12-01178",
    "type": "Burglary",
-   "status": "Queued",
-   "status_at": "2026-12-01T23:32:14Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-01T23:31:47Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -134,32 +186,6 @@
    "priority": "PRI 4",
    "lat": 35.01875,
    "lon": -85.27453,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9840908",
-   "sequence": "2026-12-01173",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-01T23:25:54Z",
-   "created": "2026-12-01T23:25:54Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8249 STANDIFER GAP RD",
-   "cross": "CLIPPER DR/BANKS RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 2 A",
-   "priority": "PRI 3",
-   "lat": 35.03636,
-   "lon": -85.107885,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -309,42 +335,16 @@
    "agency_types": [
     "EMS"
    ],
-   "address": "2636 WALKER RD",
+   "address": "2626 WALKER RD",
    "cross": "STANDIFER GAP RD/TYNER RD",
    "city": "CHATTANOOGA",
    "zone": "MEDIC 07 CH A",
    "priority": "PRI 1",
-   "lat": 35.057245,
-   "lon": -85.132162,
+   "lat": 35.056528,
+   "lon": -85.13274,
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9840874",
-   "sequence": "2026-12-01147",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-01T23:20:08Z",
-   "created": "2026-12-01T23:15:31Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "COMMONS BLVD / GUNBARREL RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "2101",
-   "priority": "PRI 1",
-   "lat": 35.036953,
-   "lon": -85.151819,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9840870",
@@ -397,32 +397,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9840865",
-   "sequence": "2026-12-01142",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-01T23:27:23Z",
-   "created": "2026-12-01T23:13:56Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "324 VINE ST",
-   "cross": "GEORGIA AVE/LINDSAY ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.0494,
-   "lon": -85.30473,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9840860",
@@ -555,32 +529,6 @@
    "notable": false
   },
   {
-   "id": "9840810",
-   "sequence": "2026-12-01105",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-01T22:43:36Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "380 - 409 INTERSTATE 75 NB",
-   "cross": "EXIT 4 OFF RAMP NB/EXIT 4A OFF RAMP NB",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 1",
-   "lat": 35.021474,
-   "lon": -85.175789,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9840794",
    "sequence": "2026-12-01098",
    "type": "Property",
@@ -628,32 +576,6 @@
    "priority": "PRI 1",
    "lat": 35.02245,
    "lon": -85.195197,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9840788",
-   "sequence": "2026-12-01095",
-   "type": "Harrassing Threats",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-01T22:35:00Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4175 E RIDGE DR",
-   "cross": "EALY RD/WONDER DR",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
-   "lat": 34.994281,
-   "lon": -85.249952,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -711,32 +633,6 @@
    "notable": false
   },
   {
-   "id": "9840758",
-   "sequence": "2026-12-01076",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-01T23:10:49Z",
-   "created": "2026-12-01T22:23:01Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2760 NORTHPOINT BLVD",
-   "cross": "EXECUTIVE DR/ELEVATED VW",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.129497,
-   "lon": -85.234984,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9840749",
    "sequence": "2026-12-01069",
    "type": "Extra Job",
@@ -766,8 +662,8 @@
    "id": "9840710",
    "sequence": "2026-12-01041",
    "type": "Disorder Weapon Involve",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-01T21:56:25Z",
    "created": "2026-12-01T21:55:47Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -785,7 +681,7 @@
    "lat": 35.053297,
    "lon": -85.284844,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
