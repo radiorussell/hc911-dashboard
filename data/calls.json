@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-02T18:35:46+00:00",
+ "updated": "2026-12-02T18:40:38+00:00",
  "counts": {
   "year": null,
   "upstream_day": null,
-  "day": 773,
+  "day": 781,
   "day_basis": "midnight"
  },
  "raw_rows": 27,
  "incidents": [
   {
-   "id": "9842475",
-   "sequence": "2026-12-02298",
-   "type": "Repossessed Auto",
-   "status": "Queued",
-   "status_at": "2026-12-02T18:33:59Z",
-   "created": "2026-12-02T18:33:59Z",
+   "id": "9842485",
+   "sequence": "2026-12-02306",
+   "type": "Police Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-02T18:38:17Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "5706 LEE HWY",
-   "cross": "BRAINERD RD/AIKEN RD",
+   "address": "7126 TYNER RD",
+   "cross": "SHEPHERD VIEW DR/KIRKMAN RD",
    "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 0",
-   "lat": 35.018106,
-   "lon": -85.204179,
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.058707,
+   "lon": -85.147075,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9842480",
+   "sequence": "2026-12-02303",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-02T18:37:51Z",
+   "created": "2026-12-02T18:36:31Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2007 WILSON ST",
+   "cross": "ROANOKE AVE/BRADT ST",
+   "city": "CHATTANOOGA",
+   "zone": "B3",
+   "priority": "PRI 3",
+   "lat": 35.052038,
+   "lon": -85.264104,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -49,13 +75,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "413 N MOORE RD",
-   "cross": "BILTMORE AVE/MONTVIEW DR",
+   "address": "1590 EUCALYPTUS DR",
+   "cross": "FELLOWSHIP DR/No Cross Street",
    "city": "CHATTANOOGA",
    "zone": "C3 A",
    "priority": "PRI 0",
-   "lat": 35.017814,
-   "lon": -85.225594,
+   "lat": 35.034266,
+   "lon": -85.220693,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -65,7 +91,7 @@
    "sequence": "2026-12-02292",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-02T18:39:27Z",
    "created": "2026-12-02T18:30:12Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +116,8 @@
    "id": "9842457",
    "sequence": "2026-12-02293",
    "type": "Miscellaneous Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-02T18:31:23Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-02T18:28:39Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -160,32 +186,6 @@
    "priority": "PRI 4",
    "lat": 35.081783,
    "lon": -85.26321,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9842449",
-   "sequence": "2026-12-02285",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-02T18:20:26Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "305 E 10TH ST",
-   "cross": "KING ST/FOSTER ST",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 3",
-   "lat": 35.043443,
-   "lon": -85.305058,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -636,8 +636,8 @@
    "id": "9842033",
    "sequence": "2026-12-01992",
    "type": "Harassment",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-02T17:48:01Z",
    "created": "2026-12-02T14:51:32Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -655,7 +655,7 @@
    "lat": 35.032927,
    "lon": -85.273993,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
