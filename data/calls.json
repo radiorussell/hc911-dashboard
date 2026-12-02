@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-02T21:05:39+00:00",
+ "updated": "2026-12-02T21:10:38+00:00",
  "counts": {
   "year": 380649,
   "upstream_day": 747,
-  "day": 1015,
+  "day": 1021,
   "day_basis": "midnight"
  },
- "raw_rows": 39,
+ "raw_rows": 40,
  "incidents": [
+  {
+   "id": "9842832",
+   "sequence": "2026-12-02546",
+   "type": "Miscellaneous Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-02T21:10:06Z",
+   "created": "2026-12-02T21:09:30Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "9835 DAYTON PIKE",
+   "cross": "HOOD CIR/WESTBROOK AVE",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 11",
+   "priority": "PRI 4",
+   "lat": 35.246844,
+   "lon": -85.187857,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9842839",
+   "sequence": "2026-12-02545",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-02T21:09:16Z",
+   "created": "2026-12-02T21:09:00Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3306 TAYLOR ST",
+   "cross": "SEARLE ST/ALLIN ST",
+   "city": "CHATTANOOGA",
+   "zone": "B1 A",
+   "priority": "PRI 3",
+   "lat": 35.075,
+   "lon": -85.24666,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9842828",
    "sequence": "2026-12-02540",
    "type": "Child Abandoned",
-   "status": "Queued",
-   "status_at": "2026-12-02T21:05:13Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-02T21:04:35Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +90,8 @@
    "id": "9842824",
    "sequence": "2026-12-02539",
    "type": "Intoxicated Person",
-   "status": "Queued",
-   "status_at": "2026-12-02T21:04:43Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-02T21:04:30Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -194,8 +246,8 @@
    "id": "9842814",
    "sequence": "2026-12-02527",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T21:08:36Z",
    "created": "2026-12-02T21:00:41Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -220,8 +272,8 @@
    "id": "9842810",
    "sequence": "2026-12-02524",
    "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2026-12-02T20:56:41Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-02T20:56:41Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -298,8 +350,8 @@
    "id": "9842804",
    "sequence": "2026-12-02517",
    "type": "MVC Delayed",
-   "status": "Stacked",
-   "status_at": "2026-12-02T20:54:26Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-02T20:54:26Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -317,7 +369,7 @@
    "lat": 35.038627,
    "lon": -85.267716,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -480,8 +532,8 @@
    "id": "9842762",
    "sequence": "2026-12-02487",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-02T20:56:38Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-02T21:08:26Z",
    "created": "2026-12-02T20:34:31Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -636,8 +688,8 @@
    "id": "9842715",
    "sequence": "2026-12-02462",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-02T20:56:29Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-02T21:09:46Z",
    "created": "2026-12-02T20:13:26Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -859,32 +911,6 @@
    "cross": "EXECUTIVE DR/MEADOW LN",
    "city": "CHATTANOOGA",
    "zone": "A2",
-   "priority": "PRI 1",
-   "lat": 35.127445,
-   "lon": -85.237336,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9842645",
-   "sequence": "2026-12-02412",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-02T20:27:11Z",
-   "created": "2026-12-02T19:45:18Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "364 NORTHGATE MALL DR",
-   "cross": "EXECUTIVE DR/MEADOW LN",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
    "priority": "PRI 1",
    "lat": 35.127445,
    "lon": -85.237336,
