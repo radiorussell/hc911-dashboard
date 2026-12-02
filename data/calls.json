@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-02T20:15:45+00:00",
+ "updated": "2026-12-02T20:20:38+00:00",
  "counts": {
   "year": 380589,
   "upstream_day": 687,
-  "day": 941,
+  "day": 943,
   "day_basis": "midnight"
  },
- "raw_rows": 47,
+ "raw_rows": 43,
  "incidents": [
+  {
+   "id": "9842728",
+   "sequence": "2026-12-02468",
+   "type": "Shoplifter",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-02T20:17:33Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3550 CUMMINGS HWY",
+   "cross": "HEMLOCK CIR/STARVIEW LN",
+   "city": "CHATTANOOGA",
+   "zone": "A13 A",
+   "priority": "PRI 4",
+   "lat": 35.015591,
+   "lon": -85.376588,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9842721",
    "sequence": "2026-12-02465",
@@ -38,8 +64,8 @@
    "id": "9842714",
    "sequence": "2026-12-02466",
    "type": "Auto Broken Down Road",
-   "status": "Queued",
-   "status_at": "2026-12-02T20:15:04Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-02T20:14:39Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -90,8 +116,8 @@
    "id": "9842720",
    "sequence": "2026-12-02464",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-02T20:14:33Z",
+   "status": "On Scene",
+   "status_at": "2026-12-02T20:19:28Z",
    "created": "2026-12-02T20:14:33Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -194,8 +220,8 @@
    "id": "9842707",
    "sequence": "2026-12-02454",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-02T20:10:55Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-02T20:10:55Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -217,37 +243,11 @@
    "notable": false
   },
   {
-   "id": "9842705",
-   "sequence": "2026-12-02455",
-   "type": "Miscellaneous Complaint",
-   "status": "Enroute",
-   "status_at": "2026-12-02T20:13:08Z",
-   "created": "2026-12-02T20:10:45Z",
-   "jurisdiction": "Red Bank PD",
-   "agencies": [
-    "Red Bank PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3117 DAYTON BLVD",
-   "cross": "LANCASTER AVE/W NEWBERRY ST",
-   "city": "RED BANK",
-   "zone": "RED BANK 2",
-   "priority": "PRI 4",
-   "lat": 35.105913,
-   "lon": -85.298216,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9842701",
    "sequence": "2026-12-02451",
    "type": "Assault EMS Needed",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T20:16:10Z",
    "created": "2026-12-02T20:08:29Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -272,8 +272,8 @@
    "id": "9842700",
    "sequence": "2026-12-02450",
    "type": "Assault EMS Needed",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T20:17:21Z",
    "created": "2026-12-02T20:08:28Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -607,63 +607,11 @@
    "notable": false
   },
   {
-   "id": "9842659",
-   "sequence": "2026-12-02423",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-02T19:52:13Z",
-   "created": "2026-12-02T19:52:13Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9650 LEYLAND DR",
-   "cross": "SWINYAR DR/OOLTEWAH RINGGOLD RD",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 3",
-   "lat": 35.05422,
-   "lon": -85.07207,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9842660",
-   "sequence": "2026-12-02424",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-02T19:52:13Z",
-   "created": "2026-12-02T19:52:13Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "9650 LEYLAND DR",
-   "cross": "SWINYAR DR/OOLTEWAH RINGGOLD RD",
-   "city": "COLLEGEDALE",
-   "zone": "TRI-COMM FD 1-4 CO B",
-   "priority": "PRI 1",
-   "lat": 35.05422,
-   "lon": -85.07207,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9842655",
    "sequence": "2026-12-02422",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-02T20:02:22Z",
+   "status": "Transporting",
+   "status_at": "2026-12-02T20:17:12Z",
    "created": "2026-12-02T19:51:46Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -729,32 +677,6 @@
    "cross": "EXECUTIVE DR/MEADOW LN",
    "city": "CHATTANOOGA",
    "zone": "A2",
-   "priority": "PRI 1",
-   "lat": 35.127445,
-   "lon": -85.237336,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9842648",
-   "sequence": "2026-12-02414",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-02T19:51:04Z",
-   "created": "2026-12-02T19:46:12Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "364 NORTHGATE MALL DR",
-   "cross": "EXECUTIVE DR/MEADOW LN",
-   "city": "CHATTANOOGA",
-   "zone": "1901",
    "priority": "PRI 1",
    "lat": 35.127445,
    "lon": -85.237336,
@@ -1049,37 +971,11 @@
    "notable": true
   },
   {
-   "id": "9842568",
-   "sequence": "2026-12-02353",
-   "type": "MVC Injuries",
-   "status": "At Hospital",
-   "status_at": "2026-12-02T19:49:52Z",
-   "created": "2026-12-02T19:10:35Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4294 BONNY OAKS DR",
-   "cross": "CHICKAMAUGA AVE/BENTON DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 14 CH",
-   "priority": "PRI 1",
-   "lat": 35.081493,
-   "lon": -85.210383,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9842545",
    "sequence": "2026-12-02344",
    "type": "Theft From a Vehicle",
-   "status": "Enroute",
-   "status_at": "2026-12-02T19:18:08Z",
+   "status": "Stacked",
+   "status_at": "2026-12-02T19:04:32Z",
    "created": "2026-12-02T19:02:49Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -1097,7 +993,7 @@
    "lat": 35.001541,
    "lon": -85.288011,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
