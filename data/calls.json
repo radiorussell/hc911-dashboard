@@ -1,35 +1,61 @@
 {
- "updated": "2026-12-02T22:50:39+00:00",
+ "updated": "2026-12-02T22:55:37+00:00",
  "counts": {
-  "year": 380759,
-  "upstream_day": 857,
-  "day": 1163,
+  "year": 380771,
+  "upstream_day": 869,
+  "day": 1168,
   "day_basis": "midnight"
  },
- "raw_rows": 29,
+ "raw_rows": 23,
  "incidents": [
   {
-   "id": "9843040",
-   "sequence": "2026-12-02688",
-   "type": "Unknown 911",
+   "id": "9843045",
+   "sequence": "2026-12-02693",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-02T22:49:03Z",
-   "created": "2026-12-02T22:49:00Z",
-   "jurisdiction": "Chattanooga PD",
+   "status_at": "2026-12-02T22:54:30Z",
+   "created": "2026-12-02T22:54:30Z",
+   "jurisdiction": "Chattanooga FD",
    "agencies": [
-    "Chattanooga PD"
+    "Chattanooga FD"
    ],
-   "agency_type": "Law",
+   "agency_type": "Fire",
    "agency_types": [
-    "Law"
+    "Fire"
    ],
-   "address": "2641 RIVERPORT RD",
-   "cross": "RIVER TERMINAL RD/RIVERSIDE LN",
+   "address": "5441 HIGHWAY 153",
+   "cross": "NORTHPOINT BLVD/HELENA DR",
    "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 3",
-   "lat": 35.076325,
-   "lon": -85.272452,
+   "zone": "1902",
+   "priority": "PRI 2",
+   "lat": 35.138911,
+   "lon": -85.247944,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843044",
+   "sequence": "2026-12-02692",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-02T22:53:01Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5441 HIGHWAY 153",
+   "cross": "NORTHPOINT BLVD/HELENA DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 04 CH A",
+   "priority": "PRI 1",
+   "lat": 35.138911,
+   "lon": -85.247944,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +64,8 @@
    "id": "9843039",
    "sequence": "2026-12-02687",
    "type": "Auto Broken Down Road",
-   "status": "Queued",
-   "status_at": "2026-12-02T22:48:01Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-02T22:47:40Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -139,32 +165,6 @@
    "notable": false
   },
   {
-   "id": "9843031",
-   "sequence": "2026-12-02683",
-   "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-02T22:45:52Z",
-   "created": "2026-12-02T22:45:26Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "633 CHESTNUT ST",
-   "cross": "W 6TH ST/W 7TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 3",
-   "lat": 35.048524,
-   "lon": -85.311919,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9843024",
    "sequence": "2026-12-02677",
    "type": "Theft",
@@ -194,8 +194,8 @@
    "id": "9843025",
    "sequence": "2026-12-02674",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-02T22:43:27Z",
+   "status": "On Scene",
+   "status_at": "2026-12-02T22:54:30Z",
    "created": "2026-12-02T22:43:18Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -212,32 +212,6 @@
    "priority": "PRI 3",
    "lat": 35.041218,
    "lon": -85.153379,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843022",
-   "sequence": "2026-12-02675",
-   "type": "Animal Call",
-   "status": "Queued",
-   "status_at": "2026-12-02T22:43:32Z",
-   "created": "2026-12-02T22:43:06Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "ROSSVILLE BLVD / E 45TH ST",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "B9",
-   "priority": "PRI 4",
-   "lat": 34.991305,
-   "lon": -85.290167,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -272,8 +246,8 @@
    "id": "9843010",
    "sequence": "2026-12-02667",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T22:51:56Z",
    "created": "2026-12-02T22:36:17Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -298,8 +272,8 @@
    "id": "9843008",
    "sequence": "2026-12-02661",
    "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T22:55:29Z",
    "created": "2026-12-02T22:32:33Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -451,63 +425,11 @@
    "notable": false
   },
   {
-   "id": "9842979",
-   "sequence": "2026-12-02638",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-02T22:12:27Z",
-   "created": "2026-12-02T22:12:27Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3910 HOWARD AVE",
-   "cross": "HEMPHILL AVE/HOWARD CIR",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 3",
-   "lat": 35.025947,
-   "lon": -85.235717,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9842980",
-   "sequence": "2026-12-02639",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-02T22:12:27Z",
-   "created": "2026-12-02T22:12:27Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3910 HOWARD AVE",
-   "cross": "HEMPHILL AVE/HOWARD CIR",
-   "city": "CHATTANOOGA",
-   "zone": "1506",
-   "priority": "PRI 1",
-   "lat": 35.025947,
-   "lon": -85.235717,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9842978",
    "sequence": "2026-12-02637",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-02T22:22:33Z",
+   "status": "Transporting",
+   "status_at": "2026-12-02T22:50:53Z",
    "created": "2026-12-02T22:12:00Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -558,8 +480,8 @@
    "id": "9842961",
    "sequence": "2026-12-02626",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-02T22:43:24Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-02T22:52:07Z",
    "created": "2026-12-02T22:00:12Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -628,84 +550,6 @@
    "priority": "PRI 1",
    "lat": 35.056528,
    "lon": -85.13274,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9842822",
-   "sequence": "2026-12-02534",
-   "type": "MVC Injuries",
-   "status": "At Hospital",
-   "status_at": "2026-12-02T21:51:11Z",
-   "created": "2026-12-02T21:03:18Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "571 HIGHWAY 153 SB",
-   "cross": "EXIT AMNICOLA HWY OFF RAMP SB/EXIT N ACCESS RD ON RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.091712,
-   "lon": -85.221422,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9842819",
-   "sequence": "2026-12-02531",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-02T22:02:32Z",
-   "created": "2026-12-02T21:01:32Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5901 SNOW HILL RD",
-   "cross": "MOUNTAIN VIEW RD/MITCHELL MILL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 15 HC",
-   "priority": "PRI 1",
-   "lat": 35.08874,
-   "lon": -85.065878,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9842794",
-   "sequence": "2026-12-02511",
-   "type": "Unknown Trouble",
-   "status": "On Scene",
-   "status_at": "2026-12-02T20:51:14Z",
-   "created": "2026-12-02T20:48:47Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3002 WILCOX BLVD",
-   "cross": "MARY WALKER PL/MCCORD AVE",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 1",
-   "lat": 35.047877,
-   "lon": -85.247683,
    "units": 1,
    "stacked": false,
    "notable": false
