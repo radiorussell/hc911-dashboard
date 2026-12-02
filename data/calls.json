@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-02T20:20:38+00:00",
+ "updated": "2026-12-02T20:25:40+00:00",
  "counts": {
-  "year": 380589,
-  "upstream_day": 687,
-  "day": 943,
+  "year": 380603,
+  "upstream_day": 701,
+  "day": 948,
   "day_basis": "midnight"
  },
- "raw_rows": 43,
+ "raw_rows": 39,
  "incidents": [
+  {
+   "id": "9842733",
+   "sequence": "2026-12-02473",
+   "type": "Auto Broken Down",
+   "status": "Queued",
+   "status_at": "2026-12-02T20:23:18Z",
+   "created": "2026-12-02T20:20:42Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "17140 INTERSTATE 24 WB",
+   "cross": "EXIT 169 OFF RAMP WB/EXIT 174 ON RAMP WB",
+   "city": "CHATTANOOGA",
+   "zone": "A13 A",
+   "priority": "PRI 4",
+   "lat": 34.987456,
+   "lon": -85.404935,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9842728",
    "sequence": "2026-12-02468",
    "type": "Shoplifter",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-02T20:23:16Z",
    "created": "2026-12-02T20:17:33Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -56,32 +82,6 @@
    "priority": "PRI 4",
    "lat": 35.128137,
    "lon": -85.236393,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9842714",
-   "sequence": "2026-12-02466",
-   "type": "Auto Broken Down Road",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-02T20:14:39Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5330 RINGGOLD RD",
-   "cross": "REBECCA DR/KARWILL LN",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 2",
-   "lat": 34.993671,
-   "lon": -85.232811,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -142,8 +142,8 @@
    "id": "9842715",
    "sequence": "2026-12-02462",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T20:22:25Z",
    "created": "2026-12-02T20:13:26Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -243,32 +243,6 @@
    "notable": false
   },
   {
-   "id": "9842701",
-   "sequence": "2026-12-02451",
-   "type": "Assault EMS Needed",
-   "status": "On Scene",
-   "status_at": "2026-12-02T20:16:10Z",
-   "created": "2026-12-02T20:08:29Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3609 3RD AVE",
-   "cross": "E 36TH ST/E 37TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "902",
-   "priority": "PRI 1",
-   "lat": 35.002006,
-   "lon": -85.289633,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9842700",
    "sequence": "2026-12-02450",
    "type": "Assault EMS Needed",
@@ -351,7 +325,7 @@
    "sequence": "2026-12-02446",
    "type": "Harrassing Threats",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-02T20:25:46Z",
    "created": "2026-12-02T20:06:20Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -402,8 +376,8 @@
    "id": "9842685",
    "sequence": "2026-12-02439",
    "type": "Narcotics Violation",
-   "status": "Queued",
-   "status_at": "2026-12-02T20:02:25Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-02T20:02:25Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -420,58 +394,6 @@
    "priority": "PRI 3",
    "lat": 35.016146,
    "lon": -85.293538,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9842682",
-   "sequence": "2026-12-02437",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-02T20:01:49Z",
-   "created": "2026-12-02T20:01:49Z",
-   "jurisdiction": "Soddy Daisy FD",
-   "agencies": [
-    "Soddy Daisy FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "701 SEQUOYAH RD",
-   "cross": "SUNSET VALLEY DR/W RIDGE TRAIL RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY FD 1",
-   "priority": "PRI 2",
-   "lat": 35.233251,
-   "lon": -85.174425,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9842681",
-   "sequence": "2026-12-02436",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-02T20:01:48Z",
-   "created": "2026-12-02T20:01:48Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "701 SEQUOYAH RD",
-   "cross": "SUNSET VALLEY DR/W RIDGE TRAIL RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 3",
-   "lat": 35.233251,
-   "lon": -85.174425,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -506,8 +428,8 @@
    "id": "9842677",
    "sequence": "2026-12-02435",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-02T20:08:55Z",
+   "status": "Transporting",
+   "status_at": "2026-12-02T20:21:21Z",
    "created": "2026-12-02T20:01:04Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -792,8 +714,8 @@
    "id": "9842610",
    "sequence": "2026-12-02389",
    "type": "Deceptive Practice",
-   "status": "Queued",
-   "status_at": "2026-12-02T19:32:25Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-02T19:30:12Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -844,8 +766,8 @@
    "id": "9842594",
    "sequence": "2026-12-02373",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-02T19:56:10Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-02T20:20:56Z",
    "created": "2026-12-02T19:21:40Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -969,32 +891,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9842545",
-   "sequence": "2026-12-02344",
-   "type": "Theft From a Vehicle",
-   "status": "Stacked",
-   "status_at": "2026-12-02T19:04:32Z",
-   "created": "2026-12-02T19:02:49Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3606 4TH AVE",
-   "cross": "E 36TH ST/E 37TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B8",
-   "priority": "PRI 4",
-   "lat": 35.001541,
-   "lon": -85.288011,
-   "units": 1,
-   "stacked": true,
-   "notable": false
   },
   {
    "id": "9842480",
