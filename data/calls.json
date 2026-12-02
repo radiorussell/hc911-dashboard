@@ -1,35 +1,61 @@
 {
- "updated": "2026-12-02T20:25:40+00:00",
+ "updated": "2026-12-02T20:30:44+00:00",
  "counts": {
   "year": 380603,
   "upstream_day": 701,
-  "day": 948,
+  "day": 951,
   "day_basis": "midnight"
  },
- "raw_rows": 39,
+ "raw_rows": 38,
  "incidents": [
   {
-   "id": "9842733",
-   "sequence": "2026-12-02473",
-   "type": "Auto Broken Down",
+   "id": "9842749",
+   "sequence": "2026-12-02476",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-02T20:23:18Z",
-   "created": "2026-12-02T20:20:42Z",
-   "jurisdiction": "Chattanooga PD",
+   "status_at": "2026-12-02T20:27:20Z",
+   "created": "2026-12-02T20:27:20Z",
+   "jurisdiction": "Chattanooga FD",
    "agencies": [
-    "Chattanooga PD"
+    "Chattanooga FD"
    ],
-   "agency_type": "Law",
+   "agency_type": "Fire",
    "agency_types": [
-    "Law"
+    "Fire"
    ],
-   "address": "17140 INTERSTATE 24 WB",
-   "cross": "EXIT 169 OFF RAMP WB/EXIT 174 ON RAMP WB",
+   "address": "2108 E 3RD ST",
+   "cross": "N WILLOW ST/N KELLEY ST",
    "city": "CHATTANOOGA",
-   "zone": "A13 A",
-   "priority": "PRI 4",
-   "lat": 34.987456,
-   "lon": -85.404935,
+   "zone": "503",
+   "priority": "PRI 1",
+   "lat": 35.039254,
+   "lon": -85.268828,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9842745",
+   "sequence": "2026-12-02475",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-02T20:26:03Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2108 E 3RD ST",
+   "cross": "N WILLOW ST/N KELLEY ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.039254,
+   "lon": -85.268828,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -168,7 +194,7 @@
    "id": "9842713",
    "sequence": "2026-12-02461",
    "type": "Check For A Hazard",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-02T20:14:21Z",
    "created": "2026-12-02T20:13:12Z",
    "jurisdiction": "Chattanooga PD",
@@ -187,7 +213,7 @@
    "lat": 35.017792,
    "lon": -85.297783,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -195,7 +221,7 @@
    "sequence": "2026-12-02458",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-02T20:29:15Z",
    "created": "2026-12-02T20:12:00Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -215,58 +241,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9842707",
-   "sequence": "2026-12-02454",
-   "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-02T20:10:55Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3424 BIRCHWOOD DR",
-   "cross": "VINEWOOD DR/E CREST DR",
-   "city": "CHATTANOOGA",
-   "zone": "B1 A",
-   "priority": "PRI 3",
-   "lat": 35.076292,
-   "lon": -85.238896,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9842700",
-   "sequence": "2026-12-02450",
-   "type": "Assault EMS Needed",
-   "status": "On Scene",
-   "status_at": "2026-12-02T20:17:21Z",
-   "created": "2026-12-02T20:08:28Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3609 3RD AVE",
-   "cross": "E 36TH ST/E 37TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.002006,
-   "lon": -85.289633,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9842697",
@@ -402,8 +376,8 @@
    "id": "9842680",
    "sequence": "2026-12-02442",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T20:27:01Z",
    "created": "2026-12-02T20:01:22Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -558,8 +532,8 @@
    "id": "9842650",
    "sequence": "2026-12-02421",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-02T19:52:07Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-02T19:51:01Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -610,8 +584,8 @@
    "id": "9842645",
    "sequence": "2026-12-02412",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-02T20:15:10Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-02T20:27:11Z",
    "created": "2026-12-02T19:45:18Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -688,8 +662,8 @@
    "id": "9842622",
    "sequence": "2026-12-02395",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-02T20:09:51Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-02T20:28:01Z",
    "created": "2026-12-02T19:36:46Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
