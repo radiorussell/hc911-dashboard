@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-02T15:05:46+00:00",
+ "updated": "2026-12-02T15:10:40+00:00",
  "counts": {
   "year": 380246,
   "upstream_day": 344,
-  "day": 485,
+  "day": 487,
   "day_basis": "midnight"
  },
- "raw_rows": 30,
+ "raw_rows": 28,
  "incidents": [
+  {
+   "id": "9842063",
+   "sequence": "2026-12-02012",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-02T15:09:45Z",
+   "created": "2026-12-02T15:08:42Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1101 W 40TH ST",
+   "cross": "PIROLA ST/TENNESSEE AVE",
+   "city": "CHATTANOOGA",
+   "zone": "A12",
+   "priority": "PRI 3",
+   "lat": 35.008622,
+   "lon": -85.321866,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9842059",
    "sequence": "2026-12-02009",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-02T15:05:03Z",
+   "status": "On Scene",
+   "status_at": "2026-12-02T15:08:36Z",
    "created": "2026-12-02T15:05:03Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +64,8 @@
    "id": "9842060",
    "sequence": "2026-12-02010",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-02T15:05:03Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-02T15:05:03Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -64,7 +90,7 @@
    "id": "9842058",
    "sequence": "2026-12-02007",
    "type": "Theft",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-02T15:04:53Z",
    "created": "2026-12-02T15:04:53Z",
    "jurisdiction": "Chattanooga PD",
@@ -83,7 +109,7 @@
    "lat": 35.021518,
    "lon": -85.36594,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -113,36 +139,10 @@
    "notable": false
   },
   {
-   "id": "9842050",
-   "sequence": "2026-12-02006",
-   "type": "Unknown Trouble",
-   "status": "Queued",
-   "status_at": "2026-12-02T15:04:54Z",
-   "created": "2026-12-02T15:03:25Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7030 AMIN DR",
-   "cross": "CENTER ST/SHALLOWFORD VILLAGE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 1",
-   "lat": 35.0419,
-   "lon": -85.160588,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9842036",
    "sequence": "2026-12-02004",
    "type": "Backup Other Agency",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-02T15:02:05Z",
    "created": "2026-12-02T15:01:56Z",
    "jurisdiction": "Chattanooga PD",
@@ -161,7 +161,7 @@
    "lat": 35.181677,
    "lon": -85.244837,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -246,8 +246,8 @@
    "id": "9842034",
    "sequence": "2026-12-01993",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T15:06:21Z",
    "created": "2026-12-02T14:51:37Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -350,8 +350,8 @@
    "id": "9842025",
    "sequence": "2026-12-01986",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T15:10:34Z",
    "created": "2026-12-02T14:45:59Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -402,8 +402,8 @@
    "id": "9842016",
    "sequence": "2026-12-01978",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-02T14:54:17Z",
+   "status": "Transporting",
+   "status_at": "2026-12-02T15:08:08Z",
    "created": "2026-12-02T14:41:07Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -529,32 +529,6 @@
    "notable": false
   },
   {
-   "id": "9841986",
-   "sequence": "2026-12-01958",
-   "type": "Supplemental Reports",
-   "status": "Enroute",
-   "status_at": "2026-12-02T14:44:19Z",
-   "created": "2026-12-02T14:30:26Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3001 HAMILL RD",
-   "cross": "RIDGEVIEW RD/CREEKSIDE PRESERVE DR",
-   "city": "CHATTANOOGA",
-   "zone": "",
-   "priority": "PRI 4",
-   "lat": 35.13146,
-   "lon": -85.214597,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9841979",
    "sequence": "2026-12-01954",
    "type": "Animal Call",
@@ -628,32 +602,6 @@
    "priority": "PRI 4",
    "lat": 35.027213,
    "lon": -85.369062,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9841930",
-   "sequence": "2026-12-01921",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-02T14:16:17Z",
-   "created": "2026-12-02T14:07:58Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1890 - 2059 HIGHWAY 27 NB",
-   "cross": "EXIT SEQUOYAH RD ON RAMP NB/EXIT TSATI TER OFF RAMP NB",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 3",
-   "lat": 35.253611,
-   "lon": -85.175405,
    "units": 1,
    "stacked": false,
    "notable": false
