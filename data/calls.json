@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-02T18:20:39+00:00",
+ "updated": "2026-12-02T18:25:39+00:00",
  "counts": {
-  "year": 380452,
-  "upstream_day": 550,
-  "day": 756,
+  "year": null,
+  "upstream_day": null,
+  "day": 761,
   "day_basis": "midnight"
  },
- "raw_rows": 30,
+ "raw_rows": 29,
  "incidents": [
+  {
+   "id": "9842453",
+   "sequence": "2026-12-02286",
+   "type": "Harassment",
+   "status": "Queued",
+   "status_at": "2026-12-02T18:24:21Z",
+   "created": "2026-12-02T18:22:55Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3410 AMNICOLA HWY",
+   "cross": "RIVERPORT RD/JUDD RD",
+   "city": "CHATTANOOGA",
+   "zone": "B1 A",
+   "priority": "PRI 4",
+   "lat": 35.081783,
+   "lon": -85.26321,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9842449",
+   "sequence": "2026-12-02285",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-02T18:22:09Z",
+   "created": "2026-12-02T18:20:26Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "305 E 10TH ST",
+   "cross": "KING ST/FOSTER ST",
+   "city": "CHATTANOOGA",
+   "zone": "A9",
+   "priority": "PRI 3",
+   "lat": 35.043443,
+   "lon": -85.305058,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9842448",
    "sequence": "2026-12-02281",
@@ -23,13 +75,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "N MOORE RD / SHALLOWFORD RD",
-   "cross": "",
+   "address": "4026 SHALLOWFORD RD",
+   "cross": "AGAWELA DR/N MOORE RD",
    "city": "CHATTANOOGA",
-   "zone": "C2",
+   "zone": "",
    "priority": "PRI 4",
-   "lat": 35.043277,
-   "lon": -85.21973,
+   "lat": 35.043089,
+   "lon": -85.219116,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +90,8 @@
    "id": "9842447",
    "sequence": "2026-12-02280",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-02T18:16:29Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-02T18:16:29Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -64,8 +116,8 @@
    "id": "9842446",
    "sequence": "2026-12-02279",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T18:20:41Z",
    "created": "2026-12-02T18:14:34Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -113,37 +165,11 @@
    "notable": false
   },
   {
-   "id": "9842443",
-   "sequence": "2026-12-02276",
-   "type": "Auto Broken Down",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-02T18:13:53Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "10040 - 10098 APISON PIKE",
-   "cross": "UNIVERSITY DR/TALLANT RD",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE SOUTH",
-   "priority": "PRI 4",
-   "lat": 35.054095,
-   "lon": -85.045797,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9842440",
    "sequence": "2026-12-02277",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T18:21:06Z",
    "created": "2026-12-02T18:13:34Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -194,8 +220,8 @@
    "id": "9842433",
    "sequence": "2026-12-02268",
    "type": "Unknown Fire",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T18:25:31Z",
    "created": "2026-12-02T18:12:06Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -350,8 +376,8 @@
    "id": "9842401",
    "sequence": "2026-12-02244",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T18:23:46Z",
    "created": "2026-12-02T17:58:36Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -454,8 +480,8 @@
    "id": "9842374",
    "sequence": "2026-12-02232",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T18:24:55Z",
    "created": "2026-12-02T17:46:19Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -529,37 +555,11 @@
    "notable": false
   },
   {
-   "id": "9842315",
-   "sequence": "2026-12-02199",
-   "type": "Auto Improperly Parked",
-   "status": "On Scene",
-   "status_at": "2026-12-02T18:15:42Z",
-   "created": "2026-12-02T17:25:34Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1436 CAROUSEL RD",
-   "cross": "GREENWOOD RD/SIENER LN",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 4",
-   "lat": 35.050693,
-   "lon": -85.246926,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9842310",
    "sequence": "2026-12-02192",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-02T17:55:02Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-02T18:24:30Z",
    "created": "2026-12-02T17:21:28Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -685,37 +685,11 @@
    "notable": false
   },
   {
-   "id": "9842244",
-   "sequence": "2026-12-02136",
-   "type": "Property",
-   "status": "Enroute",
-   "status_at": "2026-12-02T17:42:34Z",
-   "created": "2026-12-02T16:43:05Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3118 E 44TH ST",
-   "cross": "14TH AVE/15TH AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B9",
-   "priority": "PRI 4",
-   "lat": 34.989181,
-   "lon": -85.282498,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9842033",
    "sequence": "2026-12-01992",
    "type": "Harassment",
-   "status": "Queued",
-   "status_at": "2026-12-02T17:48:01Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-02T14:51:32Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
