@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-02T21:35:37+00:00",
+ "updated": "2026-12-02T21:40:39+00:00",
  "counts": {
   "year": 380688,
   "upstream_day": 786,
-  "day": 1055,
+  "day": 1065,
   "day_basis": "midnight"
  },
- "raw_rows": 32,
+ "raw_rows": 29,
  "incidents": [
+  {
+   "id": "9842912",
+   "sequence": "2026-12-02590",
+   "type": "Animal Call",
+   "status": "Queued",
+   "status_at": "2026-12-02T21:38:36Z",
+   "created": "2026-12-02T21:38:27Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "404 TUNNEL BLVD",
+   "cross": "RIDGESIDE RD/WINDMERE DR",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
+   "priority": "PRI 4",
+   "lat": 35.033851,
+   "lon": -85.243151,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9842906",
+   "sequence": "2026-12-02587",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-02T21:36:12Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2626 WALKER RD",
+   "cross": "STANDIFER GAP RD/TYNER RD",
+   "city": "CHATTANOOGA",
+   "zone": "701 B",
+   "priority": "PRI 1",
+   "lat": 35.056528,
+   "lon": -85.13274,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9842905",
+   "sequence": "2026-12-02586",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-02T21:36:12Z",
+   "created": "2026-12-02T21:36:12Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2626 WALKER RD",
+   "cross": "STANDIFER GAP RD/TYNER RD",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.056528,
+   "lon": -85.13274,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9842902",
+   "sequence": "2026-12-02585",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-02T21:35:48Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2626 WALKER RD",
+   "cross": "STANDIFER GAP RD/TYNER RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.056528,
+   "lon": -85.13274,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9842894",
    "sequence": "2026-12-02580",
@@ -87,58 +191,6 @@
    "notable": false
   },
   {
-   "id": "9842883",
-   "sequence": "2026-12-02574",
-   "type": "Odor Investigate",
-   "status": "Queued",
-   "status_at": "2026-12-02T21:26:28Z",
-   "created": "2026-12-02T21:26:28Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "200 HIGHWAY 27 NB",
-   "cross": "EXIT W 4TH ST OFF RAMP SB/EXIT MANUFACTURERS RD ON RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 3",
-   "lat": 35.057527,
-   "lon": -85.316119,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9842877",
-   "sequence": "2026-12-02573",
-   "type": "Odor Investigation",
-   "status": "On Scene",
-   "status_at": "2026-12-02T21:33:54Z",
-   "created": "2026-12-02T21:26:24Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "200 HIGHWAY 27 NB",
-   "cross": "EXIT W 4TH ST OFF RAMP SB/EXIT MANUFACTURERS RD ON RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "104",
-   "priority": "PRI 2",
-   "lat": 35.057527,
-   "lon": -85.316119,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9842874",
    "sequence": "2026-12-02570",
    "type": "Deceptive Practice",
@@ -168,8 +220,8 @@
    "id": "9842869",
    "sequence": "2026-12-02567",
    "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T21:38:49Z",
    "created": "2026-12-02T21:22:03Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -243,32 +295,6 @@
    "notable": true
   },
   {
-   "id": "9842837",
-   "sequence": "2026-12-02551",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-02T21:09:15Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "17300 INTERSTATE 24 EB",
-   "cross": "EXIT 169 ON RAMP EB/EXIT 174 OFF RAMP EB",
-   "city": "CHATTANOOGA",
-   "zone": "A13 A",
-   "priority": "PRI 3",
-   "lat": 35.008459,
-   "lon": -85.392912,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9842824",
    "sequence": "2026-12-02539",
    "type": "Intoxicated Person",
@@ -321,32 +347,6 @@
    "notable": true
   },
   {
-   "id": "9842820",
-   "sequence": "2026-12-02532",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-02T21:01:39Z",
-   "created": "2026-12-02T21:01:39Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5901 SNOW HILL RD",
-   "cross": "MOUNTAIN VIEW RD/MITCHELL MILL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 4 HC F",
-   "priority": "PRI 1",
-   "lat": 35.08874,
-   "lon": -85.065878,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9842819",
    "sequence": "2026-12-02531",
    "type": "EMS CALL",
@@ -394,32 +394,6 @@
    "priority": "PRI 4",
    "lat": 35.235104,
    "lon": -85.176325,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9842808",
-   "sequence": "2026-12-02521",
-   "type": "Abandoned Auto",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-02T20:55:34Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1805 E 12TH ST",
-   "cross": "S HAWTHORNE ST/S ORCHARD KNOB AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 4",
-   "lat": 35.028962,
-   "lon": -85.279607,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -607,32 +581,6 @@
    "notable": false
   },
   {
-   "id": "9842728",
-   "sequence": "2026-12-02468",
-   "type": "Shoplifter",
-   "status": "Enroute",
-   "status_at": "2026-12-02T20:23:16Z",
-   "created": "2026-12-02T20:17:33Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3550 CUMMINGS HWY",
-   "cross": "HEMLOCK CIR/STARVIEW LN",
-   "city": "CHATTANOOGA",
-   "zone": "A13 A",
-   "priority": "PRI 4",
-   "lat": 35.015591,
-   "lon": -85.376588,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9842715",
    "sequence": "2026-12-02462",
    "type": "EMS CALL",
@@ -732,32 +680,6 @@
    "priority": "PRI 4",
    "lat": 35.17404,
    "lon": -85.122668,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9842671",
-   "sequence": "2026-12-02432",
-   "type": "Miscellaneous Complaint",
-   "status": "On Scene",
-   "status_at": "2026-12-02T20:15:21Z",
-   "created": "2026-12-02T19:58:28Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2000 E 23RD ST",
-   "cross": "S ORCHARD KNOB AVE/S WILLOW ST",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 4",
-   "lat": 35.01856,
-   "lon": -85.28253,
    "units": 1,
    "stacked": false,
    "notable": false
