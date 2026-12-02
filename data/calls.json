@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-02T12:30:39+00:00",
+ "updated": "2026-12-02T12:35:37+00:00",
  "counts": {
-  "year": 380093,
-  "upstream_day": 191,
-  "day": 283,
+  "year": 380098,
+  "upstream_day": 196,
+  "day": 285,
   "day_basis": "midnight"
  },
- "raw_rows": 21,
+ "raw_rows": 15,
  "incidents": [
+  {
+   "id": "9841800",
+   "sequence": "2026-12-01810",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-02T12:32:44Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "500 N HIGHLAND PARK AVE",
+   "cross": "E 3RD ST/CLEVELAND AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B4",
+   "priority": "PRI 3",
+   "lat": 35.044333,
+   "lon": -85.276338,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9841796",
    "sequence": "2026-12-01808",
    "type": "Auto Theft",
-   "status": "Queued",
-   "status_at": "2026-12-02T12:28:35Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-02T12:25:17Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -35,89 +61,11 @@
    "notable": false
   },
   {
-   "id": "9841791",
-   "sequence": "2026-12-01805",
-   "type": "Backup Fire Unit",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-02T12:22:33Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "506 SPEARS AVE",
-   "cross": "BUSH ST/ZIEGLER ST",
-   "city": "CHATTANOOGA",
-   "zone": "A4 A",
-   "priority": "PRI 2",
-   "lat": 35.067278,
-   "lon": -85.310036,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9841788",
-   "sequence": "2026-12-01804",
-   "type": "Unknown Fire",
-   "status": "On Scene",
-   "status_at": "2026-12-02T12:26:45Z",
-   "created": "2026-12-02T12:21:42Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "506 SPEARS AVE",
-   "cross": "BUSH ST/ZIEGLER ST",
-   "city": "CHATTANOOGA",
-   "zone": "1202 A",
-   "priority": "PRI 2",
-   "lat": 35.067278,
-   "lon": -85.310036,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9841779",
-   "sequence": "2026-12-01797",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-02T12:10:40Z",
-   "created": "2026-12-02T12:05:02Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "E 45TH ST / DODDS AVE",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "901",
-   "priority": "PRI 1",
-   "lat": 34.990637,
-   "lon": -85.286837,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9841777",
    "sequence": "2026-12-01795",
    "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-02T12:17:14Z",
+   "status": "Transporting",
+   "status_at": "2026-12-02T12:32:55Z",
    "created": "2026-12-02T12:05:02Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -191,37 +139,11 @@
    "notable": false
   },
   {
-   "id": "9841746",
-   "sequence": "2026-12-01784",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-02T11:54:07Z",
-   "created": "2026-12-02T11:49:24Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "N MOORE RD / OLD MISSION RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "1302 A",
-   "priority": "PRI 1",
-   "lat": 35.016658,
-   "lon": -85.226225,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9841745",
    "sequence": "2026-12-01783",
    "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-02T12:04:23Z",
+   "status": "Transporting",
+   "status_at": "2026-12-02T12:33:08Z",
    "created": "2026-12-02T11:49:24Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -319,84 +241,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9841721",
-   "sequence": "2026-12-01762",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-02T11:58:20Z",
-   "created": "2026-12-02T11:41:28Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3612 WILCOX BLVD",
-   "cross": "AGNES AVE/DOGWOOD DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.04586,
-   "lon": -85.233636,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9841722",
-   "sequence": "2026-12-01763",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-02T11:41:28Z",
-   "created": "2026-12-02T11:41:28Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3612 WILCOX BLVD",
-   "cross": "AGNES AVE/DOGWOOD DR",
-   "city": "CHATTANOOGA",
-   "zone": "1506",
-   "priority": "PRI 2",
-   "lat": 35.04586,
-   "lon": -85.233636,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9841716",
-   "sequence": "2026-12-01761",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-02T11:41:00Z",
-   "created": "2026-12-02T11:40:41Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3612 WILCOX BLVD",
-   "cross": "AGNES AVE/DOGWOOD DR",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 3",
-   "lat": 35.04586,
-   "lon": -85.233636,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9841718",
