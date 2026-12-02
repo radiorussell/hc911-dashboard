@@ -1,20 +1,98 @@
 {
- "updated": "2026-12-02T07:45:37+00:00",
+ "updated": "2026-12-02T07:50:38+00:00",
  "counts": {
   "year": 379976,
   "upstream_day": 74,
-  "day": 115,
+  "day": 123,
   "day_basis": "midnight"
  },
- "raw_rows": 20,
+ "raw_rows": 19,
  "incidents": [
   {
-   "id": "9841536",
-   "sequence": "2026-12-01639",
+   "id": "9841549",
+   "sequence": "2026-12-01648",
    "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-02T07:42:20Z",
-   "created": "2026-12-02T07:42:20Z",
+   "status_at": "2026-12-02T07:50:26Z",
+   "created": "2026-12-02T07:50:26Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "8249 STANDIFER GAP RD",
+   "cross": "CLIPPER DR/BANKS RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 5 F",
+   "priority": "PRI 2",
+   "lat": 35.03636,
+   "lon": -85.107885,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9841548",
+   "sequence": "2026-12-01647",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-02T07:50:25Z",
+   "created": "2026-12-02T07:50:25Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8249 STANDIFER GAP RD",
+   "cross": "CLIPPER DR/BANKS RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 2 A",
+   "priority": "PRI 3",
+   "lat": 35.03636,
+   "lon": -85.107885,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9841543",
+   "sequence": "2026-12-01646",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-02T07:50:25Z",
+   "created": "2026-12-02T07:48:57Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "8249 STANDIFER GAP RD",
+   "cross": "CLIPPER DR/BANKS RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 05 HC C",
+   "priority": "PRI 1",
+   "lat": 35.03636,
+   "lon": -85.107885,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9841541",
+   "sequence": "2026-12-01642",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2026-12-02T07:46:09Z",
+   "created": "2026-12-02T07:46:01Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +101,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "2426 CHAMBERLAIN AVE",
-   "cross": "S WATKINS ST/BUCKLEY ST",
+   "address": "380 HIGHWAY 153 SB",
+   "cross": "EXIT BONNY OAKS DR ON RAMP SB/EXIT BONNY OAKS DR E OFF RAMP SB",
    "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 3",
-   "lat": 35.031033,
-   "lon": -85.267546,
+   "zone": "C5",
+   "priority": "PRI 2",
+   "lat": 35.072111,
+   "lon": -85.197709,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -54,6 +132,32 @@
    "city": "CHATTANOOGA",
    "zone": "502 A",
    "priority": "PRI 1",
+   "lat": 35.031033,
+   "lon": -85.267546,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9841536",
+   "sequence": "2026-12-01639",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-02T07:42:20Z",
+   "created": "2026-12-02T07:42:20Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2426 CHAMBERLAIN AVE",
+   "cross": "S WATKINS ST/BUCKLEY ST",
+   "city": "CHATTANOOGA",
+   "zone": "B5",
+   "priority": "PRI 3",
    "lat": 35.031033,
    "lon": -85.267546,
    "units": 1,
@@ -139,32 +243,6 @@
    "notable": false
   },
   {
-   "id": "9841529",
-   "sequence": "2026-12-01633",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-02T07:40:27Z",
-   "created": "2026-12-02T07:35:57Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2509 LONG ST",
-   "cross": "W 25TH ST/W 26TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "201 B",
-   "priority": "PRI 1",
-   "lat": 35.026988,
-   "lon": -85.313682,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9841527",
    "sequence": "2026-12-01631",
    "type": "EMS CALL",
@@ -191,63 +269,11 @@
    "notable": false
   },
   {
-   "id": "9841514",
-   "sequence": "2026-12-01623",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-02T07:20:58Z",
-   "created": "2026-12-02T07:20:58Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5712 RINGGOLD RD",
-   "cross": "LOCKHART LN/SEWANEE DR",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
-   "lat": 34.991095,
-   "lon": -85.223355,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9841515",
-   "sequence": "2026-12-01624",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-02T07:20:58Z",
-   "created": "2026-12-02T07:20:58Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5712 RINGGOLD RD",
-   "cross": "LOCKHART LN/SEWANEE DR",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 1",
-   "priority": "PRI 2",
-   "lat": 34.991095,
-   "lon": -85.223355,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9841513",
    "sequence": "2026-12-01622",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-02T07:26:13Z",
+   "status": "Transporting",
+   "status_at": "2026-12-02T07:48:49Z",
    "created": "2026-12-02T07:20:14Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -298,8 +324,8 @@
    "id": "9841507",
    "sequence": "2026-12-01618",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-02T07:37:08Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-02T07:46:52Z",
    "created": "2026-12-02T07:16:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -347,63 +373,11 @@
    "notable": false
   },
   {
-   "id": "9841492",
-   "sequence": "2026-12-01604",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-02T07:03:46Z",
-   "created": "2026-12-02T07:03:46Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9908 CAREY RD",
-   "cross": "POE RD/MOWBRAY PIKE",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 8",
-   "priority": "PRI 3",
-   "lat": 35.260502,
-   "lon": -85.217381,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9841493",
-   "sequence": "2026-12-01605",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-02T07:12:34Z",
-   "created": "2026-12-02T07:03:46Z",
-   "jurisdiction": "Mowbray VFD",
-   "agencies": [
-    "Mowbray VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "9908 CAREY RD",
-   "cross": "POE RD/MOWBRAY PIKE",
-   "city": "HAMILTON COUNTY",
-   "zone": "MOWBRAY MOUNTAIN FD",
-   "priority": "PRI 1",
-   "lat": 35.260502,
-   "lon": -85.217381,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9841491",
    "sequence": "2026-12-01603",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-02T07:25:44Z",
+   "status": "Transporting",
+   "status_at": "2026-12-02T07:46:46Z",
    "created": "2026-12-02T07:03:20Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
