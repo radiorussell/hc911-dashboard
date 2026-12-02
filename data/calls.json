@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-02T16:25:45+00:00",
+ "updated": "2026-12-02T16:30:45+00:00",
  "counts": {
   "year": 380328,
   "upstream_day": 426,
-  "day": 590,
+  "day": 593,
   "day_basis": "midnight"
  },
- "raw_rows": 35,
+ "raw_rows": 31,
  "incidents": [
   {
-   "id": "9842212",
-   "sequence": "2026-12-02114",
-   "type": "CON Transport",
+   "id": "9842216",
+   "sequence": "2026-12-02118",
+   "type": "Well Being Check",
    "status": "Queued",
-   "status_at": "2026-12-02T16:24:55Z",
-   "created": "2026-12-02T16:24:39Z",
+   "status_at": "2026-12-02T16:28:34Z",
+   "created": "2026-12-02T16:27:20Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "2333 MCCALLIE AVE",
-   "cross": "S LYERLY ST/S WATKINS ST",
+   "address": "4458 NORCROSS RD",
+   "cross": "CLOVERDALE DR/HIXSON AVE",
    "city": "CHATTANOOGA",
-   "zone": "B4",
+   "zone": "A3 A",
    "priority": "PRI 3",
-   "lat": 35.034727,
-   "lon": -85.26761,
+   "lat": 35.130035,
+   "lon": -85.255642,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9842215",
+   "sequence": "2026-12-02117",
+   "type": "Smoke Investigation",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-02T16:27:11Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1501 - 1599 WHEELER AVE",
+   "cross": "WILCOX BLVD/CAMDEN ST",
+   "city": "CHATTANOOGA",
+   "zone": "407",
+   "priority": "PRI 1",
+   "lat": 35.052723,
+   "lon": -85.257138,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -37,9 +63,9 @@
   {
    "id": "9842211",
    "sequence": "2026-12-02115",
-   "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-02T16:25:18Z",
+   "type": "MVC Unknown Injuries",
+   "status": "On Scene",
+   "status_at": "2026-12-02T16:29:27Z",
    "created": "2026-12-02T16:24:15Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -53,7 +79,7 @@
    "cross": "EXIT HARRISON LN ON RAMP NB/EXIT SEQUOYAH RD OFF RAMP NB",
    "city": "SODDY DAISY",
    "zone": "SODDY DAISY 11",
-   "priority": "PRI 3",
+   "priority": "PRI 1",
    "lat": 35.235002,
    "lon": -85.195801,
    "units": 1,
@@ -64,8 +90,8 @@
    "id": "9842205",
    "sequence": "2026-12-02109",
    "type": "Police Assist Citizen",
-   "status": "Stacked",
-   "status_at": "2026-12-02T16:21:27Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-02T16:21:06Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -82,32 +108,6 @@
    "priority": "PRI 3",
    "lat": 34.999388,
    "lon": -85.291343,
-   "units": 1,
-   "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9842204",
-   "sequence": "2026-12-02108",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-02T16:21:03Z",
-   "created": "2026-12-02T16:20:57Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5706 - 5900 BRAINERD RD",
-   "cross": "DEBRA RD/GREENWAY VIEW DR",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 3",
-   "lat": 35.011698,
-   "lon": -85.213953,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -168,8 +168,8 @@
    "id": "9842200",
    "sequence": "2026-12-02104",
    "type": "Theft From a Vehicle",
-   "status": "Queued",
-   "status_at": "2026-12-02T16:17:34Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-02T16:17:34Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -217,32 +217,6 @@
    "notable": false
   },
   {
-   "id": "9842195",
-   "sequence": "2026-12-02103",
-   "type": "Unknown 911",
-   "status": "On Scene",
-   "status_at": "2026-12-02T16:22:45Z",
-   "created": "2026-12-02T16:15:24Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7481 NIGHTFALL CIR",
-   "cross": "SUNRIDGE DR/SUNRIDGE DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 4",
-   "priority": "PRI 3",
-   "lat": 35.154001,
-   "lon": -85.035286,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9842189",
    "sequence": "2026-12-02098",
    "type": "EMS CALL",
@@ -262,32 +236,6 @@
    "city": "HAMILTON COUNTY",
    "zone": "WEST 4",
    "priority": "PRI 3",
-   "lat": 35.226572,
-   "lon": -85.168779,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9842190",
-   "sequence": "2026-12-02099",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-02T16:12:19Z",
-   "jurisdiction": "Dallas Bay VFD",
-   "agencies": [
-    "Dallas Bay VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1163 LENA LN",
-   "cross": "No Cross Street/W RIDGE TRAIL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "DALLAS BAY FD 2",
-   "priority": "PRI 2",
    "lat": 35.226572,
    "lon": -85.168779,
    "units": 1,
@@ -529,32 +477,6 @@
    "notable": false
   },
   {
-   "id": "9842136",
-   "sequence": "2026-12-02067",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": "2026-12-02T16:06:54Z",
-   "created": "2026-12-02T15:45:55Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2414 E 19TH ST",
-   "cross": "S WATKINS ST/BUCKLEY ST",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 3",
-   "lat": 35.01852,
-   "lon": -85.274119,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9842137",
    "sequence": "2026-12-02063",
    "type": "Noise Complaint",
@@ -680,32 +602,6 @@
    "priority": "PRI 1",
    "lat": 35.007059,
    "lon": -85.255776,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9842123",
-   "sequence": "2026-12-02056",
-   "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": "2026-12-02T15:52:19Z",
-   "created": "2026-12-02T15:41:24Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4420 FAGAN ST",
-   "cross": "E 42ND ST/WORKMAN RD",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 3",
-   "lat": 34.999527,
-   "lon": -85.31065,
    "units": 1,
    "stacked": false,
    "notable": false
