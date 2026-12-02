@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-02T15:55:44+00:00",
+ "updated": "2026-12-02T16:00:41+00:00",
  "counts": {
   "year": 380299,
   "upstream_day": 397,
-  "day": 553,
+  "day": 557,
   "day_basis": "midnight"
  },
  "raw_rows": 35,
  "incidents": [
+  {
+   "id": "9842154",
+   "sequence": "2026-12-02082",
+   "type": "Domestic Disorder",
+   "status": "Stacked",
+   "status_at": "2026-12-02T15:58:36Z",
+   "created": "2026-12-02T15:57:21Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "510 LATIMORE ST",
+   "cross": "No Cross Street/FISHER AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B4",
+   "priority": "PRI 2",
+   "lat": 35.037889,
+   "lon": -85.25586,
+   "units": 1,
+   "stacked": true,
+   "notable": false
+  },
+  {
+   "id": "9842152",
+   "sequence": "2026-12-02080",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": "2026-12-02T15:57:23Z",
+   "created": "2026-12-02T15:55:09Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5118 HIXSON PIKE",
+   "cross": "NORTHPOINT BLVD/BRUNSWICK LN",
+   "city": "CHATTANOOGA",
+   "zone": "A2",
+   "priority": "PRI 3",
+   "lat": 35.135805,
+   "lon": -85.238246,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9842151",
    "sequence": "2026-12-02078",
@@ -87,37 +139,11 @@
    "notable": false
   },
   {
-   "id": "9842145",
-   "sequence": "2026-12-02074",
-   "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": "2026-12-02T15:51:06Z",
-   "created": "2026-12-02T15:51:06Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1511 REBECCA DR",
-   "cross": "RINGGOLD RD/No Cross Street",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
-   "lat": 34.993626,
-   "lon": -85.234959,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9842143",
    "sequence": "2026-12-02072",
    "type": "Check For A Hazard",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T15:56:25Z",
    "created": "2026-12-02T15:49:00Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -142,8 +168,8 @@
    "id": "9842140",
    "sequence": "2026-12-02071",
    "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T15:59:16Z",
    "created": "2026-12-02T15:48:40Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -246,8 +272,8 @@
    "id": "9842136",
    "sequence": "2026-12-02067",
    "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-02T15:46:36Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-02T15:45:55Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -376,8 +402,8 @@
    "id": "9842130",
    "sequence": "2026-12-02066",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T16:00:39Z",
    "created": "2026-12-02T15:43:59Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -394,32 +420,6 @@
    "priority": "PRI 3",
    "lat": 35.052216,
    "lon": -85.264535,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9842128",
-   "sequence": "2026-12-02058",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-02T15:45:40Z",
-   "created": "2026-12-02T15:42:55Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "FOUNTAIN AVE / S GERMANTOWN RD",
-   "cross": "",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 3",
-   "lat": 35.007059,
-   "lon": -85.255776,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -451,11 +451,37 @@
    "notable": false
   },
   {
+   "id": "9842128",
+   "sequence": "2026-12-02058",
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2026-12-02T15:45:40Z",
+   "created": "2026-12-02T15:42:55Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "FOUNTAIN AVE / S GERMANTOWN RD",
+   "cross": "",
+   "city": "EAST RIDGE",
+   "zone": "ERPD WEST",
+   "priority": "PRI 3",
+   "lat": 35.007059,
+   "lon": -85.255776,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9842124",
    "sequence": "2026-12-02057",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T15:57:40Z",
    "created": "2026-12-02T15:42:23Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -558,8 +584,8 @@
    "id": "9842101",
    "sequence": "2026-12-02039",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-02T15:39:20Z",
+   "status": "Transporting",
+   "status_at": "2026-12-02T15:59:33Z",
    "created": "2026-12-02T15:28:19Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -584,8 +610,8 @@
    "id": "9842091",
    "sequence": "2026-12-02035",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-02T15:45:26Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-02T15:57:30Z",
    "created": "2026-12-02T15:24:12Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -760,32 +786,6 @@
    "lon": -85.261659,
    "units": 1,
    "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9842025",
-   "sequence": "2026-12-01986",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-02T15:38:47Z",
-   "created": "2026-12-02T14:45:59Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "8001 VOLKSWAGEN DR",
-   "cross": "DISCOVERY DR/STILL HOLLOW LOOP",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 03 CH A",
-   "priority": "PRI 1",
-   "lat": 35.080045,
-   "lon": -85.132664,
-   "units": 1,
-   "stacked": false,
    "notable": false
   },
   {
