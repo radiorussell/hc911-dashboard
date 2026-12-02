@@ -1,19 +1,97 @@
 {
- "updated": "2026-12-02T13:15:40+00:00",
+ "updated": "2026-12-02T13:20:45+00:00",
  "counts": {
   "year": 380127,
   "upstream_day": 225,
-  "day": 336,
+  "day": 341,
   "day_basis": "midnight"
  },
- "raw_rows": 23,
+ "raw_rows": 25,
  "incidents": [
+  {
+   "id": "9841863",
+   "sequence": "2026-12-01866",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-02T13:20:06Z",
+   "created": "2026-12-02T13:19:47Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1240 E MAIN ST",
+   "cross": "GULF ST/S HOLTZCLAW AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B6A",
+   "priority": "PRI 3",
+   "lat": 35.028575,
+   "lon": -85.288691,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9841861",
+   "sequence": "2026-12-01865",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-02T13:18:35Z",
+   "created": "2026-12-02T13:18:15Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7363 OLD CLEVELAND PIKE",
+   "cross": "BONNYVALE LN/SILVERDALE RD",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.064358,
+   "lon": -85.138759,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9841857",
+   "sequence": "2026-12-01862",
+   "type": "Missing Endangered",
+   "status": "Queued",
+   "status_at": "2026-12-02T13:17:08Z",
+   "created": "2026-12-02T13:16:23Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3810 ROSSVILLE BLVD",
+   "cross": "E 38TH ST/E 39TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "B9",
+   "priority": "PRI 1",
+   "lat": 34.999388,
+   "lon": -85.291343,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9841856",
    "sequence": "2026-12-01861",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-02T13:15:28Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-02T13:14:52Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -64,8 +142,8 @@
    "id": "9841855",
    "sequence": "2026-12-01859",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T13:20:28Z",
    "created": "2026-12-02T13:13:23Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -116,8 +194,8 @@
    "id": "9841850",
    "sequence": "2026-12-01856",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-02T13:12:56Z",
+   "status": "On Scene",
+   "status_at": "2026-12-02T13:18:18Z",
    "created": "2026-12-02T13:12:04Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -168,8 +246,8 @@
    "id": "9841839",
    "sequence": "2026-12-01847",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T13:18:39Z",
    "created": "2026-12-02T13:01:11Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -350,8 +428,8 @@
    "id": "9841819",
    "sequence": "2026-12-01828",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-02T13:08:53Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-02T13:20:30Z",
    "created": "2026-12-02T12:49:31Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -368,32 +446,6 @@
    "priority": "PRI 1",
    "lat": 34.998602,
    "lon": -85.24347,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9841810",
-   "sequence": "2026-12-01819",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-02T12:42:38Z",
-   "created": "2026-12-02T12:42:38Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1001 BROAD ST",
-   "cross": "W 10TH ST/W 11TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "101 B",
-   "priority": "PRI 1",
-   "lat": 35.04436,
-   "lon": -85.310763,
    "units": 1,
    "stacked": false,
    "notable": false
