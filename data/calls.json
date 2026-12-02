@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:25:39+00:00",
+ "updated": "2026-12-02T02:30:38+00:00",
  "counts": {
   "year": 379795,
   "upstream_day": 0,
@@ -9,11 +9,115 @@
  "raw_rows": 35,
  "incidents": [
   {
+   "id": "9841201",
+   "sequence": "2026-12-01395",
+   "type": "Burglary",
+   "status": "Queued",
+   "status_at": "2026-12-02T02:29:51Z",
+   "created": "2026-12-02T02:28:01Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6220 SHALLOWFORD RD",
+   "cross": "STANDIFER GAP RD/TETON TRL",
+   "city": "CHATTANOOGA",
+   "zone": "C6",
+   "priority": "PRI 4",
+   "lat": 35.050697,
+   "lon": -85.179345,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9841199",
+   "sequence": "2026-12-01393",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-02T02:26:36Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "4915 CAMERON LN",
+   "cross": "ROGERS RD/HICKS RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 11 CH",
+   "priority": "PRI 1",
+   "lat": 35.022547,
+   "lon": -85.221213,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9841198",
+   "sequence": "2026-12-01392",
+   "type": "Residential Fire",
+   "status": "Queued",
+   "status_at": "2026-12-02T02:26:30Z",
+   "created": "2026-12-02T02:26:30Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "715 GENTRY RD",
+   "cross": "STORMY HOLLOW DR/LEMON TREE LN",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 2",
+   "lat": 34.989184,
+   "lon": -85.143599,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9841197",
+   "sequence": "2026-12-01391",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-02T02:25:47Z",
+   "created": "2026-12-02T02:25:47Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "706 GILLESPIE RD",
+   "cross": "SHANNON AVE/BELLE VISTA AVE",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
+   "priority": "PRI 3",
+   "lat": 35.033532,
+   "lon": -85.239431,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9841196",
    "sequence": "2026-12-01390",
    "type": "Vehicle Fire",
-   "status": "Queued",
-   "status_at": "2026-12-02T02:25:15Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-02T02:25:15Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -37,7 +141,7 @@
   {
    "id": "9841195",
    "sequence": "2026-12-01389",
-   "type": "Vehicle Fire",
+   "type": "Residential Fire",
    "status": "Enroute",
    "status_at": null,
    "created": "2026-12-02T02:25:01Z",
@@ -54,8 +158,8 @@
    "city": "CHATTANOOGA",
    "zone": "2101",
    "priority": "PRI 1",
-   "lat": 34.989185,
-   "lon": -85.143723,
+   "lat": 34.989184,
+   "lon": -85.143599,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -82,6 +186,32 @@
    "priority": "PRI 3",
    "lat": 35.022547,
    "lon": -85.221213,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9841190",
+   "sequence": "2026-12-01384",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": "2026-12-02T02:19:44Z",
+   "created": "2026-12-02T02:19:44Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "WILCOX BLVD / RIVERSIDE DR",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "B2",
+   "priority": "PRI 3",
+   "lat": 35.058533,
+   "lon": -85.275743,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -142,8 +272,8 @@
    "id": "9841186",
    "sequence": "2026-12-01381",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T02:28:35Z",
    "created": "2026-12-02T02:19:07Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -160,32 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.068881,
    "lon": -85.301028,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9841184",
-   "sequence": "2026-12-01378",
-   "type": "Miscellaneous Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-02T02:17:22Z",
-   "created": "2026-12-02T02:17:11Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1500 BRADT ST",
-   "cross": "WILCOX BLVD/CAMDEN ST",
-   "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 4",
-   "lat": 35.054233,
-   "lon": -85.262154,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -264,58 +368,6 @@
    "priority": "PRI 4",
    "lat": 34.990214,
    "lon": -85.281673,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9841174",
-   "sequence": "2026-12-01371",
-   "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": "2026-12-02T02:17:37Z",
-   "created": "2026-12-02T02:11:36Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "N LYERLY ST / MCCALLIE AVE",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 3",
-   "lat": 35.033899,
-   "lon": -85.269296,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9841175",
-   "sequence": "2026-12-01369",
-   "type": "Backup EMS Unit",
-   "status": "On Scene",
-   "status_at": "2026-12-02T02:19:27Z",
-   "created": "2026-12-02T02:10:49Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2010 MCBRIEN RD",
-   "cross": "GREENBRIAR RD/BENNETT RD",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 2",
-   "lat": 34.987131,
-   "lon": -85.240336,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -402,8 +454,8 @@
    "id": "9841169",
    "sequence": "2026-12-01366",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T02:26:03Z",
    "created": "2026-12-02T02:09:07Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -420,32 +472,6 @@
    "priority": "PRI 1",
    "lat": 35.09006,
    "lon": -85.066629,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9841164",
-   "sequence": "2026-12-01360",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": "2026-12-02T02:03:57Z",
-   "created": "2026-12-02T02:03:14Z",
-   "jurisdiction": "Lookout Mountain FD",
-   "agencies": [
-    "Lookout Mountain FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "507 PINE AVE",
-   "cross": "SUMACH ST/HIGHLAND ST",
-   "city": "LOOKOUT MOUNTAIN",
-   "zone": "LOOKOUT MOUNTAIN FD",
-   "priority": "PRI 2",
-   "lat": 35.001351,
-   "lon": -85.349169,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -498,32 +524,6 @@
    "priority": "PRI 4",
    "lat": 35.430424,
    "lon": -85.064423,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9841150",
-   "sequence": "2026-12-01350",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-02T02:01:02Z",
-   "created": "2026-12-02T01:53:37Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "613 KINSER CIR",
-   "cross": "PROVENCE ST/PROVENCE ST",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 3",
-   "lat": 35.026048,
-   "lon": -85.195919,
    "units": 1,
    "stacked": false,
    "notable": false
