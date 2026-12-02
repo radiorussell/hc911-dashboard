@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-02T23:50:38+00:00",
+ "updated": "2026-12-02T23:55:38+00:00",
  "counts": {
-  "year": 380821,
-  "upstream_day": 919,
-  "day": 1253,
+  "year": 380835,
+  "upstream_day": 933,
+  "day": 1264,
   "day_basis": "midnight"
  },
- "raw_rows": 22,
+ "raw_rows": 19,
  "incidents": [
   {
-   "id": "9843157",
-   "sequence": "2026-12-02778",
-   "type": "Auto Improperly Parked",
-   "status": "Enroute",
-   "status_at": "2026-12-02T23:49:36Z",
-   "created": "2026-12-02T23:49:36Z",
+   "id": "9843166",
+   "sequence": "2026-12-02789",
+   "type": "CON Transport",
+   "status": "Queued",
+   "status_at": "2026-12-02T23:53:59Z",
+   "created": "2026-12-02T23:53:19Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,24 +23,50 @@
    "agency_types": [
     "Law"
    ],
-   "address": "4101 HOOKER RD",
-   "cross": "W 41ST ST/W 42ND ST",
+   "address": "975 E 3RD ST",
+   "cross": "HAMPTON ST/WIEHL ST",
    "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 4",
-   "lat": 35.003742,
-   "lon": -85.31321,
+   "zone": "A8",
+   "priority": "PRI 3",
+   "lat": 35.048719,
+   "lon": -85.290431,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9843155",
-   "sequence": "2026-12-02777",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-02T23:49:02Z",
-   "created": "2026-12-02T23:48:37Z",
+   "id": "9843162",
+   "sequence": "2026-12-02786",
+   "type": "AFA Commercial",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-02T23:51:52Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "3770 WILCOX BLVD",
+   "cross": "DALEWOOD DR/TALLEY RD",
+   "city": "CHATTANOOGA",
+   "zone": "1506",
+   "priority": "PRI 1",
+   "lat": 35.042529,
+   "lon": -85.228137,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843161",
+   "sequence": "2026-12-02783",
+   "type": "Domestic Disorder",
+   "status": "On Scene",
+   "status_at": "2026-12-02T23:54:15Z",
+   "created": "2026-12-02T23:51:31Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -49,13 +75,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "2337 MCCALLIE AVE",
-   "cross": "S LYERLY ST/S WATKINS ST",
+   "address": "1308 DODSON AVE",
+   "cross": "WILSON ST/WILCOX BLVD",
    "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 3",
-   "lat": 35.034579,
-   "lon": -85.267193,
+   "zone": "B3",
+   "priority": "PRI 2",
+   "lat": 35.051463,
+   "lon": -85.26119,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843158",
+   "sequence": "2026-12-02781",
+   "type": "Open Door or Window",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-02T23:50:10Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2029 HIXSON PIKE",
+   "cross": "CONTINENTAL DR/ALTAMONT RD",
+   "city": "CHATTANOOGA",
+   "zone": "A4 A",
+   "priority": "PRI 1",
+   "lat": 35.088072,
+   "lon": -85.289612,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -142,8 +194,8 @@
    "id": "9843147",
    "sequence": "2026-12-02771",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-02T23:45:46Z",
    "created": "2026-12-02T23:44:58Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -161,7 +213,7 @@
    "lat": 35.110778,
    "lon": -85.321604,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -188,32 +240,6 @@
    "lon": -85.309398,
    "units": 1,
    "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9843143",
-   "sequence": "2026-12-02767",
-   "type": "Property",
-   "status": "Enroute",
-   "status_at": "2026-12-02T23:45:26Z",
-   "created": "2026-12-02T23:40:26Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "368 BROWN BEAR TRL",
-   "cross": "SHMILY LN/GATES RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 3 B",
-   "priority": "PRI 4",
-   "lat": 35.185796,
-   "lon": -85.218773,
-   "units": 1,
-   "stacked": false,
    "notable": false
   },
   {
@@ -269,58 +295,6 @@
    "notable": false
   },
   {
-   "id": "9843136",
-   "sequence": "2026-12-02765",
-   "type": "Smoke Investigation",
-   "status": "On Scene",
-   "status_at": "2026-12-02T23:45:34Z",
-   "created": "2026-12-02T23:38:29Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "E BRAINERD RD / STANLEY AVE",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "2101",
-   "priority": "PRI 1",
-   "lat": 35.005206,
-   "lon": -85.152705,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843134",
-   "sequence": "2026-12-02760",
-   "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": "2026-12-02T23:46:04Z",
-   "created": "2026-12-02T23:37:32Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3716 CENTRAL AVE",
-   "cross": "E 37TH ST/W 38TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A11",
-   "priority": "PRI 2",
-   "lat": 35.006074,
-   "lon": -85.309839,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9843131",
    "sequence": "2026-12-02757",
    "type": "Well Being Check",
@@ -347,32 +321,6 @@
    "notable": false
   },
   {
-   "id": "9843128",
-   "sequence": "2026-12-02754",
-   "type": "AFA Residential",
-   "status": "On Scene",
-   "status_at": "2026-12-02T23:44:07Z",
-   "created": "2026-12-02T23:34:32Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6379 STONEY RIVER DR",
-   "cross": "SILK RD/BIRCHWOOD PIKE",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 5",
-   "priority": "PRI 1",
-   "lat": 35.228859,
-   "lon": -85.066827,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9843125",
    "sequence": "2026-12-02750",
    "type": "EMS CALL",
@@ -394,32 +342,6 @@
    "priority": "PRI 1",
    "lat": 34.985019,
    "lon": -85.35949,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843123",
-   "sequence": "2026-12-02753",
-   "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": "2026-12-02T23:48:11Z",
-   "created": "2026-12-02T23:32:31Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3829 ROLLINGWOOD DR",
-   "cross": "WOODBROOK DR/JUANDALE TRL",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 3",
-   "lat": 35.052847,
-   "lon": -85.224705,
    "units": 1,
    "stacked": false,
    "notable": false
