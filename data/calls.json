@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-02T17:05:37+00:00",
+ "updated": "2026-12-02T17:10:39+00:00",
  "counts": {
   "year": 380364,
   "upstream_day": 462,
-  "day": 644,
+  "day": 647,
   "day_basis": "midnight"
  },
- "raw_rows": 31,
+ "raw_rows": 28,
  "incidents": [
+  {
+   "id": "9842284",
+   "sequence": "2026-12-02171",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-02T17:06:47Z",
+   "created": "2026-12-02T17:06:47Z",
+   "jurisdiction": "Signal Mountain PD",
+   "agencies": [
+    "Signal Mountain PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8 OLD HICKORY LN",
+   "cross": "STRATFORD WAY/No Cross Street",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN 1",
+   "priority": "PRI 3",
+   "lat": 35.133776,
+   "lon": -85.338452,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9842285",
+   "sequence": "2026-12-02172",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-02T17:06:47Z",
+   "jurisdiction": "Signal Mountain FD",
+   "agencies": [
+    "Signal Mountain FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "8 OLD HICKORY LN",
+   "cross": "STRATFORD WAY/No Cross Street",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN FD 1",
+   "priority": "PRI 1",
+   "lat": 35.133776,
+   "lon": -85.338452,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9842283",
+   "sequence": "2026-12-02170",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-02T17:06:16Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "8 OLD HICKORY LN",
+   "cross": "STRATFORD WAY/No Cross Street",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "MEDIC 08 SM G",
+   "priority": "PRI 1",
+   "lat": 35.133776,
+   "lon": -85.338452,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9842281",
    "sequence": "2026-12-02169",
@@ -37,9 +115,9 @@
   {
    "id": "9842277",
    "sequence": "2026-12-02167",
-   "type": "Interpreter Call",
-   "status": "Queued",
-   "status_at": "2026-12-02T17:04:53Z",
+   "type": "Unknown 911",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-02T17:04:35Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -53,64 +131,12 @@
    "cross": "E 41ST ST/E 42ND ST",
    "city": "CHATTANOOGA",
    "zone": "A12",
-   "priority": "PRI 0",
+   "priority": "PRI 1",
    "lat": 35.002451,
    "lon": -85.310909,
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9842280",
-   "sequence": "2026-12-02166",
-   "type": "MVC Entrapment",
-   "status": "Queued",
-   "status_at": "2026-12-02T17:04:34Z",
-   "created": "2026-12-02T17:04:34Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2524 SUCK CREEK RD",
-   "cross": "SIGNAL MOUNTAIN RD/SUCK CREEK LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "WALDEN FD HC H",
-   "priority": "PRI 1",
-   "lat": 35.118883,
-   "lon": -85.384158,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9842279",
-   "sequence": "2026-12-02165",
-   "type": "MVC Entrapment",
-   "status": "Queued",
-   "status_at": "2026-12-02T17:04:34Z",
-   "created": "2026-12-02T17:04:34Z",
-   "jurisdiction": "Waldens Ridge Emergency Srv",
-   "agencies": [
-    "Waldens Ridge Emergency Srv"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2524 SUCK CREEK RD",
-   "cross": "SIGNAL MOUNTAIN RD/SUCK CREEK LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "WALDEN FD HC H",
-   "priority": "PRI 1",
-   "lat": 35.118883,
-   "lon": -85.384158,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9842268",
@@ -186,32 +212,6 @@
    "priority": "PRI 4",
    "lat": 35.130285,
    "lon": -85.239351,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9842255",
-   "sequence": "2026-12-02147",
-   "type": "Property",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-02T16:52:00Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8316 DAYTON PIKE",
-   "cross": "THRASHER PIKE/HEMLOCK ST",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 13",
-   "priority": "PRI 4",
-   "lat": 35.216142,
-   "lon": -85.226964,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -349,7 +349,7 @@
   {
    "id": "9842243",
    "sequence": "2026-12-02135",
-   "type": "Harrassing Threats",
+   "type": "Miscellaneous Complaint",
    "status": "Enroute",
    "status_at": null,
    "created": "2026-12-02T16:42:52Z",
@@ -365,61 +365,9 @@
    "cross": "FOREST AVE/DELMONT ST",
    "city": "CHATTANOOGA",
    "zone": "A7",
-   "priority": "PRI 3",
+   "priority": "PRI 4",
    "lat": 35.062179,
    "lon": -85.306494,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9842239",
-   "sequence": "2026-12-02133",
-   "type": "Auto Broken Down Road",
-   "status": "Enroute",
-   "status_at": "2026-12-02T16:55:55Z",
-   "created": "2026-12-02T16:41:21Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "HIGHWAY 153 / HAMILL RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 2",
-   "lat": 35.123068,
-   "lon": -85.239486,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9842237",
-   "sequence": "2026-12-02132",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-02T16:40:05Z",
-   "created": "2026-12-02T16:40:05Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3831 WILCOX BLVD",
-   "cross": "TALLEY RD/AGAWELA DR",
-   "city": "CHATTANOOGA",
-   "zone": "1506",
-   "priority": "PRI 2",
-   "lat": 35.043418,
-   "lon": -85.224273,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -428,8 +376,8 @@
    "id": "9842234",
    "sequence": "2026-12-02131",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-02T16:51:01Z",
+   "status": "Transporting",
+   "status_at": "2026-12-02T17:10:02Z",
    "created": "2026-12-02T16:39:13Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -451,37 +399,11 @@
    "notable": false
   },
   {
-   "id": "9842227",
-   "sequence": "2026-12-02124",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-02T16:32:44Z",
-   "created": "2026-12-02T16:32:44Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5700 ROPER ST",
-   "cross": "No Cross Street/D ST",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 1",
-   "priority": "PRI 2",
-   "lat": 34.986906,
-   "lon": -85.224182,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9842221",
    "sequence": "2026-12-02123",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-02T16:44:18Z",
+   "status": "Transporting",
+   "status_at": "2026-12-02T17:06:08Z",
    "created": "2026-12-02T16:30:24Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
