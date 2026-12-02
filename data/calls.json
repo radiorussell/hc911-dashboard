@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-02T08:30:42+00:00",
+ "updated": "2026-12-02T08:35:38+00:00",
  "counts": {
-  "year": 380000,
-  "upstream_day": 98,
-  "day": 152,
+  "year": 380008,
+  "upstream_day": 106,
+  "day": 157,
   "day_basis": "midnight"
  },
- "raw_rows": 21,
+ "raw_rows": 18,
  "incidents": [
   {
-   "id": "9841583",
-   "sequence": "2026-12-01677",
-   "type": "Backup EMS Unit",
+   "id": "9841592",
+   "sequence": "2026-12-01681",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-02T08:27:29Z",
-   "created": "2026-12-02T08:27:29Z",
+   "status_at": "2026-12-02T08:32:15Z",
+   "created": "2026-12-02T08:32:15Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,65 @@
    "agency_types": [
     "Law"
    ],
-   "address": "800 E 49TH ST",
-   "cross": "JEFFERY LN/ANGELA DR",
+   "address": "7683 SHALLOWFORD RD",
+   "cross": "ASHFORD DR/BASKETTE WAY",
    "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 2",
-   "lat": 34.991482,
-   "lon": -85.305665,
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.039722,
+   "lon": -85.138433,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9841593",
+   "sequence": "2026-12-01682",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-02T08:32:15Z",
+   "created": "2026-12-02T08:32:15Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7683 SHALLOWFORD RD",
+   "cross": "ASHFORD DR/BASKETTE WAY",
+   "city": "CHATTANOOGA",
+   "zone": "802 B",
+   "priority": "PRI 1",
+   "lat": 35.039722,
+   "lon": -85.138433,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9841590",
+   "sequence": "2026-12-01680",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-02T08:31:59Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7683 SHALLOWFORD RD",
+   "cross": "ASHFORD DR/BASKETTE WAY",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.039722,
+   "lon": -85.138433,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +142,8 @@
    "id": "9841580",
    "sequence": "2026-12-01674",
    "type": "Unknown Trouble",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T08:33:03Z",
    "created": "2026-12-02T08:25:56Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +168,8 @@
    "id": "9841573",
    "sequence": "2026-12-01670",
    "type": "Explosion",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T08:34:02Z",
    "created": "2026-12-02T08:21:22Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -165,89 +217,11 @@
    "notable": true
   },
   {
-   "id": "9841571",
-   "sequence": "2026-12-01668",
-   "type": "Explosion",
-   "status": "On Scene",
-   "status_at": "2026-12-02T08:30:37Z",
-   "created": "2026-12-02T08:20:30Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "NORCROSS RD / VANESSA DR",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "1903",
-   "priority": "PRI 1",
-   "lat": 35.133985,
-   "lon": -85.255091,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9841570",
-   "sequence": "2026-12-01667",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-02T08:21:35Z",
-   "created": "2026-12-02T08:18:35Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6653 PALMS CT",
-   "cross": "GREENWAY DR/N CONCORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.022397,
-   "lon": -85.173573,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9841569",
-   "sequence": "2026-12-01666",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-02T08:16:37Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "800 E 49TH ST",
-   "cross": "JEFFERY LN/ANGELA DR",
-   "city": "CHATTANOOGA",
-   "zone": "903",
-   "priority": "PRI 2",
-   "lat": 34.991482,
-   "lon": -85.305665,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9841568",
    "sequence": "2026-12-01665",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T08:33:02Z",
    "created": "2026-12-02T08:16:05Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -295,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9841560",
-   "sequence": "2026-12-01659",
-   "type": "Backup EMS Unit",
-   "status": "On Scene",
-   "status_at": "2026-12-02T08:10:46Z",
-   "created": "2026-12-02T08:02:53Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6653 PALMS CT",
-   "cross": "GREENWAY DR/N CONCORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 2",
-   "lat": 35.022397,
-   "lon": -85.173573,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9841551",
    "sequence": "2026-12-01652",
    "type": "Fire Assist Citizen",
@@ -350,8 +298,8 @@
    "id": "9841550",
    "sequence": "2026-12-01649",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-02T08:06:05Z",
+   "status": "Transporting",
+   "status_at": "2026-12-02T08:32:54Z",
    "created": "2026-12-02T07:50:55Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -420,32 +368,6 @@
    "priority": "PRI 1",
    "lat": 35.026988,
    "lon": -85.313682,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9841513",
-   "sequence": "2026-12-01622",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-02T08:02:43Z",
-   "created": "2026-12-02T07:20:14Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5712 RINGGOLD RD",
-   "cross": "LOCKHART LN/SEWANEE DR",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 34.991095,
-   "lon": -85.223355,
    "units": 1,
    "stacked": false,
    "notable": false
