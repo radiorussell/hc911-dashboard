@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T00:05:39+00:00",
+ "updated": "2026-12-02T00:10:43+00:00",
  "counts": {
   "year": 379671,
   "upstream_day": 0,
@@ -9,11 +9,89 @@
  "raw_rows": 28,
  "incidents": [
   {
-   "id": "9840982",
-   "sequence": "2026-12-01225",
+   "id": "9840986",
+   "sequence": "2026-12-01228",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-02T00:06:36Z",
+   "created": "2026-12-02T00:06:36Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4628 SKYVIEW DR",
+   "cross": "OAKHILL RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "C5",
+   "priority": "PRI 3",
+   "lat": 35.087937,
+   "lon": -85.19554,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9840987",
+   "sequence": "2026-12-01229",
    "type": "EMS CALL",
    "status": "Enroute",
    "status_at": null,
+   "created": "2026-12-02T00:06:36Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4628 SKYVIEW DR",
+   "cross": "OAKHILL RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "603 A",
+   "priority": "PRI 3",
+   "lat": 35.087937,
+   "lon": -85.19554,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9840984",
+   "sequence": "2026-12-01227",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-02T00:05:48Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "4628 SKYVIEW DR",
+   "cross": "OAKHILL RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 03 CH A",
+   "priority": "PRI 1",
+   "lat": 35.087937,
+   "lon": -85.19554,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9840982",
+   "sequence": "2026-12-01225",
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2026-12-02T00:07:34Z",
    "created": "2026-12-02T00:00:34Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -90,8 +168,8 @@
    "id": "9840969",
    "sequence": "2026-12-01217",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T00:06:00Z",
    "created": "2026-12-01T23:54:03Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -194,8 +272,8 @@
    "id": "9840966",
    "sequence": "2026-12-01215",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T00:06:20Z",
    "created": "2026-12-01T23:53:19Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -219,7 +297,7 @@
   {
    "id": "9840963",
    "sequence": "2026-12-01211",
-   "type": "MVC Unknown Injuries",
+   "type": "MVC No Injuries",
    "status": "On Scene",
    "status_at": "2026-12-02T00:02:41Z",
    "created": "2026-12-01T23:51:25Z",
@@ -235,61 +313,9 @@
    "cross": "RIVER RUN DR/BLUFF VIEW CIR",
    "city": "HAMILTON COUNTY",
    "zone": "EAST 5",
-   "priority": "PRI 1",
+   "priority": "PRI 3",
    "lat": 35.146009,
    "lon": -85.158482,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9840947",
-   "sequence": "2026-12-01200",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-02T00:01:08Z",
-   "created": "2026-12-01T23:47:14Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4202 WOODLAND DR",
-   "cross": "OTTER LN/OLD WOODLAND DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 5 F",
-   "priority": "PRI 1",
-   "lat": 35.051106,
-   "lon": -85.092984,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9840946",
-   "sequence": "2026-12-01199",
-   "type": "Backup EMS Unit",
-   "status": "On Scene",
-   "status_at": "2026-12-01T23:58:09Z",
-   "created": "2026-12-01T23:47:13Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4202 WOODLAND DR",
-   "cross": "OTTER LN/OLD WOODLAND DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 2 A",
-   "priority": "PRI 2",
-   "lat": 35.051106,
-   "lon": -85.092984,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -298,8 +324,8 @@
    "id": "9840944",
    "sequence": "2026-12-01198",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Transporting",
+   "status_at": "2026-12-02T00:08:31Z",
    "created": "2026-12-01T23:47:08Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -340,32 +366,6 @@
    "city": "HAMILTON COUNTY",
    "zone": "MEDIC 12 HC C",
    "priority": "PRI 1",
-   "lat": 35.172222,
-   "lon": -85.185001,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9840938",
-   "sequence": "2026-12-01193",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-01T23:52:07Z",
-   "created": "2026-12-01T23:41:46Z",
-   "jurisdiction": "Dallas Bay VFD",
-   "agencies": [
-    "Dallas Bay VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6823 MANASSAS GAP LN",
-   "cross": "JACKSON MILL DR/DOVE FIELD RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "DALLAS BAY FD 1",
-   "priority": "PRI 2",
    "lat": 35.172222,
    "lon": -85.185001,
    "units": 1,
