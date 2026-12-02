@@ -1,17 +1,95 @@
 {
- "updated": "2026-12-02T01:05:44+00:00",
+ "updated": "2026-12-02T01:10:38+00:00",
  "counts": {
   "year": 379714,
   "upstream_day": 0,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 35,
+ "raw_rows": 34,
  "incidents": [
+  {
+   "id": "9841072",
+   "sequence": "2026-12-01293",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-02T01:06:36Z",
+   "created": "2026-12-02T01:06:36Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1222 GROVE STREET CT",
+   "cross": "GROVE ST/GROVE ST",
+   "city": "CHATTANOOGA",
+   "zone": "A6",
+   "priority": "PRI 3",
+   "lat": 35.043317,
+   "lon": -85.318182,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9841073",
+   "sequence": "2026-12-01294",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-02T01:06:36Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1222 GROVE STREET CT",
+   "cross": "GROVE ST/GROVE ST",
+   "city": "CHATTANOOGA",
+   "zone": "101 A",
+   "priority": "PRI 3",
+   "lat": 35.043317,
+   "lon": -85.318182,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9841071",
+   "sequence": "2026-12-01292",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-02T01:06:23Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1222 GROVE STREET CT",
+   "cross": "GROVE ST/GROVE ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.043317,
+   "lon": -85.318182,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9841067",
    "sequence": "2026-12-01291",
-   "type": "Disorder",
+   "type": "Assault PD Only",
    "status": "Queued",
    "status_at": "2026-12-02T01:05:11Z",
    "created": "2026-12-02T01:04:50Z",
@@ -32,14 +110,14 @@
    "lon": -85.240402,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9841066",
    "sequence": "2026-12-01289",
    "type": "Backup Fire Unit",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-02T01:10:04Z",
    "created": "2026-12-02T01:02:49Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -64,8 +142,8 @@
    "id": "9841063",
    "sequence": "2026-12-01287",
    "type": "MVC Entrapment",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T01:06:21Z",
    "created": "2026-12-02T00:59:04Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -87,37 +165,11 @@
    "notable": true
   },
   {
-   "id": "9841062",
-   "sequence": "2026-12-01286",
-   "type": "MVC Entrapment",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-02T00:59:04Z",
-   "jurisdiction": "Waldens Ridge Emergency Srv",
-   "agencies": [
-    "Waldens Ridge Emergency Srv"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2524 SUCK CREEK RD",
-   "cross": "SIGNAL MOUNTAIN RD/SUCK CREEK LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "WALDEN FD HC H",
-   "priority": "PRI 1",
-   "lat": 35.118883,
-   "lon": -85.384158,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9841061",
    "sequence": "2026-12-01285",
    "type": "MVC Entrapment",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T01:10:27Z",
    "created": "2026-12-02T00:59:03Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -194,8 +246,8 @@
    "id": "9841054",
    "sequence": "2026-12-01280",
    "type": "MVC Entrapment",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T01:09:58Z",
    "created": "2026-12-02T00:57:45Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -321,37 +373,11 @@
    "notable": false
   },
   {
-   "id": "9841047",
-   "sequence": "2026-12-01276",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-02T00:55:36Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5465 HIGHWAY 58",
-   "cross": "CLAUDE RAMSEY PKWY/JEWELL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 03 HC B",
-   "priority": "PRI 2",
-   "lat": 35.107019,
-   "lon": -85.157878,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9841046",
    "sequence": "2026-12-01272",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T01:07:55Z",
    "created": "2026-12-02T00:55:32Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -399,37 +425,11 @@
    "notable": false
   },
   {
-   "id": "9841043",
-   "sequence": "2026-12-01267",
-   "type": "Elevator Emergency",
-   "status": "On Scene",
-   "status_at": "2026-12-02T00:57:40Z",
-   "created": "2026-12-02T00:52:55Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2505 MARKET ST",
-   "cross": "W 25TH ST/W 26TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "201 B",
-   "priority": "PRI 3",
-   "lat": 35.026082,
-   "lon": -85.311793,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9841042",
    "sequence": "2026-12-01268",
    "type": "Domestic Disorder",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-02T01:09:14Z",
    "created": "2026-12-02T00:52:32Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -706,32 +706,6 @@
    "priority": "PRI 3",
    "lat": 35.181677,
    "lon": -85.244837,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9840965",
-   "sequence": "2026-12-01213",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-02T00:20:17Z",
-   "created": "2026-12-01T23:53:27Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2000 E 23RD ST",
-   "cross": "S ORCHARD KNOB AVE/S WILLOW ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.01856,
-   "lon": -85.28253,
    "units": 1,
    "stacked": false,
    "notable": false
