@@ -1,35 +1,87 @@
 {
- "updated": "2026-12-02T21:50:39+00:00",
+ "updated": "2026-12-02T21:55:47+00:00",
  "counts": {
-  "year": 380698,
-  "upstream_day": 796,
-  "day": 1080,
+  "year": 380704,
+  "upstream_day": 802,
+  "day": 1084,
   "day_basis": "midnight"
  },
- "raw_rows": 28,
+ "raw_rows": 29,
  "incidents": [
   {
-   "id": "9842943",
-   "sequence": "2026-12-02605",
-   "type": "Check For A Hazard",
+   "id": "9842949",
+   "sequence": "2026-12-02609",
+   "type": "AFA Commercial",
    "status": "Queued",
-   "status_at": "2026-12-02T21:50:35Z",
-   "created": "2026-12-02T21:50:08Z",
-   "jurisdiction": "Soddy Daisy PD",
+   "status_at": "2026-12-02T21:55:32Z",
+   "created": "2026-12-02T21:55:10Z",
+   "jurisdiction": "Red Bank FD",
    "agencies": [
-    "Soddy Daisy PD"
+    "Red Bank FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "3305 DAYTON BLVD",
+   "cross": "GREENLEAF ST/KINGSTON ST",
+   "city": "RED BANK",
+   "zone": "RED BANK FD 1",
+   "priority": "PRI 1",
+   "lat": 35.109681,
+   "lon": -85.295639,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9842946",
+   "sequence": "2026-12-02608",
+   "type": "Check For A Hazard",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-02T21:50:56Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "2060 HIGHWAY 27 NB",
-   "cross": "EXIT TSATI TER OFF RAMP NB/EXIT TSATI TER ON RAMP NB",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
+   "address": "18400 - 18458 INTERSTATE 24 EB",
+   "cross": "EXIT 184 OFF RAMP EB/EXIT 184 ON RAMP EB",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
    "priority": "PRI 2",
-   "lat": 35.272141,
-   "lon": -85.157885,
+   "lat": 35.0069,
+   "lon": -85.23323,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9842945",
+   "sequence": "2026-12-02606",
+   "type": "Well Being Check",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-02T21:50:30Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5764 HIGHWAY 153",
+   "cross": "CARMACK RD/GWYN RD",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 3",
+   "lat": 35.152975,
+   "lon": -85.24562,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +90,8 @@
    "id": "9842941",
    "sequence": "2026-12-02604",
    "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-02T21:50:08Z",
+   "status": "On Scene",
+   "status_at": "2026-12-02T21:54:35Z",
    "created": "2026-12-02T21:50:01Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -194,8 +246,8 @@
    "id": "9842902",
    "sequence": "2026-12-02585",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T21:51:00Z",
    "created": "2026-12-02T21:35:48Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -238,32 +290,6 @@
    "priority": "PRI 3",
    "lat": 35.023476,
    "lon": -85.32509,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9842891",
-   "sequence": "2026-12-02579",
-   "type": "Property",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-02T21:29:48Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2333 CRESCENT CLUB DR",
-   "cross": "EULA CIR/ARBOR CREEK WAY",
-   "city": "CHATTANOOGA",
-   "zone": "A2",
-   "priority": "PRI 4",
-   "lat": 35.119551,
-   "lon": -85.231543,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -376,8 +402,8 @@
    "id": "9842822",
    "sequence": "2026-12-02534",
    "type": "MVC Injuries",
-   "status": "Transporting",
-   "status_at": "2026-12-02T21:33:49Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-02T21:51:11Z",
    "created": "2026-12-02T21:03:18Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
