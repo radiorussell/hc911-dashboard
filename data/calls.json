@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-02T17:00:41+00:00",
+ "updated": "2026-12-02T17:05:37+00:00",
  "counts": {
-  "year": 380356,
-  "upstream_day": 454,
-  "day": 631,
+  "year": 380364,
+  "upstream_day": 462,
+  "day": 644,
   "day_basis": "midnight"
  },
  "raw_rows": 31,
  "incidents": [
+  {
+   "id": "9842281",
+   "sequence": "2026-12-02169",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-02T17:05:35Z",
+   "created": "2026-12-02T17:05:32Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1825 GUNBARREL RD",
+   "cross": "CRANE RD/IGOU GAP RD",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 3",
+   "lat": 35.025872,
+   "lon": -85.158463,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9842277",
+   "sequence": "2026-12-02167",
+   "type": "Interpreter Call",
+   "status": "Queued",
+   "status_at": "2026-12-02T17:04:53Z",
+   "created": "2026-12-02T17:04:35Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4113 DORRIS ST",
+   "cross": "E 41ST ST/E 42ND ST",
+   "city": "CHATTANOOGA",
+   "zone": "A12",
+   "priority": "PRI 0",
+   "lat": 35.002451,
+   "lon": -85.310909,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9842280",
+   "sequence": "2026-12-02166",
+   "type": "MVC Entrapment",
+   "status": "Queued",
+   "status_at": "2026-12-02T17:04:34Z",
+   "created": "2026-12-02T17:04:34Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2524 SUCK CREEK RD",
+   "cross": "SIGNAL MOUNTAIN RD/SUCK CREEK LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "WALDEN FD HC H",
+   "priority": "PRI 1",
+   "lat": 35.118883,
+   "lon": -85.384158,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9842279",
+   "sequence": "2026-12-02165",
+   "type": "MVC Entrapment",
+   "status": "Queued",
+   "status_at": "2026-12-02T17:04:34Z",
+   "created": "2026-12-02T17:04:34Z",
+   "jurisdiction": "Waldens Ridge Emergency Srv",
+   "agencies": [
+    "Waldens Ridge Emergency Srv"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2524 SUCK CREEK RD",
+   "cross": "SIGNAL MOUNTAIN RD/SUCK CREEK LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "WALDEN FD HC H",
+   "priority": "PRI 1",
+   "lat": 35.118883,
+   "lon": -85.384158,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9842268",
    "sequence": "2026-12-02156",
@@ -38,8 +142,8 @@
    "id": "9842264",
    "sequence": "2026-12-02155",
    "type": "Abandoned Auto",
-   "status": "Stacked",
-   "status_at": "2026-12-02T16:57:48Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-02T16:57:05Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -57,7 +161,7 @@
    "lat": 35.073109,
    "lon": -85.305248,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -165,37 +269,11 @@
    "notable": false
   },
   {
-   "id": "9842249",
-   "sequence": "2026-12-02145",
-   "type": "Miscellaneous Complaint",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-02T16:47:02Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "10208 VIRLEY LN",
-   "cross": "COLLEGEVIEW DR/MENDOZA PL",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE EAST",
-   "priority": "PRI 4",
-   "lat": 35.055249,
-   "lon": -85.041619,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9842248",
    "sequence": "2026-12-02143",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T17:01:58Z",
    "created": "2026-12-02T16:46:55Z",
    "jurisdiction": "Soddy Daisy FD",
    "agencies": [
@@ -215,32 +293,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9842247",
-   "sequence": "2026-12-02142",
-   "type": "Abandoned Auto",
-   "status": "Enroute",
-   "status_at": "2026-12-02T16:55:02Z",
-   "created": "2026-12-02T16:46:44Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1607 ROANOKE AVE",
-   "cross": "CAMDEN ST/OCOEE ST",
-   "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 4",
-   "lat": 35.055978,
-   "lon": -85.262886,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9842232",
@@ -394,58 +446,6 @@
    "priority": "PRI 1",
    "lat": 35.043418,
    "lon": -85.224273,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9842226",
-   "sequence": "2026-12-02127",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": "2026-12-02T16:52:44Z",
-   "created": "2026-12-02T16:33:49Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "110 TAMPA ST",
-   "cross": "FRAZIER AVE/TREMONT ST",
-   "city": "CHATTANOOGA",
-   "zone": "A4 A",
-   "priority": "PRI 3",
-   "lat": 35.062124,
-   "lon": -85.303424,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9842224",
-   "sequence": "2026-12-02128",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-02T16:32:44Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "GOODWIN RD / GUNBARREL RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 3",
-   "lat": 35.030214,
-   "lon": -85.155541,
    "units": 1,
    "stacked": false,
    "notable": false
