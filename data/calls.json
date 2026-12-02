@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-02T02:20:37+00:00",
+ "updated": "2026-12-02T02:25:39+00:00",
  "counts": {
-  "year": 379780,
+  "year": 379795,
   "upstream_day": 0,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 39,
+ "raw_rows": 35,
  "incidents": [
+  {
+   "id": "9841196",
+   "sequence": "2026-12-01390",
+   "type": "Vehicle Fire",
+   "status": "Queued",
+   "status_at": "2026-12-02T02:25:15Z",
+   "created": "2026-12-02T02:25:15Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "715 GENTRY RD",
+   "cross": "STORMY HOLLOW DR/LEMON TREE LN",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 2",
+   "lat": 34.989185,
+   "lon": -85.143723,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9841195",
+   "sequence": "2026-12-01389",
+   "type": "Vehicle Fire",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-02T02:25:01Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "715 GENTRY RD",
+   "cross": "STORMY HOLLOW DR/LEMON TREE LN",
+   "city": "CHATTANOOGA",
+   "zone": "2101",
+   "priority": "PRI 1",
+   "lat": 34.989185,
+   "lon": -85.143723,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9841191",
+   "sequence": "2026-12-01386",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-02T02:21:14Z",
+   "created": "2026-12-02T02:21:14Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4915 CAMERON LN",
+   "cross": "ROGERS RD/HICKS RD",
+   "city": "CHATTANOOGA",
+   "zone": "C3 A",
+   "priority": "PRI 3",
+   "lat": 35.022547,
+   "lon": -85.221213,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9841188",
    "sequence": "2026-12-01382",
@@ -38,8 +116,8 @@
    "id": "9841189",
    "sequence": "2026-12-01383",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T02:22:46Z",
    "created": "2026-12-02T02:19:38Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -89,7 +167,7 @@
   {
    "id": "9841184",
    "sequence": "2026-12-01378",
-   "type": "Supplemental Reports",
+   "type": "Miscellaneous Complaint",
    "status": "Queued",
    "status_at": "2026-12-02T02:17:22Z",
    "created": "2026-12-02T02:17:11Z",
@@ -116,8 +194,8 @@
    "id": "9841183",
    "sequence": "2026-12-01377",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-02T02:17:00Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-02T02:16:18Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -139,37 +217,11 @@
    "notable": false
   },
   {
-   "id": "9841182",
-   "sequence": "2026-12-01375",
-   "type": "Fire Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-02T02:16:29Z",
-   "created": "2026-12-02T02:16:15Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4915 CAMERON LN",
-   "cross": "ROGERS RD/HICKS RD",
-   "city": "CHATTANOOGA",
-   "zone": "1302 A",
-   "priority": "PRI 3",
-   "lat": 35.022547,
-   "lon": -85.221213,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9841180",
    "sequence": "2026-12-01380",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-02T02:19:17Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-02T02:16:03Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -245,7 +297,7 @@
   {
    "id": "9841175",
    "sequence": "2026-12-01369",
-   "type": "EMS CALL",
+   "type": "Backup EMS Unit",
    "status": "On Scene",
    "status_at": "2026-12-02T02:19:27Z",
    "created": "2026-12-02T02:10:49Z",
@@ -261,7 +313,7 @@
    "cross": "GREENBRIAR RD/BENNETT RD",
    "city": "EAST RIDGE",
    "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 34.987131,
    "lon": -85.240336,
    "units": 1,
@@ -298,8 +350,8 @@
    "id": "9841173",
    "sequence": "2026-12-01368",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-02T02:25:01Z",
    "created": "2026-12-02T02:10:26Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -451,32 +503,6 @@
    "notable": false
   },
   {
-   "id": "9841152",
-   "sequence": "2026-12-01347",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-02T01:53:43Z",
-   "created": "2026-12-02T01:53:43Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4035 MOUNTAIN CREEK RD",
-   "cross": "MORRISON SPRINGS RD/READS LAKE RD",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 3",
-   "lat": 35.12918,
-   "lon": -85.309812,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9841150",
    "sequence": "2026-12-01350",
    "type": "Disorder",
@@ -532,8 +558,8 @@
    "id": "9841145",
    "sequence": "2026-12-01343",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-02T02:03:52Z",
+   "status": "Transporting",
+   "status_at": "2026-12-02T02:22:15Z",
    "created": "2026-12-02T01:51:23Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -555,63 +581,11 @@
    "notable": false
   },
   {
-   "id": "9841138",
-   "sequence": "2026-12-01337",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-02T01:48:20Z",
-   "created": "2026-12-02T01:48:20Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1521 HICKORY VALLEY RD",
-   "cross": "NAKWISA DR/HICKORY TRACE CIR",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 3",
-   "lat": 35.024883,
-   "lon": -85.178406,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9841137",
-   "sequence": "2026-12-01336",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-02T01:53:48Z",
-   "created": "2026-12-02T01:48:20Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1521 HICKORY VALLEY RD",
-   "cross": "NAKWISA DR/HICKORY TRACE CIR",
-   "city": "CHATTANOOGA",
-   "zone": "802 C",
-   "priority": "PRI 2",
-   "lat": 35.024883,
-   "lon": -85.178406,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9841131",
    "sequence": "2026-12-01335",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Transporting",
+   "status_at": "2026-12-02T02:23:58Z",
    "created": "2026-12-02T01:47:04Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -633,63 +607,11 @@
    "notable": false
   },
   {
-   "id": "9841117",
-   "sequence": "2026-12-01328",
-   "type": "Assault Delayed",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-02T01:42:51Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5924 QUINTUS LOOP",
-   "cross": "SHALLOWFORD RD/SHALLOWFORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 4",
-   "lat": 35.049924,
-   "lon": -85.199012,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9841118",
-   "sequence": "2026-12-01327",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-02T01:49:52Z",
-   "created": "2026-12-02T01:42:20Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6529 SHIRLEY POND RD",
-   "cross": "LAZY RIVER DR/RAMSEYTOWN RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 2",
-   "priority": "PRI 1",
-   "lat": 35.177405,
-   "lon": -85.093568,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9841116",
    "sequence": "2026-12-01326",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-02T02:18:03Z",
+   "status": "Transporting",
+   "status_at": "2026-12-02T02:22:36Z",
    "created": "2026-12-02T01:41:18Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -706,32 +628,6 @@
    "priority": "PRI 1",
    "lat": 35.177405,
    "lon": -85.093568,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9841099",
-   "sequence": "2026-12-01315",
-   "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-02T01:29:50Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "979 E 3RD ST",
-   "cross": "HAMPTON ST/WIEHL ST",
-   "city": "CHATTANOOGA",
-   "zone": "A8",
-   "priority": "PRI 3",
-   "lat": 35.047957,
-   "lon": -85.289321,
    "units": 1,
    "stacked": false,
    "notable": false
