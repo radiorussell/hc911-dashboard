@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-02T22:45:40+00:00",
+ "updated": "2026-12-02T22:50:39+00:00",
  "counts": {
   "year": 380759,
   "upstream_day": 857,
-  "day": 1157,
+  "day": 1163,
   "day_basis": "midnight"
  },
- "raw_rows": 27,
+ "raw_rows": 29,
  "incidents": [
   {
-   "id": "9843034",
-   "sequence": "2026-12-02682",
-   "type": "Miscellaneous Complaint",
+   "id": "9843040",
+   "sequence": "2026-12-02688",
+   "type": "Unknown 911",
    "status": "Queued",
-   "status_at": "2026-12-02T22:45:31Z",
-   "created": "2026-12-02T22:45:22Z",
+   "status_at": "2026-12-02T22:49:03Z",
+   "created": "2026-12-02T22:49:00Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,24 +23,50 @@
    "agency_types": [
     "Law"
    ],
-   "address": "469 BUCKLEY ST",
-   "cross": "DUNCAN AVE/CHAMBERLAIN AVE",
+   "address": "2641 RIVERPORT RD",
+   "cross": "RIVER TERMINAL RD/RIVERSIDE LN",
    "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 4",
-   "lat": 35.03135,
-   "lon": -85.266935,
+   "zone": "B2",
+   "priority": "PRI 3",
+   "lat": 35.076325,
+   "lon": -85.272452,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9843033",
-   "sequence": "2026-12-02680",
-   "type": "Unknown 911",
+   "id": "9843039",
+   "sequence": "2026-12-02687",
+   "type": "Auto Broken Down Road",
    "status": "Queued",
-   "status_at": "2026-12-02T22:45:13Z",
-   "created": "2026-12-02T22:45:09Z",
+   "status_at": "2026-12-02T22:48:01Z",
+   "created": "2026-12-02T22:47:40Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "11600 - 12106 HIGHWAY 111 NB",
+   "cross": "EXIT BACK VALLEY RD ON RAMP NB/EXIT JONES GAP RD OFF RAMP NB",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 12",
+   "priority": "PRI 2",
+   "lat": 35.31126,
+   "lon": -85.16301,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843037",
+   "sequence": "2026-12-02685",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-02T22:46:02Z",
+   "created": "2026-12-02T22:46:02Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -49,13 +75,91 @@
    "agency_types": [
     "Law"
    ],
-   "address": "3131 MOUNTAIN CREEK RD",
-   "cross": "VALLEY BRIDGE RD/VALLEY TRL",
+   "address": "8101 E BRAINERD RD",
+   "cross": "GRAYSVILLE RD/KINSEY DR",
    "city": "CHATTANOOGA",
-   "zone": "A5",
+   "zone": "C8",
    "priority": "PRI 3",
-   "lat": 35.120891,
-   "lon": -85.315512,
+   "lat": 35.005297,
+   "lon": -85.149263,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843038",
+   "sequence": "2026-12-02686",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-02T22:46:02Z",
+   "created": "2026-12-02T22:46:02Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "8101 E BRAINERD RD",
+   "cross": "GRAYSVILLE RD/KINSEY DR",
+   "city": "CHATTANOOGA",
+   "zone": "2101",
+   "priority": "PRI 2",
+   "lat": 35.005297,
+   "lon": -85.149263,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843035",
+   "sequence": "2026-12-02684",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-02T22:45:53Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "8101 E BRAINERD RD",
+   "cross": "GRAYSVILLE RD/KINSEY DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.005297,
+   "lon": -85.149263,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843031",
+   "sequence": "2026-12-02683",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-02T22:45:52Z",
+   "created": "2026-12-02T22:45:26Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "633 CHESTNUT ST",
+   "cross": "W 6TH ST/W 7TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A7",
+   "priority": "PRI 3",
+   "lat": 35.048524,
+   "lon": -85.311919,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +168,8 @@
    "id": "9843024",
    "sequence": "2026-12-02677",
    "type": "Theft",
-   "status": "Queued",
-   "status_at": "2026-12-02T22:44:07Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-02T22:43:44Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -139,32 +243,6 @@
    "notable": false
   },
   {
-   "id": "9843013",
-   "sequence": "2026-12-02669",
-   "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-02T22:37:02Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "301 W 6TH ST",
-   "cross": "PINE ST/GATEWAY AVE",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 3",
-   "lat": 35.050511,
-   "lon": -85.313393,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9843016",
    "sequence": "2026-12-02668",
    "type": "EMS CALL",
@@ -186,32 +264,6 @@
    "priority": "PRI 2",
    "lat": 35.09006,
    "lon": -85.066629,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843011",
-   "sequence": "2026-12-02664",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-02T22:36:46Z",
-   "created": "2026-12-02T22:36:36Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4290 BONNY OAKS DR",
-   "cross": "CHICKAMAUGA AVE/BENTON DR",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 3",
-   "lat": 35.08138,
-   "lon": -85.211033,
    "units": 1,
    "stacked": false,
    "notable": false
