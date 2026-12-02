@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-02T02:55:39+00:00",
+ "updated": "2026-12-02T03:00:39+00:00",
  "counts": {
   "year": 379819,
   "upstream_day": 0,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 21,
+ "raw_rows": 20,
  "incidents": [
+  {
+   "id": "9841221",
+   "sequence": "2026-12-01411",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-02T02:57:20Z",
+   "created": "2026-12-02T02:57:20Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1005 MOSS DR",
+   "cross": "MOSS ST/HOYT ST",
+   "city": "CHATTANOOGA",
+   "zone": "1501",
+   "priority": "PRI 2",
+   "lat": 35.041375,
+   "lon": -85.244282,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9841220",
+   "sequence": "2026-12-01410",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-02T02:56:51Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1005 MOSS DR",
+   "cross": "MOSS ST/HOYT ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 11 CH",
+   "priority": "PRI 1",
+   "lat": 35.041375,
+   "lon": -85.244282,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9841218",
    "sequence": "2026-12-01408",
@@ -64,8 +116,8 @@
    "id": "9841199",
    "sequence": "2026-12-01393",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Transporting",
+   "status_at": "2026-12-02T02:56:35Z",
    "created": "2026-12-02T02:26:36Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -85,32 +137,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9841198",
-   "sequence": "2026-12-01392",
-   "type": "Residential Fire",
-   "status": "Queued",
-   "status_at": "2026-12-02T02:26:30Z",
-   "created": "2026-12-02T02:26:30Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "715 GENTRY RD",
-   "cross": "STORMY HOLLOW DR/LEMON TREE LN",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 2",
-   "lat": 34.989184,
-   "lon": -85.143599,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9841197",
@@ -189,32 +215,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9841191",
-   "sequence": "2026-12-01386",
-   "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-02T02:21:14Z",
-   "created": "2026-12-02T02:21:14Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4915 CAMERON LN",
-   "cross": "ROGERS RD/HICKS RD",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 3",
-   "lat": 35.022547,
-   "lon": -85.221213,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9841186",
@@ -446,32 +446,6 @@
    "priority": "PRI 1",
    "lat": 35.177405,
    "lon": -85.093568,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9841082",
-   "sequence": "2026-12-01301",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-02T02:02:07Z",
-   "created": "2026-12-02T01:14:30Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1775 GENERATIONS WAY",
-   "cross": "No Cross Street/E BRAINERD RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 05 HC C",
-   "priority": "PRI 1",
-   "lat": 34.997439,
-   "lon": -85.090525,
    "units": 1,
    "stacked": false,
    "notable": false
