@@ -1,17 +1,95 @@
 {
- "updated": "2026-12-03T05:55:39+00:00",
+ "updated": "2026-12-03T06:00:40+00:00",
  "counts": {
   "year": 381109,
   "upstream_day": 33,
-  "day": 46,
+  "day": 54,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 19,
  "incidents": [
+  {
+   "id": "9843643",
+   "sequence": "2026-12-03145",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T05:57:10Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "9212 OLD HIXSON PIKE",
+   "cross": "DALLAS PL/CHIMNEY HILLS DR",
+   "city": "LAKESITE",
+   "zone": "WEST 5 LAKESITE",
+   "priority": "PRI 1",
+   "lat": 35.204274,
+   "lon": -85.136197,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843644",
+   "sequence": "2026-12-03146",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T05:57:10Z",
+   "jurisdiction": "Dallas Bay VFD",
+   "agencies": [
+    "Dallas Bay VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "9212 OLD HIXSON PIKE",
+   "cross": "DALLAS PL/CHIMNEY HILLS DR",
+   "city": "LAKESITE",
+   "zone": "DALLAS BAY FD 2 LAKESITE",
+   "priority": "PRI 1",
+   "lat": 35.204274,
+   "lon": -85.136197,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843641",
+   "sequence": "2026-12-03144",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T05:56:23Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "9212 OLD HIXSON PIKE",
+   "cross": "DALLAS PL/CHIMNEY HILLS DR",
+   "city": "LAKESITE",
+   "zone": "MEDIC 12 LK E",
+   "priority": "PRI 1",
+   "lat": 35.204274,
+   "lon": -85.136197,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9843631",
    "sequence": "2026-12-03138",
-   "type": "EMS CALL",
+   "type": "Backup EMS Unit",
    "status": "Enroute",
    "status_at": "2026-12-03T05:52:59Z",
    "created": "2026-12-03T05:50:31Z",
@@ -27,61 +105,9 @@
    "cross": "BONNY OAKS DR/No Cross Street",
    "city": "CHATTANOOGA",
    "zone": "C9",
-   "priority": "PRI 1",
+   "priority": "PRI 2",
    "lat": 35.061161,
    "lon": -85.134252,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843630",
-   "sequence": "2026-12-03137",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T05:52:23Z",
-   "created": "2026-12-03T05:50:06Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7701 LEE HWY",
-   "cross": "BONNY OAKS DR/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 03 CH A",
-   "priority": "PRI 1",
-   "lat": 35.061161,
-   "lon": -85.134252,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843629",
-   "sequence": "2026-12-03136",
-   "type": "Miscellaneous Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-03T05:49:35Z",
-   "created": "2026-12-03T05:49:13Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "975 E 3RD ST",
-   "cross": "HAMPTON ST/WIEHL ST",
-   "city": "CHATTANOOGA",
-   "zone": "A8",
-   "priority": "PRI 4",
-   "lat": 35.048361,
-   "lon": -85.290587,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -243,6 +269,32 @@
    "notable": false
   },
   {
+   "id": "9843610",
+   "sequence": "2026-12-03122",
+   "type": "Property",
+   "status": "Enroute",
+   "status_at": "2026-12-03T05:29:40Z",
+   "created": "2026-12-03T05:25:45Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2017 GUNBARREL RD",
+   "cross": "GOODWIN RD/LANDRESS DR",
+   "city": "CHATTANOOGA",
+   "zone": "C7",
+   "priority": "PRI 4",
+   "lat": 35.031677,
+   "lon": -85.155287,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9843604",
    "sequence": "2026-12-03120",
    "type": "EMS CALL",
@@ -345,32 +397,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9843600",
-   "sequence": "2026-12-03117",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T05:29:35Z",
-   "created": "2026-12-03T05:20:39Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6513 RINGGOLD RD",
-   "cross": "MACK SMITH RD/MCDONALD RD",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 34.989764,
-   "lon": -85.208108,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9843599",
