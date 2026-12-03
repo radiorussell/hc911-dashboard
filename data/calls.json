@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-03T23:20:37+00:00",
+ "updated": "2026-12-03T23:25:37+00:00",
  "counts": {
-  "year": 382065,
-  "upstream_day": 989,
-  "day": 1322,
+  "year": 382075,
+  "upstream_day": 999,
+  "day": 1325,
   "day_basis": "midnight"
  },
- "raw_rows": 43,
+ "raw_rows": 39,
  "incidents": [
+  {
+   "id": "9845412",
+   "sequence": "2026-12-04417",
+   "type": "Police Assist Citizen",
+   "status": "Enroute",
+   "status_at": "2026-12-03T23:25:30Z",
+   "created": "2026-12-03T23:22:35Z",
+   "jurisdiction": "Collegedale PD",
+   "agencies": [
+    "Collegedale PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4910 SWINYAR DR",
+   "cross": "FOUR CORNERS PL/MESSINGER LN",
+   "city": "COLLEGEDALE",
+   "zone": "COLLEGEDALE WEST",
+   "priority": "PRI 3",
+   "lat": 35.060281,
+   "lon": -85.070921,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9845410",
+   "sequence": "2026-12-04415",
+   "type": "AFA Apartment",
+   "status": "On Scene",
+   "status_at": "2026-12-03T23:24:55Z",
+   "created": "2026-12-03T23:21:02Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5555 HIXSON PIKE",
+   "cross": "LONGVIEW DR/MIDDLE VALLEY RD",
+   "city": "CHATTANOOGA",
+   "zone": "1902",
+   "priority": "PRI 1",
+   "lat": 35.14666,
+   "lon": -85.223165,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9845409",
    "sequence": "2026-12-04414",
@@ -64,8 +116,8 @@
    "id": "9845407",
    "sequence": "2026-12-04413",
    "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-03T23:18:52Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T23:18:40Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -142,8 +194,8 @@
    "id": "9845404",
    "sequence": "2026-12-04408",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T23:24:56Z",
    "created": "2026-12-03T23:15:47Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -243,32 +295,6 @@
    "notable": false
   },
   {
-   "id": "9845396",
-   "sequence": "2026-12-04403",
-   "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": "2026-12-03T23:10:30Z",
-   "created": "2026-12-03T23:10:30Z",
-   "jurisdiction": "Soddy Daisy FD",
-   "agencies": [
-    "Soddy Daisy FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1087 HARBOR LANDING DR",
-   "cross": "No Cross Street/HARBOR POINT DR",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY FD 2",
-   "priority": "PRI 3",
-   "lat": 35.275174,
-   "lon": -85.138397,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9845391",
    "sequence": "2026-12-04398",
    "type": "Disorder",
@@ -316,32 +342,6 @@
    "priority": "PRI 3",
    "lat": 35.085358,
    "lon": -85.065781,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845384",
-   "sequence": "2026-12-04393",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": "2026-12-03T23:09:27Z",
-   "created": "2026-12-03T23:01:36Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2107 E 26TH ST",
-   "cross": "2ND AVE/4TH AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B7A",
-   "priority": "PRI 3",
-   "lat": 35.01407,
-   "lon": -85.28258,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -555,37 +555,11 @@
    "notable": false
   },
   {
-   "id": "9845337",
-   "sequence": "2026-12-04359",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-03T23:09:15Z",
-   "created": "2026-12-03T22:25:07Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5450 HIGHWAY 153",
-   "cross": "NORTHPOINT BLVD/HELENA DR",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 3",
-   "lat": 35.140253,
-   "lon": -85.24762,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9845331",
    "sequence": "2026-12-04352",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-03T23:13:12Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-03T23:24:20Z",
    "created": "2026-12-03T22:23:57Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -604,32 +578,6 @@
    "lon": -85.171521,
    "units": 1,
    "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845327",
-   "sequence": "2026-12-04351",
-   "type": "Deceptive Practice",
-   "status": "Stacked",
-   "status_at": "2026-12-03T22:24:14Z",
-   "created": "2026-12-03T22:23:49Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2100 HAMILTON PLACE BLVD",
-   "cross": "EXIT 4A ON RAMP SB/BAMS DR",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 4",
-   "lat": 35.034062,
-   "lon": -85.158889,
-   "units": 1,
-   "stacked": true,
    "notable": false
   },
   {
@@ -709,32 +657,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9845320",
-   "sequence": "2026-12-04345",
-   "type": "Assault PD Only",
-   "status": "Enroute",
-   "status_at": "2026-12-03T22:39:08Z",
-   "created": "2026-12-03T22:18:32Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "201 EADS ST",
-   "cross": "No Cross Street/BEULAH DR",
-   "city": "EAST RIDGE",
-   "zone": "ERPD EAST",
-   "priority": "PRI 3",
-   "lat": 35.006021,
-   "lon": -85.188491,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9845317",
@@ -888,32 +810,6 @@
    "priority": "PRI 1",
    "lat": 35.033547,
    "lon": -85.105719,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845270",
-   "sequence": "2026-12-04312",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-03T22:32:16Z",
-   "created": "2026-12-03T21:58:47Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2100 HAMILTON PLACE BLVD",
-   "cross": "EXIT 4A ON RAMP SB/BAMS DR",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 3",
-   "lat": 35.033636,
-   "lon": -85.159471,
    "units": 1,
    "stacked": false,
    "notable": false
