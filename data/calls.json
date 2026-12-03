@@ -1,18 +1,96 @@
 {
- "updated": "2026-12-03T07:25:38+00:00",
+ "updated": "2026-12-03T07:30:38+00:00",
  "counts": {
   "year": 381142,
   "upstream_day": 66,
-  "day": 93,
+  "day": 97,
   "day_basis": "midnight"
  },
- "raw_rows": 8,
+ "raw_rows": 11,
  "incidents": [
+  {
+   "id": "9843697",
+   "sequence": "2026-12-03188",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T07:27:44Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "950 SPRING CREEK RD",
+   "cross": "N MACK SMITH RD/PECK DR",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 2",
+   "priority": "PRI 2",
+   "lat": 34.998087,
+   "lon": -85.216202,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843698",
+   "sequence": "2026-12-03189",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-03T07:27:44Z",
+   "created": "2026-12-03T07:27:44Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "950 SPRING CREEK RD",
+   "cross": "N MACK SMITH RD/PECK DR",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
+   "priority": "PRI 3",
+   "lat": 34.998087,
+   "lon": -85.216202,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843696",
+   "sequence": "2026-12-03187",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T07:27:05Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "950 SPRING CREEK RD",
+   "cross": "N MACK SMITH RD/PECK DR",
+   "city": "EAST RIDGE",
+   "zone": "MEDIC 16 ER",
+   "priority": "PRI 1",
+   "lat": 34.998087,
+   "lon": -85.216202,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9843694",
    "sequence": "2026-12-03185",
    "type": "City Shop",
-   "status": "Enroute",
+   "status": "Stacked",
    "status_at": "2026-12-03T07:22:44Z",
    "created": "2026-12-03T07:22:44Z",
    "jurisdiction": "Chattanooga PD",
@@ -31,15 +109,15 @@
    "lat": 35.129897,
    "lon": -85.239101,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
    "id": "9843693",
    "sequence": "2026-12-03184",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T07:28:35Z",
    "created": "2026-12-03T07:17:58Z",
    "jurisdiction": "Soddy Daisy FD",
    "agencies": [
@@ -49,13 +127,13 @@
    "agency_types": [
     "Fire"
    ],
-   "address": "130 SUMMERS DR",
-   "cross": "SUMMERS PARK LN/SPRINGFIELD RD",
+   "address": "8436 SPRINGFIELD RD",
+   "cross": "LAYNE RD/SUMMERS DR",
    "city": "SODDY DAISY",
    "zone": "SODDY DAISY FD 3",
    "priority": "PRI 3",
-   "lat": 35.221341,
-   "lon": -85.226494,
+   "lat": 35.221392,
+   "lon": -85.226706,
    "units": 1,
    "stacked": false,
    "notable": true
