@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-03T02:20:37+00:00",
+ "updated": "2026-12-03T02:25:38+00:00",
  "counts": {
-  "year": 380958,
+  "year": 380964,
   "upstream_day": 0,
-  "day": 1417,
+  "day": 1418,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 23,
  "incidents": [
+  {
+   "id": "9843380",
+   "sequence": "2026-12-02943",
+   "type": "Harassment",
+   "status": "Queued",
+   "status_at": "2026-12-03T02:22:33Z",
+   "created": "2026-12-03T02:21:39Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "400 BIRMINGHAM HWY",
+   "cross": "CUMMINGS RD/BUSINESS PARK DR",
+   "city": "CHATTANOOGA",
+   "zone": "A13 A",
+   "priority": "PRI 4",
+   "lat": 35.008334,
+   "lon": -85.390573,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9843379",
    "sequence": "2026-12-02942",
@@ -38,8 +64,8 @@
    "id": "9843377",
    "sequence": "2026-12-02940",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-03T02:19:39Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T02:18:53Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -139,11 +165,37 @@
    "notable": false
   },
   {
+   "id": "9843340",
+   "sequence": "2026-12-02924",
+   "type": "Supplemental Reports",
+   "status": "Queued",
+   "status_at": "2026-12-03T02:22:37Z",
+   "created": "2026-12-03T01:54:29Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3208 BON AIR CIR",
+   "cross": "LINE ST/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "C1",
+   "priority": "PRI 4",
+   "lat": 35.041496,
+   "lon": -85.246749,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9843343",
    "sequence": "2026-12-02921",
    "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T02:21:23Z",
    "created": "2026-12-03T01:54:09Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -191,32 +243,6 @@
    "notable": false
   },
   {
-   "id": "9843333",
-   "sequence": "2026-12-02918",
-   "type": "Check For A Hazard",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-03T01:49:42Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "793 HYATTE RD",
-   "cross": "HIXSON ST/LONESOME TRL",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 4",
-   "priority": "PRI 2",
-   "lat": 35.230796,
-   "lon": -85.174019,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9843332",
    "sequence": "2026-12-02916",
    "type": "Disorder",
@@ -238,32 +264,6 @@
    "priority": "PRI 3",
    "lat": 35.215089,
    "lon": -85.159838,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843330",
-   "sequence": "2026-12-02913",
-   "type": "Backup EMS Unit",
-   "status": "On Scene",
-   "status_at": "2026-12-03T01:58:34Z",
-   "created": "2026-12-03T01:48:45Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "13406 CINDY DR",
-   "cross": "N SHORE ACRES RD/LISA LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 6",
-   "priority": "PRI 2",
-   "lat": 35.313525,
-   "lon": -85.077332,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -324,8 +324,8 @@
    "id": "9843317",
    "sequence": "2026-12-02902",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T01:50:48Z",
+   "status": "Transporting",
+   "status_at": "2026-12-03T02:22:53Z",
    "created": "2026-12-03T01:39:58Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -340,58 +340,6 @@
    "city": "CHATTANOOGA",
    "zone": "MEDIC 06 CH A",
    "priority": "PRI 1",
-   "lat": 35.113442,
-   "lon": -85.318692,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843318",
-   "sequence": "2026-12-02903",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T01:39:58Z",
-   "created": "2026-12-03T01:39:58Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3496 TRAVERTINE LN",
-   "cross": "WELLSTONE DR/WELLSTONE DR",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 3",
-   "lat": 35.113442,
-   "lon": -85.318692,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843315",
-   "sequence": "2026-12-02901",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T01:39:49Z",
-   "created": "2026-12-03T01:39:11Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3496 TRAVERTINE LN",
-   "cross": "WELLSTONE DR/WELLSTONE DR",
-   "city": "CHATTANOOGA",
-   "zone": "1702",
-   "priority": "PRI 2",
    "lat": 35.113442,
    "lon": -85.318692,
    "units": 1,
@@ -498,32 +446,6 @@
    "priority": "PRI 1",
    "lat": 35.051373,
    "lon": -85.150741,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843264",
-   "sequence": "2026-12-02857",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-03T02:00:13Z",
-   "created": "2026-12-03T01:10:17Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7127 LEE HWY",
-   "cross": "ST STEPHENS PL/ROBIN DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.049087,
-   "lon": -85.156569,
    "units": 1,
    "stacked": false,
    "notable": false
