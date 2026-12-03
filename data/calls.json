@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-03T13:20:39+00:00",
+ "updated": "2026-12-03T13:25:38+00:00",
  "counts": {
-  "year": 381310,
-  "upstream_day": 234,
-  "day": 356,
+  "year": 381328,
+  "upstream_day": 252,
+  "day": 364,
   "day_basis": "midnight"
  },
- "raw_rows": 28,
+ "raw_rows": 27,
  "incidents": [
+  {
+   "id": "9844074",
+   "sequence": "2026-12-03456",
+   "type": "Supplemental Reports",
+   "status": "Queued",
+   "status_at": "2026-12-03T13:25:20Z",
+   "created": "2026-12-03T13:25:20Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6128 WILDER RD",
+   "cross": "GLENRIDGE LN/CHARWOOD LN",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 4",
+   "lat": 35.160322,
+   "lon": -85.246026,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9844070",
+   "sequence": "2026-12-03455",
+   "type": "Elevator Emergency",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T13:22:11Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2525 DE SALES AVE",
+   "cross": "PARKWOOD AVE/KILMER ST",
+   "city": "CHATTANOOGA",
+   "zone": "408",
+   "priority": "PRI 3",
+   "lat": 35.041707,
+   "lon": -85.260666,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9844058",
    "sequence": "2026-12-03448",
    "type": "MVC Unknown Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-03T13:22:04Z",
    "created": "2026-12-03T13:17:29Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -193,7 +245,7 @@
   {
    "id": "9844050",
    "sequence": "2026-12-03437",
-   "type": "EMS CALL",
+   "type": "Backup EMS Unit",
    "status": "Enroute",
    "status_at": null,
    "created": "2026-12-03T13:13:02Z",
@@ -209,7 +261,7 @@
    "cross": "FULLER RD/No Cross Street",
    "city": "HAMILTON COUNTY",
    "zone": "EAST 1",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 34.996423,
    "lon": -85.123464,
    "units": 1,
@@ -373,37 +425,11 @@
    "notable": false
   },
   {
-   "id": "9844036",
-   "sequence": "2026-12-03431",
-   "type": "Police Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-03T13:19:26Z",
-   "created": "2026-12-03T13:07:00Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "100 MANUFACTURERS RD",
-   "cross": "VELMA ST/HWY 27 NB @ MANUFACTURERS RD - ON RAMP",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 3",
-   "lat": 35.06245,
-   "lon": -85.311692,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9844025",
    "sequence": "2026-12-03419",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T13:08:25Z",
+   "status": "Transporting",
+   "status_at": "2026-12-03T13:25:12Z",
    "created": "2026-12-03T12:55:34Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -420,58 +446,6 @@
    "priority": "PRI 1",
    "lat": 35.044698,
    "lon": -85.267722,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9844024",
-   "sequence": "2026-12-03418",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-03T13:00:15Z",
-   "created": "2026-12-03T12:54:39Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1609 THRASHER PIKE",
-   "cross": "SPARROW LN/MIDDLE VALLEY RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 4",
-   "priority": "PRI 3",
-   "lat": 35.191232,
-   "lon": -85.190356,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9844016",
-   "sequence": "2026-12-03410",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T12:46:26Z",
-   "created": "2026-12-03T12:46:26Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9300 MESSINGER LN",
-   "cross": "No Cross Street/SWINYAR DR",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 3",
-   "lat": 35.060752,
-   "lon": -85.072797,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -506,8 +480,8 @@
    "id": "9844015",
    "sequence": "2026-12-03409",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Transporting",
+   "status_at": "2026-12-03T13:24:16Z",
    "created": "2026-12-03T12:45:18Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -558,8 +532,8 @@
    "id": "9843991",
    "sequence": "2026-12-03396",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-03T12:59:53Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-03T13:21:05Z",
    "created": "2026-12-03T12:27:50Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
