@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-03T02:05:41+00:00",
+ "updated": "2026-12-03T02:10:45+00:00",
  "counts": {
   "year": 380952,
   "upstream_day": 0,
-  "day": 1407,
+  "day": 1408,
   "day_basis": "midnight"
  },
- "raw_rows": 31,
+ "raw_rows": 28,
  "incidents": [
   {
-   "id": "9843355",
-   "sequence": "2026-12-02932",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-03T02:02:58Z",
-   "jurisdiction": "Chattanooga PD",
+   "id": "9843357",
+   "sequence": "2026-12-02933",
+   "type": "Supplemental Reports",
+   "status": "Queued",
+   "status_at": "2026-12-03T02:10:16Z",
+   "created": "2026-12-03T02:10:16Z",
+   "jurisdiction": "Hamilton Co SO",
    "agencies": [
-    "Chattanooga PD"
+    "Hamilton Co SO"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "3415 BROAD ST",
-   "cross": "HOLMES ST/CHARGER DR",
-   "city": "CHATTANOOGA",
-   "zone": "A11",
-   "priority": "PRI 3",
-   "lat": 35.016024,
-   "lon": -85.324517,
+   "address": "9311 CHARBAR CIR",
+   "cross": "SANDPIPER LN/RAINTREE LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 1",
+   "priority": "PRI 4",
+   "lat": 35.003845,
+   "lon": -85.107431,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +38,8 @@
    "id": "9843354",
    "sequence": "2026-12-02931",
    "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T02:08:47Z",
    "created": "2026-12-03T02:02:28Z",
    "jurisdiction": "Red Bank PD",
    "agencies": [
@@ -90,8 +90,8 @@
    "id": "9843343",
    "sequence": "2026-12-02921",
    "type": "Theft",
-   "status": "Queued",
-   "status_at": "2026-12-03T01:54:09Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T01:54:09Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -139,37 +139,11 @@
    "notable": false
   },
   {
-   "id": "9843338",
-   "sequence": "2026-12-02919",
-   "type": "AFA Residential",
-   "status": "On Scene",
-   "status_at": "2026-12-03T01:56:46Z",
-   "created": "2026-12-03T01:51:24Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1 E 11TH ST",
-   "cross": "GEORGIA AVE/COLUMBIA ST",
-   "city": "CHATTANOOGA",
-   "zone": "101 B",
-   "priority": "PRI 1",
-   "lat": 35.043922,
-   "lon": -85.309345,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9843333",
    "sequence": "2026-12-02918",
    "type": "Check For A Hazard",
-   "status": "Stacked",
-   "status_at": "2026-12-03T01:50:30Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T01:49:42Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -187,7 +161,7 @@
    "lat": 35.230796,
    "lon": -85.174019,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -558,8 +532,8 @@
    "id": "9843284",
    "sequence": "2026-12-02873",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-03T01:56:49Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-03T02:06:49Z",
    "created": "2026-12-03T01:21:27Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -576,32 +550,6 @@
    "priority": "PRI 1",
    "lat": 35.051373,
    "lon": -85.150741,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843278",
-   "sequence": "2026-12-02868",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-03T01:44:52Z",
-   "created": "2026-12-03T01:17:30Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "364 NORTHGATE MALL DR",
-   "cross": "EXECUTIVE DR/MEADOW DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.127452,
-   "lon": -85.237341,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -706,32 +654,6 @@
    "priority": "PRI 1",
    "lat": 35.055053,
    "lon": -85.260131,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843221",
-   "sequence": "2026-12-02825",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-03T01:20:08Z",
-   "created": "2026-12-03T00:32:35Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7113 SHEPHERD VIEW CIR",
-   "cross": "SHEPHERD VIEW DR/SHEPHERD VIEW DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 03 CH A",
-   "priority": "PRI 1",
-   "lat": 35.056182,
-   "lon": -85.147802,
    "units": 1,
    "stacked": false,
    "notable": false
