@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-03T10:50:38+00:00",
+ "updated": "2026-12-03T10:55:38+00:00",
  "counts": {
-  "year": 381219,
-  "upstream_day": 143,
+  "year": 381226,
+  "upstream_day": 150,
   "day": 227,
   "day_basis": "midnight"
  },
- "raw_rows": 14,
+ "raw_rows": 13,
  "incidents": [
   {
    "id": "9843858",
    "sequence": "2026-12-03318",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T10:50:35Z",
+   "type": "Backup EMS Unit",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T10:50:35Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -27,7 +27,7 @@
    "cross": "MOUNTAIN CREEK RD/SIGNAL HILLS DR",
    "city": "CHATTANOOGA",
    "zone": "A5",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 35.09943,
    "lon": -85.327992,
    "units": 1,
@@ -38,8 +38,8 @@
    "id": "9843859",
    "sequence": "2026-12-03319",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T10:50:35Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T10:50:35Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -64,8 +64,8 @@
    "id": "9843856",
    "sequence": "2026-12-03315",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T10:50:29Z",
+   "status": "On Scene",
+   "status_at": "2026-12-03T10:53:46Z",
    "created": "2026-12-03T10:50:29Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -90,8 +90,8 @@
    "id": "9843857",
    "sequence": "2026-12-03316",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T10:50:29Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T10:50:29Z",
    "jurisdiction": "Highway 58 VFD",
    "agencies": [
@@ -116,8 +116,8 @@
    "id": "9843855",
    "sequence": "2026-12-03314",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T10:50:29Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T10:50:11Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -142,8 +142,8 @@
    "id": "9843853",
    "sequence": "2026-12-03317",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T10:50:35Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T10:49:31Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -243,53 +243,27 @@
    "notable": false
   },
   {
-   "id": "9843829",
-   "sequence": "2026-12-03294",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-03T10:41:14Z",
-   "created": "2026-12-03T10:29:53Z",
-   "jurisdiction": "Chattanooga PD",
+   "id": "9843816",
+   "sequence": "2026-12-03281",
+   "type": "Deceptive Practice",
+   "status": "Queued",
+   "status_at": "2026-12-03T10:54:10Z",
+   "created": "2026-12-03T10:20:08Z",
+   "jurisdiction": "Collegedale PD",
    "agencies": [
-    "Chattanooga PD"
+    "Collegedale PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "1905 HUFF PL",
-   "cross": "E 19TH ST/E 21ST ST",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 3",
-   "lat": 35.022904,
-   "lon": -85.286244,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843786",
-   "sequence": "2026-12-03263",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-03T10:29:13Z",
-   "created": "2026-12-03T09:45:08Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "825 RUNYAN DR",
-   "cross": "MUNDY ST/N RUNYAN DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 2",
-   "lat": 35.101687,
-   "lon": -85.321286,
+   "address": "9395 APISON PIKE",
+   "cross": "SWINYAR DR/OOLTEWAH RINGGOLD RD",
+   "city": "COLLEGEDALE",
+   "zone": "COLLEGEDALE WEST",
+   "priority": "PRI 4",
+   "lat": 35.060627,
+   "lon": -85.068478,
    "units": 1,
    "stacked": false,
    "notable": false
