@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-03T02:40:39+00:00",
+ "updated": "2026-12-03T02:45:39+00:00",
  "counts": {
-  "year": 380974,
+  "year": 380985,
   "upstream_day": 0,
-  "day": 1443,
+  "day": 1449,
   "day_basis": "midnight"
  },
- "raw_rows": 31,
+ "raw_rows": 28,
  "incidents": [
+  {
+   "id": "9843412",
+   "sequence": "2026-12-02974",
+   "type": "Noise Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-03T02:45:03Z",
+   "created": "2026-12-03T02:45:03Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8023 HIXSON PIKE",
+   "cross": "CRABTREE RD/LAKESIDE CIR",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 4",
+   "priority": "PRI 3",
+   "lat": 35.188505,
+   "lon": -85.168004,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9843405",
    "sequence": "2026-12-02967",
@@ -64,8 +90,8 @@
    "id": "9843404",
    "sequence": "2026-12-02966",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T02:39:53Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T02:39:15Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -82,32 +108,6 @@
    "priority": "PRI 1",
    "lat": 35.280336,
    "lon": -85.004946,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843401",
-   "sequence": "2026-12-02963",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-03T02:34:46Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "112 OYLER LN",
-   "cross": "HIGHWAY 153/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "2202",
-   "priority": "PRI 3",
-   "lat": 35.150966,
-   "lon": -85.250993,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -134,6 +134,32 @@
    "priority": "PRI 1",
    "lat": 35.150966,
    "lon": -85.250993,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843394",
+   "sequence": "2026-12-02961",
+   "type": "Well Being Check",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T02:34:31Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "520 S MOORE RD",
+   "cross": "ANDERSON AVE/MADONNA AVE",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 3",
+   "lat": 35.003839,
+   "lon": -85.232881,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -168,8 +194,8 @@
    "id": "9843395",
    "sequence": "2026-12-02959",
    "type": "Miscellaneous Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-03T02:33:34Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T02:33:08Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -243,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9843393",
-   "sequence": "2026-12-02954",
-   "type": "Supplemental Reports",
-   "status": "Enroute",
-   "status_at": "2026-12-03T02:33:49Z",
-   "created": "2026-12-03T02:30:15Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6128 WILDER RD",
-   "cross": "GLENRIDGE LN/CHARWOOD LN",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 4",
-   "lat": 35.160322,
-   "lon": -85.246026,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9843386",
    "sequence": "2026-12-02949",
    "type": "Brush Fire",
@@ -319,32 +319,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9843383",
-   "sequence": "2026-12-02947",
-   "type": "Unknown Trouble",
-   "status": "Enroute",
-   "status_at": "2026-12-03T02:32:31Z",
-   "created": "2026-12-03T02:26:10Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "100 MANUFACTURERS RD",
-   "cross": "VELMA ST/HWY 27 NB @ MANUFACTURERS RD - ON RAMP",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 1",
-   "lat": 35.06245,
-   "lon": -85.311692,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9843380",
@@ -420,32 +394,6 @@
    "priority": "PRI 4",
    "lat": 35.003845,
    "lon": -85.107431,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843354",
-   "sequence": "2026-12-02931",
-   "type": "Domestic Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-03T02:08:47Z",
-   "created": "2026-12-03T02:02:28Z",
-   "jurisdiction": "Red Bank PD",
-   "agencies": [
-    "Red Bank PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4300 FITEHAVEN DR",
-   "cross": "E MEADOWBROOK DR/NARRAGANSETTE AVE",
-   "city": "RED BANK",
-   "zone": "RED BANK 1",
-   "priority": "PRI 2",
-   "lat": 35.123256,
-   "lon": -85.281632,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -581,37 +529,11 @@
    "notable": false
   },
   {
-   "id": "9843323",
-   "sequence": "2026-12-02907",
-   "type": "Animal Call",
-   "status": "Enroute",
-   "status_at": "2026-12-03T01:49:13Z",
-   "created": "2026-12-03T01:44:30Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3917 WILSONIA AVE",
-   "cross": "SYLVAN AVE/MCGOWAN AVE",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 4",
-   "lat": 35.03463,
-   "lon": -85.232486,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9843317",
    "sequence": "2026-12-02902",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-03T02:22:53Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-03T02:42:44Z",
    "created": "2026-12-03T01:39:58Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
