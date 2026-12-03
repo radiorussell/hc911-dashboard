@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-03T21:40:43+00:00",
+ "updated": "2026-12-03T21:45:39+00:00",
  "counts": {
-  "year": 381952,
-  "upstream_day": 876,
-  "day": 1191,
+  "year": 381963,
+  "upstream_day": 887,
+  "day": 1192,
   "day_basis": "midnight"
  },
- "raw_rows": 41,
+ "raw_rows": 36,
  "incidents": [
   {
    "id": "9845226",
    "sequence": "2026-12-04282",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T21:39:28Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T21:39:28Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +38,8 @@
    "id": "9845227",
    "sequence": "2026-12-04283",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T21:39:28Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T21:39:28Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -56,6 +56,32 @@
    "priority": "PRI 1",
    "lat": 35.045222,
    "lon": -85.320215,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9845225",
+   "sequence": "2026-12-04284",
+   "type": "Sex Offense",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T21:39:12Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1020 RUNYAN DR",
+   "cross": "MUNDY ST/N RUNYAN DR",
+   "city": "CHATTANOOGA",
+   "zone": "A5",
+   "priority": "PRI 3",
+   "lat": 35.108153,
+   "lon": -85.317953,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -116,8 +142,8 @@
    "id": "9845221",
    "sequence": "2026-12-04279",
    "type": "AFA Dormitory",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T21:40:51Z",
    "created": "2026-12-03T21:37:07Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -243,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9845199",
-   "sequence": "2026-12-04261",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-03T21:23:32Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2863 SUCK CREEK RD",
-   "cross": "SUCK CREEK LN/UP THE CREEK TRL",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 1 B",
-   "priority": "PRI 4",
-   "lat": 35.123851,
-   "lon": -85.389925,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9845197",
    "sequence": "2026-12-04258",
    "type": "EMS CALL",
@@ -316,58 +316,6 @@
    "priority": "PRI 3",
    "lat": 35.091822,
    "lon": -85.306874,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845190",
-   "sequence": "2026-12-04256",
-   "type": "Harassment",
-   "status": "Enroute",
-   "status_at": "2026-12-03T21:32:12Z",
-   "created": "2026-12-03T21:22:31Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1347 ST THOMAS ST",
-   "cross": "No Cross Street/WRIGHT ST",
-   "city": "EAST RIDGE",
-   "zone": "ERPD EAST",
-   "priority": "PRI 4",
-   "lat": 34.992868,
-   "lon": -85.198276,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845192",
-   "sequence": "2026-12-04260",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-03T21:33:04Z",
-   "created": "2026-12-03T21:22:25Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "ST ELMO AVE / W 42ND ST",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 3",
-   "lat": 35.004766,
-   "lon": -85.328846,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -503,37 +451,11 @@
    "notable": false
   },
   {
-   "id": "9845175",
-   "sequence": "2026-12-04239",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T21:10:41Z",
-   "created": "2026-12-03T21:10:41Z",
-   "jurisdiction": "Soddy Daisy FD",
-   "agencies": [
-    "Soddy Daisy FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "222 SEQUOYAH RD",
-   "cross": "DAYTON PIKE/EXIT SEQUOYAH RD OFF RAMP SB",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY FD 1",
-   "priority": "PRI 2",
-   "lat": 35.250514,
-   "lon": -85.181454,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9845170",
    "sequence": "2026-12-04237",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T21:29:05Z",
+   "status": "Transporting",
+   "status_at": "2026-12-03T21:45:16Z",
    "created": "2026-12-03T21:08:52Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -558,8 +480,8 @@
    "id": "9845159",
    "sequence": "2026-12-04227",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-03T21:34:44Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-03T21:41:59Z",
    "created": "2026-12-03T21:04:43Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -605,32 +527,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9845141",
-   "sequence": "2026-12-04219",
-   "type": "Harassment",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-03T21:01:36Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2296 GUNBARREL RD",
-   "cross": "COMMONS BLVD/SHALLOWFORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 4",
-   "lat": 35.039818,
-   "lon": -85.149705,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9845146",
@@ -888,32 +784,6 @@
    "priority": "PRI 1",
    "lat": 34.999527,
    "lon": -85.31065,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845047",
-   "sequence": "2026-12-04145",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-03T21:06:20Z",
-   "created": "2026-12-03T20:16:15Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "12820 DAYTON PIKE",
-   "cross": "VISION RD/COLEMAN RD",
-   "city": "SODDY DAISY",
-   "zone": "MEDIC 02 SD B",
-   "priority": "PRI 1",
-   "lat": 35.32233,
-   "lon": -85.134611,
    "units": 1,
    "stacked": false,
    "notable": false
