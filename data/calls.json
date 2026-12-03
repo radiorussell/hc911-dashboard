@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-03T22:55:37+00:00",
+ "updated": "2026-12-03T23:00:39+00:00",
  "counts": {
   "year": 382047,
   "upstream_day": 971,
-  "day": 1293,
+  "day": 1298,
   "day_basis": "midnight"
  },
  "raw_rows": 36,
  "incidents": [
   {
+   "id": "9845377",
+   "sequence": "2026-12-04390",
+   "type": "Theft",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T22:56:22Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1110 MARKET ST",
+   "cross": "GEORGIA AVE/W 12TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A9",
+   "priority": "PRI 4",
+   "lat": 35.043244,
+   "lon": -85.309085,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9845371",
    "sequence": "2026-12-04385",
    "type": "Backup Other Agency",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T23:00:21Z",
    "created": "2026-12-03T22:49:21Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -142,8 +168,8 @@
    "id": "9845351",
    "sequence": "2026-12-04373",
    "type": "Harrassing Threats",
-   "status": "Stacked",
-   "status_at": "2026-12-03T22:38:51Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T22:38:01Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -161,7 +187,7 @@
    "lat": 35.04972,
    "lon": -85.305637,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -194,8 +220,8 @@
    "id": "9845342",
    "sequence": "2026-12-04363",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T22:37:31Z",
+   "status": "Transporting",
+   "status_at": "2026-12-03T22:59:47Z",
    "created": "2026-12-03T22:27:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -220,8 +246,8 @@
    "id": "9845340",
    "sequence": "2026-12-04365",
    "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2026-12-03T22:29:59Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T22:26:15Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -269,27 +295,27 @@
    "notable": false
   },
   {
-   "id": "9845334",
-   "sequence": "2026-12-04357",
-   "type": "Disorder Weapon Involve",
-   "status": "On Scene",
-   "status_at": "2026-12-03T22:28:56Z",
-   "created": "2026-12-03T22:24:49Z",
-   "jurisdiction": "Chattanooga PD",
+   "id": "9845336",
+   "sequence": "2026-12-04354",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-03T22:24:40Z",
+   "created": "2026-12-03T22:24:40Z",
+   "jurisdiction": "Chattanooga FD",
    "agencies": [
-    "Chattanooga PD"
+    "Chattanooga FD"
    ],
-   "agency_type": "Law",
+   "agency_type": "Fire",
    "agency_types": [
-    "Law"
+    "Fire"
    ],
-   "address": "604 W 13TH STREET CT",
-   "cross": "POPLAR ST/CYPRESS STREET CT",
+   "address": "6705 BALLARD DR",
+   "cross": "BALLARD PL/VADEN VILLAGE DR",
    "city": "CHATTANOOGA",
-   "zone": "A6",
-   "priority": "PRI 1",
-   "lat": 35.041816,
-   "lon": -85.316617,
+   "zone": "801 A",
+   "priority": "PRI 2",
+   "lat": 35.041281,
+   "lon": -85.171521,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -314,32 +340,6 @@
    "city": "CHATTANOOGA",
    "zone": "C6",
    "priority": "PRI 3",
-   "lat": 35.041281,
-   "lon": -85.171521,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845336",
-   "sequence": "2026-12-04354",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T22:24:40Z",
-   "created": "2026-12-03T22:24:40Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6705 BALLARD DR",
-   "cross": "BALLARD PL/VADEN VILLAGE DR",
-   "city": "CHATTANOOGA",
-   "zone": "801 A",
-   "priority": "PRI 2",
    "lat": 35.041281,
    "lon": -85.171521,
    "units": 1,
@@ -581,32 +581,6 @@
    "notable": false
   },
   {
-   "id": "9845302",
-   "sequence": "2026-12-04327",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T22:18:54Z",
-   "created": "2026-12-03T22:14:01Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4300 N ACCESS RD",
-   "cross": "MEMPHIS DR/EXIT N ACCESS RD W ON RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "1602 A",
-   "priority": "PRI 1",
-   "lat": 35.11285,
-   "lon": -85.253446,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9845298",
    "sequence": "2026-12-04325",
    "type": "EMS CALL",
@@ -661,7 +635,7 @@
   {
    "id": "9845294",
    "sequence": "2026-12-04323",
-   "type": "Harassment",
+   "type": "Disorder",
    "status": "Enroute",
    "status_at": "2026-12-03T22:47:10Z",
    "created": "2026-12-03T22:10:16Z",
@@ -677,7 +651,7 @@
    "cross": "JEROME AVE/CALHOUN AVE",
    "city": "CHATTANOOGA",
    "zone": "B7A",
-   "priority": "PRI 4",
+   "priority": "PRI 3",
    "lat": 35.00176,
    "lon": -85.294258,
    "units": 1,
@@ -914,6 +888,32 @@
    "priority": "PRI 4",
    "lat": 35.081783,
    "lon": -85.26321,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9844697",
+   "sequence": "2026-12-03913",
+   "type": "Animal Call",
+   "status": "Queued",
+   "status_at": "2026-12-03T22:58:07Z",
+   "created": "2026-12-03T18:11:13Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5600 LAKE RESORT TER",
+   "cross": "LAKE RESORT DR/LAKESHORE LN",
+   "city": "CHATTANOOGA",
+   "zone": "A2",
+   "priority": "PRI 4",
+   "lat": 35.108905,
+   "lon": -85.216324,
    "units": 1,
    "stacked": false,
    "notable": false
