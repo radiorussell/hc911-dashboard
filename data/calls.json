@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-03T03:00:38+00:00",
+ "updated": "2026-12-03T03:05:38+00:00",
  "counts": {
-  "year": 380994,
+  "year": 381002,
   "upstream_day": 0,
-  "day": 1463,
+  "day": 1469,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 27,
  "incidents": [
+  {
+   "id": "9843434",
+   "sequence": "2026-12-02994",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-03T03:02:40Z",
+   "created": "2026-12-03T03:02:30Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4011 RINGGOLD RD",
+   "cross": "JOHN ROSS RD/BELVOIR AVE",
+   "city": "EAST RIDGE",
+   "zone": "ERPD WEST",
+   "priority": "PRI 3",
+   "lat": 34.998014,
+   "lon": -85.249079,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843435",
+   "sequence": "2026-12-02993",
+   "type": "MVC Unknown Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T03:02:17Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3833 LIGHTFOOT MILL RD",
+   "cross": "DEERFOOT DR/BYRD AVE",
+   "city": "CHATTANOOGA",
+   "zone": "C5",
+   "priority": "PRI 1",
+   "lat": 35.07135,
+   "lon": -85.207895,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843436",
+   "sequence": "2026-12-02991",
+   "type": "Noise Complaint",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T03:01:49Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "JENKINS RD / E BRAINERD RD",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 3",
+   "lat": 35.008531,
+   "lon": -85.153223,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843431",
+   "sequence": "2026-12-02989",
+   "type": "Fire Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-03T03:00:38Z",
+   "created": "2026-12-03T03:00:38Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "6708 RINGGOLD RD",
+   "cross": "CAMP JORDAN PKWY/FRAWLEY RD",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 2",
+   "priority": "PRI 3",
+   "lat": 34.989554,
+   "lon": -85.198923,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9843430",
    "sequence": "2026-12-02988",
@@ -38,8 +142,8 @@
    "id": "9843429",
    "sequence": "2026-12-02987",
    "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-03T02:59:12Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T02:59:04Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -65,7 +169,7 @@
    "sequence": "2026-12-02985",
    "type": "Miscellaneous Complaint",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-03T03:03:51Z",
    "created": "2026-12-03T02:55:56Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -87,37 +191,11 @@
    "notable": false
   },
   {
-   "id": "9843427",
-   "sequence": "2026-12-02984",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T02:54:48Z",
-   "created": "2026-12-03T02:54:48Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1160 TOWNE HILLS DR",
-   "cross": "WINDING LN/TOWNE HILLS LN",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 3",
-   "lat": 35.148062,
-   "lon": -85.246932,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9843423",
    "sequence": "2026-12-02982",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-03T02:59:58Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-03T03:04:31Z",
    "created": "2026-12-03T02:54:02Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -134,32 +212,6 @@
    "priority": "PRI 1",
    "lat": 35.148062,
    "lon": -85.246932,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843420",
-   "sequence": "2026-12-02978",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T02:54:27Z",
-   "created": "2026-12-03T02:50:45Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "520 S MOORE RD",
-   "cross": "ANDERSON AVE/MADONNA AVE",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 35.003839,
-   "lon": -85.232881,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -191,27 +243,27 @@
    "notable": false
   },
   {
-   "id": "9843405",
-   "sequence": "2026-12-02967",
+   "id": "9843420",
+   "sequence": "2026-12-02978",
    "type": "EMS CALL",
    "status": "On Scene",
-   "status_at": "2026-12-03T02:50:22Z",
-   "created": "2026-12-03T02:39:53Z",
-   "jurisdiction": "Highway 58 VFD",
+   "status_at": "2026-12-03T02:54:27Z",
+   "created": "2026-12-03T02:50:45Z",
+   "jurisdiction": "Hamilton Co EMS",
    "agencies": [
-    "Highway 58 VFD"
+    "Hamilton Co EMS"
    ],
-   "agency_type": "Fire",
+   "agency_type": "EMS",
    "agency_types": [
-    "Fire"
+    "EMS"
    ],
-   "address": "7452 RABBIT LN",
-   "cross": "DOLLY POND RD/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 4",
-   "priority": "PRI 2",
-   "lat": 35.280336,
-   "lon": -85.004946,
+   "address": "520 S MOORE RD",
+   "cross": "ANDERSON AVE/MADONNA AVE",
+   "city": "EAST RIDGE",
+   "zone": "MEDIC 16 ER",
+   "priority": "PRI 1",
+   "lat": 35.003839,
+   "lon": -85.232881,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -477,32 +529,6 @@
    "notable": false
   },
   {
-   "id": "9843326",
-   "sequence": "2026-12-02910",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-03T02:40:32Z",
-   "created": "2026-12-03T01:46:45Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "13406 CINDY DR",
-   "cross": "N SHORE ACRES RD/LISA LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 02 HC A",
-   "priority": "PRI 1",
-   "lat": 35.313525,
-   "lon": -85.077332,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9843317",
    "sequence": "2026-12-02902",
    "type": "EMS CALL",
@@ -532,7 +558,7 @@
    "id": "9843311",
    "sequence": "2026-12-02898",
    "type": "Miscellaneous Complaint",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-03T01:36:55Z",
    "created": "2026-12-03T01:36:44Z",
    "jurisdiction": "Chattanooga PD",
@@ -551,7 +577,7 @@
    "lat": 35.021845,
    "lon": -85.19408,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
