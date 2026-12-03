@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-03T02:15:37+00:00",
+ "updated": "2026-12-03T02:20:37+00:00",
  "counts": {
   "year": 380958,
   "upstream_day": 0,
-  "day": 1412,
+  "day": 1417,
   "day_basis": "midnight"
  },
- "raw_rows": 29,
+ "raw_rows": 26,
  "incidents": [
+  {
+   "id": "9843379",
+   "sequence": "2026-12-02942",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-03T02:20:11Z",
+   "created": "2026-12-03T02:19:28Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7314 NOAH REID RD",
+   "cross": "BRICKHOUSE RD/DELMAR LN",
+   "city": "CHATTANOOGA",
+   "zone": "C6",
+   "priority": "PRI 3",
+   "lat": 35.059295,
+   "lon": -85.176732,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843377",
+   "sequence": "2026-12-02940",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-03T02:19:39Z",
+   "created": "2026-12-03T02:18:53Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5543 VINCENT RD",
+   "cross": "RIVER RUN DR/BLUFF VIEW CIR",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 5",
+   "priority": "PRI 3",
+   "lat": 35.144602,
+   "lon": -85.159313,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9843358",
    "sequence": "2026-12-02937",
@@ -85,32 +137,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9843340",
-   "sequence": "2026-12-02924",
-   "type": "Not Endangered",
-   "status": "Enroute",
-   "status_at": "2026-12-03T02:15:24Z",
-   "created": "2026-12-03T01:54:29Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3208 BON AIR CIR",
-   "cross": "LINE ST/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 2",
-   "lat": 35.041496,
-   "lon": -85.246749,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9843343",
@@ -243,37 +269,11 @@
    "notable": false
   },
   {
-   "id": "9843328",
-   "sequence": "2026-12-02911",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T01:57:51Z",
-   "created": "2026-12-03T01:47:06Z",
-   "jurisdiction": "Sale Creek VFD",
-   "agencies": [
-    "Sale Creek VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "13406 CINDY DR",
-   "cross": "N SHORE ACRES RD/LISA LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "SALE CREEK FD",
-   "priority": "PRI 2",
-   "lat": 35.313525,
-   "lon": -85.077332,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9843326",
    "sequence": "2026-12-02910",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T02:01:16Z",
+   "status": "Transporting",
+   "status_at": "2026-12-03T02:19:53Z",
    "created": "2026-12-03T01:46:45Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -425,58 +425,6 @@
    "notable": false
   },
   {
-   "id": "9843309",
-   "sequence": "2026-12-02895",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T01:34:47Z",
-   "created": "2026-12-03T01:34:47Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6574 E BRAINERD RD",
-   "cross": "BENHAM DR/PREMIER DR",
-   "city": "CHATTANOOGA",
-   "zone": "802 C",
-   "priority": "PRI 1",
-   "lat": 35.018333,
-   "lon": -85.189464,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843308",
-   "sequence": "2026-12-02894",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T01:46:59Z",
-   "created": "2026-12-03T01:34:47Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6574 E BRAINERD RD",
-   "cross": "BENHAM DR/PREMIER DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.018333,
-   "lon": -85.189464,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9843291",
    "sequence": "2026-12-02881",
    "type": "EMS CALL",
@@ -498,32 +446,6 @@
    "priority": "PRI 1",
    "lat": 35.016987,
    "lon": -85.162166,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843292",
-   "sequence": "2026-12-02879",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-03T01:53:48Z",
-   "created": "2026-12-03T01:24:42Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "9449 DAYTON PIKE",
-   "cross": "HARRISON LN/PORTER ST",
-   "city": "SODDY DAISY",
-   "zone": "MEDIC 12 SD F",
-   "priority": "PRI 1",
-   "lat": 35.239267,
-   "lon": -85.19815,
    "units": 1,
    "stacked": false,
    "notable": false
