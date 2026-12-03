@@ -1,20 +1,46 @@
 {
- "updated": "2026-12-03T18:05:38+00:00",
+ "updated": "2026-12-03T18:10:38+00:00",
  "counts": {
   "year": 381659,
   "upstream_day": 583,
-  "day": 806,
+  "day": 815,
   "day_basis": "midnight"
  },
- "raw_rows": 41,
+ "raw_rows": 36,
  "incidents": [
   {
-   "id": "9844678",
-   "sequence": "2026-12-03897",
-   "type": "EMS CALL",
+   "id": "9844692",
+   "sequence": "2026-12-03907",
+   "type": "Auto Theft",
    "status": "Queued",
-   "status_at": "2026-12-03T18:04:45Z",
-   "created": "2026-12-03T18:04:45Z",
+   "status_at": "2026-12-03T18:09:40Z",
+   "created": "2026-12-03T18:09:40Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2220 E 23RD ST",
+   "cross": "4TH AVE/S LYERLY ST",
+   "city": "CHATTANOOGA",
+   "zone": "B6A",
+   "priority": "PRI 4",
+   "lat": 35.017041,
+   "lon": -85.278393,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9844690",
+   "sequence": "2026-12-03906",
+   "type": "Backup EMS Unit",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T18:09:32Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
     "Hamilton Co SO"
@@ -27,9 +53,35 @@
    "cross": "No Cross Street/BAKER RD",
    "city": "HAMILTON COUNTY",
    "zone": "EAST 7",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 35.36737,
    "lon": -85.016959,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9844682",
+   "sequence": "2026-12-03900",
+   "type": "Theft",
+   "status": "Queued",
+   "status_at": "2026-12-03T18:06:23Z",
+   "created": "2026-12-03T18:06:23Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1101 W 40TH ST",
+   "cross": "PIROLA ST/TENNESSEE AVE",
+   "city": "CHATTANOOGA",
+   "zone": "A12",
+   "priority": "PRI 4",
+   "lat": 35.008629,
+   "lon": -85.321871,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +142,8 @@
    "id": "9844673",
    "sequence": "2026-12-03893",
    "type": "Missing Juv Not 21",
-   "status": "Queued",
-   "status_at": "2026-12-03T18:02:45Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T18:02:26Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -116,8 +168,8 @@
    "id": "9844672",
    "sequence": "2026-12-03891",
    "type": "Backup EMS Unit",
-   "status": "Queued",
-   "status_at": "2026-12-03T18:02:00Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T18:02:00Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -243,32 +295,6 @@
    "notable": false
   },
   {
-   "id": "9844662",
-   "sequence": "2026-12-03882",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T17:58:02Z",
-   "created": "2026-12-03T17:58:02Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "725 E 48TH ST",
-   "cross": "WILSON RD/JEFFERY LN",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 3",
-   "lat": 34.992863,
-   "lon": -85.305707,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9844660",
    "sequence": "2026-12-03881",
    "type": "EMS CALL",
@@ -290,32 +316,6 @@
    "priority": "PRI 1",
    "lat": 34.992863,
    "lon": -85.305707,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9844654",
-   "sequence": "2026-12-03877",
-   "type": "Theft",
-   "status": "Queued",
-   "status_at": "2026-12-03T17:55:41Z",
-   "created": "2026-12-03T17:54:33Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3604 BRAINERD RD",
-   "cross": "S GERMANTOWN RD/ORIOLE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 4",
-   "lat": 35.023303,
-   "lon": -85.245707,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -428,8 +428,8 @@
    "id": "9844643",
    "sequence": "2026-12-03868",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T18:07:00Z",
    "created": "2026-12-03T17:48:15Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -503,32 +503,6 @@
    "notable": false
   },
   {
-   "id": "9844625",
-   "sequence": "2026-12-03852",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T17:38:53Z",
-   "created": "2026-12-03T17:38:53Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8814 SNOW HILL RD",
-   "cross": "PADGETT LN/MAHAN GAP RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 4",
-   "priority": "PRI 3",
-   "lat": 35.172288,
-   "lon": -85.054778,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9844624",
    "sequence": "2026-12-03851",
    "type": "EMS CALL",
@@ -550,32 +524,6 @@
    "priority": "PRI 1",
    "lat": 35.172288,
    "lon": -85.054778,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9844618",
-   "sequence": "2026-12-03846",
-   "type": "Theft",
-   "status": "On Scene",
-   "status_at": "2026-12-03T17:47:57Z",
-   "created": "2026-12-03T17:37:01Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "PRATER RD / MARIETTA ST",
-   "cross": "",
-   "city": "EAST RIDGE",
-   "zone": "ERPD EAST",
-   "priority": "PRI 4",
-   "lat": 34.988015,
-   "lon": -85.216443,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -636,8 +584,8 @@
    "id": "9844592",
    "sequence": "2026-12-03830",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-03T17:56:30Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-03T18:10:05Z",
    "created": "2026-12-03T17:28:31Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -654,32 +602,6 @@
    "priority": "PRI 1",
    "lat": 35.026094,
    "lon": -85.313742,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9844593",
-   "sequence": "2026-12-03829",
-   "type": "Deceptive Practice",
-   "status": "On Scene",
-   "status_at": "2026-12-03T18:01:50Z",
-   "created": "2026-12-03T17:28:23Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1700 CHAMBERLAIN AVE",
-   "cross": "S HICKORY ST/S HAWTHORNE ST",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 4",
-   "lat": 35.035026,
-   "lon": -85.278322,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -714,8 +636,8 @@
    "id": "9844582",
    "sequence": "2026-12-03822",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-03T17:48:25Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-03T18:08:07Z",
    "created": "2026-12-03T17:22:33Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -740,8 +662,8 @@
    "id": "9844577",
    "sequence": "2026-12-03818",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-03T18:02:06Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-03T18:09:05Z",
    "created": "2026-12-03T17:19:25Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -841,32 +763,6 @@
    "notable": false
   },
   {
-   "id": "9844500",
-   "sequence": "2026-12-03759",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-03T17:10:41Z",
-   "created": "2026-12-03T16:26:45Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "340 WATER ST",
-   "cross": "CHANDLER PL/CHANDLER AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.007779,
-   "lon": -85.314873,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9844496",
    "sequence": "2026-12-03755",
    "type": "EMS CALL",
@@ -896,8 +792,8 @@
    "id": "9844493",
    "sequence": "2026-12-03754",
    "type": "Deceptive Practice",
-   "status": "Queued",
-   "status_at": "2026-12-03T16:24:41Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T16:23:53Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -914,32 +810,6 @@
    "priority": "PRI 4",
    "lat": 35.04428,
    "lon": -85.224166,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9844487",
-   "sequence": "2026-12-03748",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-03T17:35:22Z",
-   "created": "2026-12-03T16:21:34Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "9510 POOLSIDE DR",
-   "cross": "SKI CLUB RD/SKI CLUB RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 01 HC",
-   "priority": "PRI 1",
-   "lat": 35.214975,
-   "lon": -85.074577,
    "units": 1,
    "stacked": false,
    "notable": false
