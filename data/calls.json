@@ -1,13 +1,143 @@
 {
- "updated": "2026-12-03T13:05:38+00:00",
+ "updated": "2026-12-03T13:10:38+00:00",
  "counts": {
   "year": 381302,
   "upstream_day": 226,
-  "day": 328,
+  "day": 342,
   "day_basis": "midnight"
  },
- "raw_rows": 16,
+ "raw_rows": 20,
  "incidents": [
+  {
+   "id": "9844043",
+   "sequence": "2026-12-03434",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-03T13:09:29Z",
+   "created": "2026-12-03T13:09:29Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5798 HIXSON HOME PL",
+   "cross": "OLD HIXSON PIKE/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "1102",
+   "priority": "PRI 2",
+   "lat": 35.152001,
+   "lon": -85.226459,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9844042",
+   "sequence": "2026-12-03433",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-03T13:09:29Z",
+   "created": "2026-12-03T13:09:29Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5798 HIXSON HOME PL",
+   "cross": "OLD HIXSON PIKE/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 3",
+   "lat": 35.152001,
+   "lon": -85.226459,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9844040",
+   "sequence": "2026-12-03432",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-03T13:09:29Z",
+   "created": "2026-12-03T13:09:07Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5798 HIXSON HOME PL",
+   "cross": "OLD HIXSON PIKE/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 04 CH A",
+   "priority": "PRI 1",
+   "lat": 35.152001,
+   "lon": -85.226459,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9844036",
+   "sequence": "2026-12-03431",
+   "type": "Police Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T13:07:00Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "100 MANUFACTURERS RD",
+   "cross": "VELMA ST/HWY 27 NB @ MANUFACTURERS RD - ON RAMP",
+   "city": "CHATTANOOGA",
+   "zone": "A7",
+   "priority": "PRI 3",
+   "lat": 35.06245,
+   "lon": -85.311692,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9844035",
+   "sequence": "2026-12-03427",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-03T13:06:32Z",
+   "created": "2026-12-03T13:06:18Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "MOUNTAIN BREEZE DR / HIDDEN MOUNTAIN DR",
+   "cross": "",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 1",
+   "priority": "PRI 3",
+   "lat": 35.019523,
+   "lon": -85.108668,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9844026",
    "sequence": "2026-12-03420",
@@ -38,8 +168,8 @@
    "id": "9844025",
    "sequence": "2026-12-03419",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T13:08:25Z",
    "created": "2026-12-03T12:55:34Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -91,7 +221,7 @@
    "sequence": "2026-12-03417",
    "type": "Theft",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-03T13:07:09Z",
    "created": "2026-12-03T12:54:21Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -194,8 +324,8 @@
    "id": "9844007",
    "sequence": "2026-12-03404",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-03T12:58:13Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-03T13:08:48Z",
    "created": "2026-12-03T12:39:22Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -316,32 +446,6 @@
    "priority": "PRI 4",
    "lat": 35.224025,
    "lon": -85.226725,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843965",
-   "sequence": "2026-12-03376",
-   "type": "Theft From a Vehicle",
-   "status": "Enroute",
-   "status_at": "2026-12-03T12:20:50Z",
-   "created": "2026-12-03T12:01:25Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3903 MEADOW LN",
-   "cross": "HARRISON PIKE/GRACE AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B1 A",
-   "priority": "PRI 4",
-   "lat": 35.081339,
-   "lon": -85.235927,
    "units": 1,
    "stacked": false,
    "notable": false
