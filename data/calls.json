@@ -1,61 +1,87 @@
 {
- "updated": "2026-12-03T23:05:37+00:00",
+ "updated": "2026-12-03T23:10:39+00:00",
  "counts": {
   "year": 382055,
   "upstream_day": 979,
-  "day": 1303,
+  "day": 1311,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 35,
  "incidents": [
   {
-   "id": "9845386",
-   "sequence": "2026-12-04394",
-   "type": "EMS CALL",
+   "id": "9845396",
+   "sequence": "2026-12-04403",
+   "type": "Fire Out With (SIA)",
    "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-03T23:04:02Z",
-   "jurisdiction": "Hamilton Co EMS",
+   "status_at": "2026-12-03T23:10:30Z",
+   "created": "2026-12-03T23:10:30Z",
+   "jurisdiction": "Soddy Daisy FD",
    "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2107 E 26TH ST",
-   "cross": "2ND AVE/4TH AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.01407,
-   "lon": -85.28258,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845387",
-   "sequence": "2026-12-04395",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T23:04:02Z",
-   "created": "2026-12-03T23:04:02Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
+    "Soddy Daisy FD"
    ],
    "agency_type": "Fire",
    "agency_types": [
     "Fire"
    ],
-   "address": "2107 E 26TH ST",
-   "cross": "2ND AVE/4TH AVE",
+   "address": "1087 HARBOR LANDING DR",
+   "cross": "No Cross Street/HARBOR POINT DR",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY FD 2",
+   "priority": "PRI 3",
+   "lat": 35.275174,
+   "lon": -85.138397,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9845391",
+   "sequence": "2026-12-04398",
+   "type": "Disorder",
+   "status": "On Scene",
+   "status_at": "2026-12-03T23:08:45Z",
+   "created": "2026-12-03T23:05:14Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2615 LONG ST",
+   "cross": "W 26TH ST/W 27TH ST",
    "city": "CHATTANOOGA",
-   "zone": "902",
-   "priority": "PRI 2",
-   "lat": 35.01407,
-   "lon": -85.28258,
+   "zone": "A10",
+   "priority": "PRI 3",
+   "lat": 35.025978,
+   "lon": -85.314322,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9845388",
+   "sequence": "2026-12-04400",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T23:04:45Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "9035 - 9049 LEE HWY",
+   "cross": "ARTESIAN CIR/WEIR WAY",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.085358,
+   "lon": -85.065781,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +90,8 @@
    "id": "9845384",
    "sequence": "2026-12-04393",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T23:01:41Z",
+   "status": "Enroute",
+   "status_at": "2026-12-03T23:09:27Z",
    "created": "2026-12-03T23:01:36Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -134,32 +160,6 @@
    "priority": "PRI 4",
    "lat": 35.043244,
    "lon": -85.309085,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845371",
-   "sequence": "2026-12-04385",
-   "type": "Backup Other Agency",
-   "status": "On Scene",
-   "status_at": "2026-12-03T23:00:21Z",
-   "created": "2026-12-03T22:49:21Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "106 DEVEL LN",
-   "cross": "HAMILTON AVE/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "A4 A",
-   "priority": "PRI 2",
-   "lat": 35.077242,
-   "lon": -85.307102,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -324,8 +324,8 @@
    "id": "9845337",
    "sequence": "2026-12-04359",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T23:09:15Z",
    "created": "2026-12-03T22:25:07Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -682,32 +682,6 @@
    "lon": -85.308832,
    "units": 1,
    "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9845294",
-   "sequence": "2026-12-04323",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": "2026-12-03T22:47:10Z",
-   "created": "2026-12-03T22:10:16Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1501 E 37TH ST",
-   "cross": "JEROME AVE/CALHOUN AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B7A",
-   "priority": "PRI 3",
-   "lat": 35.00176,
-   "lon": -85.294258,
-   "units": 1,
-   "stacked": false,
    "notable": false
   },
   {
