@@ -1,18 +1,44 @@
 {
- "updated": "2026-12-03T06:30:46+00:00",
+ "updated": "2026-12-03T06:35:38+00:00",
  "counts": {
-  "year": 381120,
-  "upstream_day": 44,
-  "day": 60,
+  "year": 381124,
+  "upstream_day": 48,
+  "day": 66,
   "day_basis": "midnight"
  },
- "raw_rows": 14,
+ "raw_rows": 12,
  "incidents": [
+  {
+   "id": "9843659",
+   "sequence": "2026-12-03158",
+   "type": "Narcotics Violation",
+   "status": "Queued",
+   "status_at": "2026-12-03T06:33:48Z",
+   "created": "2026-12-03T06:33:45Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2525 DE SALES AVE",
+   "cross": "PARKWOOD AVE/KILMER ST",
+   "city": "CHATTANOOGA",
+   "zone": "B4",
+   "priority": "PRI 3",
+   "lat": 35.041707,
+   "lon": -85.260666,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9843653",
    "sequence": "2026-12-03152",
    "type": "Supplemental Reports",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-03T06:24:48Z",
    "created": "2026-12-03T06:24:48Z",
    "jurisdiction": "Chattanooga PD",
@@ -31,33 +57,7 @@
    "lat": 35.063253,
    "lon": -85.3083,
    "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843643",
-   "sequence": "2026-12-03145",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T06:09:32Z",
-   "created": "2026-12-03T05:57:10Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9212 OLD HIXSON PIKE",
-   "cross": "DALLAS PL/CHIMNEY HILLS DR",
-   "city": "LAKESITE",
-   "zone": "WEST 5 LAKESITE",
-   "priority": "PRI 1",
-   "lat": 35.204274,
-   "lon": -85.136197,
-   "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -90,8 +90,8 @@
    "id": "9843641",
    "sequence": "2026-12-03144",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T06:06:53Z",
+   "status": "Transporting",
+   "status_at": "2026-12-03T06:31:57Z",
    "created": "2026-12-03T05:56:23Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -165,32 +165,6 @@
    "notable": false
   },
   {
-   "id": "9843625",
-   "sequence": "2026-12-03134",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T05:48:14Z",
-   "created": "2026-12-03T05:44:26Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2010 N CHAMBERLAIN AVE",
-   "cross": "MCRAE ST/INFANTRY RD",
-   "city": "CHATTANOOGA",
-   "zone": "407",
-   "priority": "PRI 1",
-   "lat": 35.058367,
-   "lon": -85.2526,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9843623",
    "sequence": "2026-12-03132",
    "type": "EMS CALL",
@@ -212,32 +186,6 @@
    "priority": "PRI 1",
    "lat": 35.058367,
    "lon": -85.2526,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843616",
-   "sequence": "2026-12-03126",
-   "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": "2026-12-03T05:40:38Z",
-   "created": "2026-12-03T05:31:55Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8214 HALE RD",
-   "cross": "CENTRAL DR/STORYVALE LN",
-   "city": "LAKESITE",
-   "zone": "WEST 5 LAKESITE",
-   "priority": "PRI 2",
-   "lat": 35.200979,
-   "lon": -85.168798,
    "units": 1,
    "stacked": false,
    "notable": false
