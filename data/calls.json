@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-03T20:30:38+00:00",
+ "updated": "2026-12-03T20:35:37+00:00",
  "counts": {
-  "year": 381854,
-  "upstream_day": 778,
-  "day": 1069,
+  "year": 381862,
+  "upstream_day": 786,
+  "day": 1074,
   "day_basis": "midnight"
  },
- "raw_rows": 42,
+ "raw_rows": 37,
  "incidents": [
+  {
+   "id": "9845082",
+   "sequence": "2026-12-04166",
+   "type": "AFA Residential",
+   "status": "Queued",
+   "status_at": "2026-12-03T20:35:26Z",
+   "created": "2026-12-03T20:34:55Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "3210 THROUGH ST",
+   "cross": "GREENWOOD RD/MOSS DR",
+   "city": "CHATTANOOGA",
+   "zone": "1501",
+   "priority": "PRI 1",
+   "lat": 35.045385,
+   "lon": -85.243289,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9845076",
+   "sequence": "2026-12-04162",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-03T20:30:58Z",
+   "created": "2026-12-03T20:30:48Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6810 ROBIN DR",
+   "cross": "HICKORY VALLEY RD/ROBIN GLEN DR",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.053583,
+   "lon": -85.16131,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9845074",
    "sequence": "2026-12-04160",
@@ -90,8 +142,8 @@
    "id": "9845069",
    "sequence": "2026-12-04155",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T20:33:36Z",
    "created": "2026-12-03T20:27:03Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -108,32 +160,6 @@
    "priority": "PRI 3",
    "lat": 35.01868,
    "lon": -85.321184,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845064",
-   "sequence": "2026-12-04154",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-03T20:26:26Z",
-   "created": "2026-12-03T20:26:18Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6810 ROBIN DR",
-   "cross": "HICKORY VALLEY RD/ROBIN GLEN DR",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.053583,
-   "lon": -85.16131,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -403,7 +429,7 @@
    "sequence": "2026-12-04135",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-03T20:34:45Z",
    "created": "2026-12-03T20:10:24Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -428,8 +454,8 @@
    "id": "9845030",
    "sequence": "2026-12-04134",
    "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-03T20:09:43Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T20:08:58Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -454,8 +480,8 @@
    "id": "9845020",
    "sequence": "2026-12-04131",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T20:34:00Z",
    "created": "2026-12-03T20:06:19Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -763,32 +789,6 @@
    "notable": false
   },
   {
-   "id": "9844893",
-   "sequence": "2026-12-04051",
-   "type": "Animal Call",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-03T19:25:55Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "212 N HICKORY ST",
-   "cross": "VINE ST/E 5TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 4",
-   "lat": 35.039053,
-   "lon": -85.276094,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9844870",
    "sequence": "2026-12-04038",
    "type": "Miscellaneous Complaint",
@@ -810,58 +810,6 @@
    "priority": "PRI 4",
    "lat": 35.081783,
    "lon": -85.26321,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9844851",
-   "sequence": "2026-12-04028",
-   "type": "Property",
-   "status": "Stacked",
-   "status_at": "2026-12-03T19:13:40Z",
-   "created": "2026-12-03T19:12:47Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4108 FAGAN ST",
-   "cross": "E 41ST ST/E 42ND ST",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 4",
-   "lat": 35.001786,
-   "lon": -85.309529,
-   "units": 1,
-   "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9844849",
-   "sequence": "2026-12-04023",
-   "type": "Backup Other Agency",
-   "status": "On Scene",
-   "status_at": "2026-12-03T19:25:35Z",
-   "created": "2026-12-03T19:12:26Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2803 E 45TH ST",
-   "cross": "DODDS AVE/12TH AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B9",
-   "priority": "PRI 2",
-   "lat": 34.990669,
-   "lon": -85.286431,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -919,32 +867,6 @@
    "notable": false
   },
   {
-   "id": "9844805",
-   "sequence": "2026-12-03996",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-03T19:56:09Z",
-   "created": "2026-12-03T18:55:33Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5798 HIXSON HOME PL",
-   "cross": "OLD HIXSON PIKE/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.152001,
-   "lon": -85.226459,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9844697",
    "sequence": "2026-12-03913",
    "type": "Animal Call",
@@ -966,32 +888,6 @@
    "priority": "PRI 4",
    "lat": 35.108905,
    "lon": -85.216324,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9844696",
-   "sequence": "2026-12-03910",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-03T19:16:47Z",
-   "created": "2026-12-03T18:10:59Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "701 SEQUOYAH RD",
-   "cross": "SUNSET VALLEY DR/W RIDGE TRAIL RD",
-   "city": "SODDY DAISY",
-   "zone": "MEDIC 12 SD F",
-   "priority": "PRI 1",
-   "lat": 35.233251,
-   "lon": -85.174425,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -1021,32 +917,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9844406",
-   "sequence": "2026-12-03699",
-   "type": "Assault EMS Needed",
-   "status": "Enroute",
-   "status_at": "2026-12-03T15:51:21Z",
-   "created": "2026-12-03T15:51:21Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5505 BRAINERD RD",
-   "cross": "SPRING CREEK RD/EASTGATE LOOP",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 1",
-   "lat": 35.010725,
-   "lon": -85.219474,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9844194",
