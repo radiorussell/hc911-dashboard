@@ -1,19 +1,97 @@
 {
- "updated": "2026-12-03T15:15:39+00:00",
+ "updated": "2026-12-03T15:20:41+00:00",
  "counts": {
   "year": 381466,
   "upstream_day": 390,
-  "day": 540,
+  "day": 551,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 27,
  "incidents": [
+  {
+   "id": "9844324",
+   "sequence": "2026-12-03643",
+   "type": "ROAD CLOSURE",
+   "status": "Queued",
+   "status_at": "2026-12-03T15:20:17Z",
+   "created": "2026-12-03T15:19:53Z",
+   "jurisdiction": "HC911",
+   "agencies": [
+    "HC911"
+   ],
+   "agency_type": "HC911",
+   "agency_types": [
+    "HC911"
+   ],
+   "address": "1517 TOMBRAS AVE",
+   "cross": "ESTERBROOK DR/DUVAL ST",
+   "city": "EAST RIDGE",
+   "zone": "HC911",
+   "priority": "",
+   "lat": 34.994519,
+   "lon": -85.242501,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9844332",
+   "sequence": "2026-12-03641",
+   "type": "Miscellaneous Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-03T15:19:47Z",
+   "created": "2026-12-03T15:19:37Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6653 PALMS CT",
+   "cross": "GREENWAY DR/N CONCORD RD",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 4",
+   "lat": 35.022397,
+   "lon": -85.173573,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9844330",
+   "sequence": "2026-12-03640",
+   "type": "Unknown 911",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T15:18:49Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3715 4TH AVE",
+   "cross": "E 37TH ST/E 39TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "B9",
+   "priority": "PRI 3",
+   "lat": 34.999783,
+   "lon": -85.289483,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9844314",
    "sequence": "2026-12-03632",
    "type": "Harassment",
-   "status": "Queued",
-   "status_at": "2026-12-03T15:14:27Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T15:12:43Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,7 +168,7 @@
    "id": "9844310",
    "sequence": "2026-12-03624",
    "type": "Unknown 911",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-03T15:11:48Z",
    "created": "2026-12-03T15:11:37Z",
    "jurisdiction": "Chattanooga PD",
@@ -109,7 +187,7 @@
    "lat": 35.041504,
    "lon": -85.29807,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -143,7 +221,7 @@
    "sequence": "2026-12-03613",
    "type": "Theft",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-03T15:16:03Z",
    "created": "2026-12-03T14:59:38Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -321,32 +399,6 @@
    "notable": false
   },
   {
-   "id": "9844272",
-   "sequence": "2026-12-03599",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T15:03:15Z",
-   "created": "2026-12-03T14:53:58Z",
-   "jurisdiction": "Dallas Bay VFD",
-   "agencies": [
-    "Dallas Bay VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7739 VILLAGE WAY DR",
-   "cross": "No Cross Street/W VILLAGE LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "DALLAS BAY FD 1",
-   "priority": "PRI 2",
-   "lat": 35.19643,
-   "lon": -85.204328,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9844268",
    "sequence": "2026-12-03597",
    "type": "EMS CALL",
@@ -418,32 +470,6 @@
    "city": "RED BANK",
    "zone": "RED BANK FD 2",
    "priority": "PRI 2",
-   "lat": 35.13749,
-   "lon": -85.270201,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9844231",
-   "sequence": "2026-12-03570",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T14:52:44Z",
-   "created": "2026-12-03T14:38:04Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "400 CARAWAY TURN",
-   "cross": "PARAGON DR/No Cross Street",
-   "city": "RED BANK",
-   "zone": "MEDIC 04 RB C",
-   "priority": "PRI 1",
    "lat": 35.13749,
    "lon": -85.270201,
    "units": 1,
@@ -662,8 +688,8 @@
    "id": "9844106",
    "sequence": "2026-12-03478",
    "type": "Fire Special Assign",
-   "status": "Queued",
-   "status_at": "2026-12-03T13:34:53Z",
+   "status": "Enroute",
+   "status_at": "2026-12-03T15:19:11Z",
    "created": "2026-12-03T13:34:53Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
