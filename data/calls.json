@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-03T02:45:39+00:00",
+ "updated": "2026-12-03T02:50:44+00:00",
  "counts": {
   "year": 380985,
   "upstream_day": 0,
-  "day": 1449,
+  "day": 1452,
   "day_basis": "midnight"
  },
- "raw_rows": 28,
+ "raw_rows": 23,
  "incidents": [
+  {
+   "id": "9843417",
+   "sequence": "2026-12-02977",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-03T02:49:54Z",
+   "created": "2026-12-03T02:49:24Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2113 E 13TH ST",
+   "cross": "S WILLOW ST/S KELLEY ST",
+   "city": "CHATTANOOGA",
+   "zone": "B5",
+   "priority": "PRI 3",
+   "lat": 35.02656,
+   "lon": -85.275042,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9843412",
    "sequence": "2026-12-02974",
    "type": "Noise Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-03T02:45:03Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T02:45:03Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -38,8 +64,8 @@
    "id": "9843405",
    "sequence": "2026-12-02967",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T02:50:22Z",
    "created": "2026-12-03T02:39:53Z",
    "jurisdiction": "Highway 58 VFD",
    "agencies": [
@@ -141,9 +167,9 @@
   {
    "id": "9843394",
    "sequence": "2026-12-02961",
-   "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2026-12-03T02:47:24Z",
    "created": "2026-12-03T02:34:31Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -157,7 +183,7 @@
    "cross": "ANDERSON AVE/MADONNA AVE",
    "city": "EAST RIDGE",
    "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
+   "priority": "PRI 1",
    "lat": 35.003839,
    "lon": -85.232881,
    "units": 1,
@@ -246,8 +272,8 @@
    "id": "9843396",
    "sequence": "2026-12-02956",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T02:49:57Z",
    "created": "2026-12-03T02:32:51Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -264,84 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.107982,
    "lon": -85.149234,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843386",
-   "sequence": "2026-12-02949",
-   "type": "Brush Fire",
-   "status": "Queued",
-   "status_at": "2026-12-03T02:27:51Z",
-   "created": "2026-12-03T02:27:51Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "10 - 19 EXIT 178A OFF RAMP EB",
-   "cross": "EXIT BROAD ST OFF RAMP SB/BROAD ST",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 3",
-   "lat": 35.03097,
-   "lon": -85.316877,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9843385",
-   "sequence": "2026-12-02948",
-   "type": "Brush Fire",
-   "status": "On Scene",
-   "status_at": "2026-12-03T02:36:09Z",
-   "created": "2026-12-03T02:27:40Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "10 - 19 EXIT 178A OFF RAMP EB",
-   "cross": "EXIT BROAD ST OFF RAMP SB/BROAD ST",
-   "city": "CHATTANOOGA",
-   "zone": "306",
-   "priority": "PRI 2",
-   "lat": 35.03097,
-   "lon": -85.316877,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9843380",
-   "sequence": "2026-12-02943",
-   "type": "Harassment",
-   "status": "Queued",
-   "status_at": "2026-12-03T02:22:33Z",
-   "created": "2026-12-03T02:21:39Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "400 BIRMINGHAM HWY",
-   "cross": "CUMMINGS RD/BUSINESS PARK DR",
-   "city": "CHATTANOOGA",
-   "zone": "A13 A",
-   "priority": "PRI 4",
-   "lat": 35.008334,
-   "lon": -85.390573,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -420,58 +368,6 @@
    "priority": "PRI 4",
    "lat": 35.041496,
    "lon": -85.246749,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843343",
-   "sequence": "2026-12-02921",
-   "type": "Theft",
-   "status": "On Scene",
-   "status_at": "2026-12-03T02:21:23Z",
-   "created": "2026-12-03T01:54:09Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5111 SUNBEAM AVE",
-   "cross": "S ST MARKS AVE/S HOWELL AVE",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 4",
-   "lat": 35.010862,
-   "lon": -85.226466,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843342",
-   "sequence": "2026-12-02922",
-   "type": "Domestic Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-03T02:02:17Z",
-   "created": "2026-12-03T01:54:03Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1911 TUSKEGEE BLVD",
-   "cross": "SHAW AVE/TALLADEGA AVE",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 2",
-   "lat": 35.040923,
-   "lon": -85.18737,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -628,32 +524,6 @@
    "priority": "PRI 1",
    "lat": 35.064182,
    "lon": -85.011559,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843249",
-   "sequence": "2026-12-02844",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-03T01:50:14Z",
-   "created": "2026-12-03T01:01:05Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2184 CAMDEN OAKS DR",
-   "cross": "MOSSY OAKS DR/DODSON AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 14 CH",
-   "priority": "PRI 1",
-   "lat": 35.055053,
-   "lon": -85.260131,
    "units": 1,
    "stacked": false,
    "notable": false
