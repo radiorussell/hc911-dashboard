@@ -1,38 +1,194 @@
 {
- "updated": "2026-12-03T15:20:41+00:00",
+ "updated": "2026-12-03T15:25:39+00:00",
  "counts": {
-  "year": 381466,
-  "upstream_day": 390,
-  "day": 551,
+  "year": 381476,
+  "upstream_day": 400,
+  "day": 559,
   "day_basis": "midnight"
  },
- "raw_rows": 27,
+ "raw_rows": 28,
  "incidents": [
   {
-   "id": "9844324",
-   "sequence": "2026-12-03643",
-   "type": "ROAD CLOSURE",
+   "id": "9844343",
+   "sequence": "2026-12-03647",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-03T15:20:17Z",
-   "created": "2026-12-03T15:19:53Z",
-   "jurisdiction": "HC911",
+   "status_at": "2026-12-03T15:23:47Z",
+   "created": "2026-12-03T15:23:47Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "HC911"
+    "Chattanooga PD"
    ],
-   "agency_type": "HC911",
+   "agency_type": "Law",
    "agency_types": [
-    "HC911"
+    "Law"
    ],
-   "address": "1517 TOMBRAS AVE",
-   "cross": "ESTERBROOK DR/DUVAL ST",
-   "city": "EAST RIDGE",
-   "zone": "HC911",
-   "priority": "",
-   "lat": 34.994519,
-   "lon": -85.242501,
+   "address": "736 MARKET ST",
+   "cross": "W 7TH ST/E 8TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A7",
+   "priority": "PRI 3",
+   "lat": 35.047439,
+   "lon": -85.309236,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9844344",
+   "sequence": "2026-12-03648",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T15:23:47Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "736 MARKET ST",
+   "cross": "W 7TH ST/E 8TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "101 B",
+   "priority": "PRI 2",
+   "lat": 35.047439,
+   "lon": -85.309236,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9844346",
+   "sequence": "2026-12-03651",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T15:23:47Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "MOUNTAIN VIEW RD / LEE HWY",
+   "cross": "",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 4 HC F",
+   "priority": "PRI 1",
+   "lat": 35.087706,
+   "lon": -85.071057,
    "units": 1,
    "stacked": false,
    "notable": true
+  },
+  {
+   "id": "9844345",
+   "sequence": "2026-12-03650",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T15:23:47Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "MOUNTAIN VIEW RD / LEE HWY",
+   "cross": "",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 15 HC",
+   "priority": "PRI 1",
+   "lat": 35.087706,
+   "lon": -85.071057,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9844339",
+   "sequence": "2026-12-03649",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T15:23:31Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "MOUNTAIN VIEW RD / LEE HWY",
+   "cross": "",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 8 A",
+   "priority": "PRI 1",
+   "lat": 35.087706,
+   "lon": -85.071057,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9844338",
+   "sequence": "2026-12-03646",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T15:23:19Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "736 MARKET ST",
+   "cross": "W 7TH ST/E 8TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 06 CH A",
+   "priority": "PRI 1",
+   "lat": 35.047439,
+   "lon": -85.309236,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9844333",
+   "sequence": "2026-12-03645",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-03T15:21:59Z",
+   "created": "2026-12-03T15:21:00Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "501 W 12TH ST",
+   "cross": "POPLAR ST/EXIT W 12TH ST ON RAMP SB",
+   "city": "CHATTANOOGA",
+   "zone": "A6",
+   "priority": "PRI 3",
+   "lat": 35.044896,
+   "lon": -85.315568,
+   "units": 1,
+   "stacked": false,
+   "notable": false
   },
   {
    "id": "9844332",
@@ -61,37 +217,11 @@
    "notable": false
   },
   {
-   "id": "9844330",
-   "sequence": "2026-12-03640",
-   "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-03T15:18:49Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3715 4TH AVE",
-   "cross": "E 37TH ST/E 39TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B9",
-   "priority": "PRI 3",
-   "lat": 34.999783,
-   "lon": -85.289483,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9844314",
    "sequence": "2026-12-03632",
    "type": "Harassment",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T15:23:53Z",
    "created": "2026-12-03T15:12:43Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -350,8 +480,8 @@
    "id": "9844273",
    "sequence": "2026-12-03600",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T15:04:13Z",
+   "status": "Transporting",
+   "status_at": "2026-12-03T15:25:12Z",
    "created": "2026-12-03T14:54:30Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -373,37 +503,11 @@
    "notable": false
   },
   {
-   "id": "9844271",
-   "sequence": "2026-12-03598",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T14:53:58Z",
-   "created": "2026-12-03T14:53:58Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7739 VILLAGE WAY DR",
-   "cross": "No Cross Street/W VILLAGE LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 3 B",
-   "priority": "PRI 3",
-   "lat": 35.19643,
-   "lon": -85.204328,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9844268",
    "sequence": "2026-12-03597",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T15:07:03Z",
+   "status": "Transporting",
+   "status_at": "2026-12-03T15:21:54Z",
    "created": "2026-12-03T14:53:13Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -428,8 +532,8 @@
    "id": "9844255",
    "sequence": "2026-12-03588",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-03T15:14:43Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-03T15:21:04Z",
    "created": "2026-12-03T14:47:56Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -446,32 +550,6 @@
    "priority": "PRI 1",
    "lat": 35.119377,
    "lon": -85.244508,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9844236",
-   "sequence": "2026-12-03571",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T14:38:51Z",
-   "created": "2026-12-03T14:38:51Z",
-   "jurisdiction": "Red Bank FD",
-   "agencies": [
-    "Red Bank FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "400 CARAWAY TURN",
-   "cross": "PARAGON DR/No Cross Street",
-   "city": "RED BANK",
-   "zone": "RED BANK FD 2",
-   "priority": "PRI 2",
-   "lat": 35.13749,
-   "lon": -85.270201,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -607,32 +685,6 @@
    "notable": false
   },
   {
-   "id": "9844135",
-   "sequence": "2026-12-03502",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-03T15:00:13Z",
-   "created": "2026-12-03T13:55:24Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5127 MCDONALD RD",
-   "cross": "RIDGELINE TRL/EARLY LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 05 HC C",
-   "priority": "PRI 1",
-   "lat": 35.064182,
-   "lon": -85.011559,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9844127",
    "sequence": "2026-12-03496",
    "type": "Domestic Disorder",
@@ -656,32 +708,6 @@
    "lon": -85.315602,
    "units": 1,
    "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9844118",
-   "sequence": "2026-12-03486",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-03T14:30:15Z",
-   "created": "2026-12-03T13:42:56Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7310 STANDIFER GAP RD",
-   "cross": "LEE HWY/COURAGE WAY",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.051313,
-   "lon": -85.147882,
-   "units": 1,
-   "stacked": false,
    "notable": false
   },
   {
