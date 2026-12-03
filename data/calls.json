@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-03T00:45:39+00:00",
+ "updated": "2026-12-03T00:50:44+00:00",
  "counts": {
   "year": 380873,
   "upstream_day": 0,
-  "day": 1306,
+  "day": 1309,
   "day_basis": "midnight"
  },
  "raw_rows": 19,
  "incidents": [
+  {
+   "id": "9843238",
+   "sequence": "2026-12-02834",
+   "type": "Unknown Trouble",
+   "status": "Queued",
+   "status_at": "2026-12-03T00:50:21Z",
+   "created": "2026-12-03T00:50:16Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4028 DORRIS ST",
+   "cross": "E 41ST ST/E 42ND ST",
+   "city": "CHATTANOOGA",
+   "zone": "A12",
+   "priority": "PRI 1",
+   "lat": 35.002972,
+   "lon": -85.310099,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843233",
+   "sequence": "2026-12-02833",
+   "type": "Civil Matter",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T00:47:36Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3410 AMNICOLA HWY",
+   "cross": "RIVERPORT RD/JUDD RD",
+   "city": "CHATTANOOGA",
+   "zone": "B1 A",
+   "priority": "PRI 4",
+   "lat": 35.081783,
+   "lon": -85.26321,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9843228",
    "sequence": "2026-12-02831",
@@ -38,8 +90,8 @@
    "id": "9843226",
    "sequence": "2026-12-02829",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T00:50:20Z",
    "created": "2026-12-03T00:40:04Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -87,58 +139,6 @@
    "notable": true
   },
   {
-   "id": "9843223",
-   "sequence": "2026-12-02826",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T00:33:15Z",
-   "created": "2026-12-03T00:33:15Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7113 SHEPHERD VIEW CIR",
-   "cross": "SHEPHERD VIEW DR/SHEPHERD VIEW DR",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.056182,
-   "lon": -85.147802,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843224",
-   "sequence": "2026-12-02827",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T00:40:18Z",
-   "created": "2026-12-03T00:33:15Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7113 SHEPHERD VIEW CIR",
-   "cross": "SHEPHERD VIEW DR/SHEPHERD VIEW DR",
-   "city": "CHATTANOOGA",
-   "zone": "701 A",
-   "priority": "PRI 1",
-   "lat": 35.056182,
-   "lon": -85.147802,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9843221",
    "sequence": "2026-12-02825",
    "type": "EMS CALL",
@@ -168,8 +168,8 @@
    "id": "9843218",
    "sequence": "2026-12-02823",
    "type": "Deceptive Practice",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T00:46:18Z",
    "created": "2026-12-03T00:31:32Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -212,32 +212,6 @@
    "priority": "PRI 1",
    "lat": 35.028694,
    "lon": -85.229621,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843215",
-   "sequence": "2026-12-02821",
-   "type": "Backup Other Agency",
-   "status": "On Scene",
-   "status_at": "2026-12-03T00:43:33Z",
-   "created": "2026-12-03T00:27:14Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4617 SWEET BERRY LN",
-   "cross": "LEYLAND DR/No Cross Street",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 2",
-   "lat": 35.058182,
-   "lon": -85.081284,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -501,6 +475,32 @@
    "units": 1,
    "stacked": false,
    "notable": true
+  },
+  {
+   "id": "9725295",
+   "sequence": "2026-10-10523",
+   "type": "Property",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-10-07T18:51:17Z",
+   "jurisdiction": "Red Bank PD",
+   "agencies": [
+    "Red Bank PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "103 SIGNAL MOUNTAIN RD",
+   "cross": "DAYTON BLVD/LULLWATER RD",
+   "city": "RED BANK",
+   "zone": "RED BANK 2",
+   "priority": "PRI 4",
+   "lat": 35.084363,
+   "lon": -85.318335,
+   "units": 1,
+   "stacked": false,
+   "notable": false
   }
  ]
 }
