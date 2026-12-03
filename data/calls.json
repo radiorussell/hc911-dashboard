@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-03T00:20:38+00:00",
+ "updated": "2026-12-03T00:25:38+00:00",
  "counts": {
-  "year": 380853,
+  "year": 380859,
   "upstream_day": 0,
-  "day": 1285,
+  "day": 1292,
   "day_basis": "midnight"
  },
- "raw_rows": 17,
+ "raw_rows": 19,
  "incidents": [
   {
-   "id": "9843200",
-   "sequence": "2026-12-02810",
-   "type": "Unknown 911",
+   "id": "9843210",
+   "sequence": "2026-12-02816",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-03T00:14:59Z",
-   "created": "2026-12-03T00:14:45Z",
+   "status_at": "2026-12-03T00:24:05Z",
+   "created": "2026-12-03T00:24:05Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,39 +23,91 @@
    "agency_types": [
     "Law"
    ],
-   "address": "5503 CENTRAL AVE",
-   "cross": "DORSEY ST/No Cross Street",
+   "address": "1507 ANDERSON AVE",
+   "cross": "S HIGHLAND PARK AVE/S HOLLY ST",
    "city": "CHATTANOOGA",
-   "zone": "A12",
+   "zone": "B5",
    "priority": "PRI 3",
-   "lat": 34.986617,
-   "lon": -85.321056,
+   "lat": 35.032121,
+   "lon": -85.282846,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9843196",
-   "sequence": "2026-12-02805",
+   "id": "9843211",
+   "sequence": "2026-12-02817",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-03T00:11:24Z",
-   "jurisdiction": "Highway 58 VFD",
+   "status": "Queued",
+   "status_at": "2026-12-03T00:24:05Z",
+   "created": "2026-12-03T00:24:05Z",
+   "jurisdiction": "Chattanooga FD",
    "agencies": [
-    "Highway 58 VFD"
+    "Chattanooga FD"
    ],
    "agency_type": "Fire",
    "agency_types": [
     "Fire"
    ],
-   "address": "6907 SANDY COVE DR",
-   "cross": "No Cross Street/WINDCREST LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 1",
+   "address": "1507 ANDERSON AVE",
+   "cross": "S HIGHLAND PARK AVE/S HOLLY ST",
+   "city": "CHATTANOOGA",
+   "zone": "504",
    "priority": "PRI 2",
-   "lat": 35.137226,
-   "lon": -85.110635,
+   "lat": 35.032121,
+   "lon": -85.282846,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843209",
+   "sequence": "2026-12-02815",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T00:23:50Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1507 ANDERSON AVE",
+   "cross": "S HIGHLAND PARK AVE/S HOLLY ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.032121,
+   "lon": -85.282846,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843201",
+   "sequence": "2026-12-02814",
+   "type": "Supplemental Reports",
+   "status": "Queued",
+   "status_at": "2026-12-03T00:24:03Z",
+   "created": "2026-12-03T00:20:24Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3404 AMNICOLA HWY",
+   "cross": "RIVERPORT RD/JUDD RD",
+   "city": "CHATTANOOGA",
+   "zone": "B1 A",
+   "priority": "PRI 4",
+   "lat": 35.081426,
+   "lon": -85.263454,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -80,6 +132,32 @@
    "city": "HAMILTON COUNTY",
    "zone": "EAST 8 A",
    "priority": "PRI 3",
+   "lat": 35.137226,
+   "lon": -85.110635,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843196",
+   "sequence": "2026-12-02805",
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2026-12-03T00:21:16Z",
+   "created": "2026-12-03T00:11:24Z",
+   "jurisdiction": "Highway 58 VFD",
+   "agencies": [
+    "Highway 58 VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "6907 SANDY COVE DR",
+   "cross": "No Cross Street/WINDCREST LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 1",
+   "priority": "PRI 2",
    "lat": 35.137226,
    "lon": -85.110635,
    "units": 1,
@@ -160,32 +238,6 @@
    "priority": "PRI 1",
    "lat": 35.050662,
    "lon": -85.291613,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843179",
-   "sequence": "2026-12-02797",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-03T00:10:14Z",
-   "created": "2026-12-03T00:00:56Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5150 AUSTIN RD",
-   "cross": "OLD HIXSON PIKE/HICKORY WOODS LN",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 3",
-   "lat": 35.137797,
-   "lon": -85.238378,
    "units": 1,
    "stacked": false,
    "notable": false
