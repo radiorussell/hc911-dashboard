@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-03T11:25:38+00:00",
+ "updated": "2026-12-03T11:30:39+00:00",
  "counts": {
   "year": 381242,
   "upstream_day": 166,
   "day": 251,
   "day_basis": "midnight"
  },
- "raw_rows": 15,
+ "raw_rows": 16,
  "incidents": [
   {
    "id": "9843891",
    "sequence": "2026-12-03343",
    "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-03T11:24:10Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T11:24:04Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -168,8 +168,8 @@
    "id": "9843886",
    "sequence": "2026-12-03336",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T11:30:05Z",
    "created": "2026-12-03T11:16:17Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -298,8 +298,8 @@
    "id": "9843853",
    "sequence": "2026-12-03317",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-03T11:18:11Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-03T11:29:23Z",
    "created": "2026-12-03T10:49:31Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -394,6 +394,32 @@
    "priority": "PRI 4",
    "lat": 35.068924,
    "lon": -85.255002,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843622",
+   "sequence": "2026-12-03131",
+   "type": "Deceptive Practice",
+   "status": "Queued",
+   "status_at": "2026-12-03T11:28:13Z",
+   "created": "2026-12-03T05:42:21Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2351 MARCO CIR",
+   "cross": "MARCO CT/MEADOWBROOK TRL",
+   "city": "CHATTANOOGA",
+   "zone": "C6",
+   "priority": "PRI 4",
+   "lat": 35.058041,
+   "lon": -85.175133,
    "units": 1,
    "stacked": false,
    "notable": false
