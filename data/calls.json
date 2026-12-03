@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-03T02:00:37+00:00",
+ "updated": "2026-12-03T02:05:41+00:00",
  "counts": {
-  "year": 380941,
+  "year": 380952,
   "upstream_day": 0,
-  "day": 1399,
+  "day": 1407,
   "day_basis": "midnight"
  },
  "raw_rows": 31,
  "incidents": [
+  {
+   "id": "9843355",
+   "sequence": "2026-12-02932",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T02:02:58Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3415 BROAD ST",
+   "cross": "HOLMES ST/CHARGER DR",
+   "city": "CHATTANOOGA",
+   "zone": "A11",
+   "priority": "PRI 3",
+   "lat": 35.016024,
+   "lon": -85.324517,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843354",
+   "sequence": "2026-12-02931",
+   "type": "Domestic Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T02:02:28Z",
+   "jurisdiction": "Red Bank PD",
+   "agencies": [
+    "Red Bank PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4300 FITEHAVEN DR",
+   "cross": "E MEADOWBROOK DR/NARRAGANSETTE AVE",
+   "city": "RED BANK",
+   "zone": "RED BANK 1",
+   "priority": "PRI 2",
+   "lat": 35.123256,
+   "lon": -85.281632,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9843340",
    "sequence": "2026-12-02924",
@@ -33,32 +85,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9843341",
-   "sequence": "2026-12-02923",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": "2026-12-03T01:56:18Z",
-   "created": "2026-12-03T01:54:23Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2615 LONG ST",
-   "cross": "W 26TH ST/W 27TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 3",
-   "lat": 35.025978,
-   "lon": -85.314322,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9843343",
@@ -90,8 +116,8 @@
    "id": "9843342",
    "sequence": "2026-12-02922",
    "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T02:02:17Z",
    "created": "2026-12-03T01:54:03Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -142,7 +168,7 @@
    "id": "9843333",
    "sequence": "2026-12-02918",
    "type": "Check For A Hazard",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-03T01:50:30Z",
    "created": "2026-12-03T01:49:42Z",
    "jurisdiction": "Hamilton Co SO",
@@ -161,7 +187,7 @@
    "lat": 35.230796,
    "lon": -85.174019,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -246,8 +272,8 @@
    "id": "9843326",
    "sequence": "2026-12-02910",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T02:01:16Z",
    "created": "2026-12-03T01:46:45Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -550,32 +576,6 @@
    "priority": "PRI 1",
    "lat": 35.051373,
    "lon": -85.150741,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843280",
-   "sequence": "2026-12-02869",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T01:18:30Z",
-   "created": "2026-12-03T01:18:30Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "364 NORTHGATE MALL DR",
-   "cross": "EXECUTIVE DR/MEADOW DR",
-   "city": "CHATTANOOGA",
-   "zone": "A2",
-   "priority": "PRI 3",
-   "lat": 35.127452,
-   "lon": -85.237341,
    "units": 1,
    "stacked": false,
    "notable": false
