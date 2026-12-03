@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-03T15:05:43+00:00",
+ "updated": "2026-12-03T15:10:38+00:00",
  "counts": {
   "year": 381459,
   "upstream_day": 383,
-  "day": 526,
+  "day": 529,
   "day_basis": "midnight"
  },
- "raw_rows": 29,
+ "raw_rows": 26,
  "incidents": [
+  {
+   "id": "9844307",
+   "sequence": "2026-12-03621",
+   "type": "Abandoned Auto",
+   "status": "Queued",
+   "status_at": "2026-12-03T15:09:59Z",
+   "created": "2026-12-03T15:09:59Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "RIVERSIDE DR / AMNICOLA HWY",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "B2",
+   "priority": "PRI 4",
+   "lat": 35.059722,
+   "lon": -85.274515,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9844300",
    "sequence": "2026-12-03618",
    "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-03T15:04:21Z",
+   "status": "Enroute",
+   "status_at": "2026-12-03T15:07:10Z",
    "created": "2026-12-03T15:04:09Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -272,8 +298,8 @@
    "id": "9844268",
    "sequence": "2026-12-03597",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T15:07:03Z",
    "created": "2026-12-03T14:53:13Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -290,32 +316,6 @@
    "priority": "PRI 1",
    "lat": 35.19643,
    "lon": -85.204328,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9844263",
-   "sequence": "2026-12-03592",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-03T14:49:39Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7 CRESCENT PARK",
-   "cross": "TUNNEL BLVD/TUNNEL BLVD",
-   "city": "RIDGESIDE",
-   "zone": "ERPD WEST-R",
-   "priority": "PRI 4",
-   "lat": 35.030404,
-   "lon": -85.24739,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -503,37 +503,11 @@
    "notable": false
   },
   {
-   "id": "9844207",
-   "sequence": "2026-12-03551",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T14:25:48Z",
-   "created": "2026-12-03T14:25:48Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4114 FOREST ACRES LN",
-   "cross": "No Cross Street/FOREST RD",
-   "city": "CHATTANOOGA",
-   "zone": "603 B",
-   "priority": "PRI 1",
-   "lat": 35.087018,
-   "lon": -85.230381,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9844203",
    "sequence": "2026-12-03549",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T14:39:08Z",
+   "status": "Transporting",
+   "status_at": "2026-12-03T15:06:05Z",
    "created": "2026-12-03T14:24:55Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -659,32 +633,6 @@
    "notable": false
   },
   {
-   "id": "9844126",
-   "sequence": "2026-12-03494",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-03T14:27:11Z",
-   "created": "2026-12-03T13:47:25Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6845 STANDIFER GAP RD",
-   "cross": "HICKORY VALLEY RD/STANDIFER OAKS RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 03 CH A",
-   "priority": "PRI 1",
-   "lat": 35.056066,
-   "lon": -85.156713,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9844118",
    "sequence": "2026-12-03486",
    "type": "EMS CALL",
@@ -735,32 +683,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9844093",
-   "sequence": "2026-12-03470",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-03T14:07:44Z",
-   "created": "2026-12-03T13:33:48Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "622 W 14TH STREET CT",
-   "cross": "POPLAR ST/CYPRESS STREET CT",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.041013,
-   "lon": -85.317527,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   }
  ]
 }
