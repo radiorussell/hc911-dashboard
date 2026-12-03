@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-03T04:50:44+00:00",
+ "updated": "2026-12-03T04:55:37+00:00",
  "counts": {
-  "year": 381065,
+  "year": 381071,
   "upstream_day": 0,
-  "day": 1565,
+  "day": 1568,
   "day_basis": "midnight"
  },
- "raw_rows": 13,
+ "raw_rows": 12,
  "incidents": [
+  {
+   "id": "9843571",
+   "sequence": "2026-12-03092",
+   "type": "Property",
+   "status": "Queued",
+   "status_at": "2026-12-03T04:53:16Z",
+   "created": "2026-12-03T04:53:16Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "100 W 20TH ST",
+   "cross": "LONG ST/WILLIAMS ST",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
+   "priority": "PRI 4",
+   "lat": 35.032049,
+   "lon": -85.311255,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843570",
+   "sequence": "2026-12-03093",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T04:53:01Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7020 E BRAINERD RD",
+   "cross": "PHILS DR/N CONCORD RD",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 3",
+   "lat": 35.017551,
+   "lon": -85.173294,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9843566",
    "sequence": "2026-12-03090",
    "type": "Noise Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-03T04:48:52Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T04:48:52Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -87,32 +139,6 @@
    "notable": false
   },
   {
-   "id": "9843544",
-   "sequence": "2026-12-03073",
-   "type": "Backup EMS Unit",
-   "status": "On Scene",
-   "status_at": "2026-12-03T04:33:42Z",
-   "created": "2026-12-03T04:28:30Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9003 DAYTON PIKE",
-   "cross": "E WALDEN CIR/NALE RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 13",
-   "priority": "PRI 2",
-   "lat": 35.229075,
-   "lon": -85.211536,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9843545",
    "sequence": "2026-12-03074",
    "type": "EMS CALL",
@@ -142,8 +168,8 @@
    "id": "9843543",
    "sequence": "2026-12-03072",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-03T04:50:15Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-03T04:52:32Z",
    "created": "2026-12-03T04:27:29Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -194,8 +220,8 @@
    "id": "9843516",
    "sequence": "2026-12-03053",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-03T04:41:21Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-03T04:51:52Z",
    "created": "2026-12-03T04:03:48Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -243,32 +269,6 @@
    "notable": true
   },
   {
-   "id": "9843489",
-   "sequence": "2026-12-03035",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-03T04:18:18Z",
-   "created": "2026-12-03T03:34:20Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "107 EVENINGSIDE DR",
-   "cross": "E MAIN ST/E 17TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.026846,
-   "lon": -85.284121,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9843476",
    "sequence": "2026-12-03025",
    "type": "EMS CALL",
@@ -290,32 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.008709,
    "lon": -85.205213,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843289",
-   "sequence": "2026-12-02876",
-   "type": "Backup Other Agency",
-   "status": "Enroute",
-   "status_at": "2026-12-03T01:22:32Z",
-   "created": "2026-12-03T01:22:32Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6574 E BRAINERD RD",
-   "cross": "BENHAM DR/PREMIER DR",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 2",
-   "lat": 35.018333,
-   "lon": -85.189464,
    "units": 1,
    "stacked": false,
    "notable": false
