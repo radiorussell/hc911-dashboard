@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-03T16:55:40+00:00",
+ "updated": "2026-12-03T17:00:39+00:00",
  "counts": {
   "year": 381581,
   "upstream_day": 505,
-  "day": 700,
+  "day": 704,
   "day_basis": "midnight"
  },
- "raw_rows": 38,
+ "raw_rows": 36,
  "incidents": [
   {
-   "id": "9844546",
-   "sequence": "2026-12-03792",
-   "type": "MVC No Injuries",
+   "id": "9844552",
+   "sequence": "2026-12-03796",
+   "type": "Unknown 911",
    "status": "Queued",
-   "status_at": "2026-12-03T16:55:25Z",
-   "created": "2026-12-03T16:54:31Z",
+   "status_at": "2026-12-03T17:00:33Z",
+   "created": "2026-12-03T17:00:17Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,22 +23,48 @@
    "agency_types": [
     "Law"
    ],
-   "address": "300 INTERSTATE 75 NB",
-   "cross": "EXIT 185B OFF RAMP EB/EXIT 3A OFF RAMP NB",
+   "address": "100 MANUFACTURERS RD",
+   "cross": "VELMA ST/HWY 27 NB @ MANUFACTURERS RD - ON RAMP",
    "city": "CHATTANOOGA",
-   "zone": "C4",
+   "zone": "A7",
    "priority": "PRI 3",
-   "lat": 35.012476,
-   "lon": -85.184617,
+   "lat": 35.06245,
+   "lon": -85.311692,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
+   "id": "9844551",
+   "sequence": "2026-12-03795",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T16:58:26Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1421 CLOVERDALE CIR",
+   "cross": "CLEARPOINT DR/CLOVERDALE DR",
+   "city": "CHATTANOOGA",
+   "zone": "1903",
+   "priority": "PRI 3",
+   "lat": 35.131244,
+   "lon": -85.247006,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
    "id": "9844543",
    "sequence": "2026-12-03791",
    "type": "MVC No Injuries",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-03T16:52:25Z",
    "created": "2026-12-03T16:51:38Z",
    "jurisdiction": "Chattanooga PD",
@@ -52,12 +78,12 @@
    "address": "254 INTERSTATE 75 NB",
    "cross": "EXIT 185B OFF RAMP EB/EXIT 3A OFF RAMP NB",
    "city": "CHATTANOOGA",
-   "zone": "C4",
+   "zone": "",
    "priority": "PRI 3",
    "lat": 35.010307,
    "lon": -85.1921,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -90,8 +116,8 @@
    "id": "9844542",
    "sequence": "2026-12-03788",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T16:59:03Z",
    "created": "2026-12-03T16:51:04Z",
    "jurisdiction": "Soddy Daisy FD",
    "agencies": [
@@ -134,32 +160,6 @@
    "priority": "PRI 1",
    "lat": 35.298534,
    "lon": -85.157394,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9844537",
-   "sequence": "2026-12-03790",
-   "type": "Miscellaneous Complaint",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-03T16:50:15Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7855 BAY MARINA CIR",
-   "cross": "CAMPGROUND DR/CAMPGROUND DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 5",
-   "priority": "PRI 4",
-   "lat": 35.168417,
-   "lon": -85.12148,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -373,37 +373,11 @@
    "notable": false
   },
   {
-   "id": "9844502",
-   "sequence": "2026-12-03761",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T16:27:18Z",
-   "created": "2026-12-03T16:27:18Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "340 WATER ST",
-   "cross": "CHANDLER PL/CHANDLER AVE",
-   "city": "CHATTANOOGA",
-   "zone": "1402",
-   "priority": "PRI 2",
-   "lat": 35.007779,
-   "lon": -85.314873,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9844500",
    "sequence": "2026-12-03759",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Transporting",
+   "status_at": "2026-12-03T16:55:59Z",
    "created": "2026-12-03T16:26:45Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -625,32 +599,6 @@
    "cross": "EXIT 11 OFF RAMP SB/INTERSTATE 75 NB",
    "city": "CHATTANOOGA",
    "zone": "TRI-COMM FD 23-4 CH",
-   "priority": "PRI 1",
-   "lat": 35.101868,
-   "lon": -85.05341,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9844481",
-   "sequence": "2026-12-03744",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T16:33:50Z",
-   "created": "2026-12-03T16:19:25Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1300 INTERSTATE 75 SB",
-   "cross": "EXIT 11 OFF RAMP SB/INTERSTATE 75 NB",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 15 HC",
    "priority": "PRI 1",
    "lat": 35.101868,
    "lon": -85.05341,
