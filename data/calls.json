@@ -1,20 +1,98 @@
 {
- "updated": "2026-12-03T16:35:39+00:00",
+ "updated": "2026-12-03T16:40:47+00:00",
  "counts": {
   "year": 381566,
   "upstream_day": 490,
-  "day": 673,
+  "day": 685,
   "day_basis": "midnight"
  },
- "raw_rows": 35,
+ "raw_rows": 34,
  "incidents": [
   {
-   "id": "9844506",
-   "sequence": "2026-12-03765",
-   "type": "Deceptive Practice",
+   "id": "9844527",
+   "sequence": "2026-12-03777",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-03T16:29:14Z",
-   "created": "2026-12-03T16:29:14Z",
+   "status_at": "2026-12-03T16:40:00Z",
+   "created": "2026-12-03T16:40:00Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1078 CATTAILS DR",
+   "cross": "CATTAILS VIEW CV/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 5-3-CATOOSA B",
+   "priority": "PRI 2",
+   "lat": 34.991091,
+   "lon": -85.104375,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9844523",
+   "sequence": "2026-12-03776",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T16:39:08Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1078 CATTAILS DR",
+   "cross": "CATTAILS VIEW CV/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 07 HC B",
+   "priority": "PRI 1",
+   "lat": 34.991091,
+   "lon": -85.104375,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9844518",
+   "sequence": "2026-12-03773",
+   "type": "Property",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T16:37:21Z",
+   "jurisdiction": "Red Bank PD",
+   "agencies": [
+    "Red Bank PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "206 CULVER ST",
+   "cross": "INHERITANCE CIR/EASTON AVE",
+   "city": "RED BANK",
+   "zone": "RED BANK 2",
+   "priority": "PRI 4",
+   "lat": 35.099749,
+   "lon": -85.29933,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9844517",
+   "sequence": "2026-12-03772",
+   "type": "Property",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T16:36:05Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
     "Soddy Daisy PD"
@@ -23,24 +101,24 @@
    "agency_types": [
     "Law"
    ],
-   "address": "12221 PLOW LN",
-   "cross": "POSEY HOLLOW RD/HARVEST CT",
+   "address": "190 DEPOT ST",
+   "cross": "SCHOOL ST/DURHAM ST",
    "city": "SODDY DAISY",
    "zone": "SODDY DAISY 12",
    "priority": "PRI 4",
-   "lat": 35.313525,
-   "lon": -85.147958,
+   "lat": 35.289594,
+   "lon": -85.158096,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9844505",
-   "sequence": "2026-12-03764",
-   "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2026-12-03T16:29:03Z",
-   "created": "2026-12-03T16:28:49Z",
+   "id": "9844515",
+   "sequence": "2026-12-03771",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T16:34:48Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -49,39 +127,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "3410 AMNICOLA HWY",
-   "cross": "RIVERPORT RD/JUDD RD",
+   "address": "17180 INTERSTATE 24 EB",
+   "cross": "No Cross Street/I-24 EB @ EXIT 174 RAMP",
    "city": "CHATTANOOGA",
-   "zone": "B1 A",
-   "priority": "PRI 4",
-   "lat": 35.081783,
-   "lon": -85.26321,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9844501",
-   "sequence": "2026-12-03760",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T16:27:18Z",
-   "created": "2026-12-03T16:27:18Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "340 WATER ST",
-   "cross": "CHANDLER PL/CHANDLER AVE",
-   "city": "CHATTANOOGA",
-   "zone": "A11",
+   "zone": "A13 A",
    "priority": "PRI 3",
-   "lat": 35.007779,
-   "lon": -85.314873,
+   "lat": 34.9933,
+   "lon": -85.399306,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -142,8 +194,8 @@
    "id": "9844498",
    "sequence": "2026-12-03756",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T16:38:26Z",
    "created": "2026-12-03T16:25:50Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -425,58 +477,6 @@
    "notable": false
   },
   {
-   "id": "9844469",
-   "sequence": "2026-12-03740",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T16:13:06Z",
-   "created": "2026-12-03T16:13:06Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4501 AMNICOLA HWY",
-   "cross": "S CREEK RD/S ACCESS RD",
-   "city": "CHATTANOOGA",
-   "zone": "1004",
-   "priority": "PRI 1",
-   "lat": 35.100234,
-   "lon": -85.237464,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9844467",
-   "sequence": "2026-12-03738",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T16:21:59Z",
-   "created": "2026-12-03T16:12:43Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4501 AMNICOLA HWY",
-   "cross": "S CREEK RD/S ACCESS RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 14 CH",
-   "priority": "PRI 1",
-   "lat": 35.100234,
-   "lon": -85.237464,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9844463",
    "sequence": "2026-12-03736",
    "type": "MVC No Injuries",
@@ -532,8 +532,8 @@
    "id": "9844431",
    "sequence": "2026-12-03716",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-03T16:24:25Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-03T16:38:53Z",
    "created": "2026-12-03T15:58:06Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -706,32 +706,6 @@
    "priority": "PRI 3",
    "lat": 35.06245,
    "lon": -85.311692,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9844362",
-   "sequence": "2026-12-03670",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-03T16:14:51Z",
-   "created": "2026-12-03T15:31:49Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7995 VOLKSWAGEN DR",
-   "cross": "DISCOVERY DR/FERDINAND PIECH WAY",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 03 CH A",
-   "priority": "PRI 1",
-   "lat": 35.084963,
-   "lon": -85.133251,
    "units": 1,
    "stacked": false,
    "notable": false
