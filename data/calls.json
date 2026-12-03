@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-03T23:30:37+00:00",
+ "updated": "2026-12-03T23:35:38+00:00",
  "counts": {
-  "year": 382075,
-  "upstream_day": 999,
-  "day": 1330,
+  "year": 382085,
+  "upstream_day": 1009,
+  "day": 1335,
   "day_basis": "midnight"
  },
- "raw_rows": 30,
+ "raw_rows": 28,
  "incidents": [
+  {
+   "id": "9845429",
+   "sequence": "2026-12-04427",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-03T23:35:18Z",
+   "created": "2026-12-03T23:35:11Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1920 CHESTNUT ST",
+   "cross": "W 19TH ST/W 20TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
+   "priority": "PRI 3",
+   "lat": 35.034195,
+   "lon": -85.315109,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9845419",
    "sequence": "2026-12-04422",
    "type": "Theft",
-   "status": "Queued",
-   "status_at": "2026-12-03T23:29:18Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T23:28:24Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -191,32 +217,6 @@
    "notable": false
   },
   {
-   "id": "9845404",
-   "sequence": "2026-12-04408",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T23:24:56Z",
-   "created": "2026-12-03T23:15:47Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1404 W 52ND ST",
-   "cross": "FLORIDA AVE/BEULAH AVE",
-   "city": "CHATTANOOGA",
-   "zone": "1402",
-   "priority": "PRI 1",
-   "lat": 34.991248,
-   "lon": -85.328696,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9845403",
    "sequence": "2026-12-04407",
    "type": "EMS CALL",
@@ -236,6 +236,32 @@
    "city": "CHATTANOOGA",
    "zone": "A12",
    "priority": "PRI 3",
+   "lat": 34.991248,
+   "lon": -85.328696,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9845404",
+   "sequence": "2026-12-04408",
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2026-12-03T23:24:56Z",
+   "created": "2026-12-03T23:15:47Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1404 W 52ND ST",
+   "cross": "FLORIDA AVE/BEULAH AVE",
+   "city": "CHATTANOOGA",
+   "zone": "1402",
+   "priority": "PRI 1",
    "lat": 34.991248,
    "lon": -85.328696,
    "units": 1,
@@ -272,8 +298,8 @@
    "id": "9845398",
    "sequence": "2026-12-04404",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T23:18:26Z",
+   "status": "Transporting",
+   "status_at": "2026-12-03T23:31:21Z",
    "created": "2026-12-03T23:11:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -293,32 +319,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9845383",
-   "sequence": "2026-12-04392",
-   "type": "Assault PD Only",
-   "status": "Enroute",
-   "status_at": "2026-12-03T23:05:31Z",
-   "created": "2026-12-03T23:00:21Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4829 BRAINERD RD",
-   "cross": "N LARCHMONT AVE/CLUB DR",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 3",
-   "lat": 35.013535,
-   "lon": -85.22846,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9845365",
@@ -399,32 +399,6 @@
    "notable": false
   },
   {
-   "id": "9845342",
-   "sequence": "2026-12-04363",
-   "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-03T22:59:47Z",
-   "created": "2026-12-03T22:27:53Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1112 WHEELER AVE",
-   "cross": "WINDSOR ST/WILSON ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 14 CH",
-   "priority": "PRI 1",
-   "lat": 35.047758,
-   "lon": -85.259558,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9845331",
    "sequence": "2026-12-04352",
    "type": "EMS CALL",
@@ -446,32 +420,6 @@
    "priority": "PRI 1",
    "lat": 35.041281,
    "lon": -85.171521,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845330",
-   "sequence": "2026-12-04358",
-   "type": "Miscellaneous Complaint",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-03T22:23:37Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "503 ELY RD",
-   "cross": "ASHLAND TER/NARROWS WAY",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 4",
-   "lat": 35.118597,
-   "lon": -85.279537,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -532,8 +480,8 @@
    "id": "9845308",
    "sequence": "2026-12-04332",
    "type": "Property",
-   "status": "Queued",
-   "status_at": "2026-12-03T22:16:44Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T22:16:44Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
