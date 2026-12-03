@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-03T04:45:37+00:00",
+ "updated": "2026-12-03T04:50:44+00:00",
  "counts": {
   "year": 381065,
   "upstream_day": 0,
-  "day": 1559,
+  "day": 1565,
   "day_basis": "midnight"
  },
  "raw_rows": 13,
  "incidents": [
   {
-   "id": "9843560",
-   "sequence": "2026-12-03084",
-   "type": "Unknown 911",
+   "id": "9843566",
+   "sequence": "2026-12-03090",
+   "type": "Noise Complaint",
    "status": "Queued",
-   "status_at": "2026-12-03T04:43:43Z",
-   "created": "2026-12-03T04:43:28Z",
+   "status_at": "2026-12-03T04:48:52Z",
+   "created": "2026-12-03T04:48:52Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,65 @@
    "agency_types": [
     "Law"
    ],
-   "address": "404 TUNNEL BLVD",
-   "cross": "RIDGESIDE RD/WINDMERE DR",
+   "address": "516 E MAIN ST",
+   "cross": "ADAMS ST/JEFFERSON ST",
    "city": "CHATTANOOGA",
-   "zone": "C2",
+   "zone": "A10",
    "priority": "PRI 3",
-   "lat": 35.034197,
-   "lon": -85.242618,
+   "lat": 35.033485,
+   "lon": -85.300724,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843563",
+   "sequence": "2026-12-03087",
+   "type": "Harassment",
+   "status": "Enroute",
+   "status_at": "2026-12-03T04:50:15Z",
+   "created": "2026-12-03T04:47:13Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6669 HICKORY TRACE CIR",
+   "cross": "HICKORY VALLEY RD/GREENWAY DR",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 4",
+   "lat": 35.026736,
+   "lon": -85.17942,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843561",
+   "sequence": "2026-12-03085",
+   "type": "Supplemental Reports",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T04:45:58Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5501 BRAINERD RD",
+   "cross": "SPRING CREEK RD/EASTGATE LOOP",
+   "city": "CHATTANOOGA",
+   "zone": "C3 A",
+   "priority": "PRI 4",
+   "lat": 35.010327,
+   "lon": -85.220476,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +142,8 @@
    "id": "9843543",
    "sequence": "2026-12-03072",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T04:39:33Z",
+   "status": "Transporting",
+   "status_at": "2026-12-03T04:50:15Z",
    "created": "2026-12-03T04:27:29Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -139,58 +191,6 @@
    "notable": false
   },
   {
-   "id": "9843532",
-   "sequence": "2026-12-03064",
-   "type": "Theft",
-   "status": "On Scene",
-   "status_at": "2026-12-03T04:30:02Z",
-   "created": "2026-12-03T04:20:01Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1914 GUNBARREL RD",
-   "cross": "IGOU GAP RD/JARNIGAN RD",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 4",
-   "lat": 35.027689,
-   "lon": -85.15625,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843519",
-   "sequence": "2026-12-03054",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T04:04:51Z",
-   "created": "2026-12-03T04:04:51Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2626 WALKER RD",
-   "cross": "STANDIFER GAP RD/TYNER RD",
-   "city": "CHATTANOOGA",
-   "zone": "701 B",
-   "priority": "PRI 2",
-   "lat": 35.056528,
-   "lon": -85.13274,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9843516",
    "sequence": "2026-12-03053",
    "type": "EMS CALL",
@@ -220,8 +220,8 @@
    "id": "9843504",
    "sequence": "2026-12-03049",
    "type": "Missing Endangered",
-   "status": "Enroute",
-   "status_at": "2026-12-03T03:58:27Z",
+   "status": "Queued",
+   "status_at": "2026-12-03T03:53:55Z",
    "created": "2026-12-03T03:53:14Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
