@@ -1,20 +1,72 @@
 {
- "updated": "2026-12-03T01:30:37+00:00",
+ "updated": "2026-12-03T01:35:37+00:00",
  "counts": {
-  "year": 380903,
+  "year": 380923,
   "upstream_day": 0,
-  "day": 1365,
+  "day": 1370,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 33,
  "incidents": [
   {
-   "id": "9843303",
-   "sequence": "2026-12-02890",
-   "type": "Animal Call",
+   "id": "9843308",
+   "sequence": "2026-12-02894",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T01:34:47Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "6574 E BRAINERD RD",
+   "cross": "BENHAM DR/PREMIER DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.018333,
+   "lon": -85.189464,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843309",
+   "sequence": "2026-12-02895",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-03T01:29:18Z",
-   "created": "2026-12-03T01:29:07Z",
+   "status_at": "2026-12-03T01:34:47Z",
+   "created": "2026-12-03T01:34:47Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "6574 E BRAINERD RD",
+   "cross": "BENHAM DR/PREMIER DR",
+   "city": "CHATTANOOGA",
+   "zone": "802 C",
+   "priority": "PRI 1",
+   "lat": 35.018333,
+   "lon": -85.189464,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843304",
+   "sequence": "2026-12-02892",
+   "type": "Disorder",
+   "status": "Stacked",
+   "status_at": "2026-12-03T01:31:35Z",
+   "created": "2026-12-03T01:31:20Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,15 +75,15 @@
    "agency_types": [
     "Law"
    ],
-   "address": "4904 CAMERON LN",
-   "cross": "ROGERS RD/HICKS RD",
+   "address": "3407 AMNICOLA HWY",
+   "cross": "RIVERPORT RD/JUDD RD",
    "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 4",
-   "lat": 35.022507,
-   "lon": -85.222179,
+   "zone": "B1 A",
+   "priority": "PRI 3",
+   "lat": 35.08165,
+   "lon": -85.264499,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -56,58 +108,6 @@
    "priority": "PRI 1",
    "lat": 35.003085,
    "lon": -85.329828,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9843297",
-   "sequence": "2026-12-02886",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-03T01:25:22Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "W 20TH ST / MARKET ST",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "201 A",
-   "priority": "PRI 1",
-   "lat": 35.031474,
-   "lon": -85.308821,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9843296",
-   "sequence": "2026-12-02885",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-03T01:25:22Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "W 20TH ST / MARKET ST",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.031474,
-   "lon": -85.308821,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -168,8 +168,8 @@
    "id": "9843291",
    "sequence": "2026-12-02881",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T01:35:30Z",
    "created": "2026-12-03T01:24:45Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -194,8 +194,8 @@
    "id": "9843292",
    "sequence": "2026-12-02879",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T01:35:17Z",
    "created": "2026-12-03T01:24:42Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -425,32 +425,6 @@
    "notable": false
   },
   {
-   "id": "9843281",
-   "sequence": "2026-12-02870",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T01:26:44Z",
-   "created": "2026-12-03T01:18:30Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "364 NORTHGATE MALL DR",
-   "cross": "EXECUTIVE DR/MEADOW DR",
-   "city": "CHATTANOOGA",
-   "zone": "1901",
-   "priority": "PRI 1",
-   "lat": 35.127452,
-   "lon": -85.237341,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9843278",
    "sequence": "2026-12-02868",
    "type": "EMS CALL",
@@ -527,32 +501,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9843271",
-   "sequence": "2026-12-02858",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T01:18:36Z",
-   "created": "2026-12-03T01:11:17Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7127 LEE HWY",
-   "cross": "ST STEPHENS PL/ROBIN DR",
-   "city": "CHATTANOOGA",
-   "zone": "801 A",
-   "priority": "PRI 2",
-   "lat": 35.049087,
-   "lon": -85.156569,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9843267",
@@ -810,32 +758,6 @@
    "priority": "PRI 1",
    "lat": 35.056182,
    "lon": -85.147802,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843182",
-   "sequence": "2026-12-02798",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-03T00:38:54Z",
-   "created": "2026-12-03T00:02:59Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "950 SISKIN DR",
-   "cross": "E 4TH ST/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 14 CH",
-   "priority": "PRI 1",
-   "lat": 35.050662,
-   "lon": -85.291613,
    "units": 1,
    "stacked": false,
    "notable": false
