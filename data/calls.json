@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-03T04:30:38+00:00",
+ "updated": "2026-12-03T04:35:38+00:00",
  "counts": {
-  "year": 381048,
+  "year": 381056,
   "upstream_day": 0,
-  "day": 1549,
+  "day": 1555,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 17,
  "incidents": [
+  {
+   "id": "9843546",
+   "sequence": "2026-12-03080",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-03T04:34:57Z",
+   "created": "2026-12-03T04:29:33Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3810 ROSSVILLE BLVD",
+   "cross": "E 38TH ST/E 39TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "B9",
+   "priority": "PRI 3",
+   "lat": 34.999388,
+   "lon": -85.291343,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9843544",
    "sequence": "2026-12-03073",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T04:28:30Z",
+   "type": "Backup EMS Unit",
+   "status": "On Scene",
+   "status_at": "2026-12-03T04:33:42Z",
    "created": "2026-12-03T04:28:30Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -27,7 +53,7 @@
    "cross": "E WALDEN CIR/NALE RD",
    "city": "SODDY DAISY",
    "zone": "SODDY DAISY 13",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 35.229075,
    "lon": -85.211536,
    "units": 1,
@@ -168,8 +194,8 @@
    "id": "9843539",
    "sequence": "2026-12-03068",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T04:31:07Z",
    "created": "2026-12-03T04:24:11Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -264,32 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.056528,
    "lon": -85.13274,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843512",
-   "sequence": "2026-12-03051",
-   "type": "Harrassing Threats",
-   "status": "Enroute",
-   "status_at": "2026-12-03T04:10:06Z",
-   "created": "2026-12-03T04:02:21Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6669 HICKORY TRACE CIR",
-   "cross": "HICKORY VALLEY RD/GREENWAY DR",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 3",
-   "lat": 35.026736,
-   "lon": -85.17942,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -449,32 +449,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9842572",
-   "sequence": "2026-12-02359",
-   "type": "Not Endangered",
-   "status": "Queued",
-   "status_at": "2026-12-03T04:10:18Z",
-   "created": "2026-12-02T19:12:21Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3208 BON AIR CIR",
-   "cross": "LINE ST/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 2",
-   "lat": 35.041496,
-   "lon": -85.246749,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   }
  ]
 }
