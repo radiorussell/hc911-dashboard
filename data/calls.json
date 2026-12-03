@@ -1,35 +1,87 @@
 {
- "updated": "2026-12-03T02:55:36+00:00",
+ "updated": "2026-12-03T03:00:38+00:00",
  "counts": {
   "year": 380994,
   "upstream_day": 0,
-  "day": 1459,
+  "day": 1463,
   "day_basis": "midnight"
  },
- "raw_rows": 28,
+ "raw_rows": 26,
  "incidents": [
   {
-   "id": "9843426",
-   "sequence": "2026-12-02983",
-   "type": "EMS CALL",
+   "id": "9843430",
+   "sequence": "2026-12-02988",
+   "type": "Police Assist Citizen",
    "status": "Queued",
-   "status_at": "2026-12-03T02:54:48Z",
-   "created": "2026-12-03T02:54:48Z",
-   "jurisdiction": "Chattanooga FD",
+   "status_at": "2026-12-03T02:59:24Z",
+   "created": "2026-12-03T02:59:24Z",
+   "jurisdiction": "East Ridge PD",
    "agencies": [
-    "Chattanooga FD"
+    "East Ridge PD"
    ],
-   "agency_type": "Fire",
+   "agency_type": "Law",
    "agency_types": [
-    "Fire"
+    "Law"
    ],
-   "address": "1160 TOWNE HILLS DR",
-   "cross": "WINDING LN/TOWNE HILLS LN",
+   "address": "6708 RINGGOLD RD",
+   "cross": "CAMP JORDAN PKWY/FRAWLEY RD",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
+   "priority": "PRI 3",
+   "lat": 34.989554,
+   "lon": -85.198923,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843429",
+   "sequence": "2026-12-02987",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-03T02:59:12Z",
+   "created": "2026-12-03T02:59:04Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2815 RIDGECREST DR",
+   "cross": "PARKWAY DR/No Cross Street",
    "city": "CHATTANOOGA",
-   "zone": "1902",
-   "priority": "PRI 2",
-   "lat": 35.148062,
-   "lon": -85.246932,
+   "zone": "B1 A",
+   "priority": "PRI 3",
+   "lat": 35.07892,
+   "lon": -85.234696,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9843425",
+   "sequence": "2026-12-02985",
+   "type": "Miscellaneous Complaint",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T02:55:56Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "107 TIMBER KNOLL DR",
+   "cross": "PREMIER DR/PREMIER DR",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 4",
+   "lat": 35.018505,
+   "lon": -85.187369,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +116,8 @@
    "id": "9843423",
    "sequence": "2026-12-02982",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Transporting",
+   "status_at": "2026-12-03T02:59:58Z",
    "created": "2026-12-03T02:54:02Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -82,58 +134,6 @@
    "priority": "PRI 1",
    "lat": 35.148062,
    "lon": -85.246932,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843422",
-   "sequence": "2026-12-02980",
-   "type": "Fire Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-03T02:52:44Z",
-   "created": "2026-12-03T02:52:44Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2113 E 13TH ST",
-   "cross": "S WILLOW ST/S KELLEY ST",
-   "city": "CHATTANOOGA",
-   "zone": "502 A",
-   "priority": "PRI 3",
-   "lat": 35.02656,
-   "lon": -85.275042,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9843421",
-   "sequence": "2026-12-02979",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T02:50:45Z",
-   "created": "2026-12-03T02:50:45Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "520 S MOORE RD",
-   "cross": "ANDERSON AVE/MADONNA AVE",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 1",
-   "priority": "PRI 2",
-   "lat": 35.003839,
-   "lon": -85.232881,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -165,53 +165,27 @@
    "notable": false
   },
   {
-   "id": "9843417",
-   "sequence": "2026-12-02977",
-   "type": "Fire Assist Citizen",
+   "id": "9843421",
+   "sequence": "2026-12-02979",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-03T02:49:54Z",
-   "created": "2026-12-03T02:49:24Z",
-   "jurisdiction": "Chattanooga PD",
+   "status_at": "2026-12-03T02:50:45Z",
+   "created": "2026-12-03T02:50:45Z",
+   "jurisdiction": "East Ridge FD",
    "agencies": [
-    "Chattanooga PD"
+    "East Ridge FD"
    ],
-   "agency_type": "Law",
+   "agency_type": "Fire",
    "agency_types": [
-    "Law"
+    "Fire"
    ],
-   "address": "2113 E 13TH ST",
-   "cross": "S WILLOW ST/S KELLEY ST",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 3",
-   "lat": 35.02656,
-   "lon": -85.275042,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9843412",
-   "sequence": "2026-12-02974",
-   "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-03T02:45:03Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8023 HIXSON PIKE",
-   "cross": "CRABTREE RD/LAKESIDE CIR",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 4",
-   "priority": "PRI 3",
-   "lat": 35.188505,
-   "lon": -85.168004,
+   "address": "520 S MOORE RD",
+   "cross": "ANDERSON AVE/MADONNA AVE",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 1",
+   "priority": "PRI 2",
+   "lat": 35.003839,
+   "lon": -85.232881,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -316,32 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.003839,
    "lon": -85.232881,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9843398",
-   "sequence": "2026-12-02958",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T02:33:32Z",
-   "created": "2026-12-03T02:33:27Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "112 OYLER LN",
-   "cross": "HIGHWAY 153/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 3",
-   "lat": 35.150966,
-   "lon": -85.250993,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -584,8 +532,8 @@
    "id": "9843311",
    "sequence": "2026-12-02898",
    "type": "Miscellaneous Complaint",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Queued",
+   "status_at": "2026-12-03T01:36:55Z",
    "created": "2026-12-03T01:36:44Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
