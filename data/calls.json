@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-03T22:25:39+00:00",
+ "updated": "2026-12-03T22:30:40+00:00",
  "counts": {
   "year": 382015,
   "upstream_day": 939,
-  "day": 1267,
+  "day": 1273,
   "day_basis": "midnight"
  },
  "raw_rows": 45,
  "incidents": [
+  {
+   "id": "9845344",
+   "sequence": "2026-12-04364",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-03T22:28:19Z",
+   "created": "2026-12-03T22:28:19Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1112 WHEELER AVE",
+   "cross": "WINDSOR ST/WILSON ST",
+   "city": "CHATTANOOGA",
+   "zone": "401",
+   "priority": "PRI 2",
+   "lat": 35.047758,
+   "lon": -85.259558,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9845342",
+   "sequence": "2026-12-04363",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T22:27:53Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1112 WHEELER AVE",
+   "cross": "WINDSOR ST/WILSON ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 14 CH",
+   "priority": "PRI 1",
+   "lat": 35.047758,
+   "lon": -85.259558,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9845340",
+   "sequence": "2026-12-04365",
+   "type": "Supplemental Reports",
+   "status": "Queued",
+   "status_at": "2026-12-03T22:29:59Z",
+   "created": "2026-12-03T22:26:15Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "101 W 38TH ST",
+   "cross": "CENTRAL AVE/HUGHES AVE",
+   "city": "CHATTANOOGA",
+   "zone": "A12",
+   "priority": "PRI 4",
+   "lat": 35.005373,
+   "lon": -85.310995,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9845337",
    "sequence": "2026-12-04359",
@@ -38,8 +116,8 @@
    "id": "9845334",
    "sequence": "2026-12-04357",
    "type": "Disorder Weapon Involve",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T22:28:56Z",
    "created": "2026-12-03T22:24:49Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -56,32 +134,6 @@
    "priority": "PRI 1",
    "lat": 35.041816,
    "lon": -85.316617,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845335",
-   "sequence": "2026-12-04353",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T22:24:40Z",
-   "created": "2026-12-03T22:24:40Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6705 BALLARD DR",
-   "cross": "BALLARD PL/VADEN VILLAGE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 3",
-   "lat": 35.041281,
-   "lon": -85.171521,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -106,6 +158,32 @@
    "city": "CHATTANOOGA",
    "zone": "801 A",
    "priority": "PRI 2",
+   "lat": 35.041281,
+   "lon": -85.171521,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9845335",
+   "sequence": "2026-12-04353",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-03T22:24:40Z",
+   "created": "2026-12-03T22:24:40Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6705 BALLARD DR",
+   "cross": "BALLARD PL/VADEN VILLAGE DR",
+   "city": "CHATTANOOGA",
+   "zone": "C6",
+   "priority": "PRI 3",
    "lat": 35.041281,
    "lon": -85.171521,
    "units": 1,
@@ -142,8 +220,8 @@
    "id": "9845327",
    "sequence": "2026-12-04351",
    "type": "Deceptive Practice",
-   "status": "Queued",
-   "status_at": "2026-12-03T22:24:14Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T22:23:49Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -169,7 +247,7 @@
    "sequence": "2026-12-04350",
    "type": "Police Assist Citizen",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-03T22:28:56Z",
    "created": "2026-12-03T22:21:53Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -451,32 +529,6 @@
    "notable": false
   },
   {
-   "id": "9845306",
-   "sequence": "2026-12-04331",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T22:24:41Z",
-   "created": "2026-12-03T22:16:22Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "235 W 37TH ST",
-   "cross": "KIRKLAND AVE/HIGHLAND AVE",
-   "city": "CHATTANOOGA",
-   "zone": "1402",
-   "priority": "PRI 1",
-   "lat": 35.007855,
-   "lon": -85.312217,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9845303",
    "sequence": "2026-12-04329",
    "type": "EMS CALL",
@@ -558,8 +610,8 @@
    "id": "9845298",
    "sequence": "2026-12-04325",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T22:19:31Z",
+   "status": "Transporting",
+   "status_at": "2026-12-03T22:27:18Z",
    "created": "2026-12-03T22:13:14Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -610,8 +662,8 @@
    "id": "9845295",
    "sequence": "2026-12-04322",
    "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T22:27:31Z",
    "created": "2026-12-03T22:10:40Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -714,8 +766,8 @@
    "id": "9845270",
    "sequence": "2026-12-04312",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-03T21:59:20Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T21:58:47Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -766,8 +818,8 @@
    "id": "9845264",
    "sequence": "2026-12-04315",
    "type": "Disorder Weapon Involve",
-   "status": "Queued",
-   "status_at": "2026-12-03T22:01:46Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-03T21:57:07Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -818,8 +870,8 @@
    "id": "9845253",
    "sequence": "2026-12-04302",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-03T22:04:36Z",
+   "status": "Transporting",
+   "status_at": "2026-12-03T22:30:01Z",
    "created": "2026-12-03T21:55:16Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -862,32 +914,6 @@
    "priority": "PRI 1",
    "lat": 35.020293,
    "lon": -85.287329,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845234",
-   "sequence": "2026-12-04290",
-   "type": "Harassment",
-   "status": "On Scene",
-   "status_at": "2026-12-03T21:58:39Z",
-   "created": "2026-12-03T21:45:46Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6020 RELOCATION WAY",
-   "cross": "LEE HWY/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 4",
-   "lat": 35.084945,
-   "lon": -85.060762,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -1021,32 +1047,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9845123",
-   "sequence": "2026-12-04203",
-   "type": "Harassment",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-03T20:53:24Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "975 E 3RD ST",
-   "cross": "HAMPTON ST/WIEHL ST",
-   "city": "CHATTANOOGA",
-   "zone": "A8",
-   "priority": "PRI 4",
-   "lat": 35.048719,
-   "lon": -85.290431,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9845111",
