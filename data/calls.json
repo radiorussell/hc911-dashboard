@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-04T14:40:38+00:00",
+ "updated": "2026-12-04T14:45:37+00:00",
  "counts": {
-  "year": 382608,
-  "upstream_day": 301,
-  "day": 409,
+  "year": 382619,
+  "upstream_day": 312,
+  "day": 413,
   "day_basis": "midnight"
  },
- "raw_rows": 23,
+ "raw_rows": 21,
  "incidents": [
+  {
+   "id": "9846441",
+   "sequence": "2026-12-05181",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-04T14:42:28Z",
+   "created": "2026-12-04T14:42:28Z",
+   "jurisdiction": "Highway 58 VFD",
+   "agencies": [
+    "Highway 58 VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "12214 HIGHWAY 58",
+   "cross": "MAGGIE LN/HIGHWAY 60",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 4",
+   "priority": "PRI 3",
+   "lat": 35.280299,
+   "lon": -84.976467,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9846438",
+   "sequence": "2026-12-05180",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-04T14:41:54Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "12214 HIGHWAY 58",
+   "cross": "MAGGIE LN/HIGHWAY 60",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 01 HC",
+   "priority": "PRI 1",
+   "lat": 35.280299,
+   "lon": -84.976467,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9846439",
+   "sequence": "2026-12-05179",
+   "type": "Alarm Distress",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-04T14:41:53Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7114 LISA GAYE LN",
+   "cross": "ROWEWOOD DR/INDEPENDENCE LN",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 2",
+   "lat": 35.01952,
+   "lon": -85.169292,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9846437",
+   "sequence": "2026-12-05178",
+   "type": "Harrassing Threats",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-04T14:41:45Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1800 W POLYMER DR",
+   "cross": "CHICKAMAUGA LOOP/POLYMER DR",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 3",
+   "lat": 35.038648,
+   "lon": -85.193924,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9846435",
    "sequence": "2026-12-05177",
@@ -38,8 +142,8 @@
    "id": "9846431",
    "sequence": "2026-12-05176",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-04T14:40:15Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-04T14:38:59Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -64,8 +168,8 @@
    "id": "9846429",
    "sequence": "2026-12-05175",
    "type": "AFA Residential",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-04T14:44:07Z",
    "created": "2026-12-04T14:38:58Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -194,8 +298,8 @@
    "id": "9846401",
    "sequence": "2026-12-05155",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-04T14:42:31Z",
    "created": "2026-12-04T14:23:42Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -212,32 +316,6 @@
    "priority": "PRI 1",
    "lat": 35.110028,
    "lon": -85.326104,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9846386",
-   "sequence": "2026-12-05151",
-   "type": "Property",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-04T14:19:50Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1755 MARSHA LN",
-   "cross": "No Cross Street/FREELING VARNER RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 5 B",
-   "priority": "PRI 4",
-   "lat": 35.195642,
-   "lon": -85.154454,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -272,8 +350,8 @@
    "id": "9846385",
    "sequence": "2026-12-05143",
    "type": "Harassment",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-04T14:12:57Z",
    "created": "2026-12-04T14:12:38Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -291,15 +369,15 @@
    "lat": 35.046787,
    "lon": -85.261659,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
    "id": "9846374",
    "sequence": "2026-12-05137",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-04T14:36:21Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-04T14:41:48Z",
    "created": "2026-12-04T14:08:17Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -425,32 +503,6 @@
    "notable": false
   },
   {
-   "id": "9846331",
-   "sequence": "2026-12-05107",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-04T14:04:56Z",
-   "created": "2026-12-04T13:42:00Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "CHERRY ST / E 4TH ST",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 3",
-   "lat": 35.052329,
-   "lon": -85.308571,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9846320",
    "sequence": "2026-12-05098",
    "type": "Fire Special Assign",
@@ -477,84 +529,6 @@
    "notable": true
   },
   {
-   "id": "9846298",
-   "sequence": "2026-12-05082",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-04T14:14:25Z",
-   "created": "2026-12-04T13:23:42Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2443 5TH AVENUE CT",
-   "cross": "E 24TH STREET CT/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.014854,
-   "lon": -85.280744,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9846289",
-   "sequence": "2026-12-05076",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-04T14:09:17Z",
-   "created": "2026-12-04T13:21:13Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4335 SPRIGGS ST",
-   "cross": "VESTER LN/MCBRIEN RD",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 34.990649,
-   "lon": -85.238376,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9846283",
-   "sequence": "2026-12-05067",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-04T13:19:07Z",
-   "created": "2026-12-04T13:19:07Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "RINGGOLD RD / TOMBRAS AVE",
-   "cross": "",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 1",
-   "lat": 34.996373,
-   "lon": -85.240761,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9846273",
    "sequence": "2026-12-05062",
    "type": "EMS CALL",
@@ -576,32 +550,6 @@
    "priority": "PRI 1",
    "lat": 34.992768,
    "lon": -85.130955,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9846263",
-   "sequence": "2026-12-05052",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-04T13:14:56Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4100 - 4119 RINGGOLD RD",
-   "cross": "BELVOIR AVE/MERRILL ST",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
-   "lat": 34.997552,
-   "lon": -85.248739,
    "units": 1,
    "stacked": false,
    "notable": false
