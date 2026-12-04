@@ -1,20 +1,46 @@
 {
- "updated": "2026-12-04T19:20:38+00:00",
+ "updated": "2026-12-04T19:25:37+00:00",
  "counts": {
-  "year": 382946,
-  "upstream_day": 638,
-  "day": 836,
+  "year": 382960,
+  "upstream_day": 652,
+  "day": 842,
   "day_basis": "midnight"
  },
- "raw_rows": 42,
+ "raw_rows": 39,
  "incidents": [
   {
-   "id": "9847061",
-   "sequence": "2026-12-05603",
-   "type": "Spill",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-04T19:19:50Z",
+   "id": "9847072",
+   "sequence": "2026-12-05609",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-04T19:24:06Z",
+   "created": "2026-12-04T19:24:06Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "825 RUNYAN DR",
+   "cross": "MUNDY ST/N RUNYAN DR",
+   "city": "CHATTANOOGA",
+   "zone": "A5",
+   "priority": "PRI 3",
+   "lat": 35.101687,
+   "lon": -85.321286,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9847073",
+   "sequence": "2026-12-05610",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-04T19:24:06Z",
+   "created": "2026-12-04T19:24:06Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
     "Chattanooga FD"
@@ -23,23 +49,49 @@
    "agency_types": [
     "Fire"
    ],
-   "address": "W MARTIN LUTHER KING BLVD / RIVERFRONT PKWY",
-   "cross": "",
+   "address": "825 RUNYAN DR",
+   "cross": "MUNDY ST/N RUNYAN DR",
    "city": "CHATTANOOGA",
-   "zone": "101 A",
-   "priority": "PRI 2",
-   "lat": 35.049363,
-   "lon": -85.321524,
+   "zone": "1701 A",
+   "priority": "PRI 1",
+   "lat": 35.101687,
+   "lon": -85.321286,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9847062",
-   "sequence": "2026-12-05604",
+   "id": "9847071",
+   "sequence": "2026-12-05608",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-04T19:23:24Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "825 RUNYAN DR",
+   "cross": "MUNDY ST/N RUNYAN DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 06 CH A",
+   "priority": "PRI 1",
+   "lat": 35.101687,
+   "lon": -85.321286,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9847061",
+   "sequence": "2026-12-05603",
    "type": "Spill",
-   "status": "Queued",
-   "status_at": "2026-12-04T19:19:50Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-04T19:19:50Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -194,8 +246,8 @@
    "id": "9847039",
    "sequence": "2026-12-05590",
    "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2026-12-04T19:12:19Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-04T19:12:19Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -272,8 +324,8 @@
    "id": "9847020",
    "sequence": "2026-12-05572",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-04T19:20:57Z",
    "created": "2026-12-04T19:04:05Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -585,7 +637,7 @@
    "sequence": "2026-12-05520",
    "type": "Well Being Check",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-04T19:22:45Z",
    "created": "2026-12-04T18:30:33Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -602,110 +654,6 @@
    "priority": "PRI 3",
    "lat": 35.122724,
    "lon": -85.271157,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9846938",
-   "sequence": "2026-12-05516",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-04T18:43:51Z",
-   "created": "2026-12-04T18:27:30Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "11575 BATES RD",
-   "cross": "PARKERSON RD/HULLANDER LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 3 B",
-   "priority": "PRI 3",
-   "lat": 35.022643,
-   "lon": -85.013578,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9846928",
-   "sequence": "2026-12-05509",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-04T19:05:57Z",
-   "created": "2026-12-04T18:24:31Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1819 FARRIS RD",
-   "cross": "CRANE RD/IGOU GAP RD",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 3",
-   "lat": 35.025961,
-   "lon": -85.160616,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9846894",
-   "sequence": "2026-12-05483",
-   "type": "MVC Injuries",
-   "status": "At Hospital",
-   "status_at": "2026-12-04T18:39:09Z",
-   "created": "2026-12-04T18:12:33Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2421 VINE ST",
-   "cross": "DERBY ST/KILMER ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.034389,
-   "lon": -85.264618,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9846893",
-   "sequence": "2026-12-05486",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-04T18:54:40Z",
-   "created": "2026-12-04T18:12:17Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "720 EASTGATE LOOP",
-   "cross": "CORNELISON RD/MARLIN RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.006583,
-   "lon": -85.211667,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -789,32 +737,6 @@
    "notable": false
   },
   {
-   "id": "9846783",
-   "sequence": "2026-12-05417",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-04T18:40:52Z",
-   "created": "2026-12-04T17:33:14Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7511 SHALLOWFORD RD",
-   "cross": "PEMBROOK LN/ASHFORD VILLA CIR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.039586,
-   "lon": -85.142329,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9846743",
    "sequence": "2026-12-05393",
    "type": "Property",
@@ -844,8 +766,8 @@
    "id": "9846735",
    "sequence": "2026-12-05384",
    "type": "MVC Delayed",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Queued",
+   "status_at": "2026-12-04T17:06:47Z",
    "created": "2026-12-04T17:06:47Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -986,12 +908,12 @@
     "Law"
    ],
    "address": "1362 PASSENGER ST",
-   "cross": "E 14TH ST/JOHNSON ST",
+   "cross": "CHOO CHOO AVE/E 14TH ST",
    "city": "CHATTANOOGA",
-   "zone": "",
+   "zone": "A9",
    "priority": "PRI 4",
-   "lat": 35.036082,
-   "lon": -85.303614,
+   "lat": 35.036075,
+   "lon": -85.30361,
    "units": 1,
    "stacked": false,
    "notable": false
