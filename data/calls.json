@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-04T00:55:41+00:00",
+ "updated": "2026-12-04T01:00:59+00:00",
  "counts": {
   "year": 382142,
   "upstream_day": 0,
-  "day": 1427,
+  "day": 1428,
   "day_basis": "midnight"
  },
- "raw_rows": 40,
+ "raw_rows": 34,
  "incidents": [
+  {
+   "id": "9845554",
+   "sequence": "2026-12-04520",
+   "type": "Theft From a Vehicle",
+   "status": "Queued",
+   "status_at": "2026-12-04T00:56:30Z",
+   "created": "2026-12-04T00:56:25Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3811 GRACE AVE",
+   "cross": "DODSON AVE/MEADOW LN",
+   "city": "CHATTANOOGA",
+   "zone": "B1 A",
+   "priority": "PRI 4",
+   "lat": 35.083175,
+   "lon": -85.241414,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9845553",
    "sequence": "2026-12-04519",
@@ -64,8 +90,8 @@
    "id": "9845551",
    "sequence": "2026-12-04518",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-04T00:55:33Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-04T00:54:52Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -179,49 +205,23 @@
    "agency_types": [
     "Law"
    ],
-   "address": "6101 LEE HWY",
+   "address": "6101 - 6199 LEE HWY",
    "cross": "VAN NESS RD/VANCE RD",
    "city": "CHATTANOOGA",
    "zone": "C4",
    "priority": "PRI 4",
-   "lat": 35.030545,
-   "lon": -85.189874,
+   "lat": 35.028559,
+   "lon": -85.188541,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9845541",
-   "sequence": "2026-12-04510",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-04T00:51:52Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6402 HIXSON PIKE",
-   "cross": "VALLEYBROOK RD/BROOKAIRE RD",
-   "city": "CHATTANOOGA",
-   "zone": "1102",
-   "priority": "PRI 1",
-   "lat": 35.155598,
-   "lon": -85.197541,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9845540",
    "sequence": "2026-12-04509",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-04T00:59:43Z",
    "created": "2026-12-04T00:51:52Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -347,58 +347,6 @@
    "notable": false
   },
   {
-   "id": "9845528",
-   "sequence": "2026-12-04503",
-   "type": "AFA Commercial",
-   "status": "On Scene",
-   "status_at": "2026-12-04T00:52:59Z",
-   "created": "2026-12-04T00:44:54Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5505 BRAINERD RD",
-   "cross": "SPRING CREEK RD/EASTGATE LOOP",
-   "city": "CHATTANOOGA",
-   "zone": "1302 A",
-   "priority": "PRI 1",
-   "lat": 35.010725,
-   "lon": -85.219474,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845524",
-   "sequence": "2026-12-04497",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-04T00:51:52Z",
-   "created": "2026-12-04T00:39:06Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4850 JERSEY PIKE",
-   "cross": "OAKWOOD DR/HIGHWAY 58",
-   "city": "CHATTANOOGA",
-   "zone": "601 A",
-   "priority": "PRI 1",
-   "lat": 35.09172,
-   "lon": -85.178458,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9845523",
    "sequence": "2026-12-04496",
    "type": "EMS CALL",
@@ -503,58 +451,6 @@
    "notable": false
   },
   {
-   "id": "9845518",
-   "sequence": "2026-12-04493",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-04T00:44:17Z",
-   "created": "2026-12-04T00:36:01Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1109 MOSS DR",
-   "cross": "MOSS ST/HOYT ST",
-   "city": "CHATTANOOGA",
-   "zone": "1501",
-   "priority": "PRI 1",
-   "lat": 35.042483,
-   "lon": -85.243678,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845516",
-   "sequence": "2026-12-04491",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-04T00:42:24Z",
-   "created": "2026-12-04T00:35:15Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1109 MOSS DR",
-   "cross": "MOSS ST/HOYT ST",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 1",
-   "lat": 35.042483,
-   "lon": -85.243678,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9845513",
    "sequence": "2026-12-04487",
    "type": "EMS CALL",
@@ -607,32 +503,6 @@
    "notable": false
   },
   {
-   "id": "9845510",
-   "sequence": "2026-12-04485",
-   "type": "Property",
-   "status": "On Scene",
-   "status_at": "2026-12-04T00:48:31Z",
-   "created": "2026-12-04T00:29:28Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5308 OAKDALE AVE",
-   "cross": "MCBRIEN RD/ALTAMAHA ST",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 4",
-   "lat": 34.996051,
-   "lon": -85.233972,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9845498",
    "sequence": "2026-12-04477",
    "type": "Domestic Disorder",
@@ -662,8 +532,8 @@
    "id": "9845495",
    "sequence": "2026-12-04476",
    "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-04T00:56:21Z",
    "created": "2026-12-04T00:21:59Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -688,8 +558,8 @@
    "id": "9845490",
    "sequence": "2026-12-04470",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-04T00:29:05Z",
+   "status": "Transporting",
+   "status_at": "2026-12-04T00:57:51Z",
    "created": "2026-12-04T00:19:43Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -706,32 +576,6 @@
    "priority": "PRI 1",
    "lat": 35.013725,
    "lon": -85.239191,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845477",
-   "sequence": "2026-12-04463",
-   "type": "Harrassing Threats",
-   "status": "Queued",
-   "status_at": "2026-12-04T00:15:40Z",
-   "created": "2026-12-04T00:11:58Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1920 HAMILL RD",
-   "cross": "DUPONT ST/GENESIS LN",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 3",
-   "lat": 35.122438,
-   "lon": -85.240921,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -791,7 +635,7 @@
   {
    "id": "9845449",
    "sequence": "2026-12-04442",
-   "type": "MVC Injuries",
+   "type": "MVC No Injuries",
    "status": "On Scene",
    "status_at": "2026-12-04T00:00:50Z",
    "created": "2026-12-03T23:51:10Z",
@@ -807,12 +651,12 @@
    "cross": "BLOOMSBURY TRL/WOODBURY ACRE CT",
    "city": "HAMILTON COUNTY",
    "zone": "EAST 4",
-   "priority": "PRI 1",
+   "priority": "PRI 3",
    "lat": 35.168539,
    "lon": -85.074443,
    "units": 1,
    "stacked": false,
-   "notable": true
+   "notable": false
   },
   {
    "id": "9845441",
@@ -1000,8 +844,8 @@
    "id": "9845131",
    "sequence": "2026-12-04205",
    "type": "Deceptive Practice",
-   "status": "Queued",
-   "status_at": "2026-12-04T00:51:50Z",
+   "status": "On Scene",
+   "status_at": "2026-12-03T22:09:37Z",
    "created": "2026-12-03T20:54:43Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
