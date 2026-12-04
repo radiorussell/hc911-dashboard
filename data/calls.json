@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-04T16:40:38+00:00",
+ "updated": "2026-12-04T16:45:40+00:00",
  "counts": {
-  "year": 382752,
-  "upstream_day": 445,
-  "day": 589,
+  "year": 382756,
+  "upstream_day": 449,
+  "day": 593,
   "day_basis": "midnight"
  },
- "raw_rows": 35,
+ "raw_rows": 33,
  "incidents": [
+  {
+   "id": "9846706",
+   "sequence": "2026-12-05361",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-04T16:44:12Z",
+   "created": "2026-12-04T16:44:12Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "624 N GERMANTOWN RD",
+   "cross": "TERRELL ST/MENLO ST",
+   "city": "CHATTANOOGA",
+   "zone": "1506",
+   "priority": "PRI 2",
+   "lat": 35.033078,
+   "lon": -85.24138,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9846705",
+   "sequence": "2026-12-05360",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-04T16:43:11Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "624 N GERMANTOWN RD",
+   "cross": "TERRELL ST/MENLO ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 11 CH",
+   "priority": "PRI 1",
+   "lat": 35.033078,
+   "lon": -85.24138,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9846697",
    "sequence": "2026-12-05356",
@@ -64,8 +116,8 @@
    "id": "9846695",
    "sequence": "2026-12-05355",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-04T16:40:35Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-04T16:40:04Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -142,8 +194,8 @@
    "id": "9846690",
    "sequence": "2026-12-05351",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-04T16:43:10Z",
    "created": "2026-12-04T16:38:17Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -168,8 +220,8 @@
    "id": "9846688",
    "sequence": "2026-12-05350",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-04T16:42:56Z",
    "created": "2026-12-04T16:35:34Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -243,32 +295,6 @@
    "notable": false
   },
   {
-   "id": "9846676",
-   "sequence": "2026-12-05343",
-   "type": "Disorder Weapon Involve",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-04T16:24:32Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "120 INTERSTATE 75 SB",
-   "cross": "EXIT 185A OFF RAMP EB/EXIT 2 OFF RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "ERPD EAST",
-   "priority": "PRI 1",
-   "lat": 34.997013,
-   "lon": -85.208819,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9846675",
    "sequence": "2026-12-05341",
    "type": "Civil Matter",
@@ -295,89 +321,11 @@
    "notable": false
   },
   {
-   "id": "9846665",
-   "sequence": "2026-12-05333",
-   "type": "Traffic Control",
-   "status": "Enroute",
-   "status_at": "2026-12-04T16:13:43Z",
-   "created": "2026-12-04T16:13:43Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "10000 - 10098 TRUCKER LN",
-   "cross": "UNIVERSITY DR/No Cross Street",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE SOUTH",
-   "priority": "PRI 4",
-   "lat": 35.052835,
-   "lon": -85.048333,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9846663",
-   "sequence": "2026-12-05335",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-04T16:27:13Z",
-   "created": "2026-12-04T16:13:29Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "312 MCBRIEN RD",
-   "cross": "LYNNLAND TER/N TERRACE",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 3",
-   "lat": 35.006193,
-   "lon": -85.224274,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9846659",
-   "sequence": "2026-12-05330",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-04T16:12:23Z",
-   "created": "2026-12-04T16:12:23Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1409 ADONNA LN",
-   "cross": "OAKDALE AVE/RINGGOLD RD",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 2",
-   "priority": "PRI 2",
-   "lat": 34.990941,
-   "lon": -85.219235,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9846657",
    "sequence": "2026-12-05329",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-04T16:17:03Z",
+   "status": "Transporting",
+   "status_at": "2026-12-04T16:43:37Z",
    "created": "2026-12-04T16:11:51Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -428,7 +376,7 @@
    "id": "9846637",
    "sequence": "2026-12-05322",
    "type": "Property",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-04T16:05:25Z",
    "created": "2026-12-04T16:04:02Z",
    "jurisdiction": "Chattanooga PD",
@@ -447,7 +395,7 @@
    "lat": 35.040329,
    "lon": -85.149997,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -584,8 +532,8 @@
    "id": "9846581",
    "sequence": "2026-12-05283",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-04T16:34:43Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-04T16:42:12Z",
    "created": "2026-12-04T15:48:30Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -844,8 +792,8 @@
    "id": "9846457",
    "sequence": "2026-12-05191",
    "type": "Theft",
-   "status": "Enroute",
-   "status_at": "2026-12-04T16:40:29Z",
+   "status": "Stacked",
+   "status_at": "2026-12-04T14:52:13Z",
    "created": "2026-12-04T14:51:24Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -863,7 +811,7 @@
    "lat": 35.017446,
    "lon": -85.204511,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
