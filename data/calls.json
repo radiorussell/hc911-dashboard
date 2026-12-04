@@ -1,19 +1,123 @@
 {
- "updated": "2026-12-04T00:05:39+00:00",
+ "updated": "2026-12-04T00:10:45+00:00",
  "counts": {
   "year": 382101,
   "upstream_day": 0,
-  "day": 1360,
+  "day": 1367,
   "day_basis": "midnight"
  },
- "raw_rows": 21,
+ "raw_rows": 25,
  "incidents": [
+  {
+   "id": "9845475",
+   "sequence": "2026-12-04459",
+   "type": "Assault PD Only",
+   "status": "Queued",
+   "status_at": "2026-12-04T00:07:46Z",
+   "created": "2026-12-04T00:07:12Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "601 JUSTICE WAY",
+   "cross": "STANDIFER GAP RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.050831,
+   "lon": -85.133053,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9845472",
+   "sequence": "2026-12-04456",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-04T00:07:06Z",
+   "created": "2026-12-04T00:07:06Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2700 PARKWOOD AVE",
+   "cross": "DE SALES AVE/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "503",
+   "priority": "PRI 2",
+   "lat": 35.039157,
+   "lon": -85.257754,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9845473",
+   "sequence": "2026-12-04457",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-04T00:07:06Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2700 PARKWOOD AVE",
+   "cross": "DE SALES AVE/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 14 CH",
+   "priority": "PRI 1",
+   "lat": 35.039157,
+   "lon": -85.257754,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9845470",
+   "sequence": "2026-12-04454",
+   "type": "AFA HighRise",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-04T00:05:56Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1201 BOYNTON DR",
+   "cross": "GATEWAY AVE/GROVE ST",
+   "city": "CHATTANOOGA",
+   "zone": "101 A",
+   "priority": "PRI 1",
+   "lat": 35.045222,
+   "lon": -85.320215,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9845468",
    "sequence": "2026-12-04452",
    "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2026-12-04T00:03:50Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-04T00:03:50Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -30,6 +134,32 @@
    "priority": "PRI 4",
    "lat": 35.041829,
    "lon": -85.154033,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9845458",
+   "sequence": "2026-12-04450",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-04T00:01:28Z",
+   "created": "2026-12-04T00:00:23Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2700 PARKWOOD AVE",
+   "cross": "DE SALES AVE/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "B4",
+   "priority": "PRI 3",
+   "lat": 35.039157,
+   "lon": -85.257754,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +194,8 @@
    "id": "9845454",
    "sequence": "2026-12-04445",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-04T00:08:26Z",
    "created": "2026-12-03T23:56:24Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -142,8 +272,8 @@
    "id": "9845441",
    "sequence": "2026-12-04437",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-04T00:06:14Z",
    "created": "2026-12-03T23:45:24Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -498,32 +628,6 @@
    "priority": "PRI 4",
    "lat": 35.081783,
    "lon": -85.26321,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9844697",
-   "sequence": "2026-12-03913",
-   "type": "Animal Call",
-   "status": "On Scene",
-   "status_at": "2026-12-03T18:51:58Z",
-   "created": "2026-12-03T18:11:13Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5600 LAKE RESORT TER",
-   "cross": "LAKE RESORT DR/LAKESHORE LN",
-   "city": "CHATTANOOGA",
-   "zone": "A2",
-   "priority": "PRI 4",
-   "lat": 35.108905,
-   "lon": -85.216324,
    "units": 1,
    "stacked": false,
    "notable": false
