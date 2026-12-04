@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-03T23:55:39+00:00",
+ "updated": "2026-12-04T00:00:37+00:00",
  "counts": {
   "year": 382096,
   "upstream_day": 1020,
-  "day": 1351,
+  "day": 1354,
   "day_basis": "midnight"
  },
- "raw_rows": 24,
+ "raw_rows": 22,
  "incidents": [
+  {
+   "id": "9845455",
+   "sequence": "2026-12-04446",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T23:56:24Z",
+   "jurisdiction": "Highway 58 VFD",
+   "agencies": [
+    "Highway 58 VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7300 - 7328 GREENWOOD RD",
+   "cross": "BLOOMSBURY TRL/WOODBURY ACRE CT",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 2",
+   "priority": "PRI 1",
+   "lat": 35.168539,
+   "lon": -85.074443,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9845454",
+   "sequence": "2026-12-04445",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-03T23:56:24Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7300 - 7328 GREENWOOD RD",
+   "cross": "BLOOMSBURY TRL/WOODBURY ACRE CT",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 15 HC",
+   "priority": "PRI 1",
+   "lat": 35.168539,
+   "lon": -85.074443,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9845450",
    "sequence": "2026-12-04443",
@@ -37,7 +89,7 @@
   {
    "id": "9845449",
    "sequence": "2026-12-04442",
-   "type": "MVC Unknown Injuries",
+   "type": "MVC Injuries",
    "status": "Enroute",
    "status_at": null,
    "created": "2026-12-03T23:51:10Z",
@@ -56,32 +108,6 @@
    "priority": "PRI 1",
    "lat": 35.168539,
    "lon": -85.074443,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845444",
-   "sequence": "2026-12-04438",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-03T23:52:07Z",
-   "created": "2026-12-03T23:47:04Z",
-   "jurisdiction": "Red Bank FD",
-   "agencies": [
-    "Red Bank FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4521 CRERAR ST",
-   "cross": "THUELER ST/E VIEW CT",
-   "city": "RED BANK",
-   "zone": "RED BANK FD 2",
-   "priority": "PRI 3",
-   "lat": 35.130516,
-   "lon": -85.284518,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -194,8 +220,8 @@
    "id": "9845417",
    "sequence": "2026-12-04421",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-03T23:56:18Z",
    "created": "2026-12-03T23:27:20Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -243,37 +269,11 @@
    "notable": false
   },
   {
-   "id": "9845403",
-   "sequence": "2026-12-04407",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-03T23:15:47Z",
-   "created": "2026-12-03T23:15:47Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1404 W 52ND ST",
-   "cross": "FLORIDA AVE/BEULAH AVE",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 3",
-   "lat": 34.991248,
-   "lon": -85.328696,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9845402",
    "sequence": "2026-12-04406",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Transporting",
+   "status_at": "2026-12-03T23:58:53Z",
    "created": "2026-12-03T23:15:04Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -368,58 +368,6 @@
    "priority": "PRI 4",
    "lat": 35.221021,
    "lon": -85.221821,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845308",
-   "sequence": "2026-12-04332",
-   "type": "Property",
-   "status": "Enroute",
-   "status_at": "2026-12-03T23:40:20Z",
-   "created": "2026-12-03T22:16:44Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2321 LIFESTYLE WAY",
-   "cross": "SHALLOWFORD RD/ELAM LN",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 4",
-   "lat": 35.041592,
-   "lon": -85.151944,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845298",
-   "sequence": "2026-12-04325",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-03T22:37:52Z",
-   "created": "2026-12-03T22:13:14Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4300 N ACCESS RD",
-   "cross": "MEMPHIS DR/EXIT N ACCESS RD W ON RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.11285,
-   "lon": -85.253446,
    "units": 1,
    "stacked": false,
    "notable": false
