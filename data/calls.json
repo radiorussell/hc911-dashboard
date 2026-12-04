@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-04T19:45:39+00:00",
+ "updated": "2026-12-04T19:50:38+00:00",
  "counts": {
   "year": 382987,
   "upstream_day": 679,
-  "day": 885,
+  "day": 890,
   "day_basis": "midnight"
  },
- "raw_rows": 46,
+ "raw_rows": 47,
  "incidents": [
+  {
+   "id": "9847145",
+   "sequence": "2026-12-05657",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-04T19:49:40Z",
+   "created": "2026-12-04T19:49:40Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1812 GUNBARREL RD",
+   "cross": "CRANE RD/IGOU GAP RD",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 3",
+   "lat": 35.023157,
+   "lon": -85.156663,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9847146",
+   "sequence": "2026-12-05658",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-04T19:49:40Z",
+   "created": "2026-12-04T19:49:40Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1812 GUNBARREL RD",
+   "cross": "CRANE RD/IGOU GAP RD",
+   "city": "CHATTANOOGA",
+   "zone": "2101",
+   "priority": "PRI 2",
+   "lat": 35.023157,
+   "lon": -85.156663,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9847144",
+   "sequence": "2026-12-05656",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-04T19:48:59Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1812 GUNBARREL RD",
+   "cross": "CRANE RD/IGOU GAP RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.023157,
+   "lon": -85.156663,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9847143",
+   "sequence": "2026-12-05655",
+   "type": "Supplemental Reports",
+   "status": "Queued",
+   "status_at": "2026-12-04T19:48:04Z",
+   "created": "2026-12-04T19:48:04Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "959 BOYNTON DR",
+   "cross": "W MARTIN LUTHER KING BLVD/GATEWAY AVE",
+   "city": "CHATTANOOGA",
+   "zone": "A6",
+   "priority": "PRI 4",
+   "lat": 35.046528,
+   "lon": -85.320609,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9847139",
    "sequence": "2026-12-05653",
@@ -143,7 +247,7 @@
    "sequence": "2026-12-05647",
    "type": "MVC Unknown Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-04T19:49:56Z",
    "created": "2026-12-04T19:40:54Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -220,8 +324,8 @@
    "id": "9847121",
    "sequence": "2026-12-05638",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-04T19:49:44Z",
    "created": "2026-12-04T19:38:11Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -238,32 +342,6 @@
    "priority": "PRI 3",
    "lat": 35.014868,
    "lon": -85.314346,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9847117",
-   "sequence": "2026-12-05635",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-04T19:37:12Z",
-   "created": "2026-12-04T19:37:03Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8005 VOLKSWAGEN DR",
-   "cross": "DISCOVERY DR/FERDINAND PIECH WAY",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 3",
-   "lat": 35.086553,
-   "lon": -85.134779,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -345,32 +423,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9847099",
-   "sequence": "2026-12-05626",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-04T19:43:44Z",
-   "created": "2026-12-04T19:32:39Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1323 ROANOKE AVE",
-   "cross": "WILSON ST/WILCOX BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "402",
-   "priority": "PRI 1",
-   "lat": 35.053635,
-   "lon": -85.264195,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9847094",
@@ -662,8 +714,8 @@
    "id": "9847045",
    "sequence": "2026-12-05596",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": "2026-12-04T19:43:50Z",
+   "status": "Queued",
+   "status_at": "2026-12-04T19:15:10Z",
    "created": "2026-12-04T19:14:54Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -940,32 +992,6 @@
    "priority": "PRI 3",
    "lat": 35.026405,
    "lon": -85.281692,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9846819",
-   "sequence": "2026-12-05440",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-04T18:36:23Z",
-   "created": "2026-12-04T17:48:44Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7013 PAULINE CIR",
-   "cross": "N CONCORD RD/RAYMOND CT",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.02625,
-   "lon": -85.16848,
    "units": 1,
    "stacked": false,
    "notable": false
