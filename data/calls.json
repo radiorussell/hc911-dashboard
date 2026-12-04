@@ -1,35 +1,113 @@
 {
- "updated": "2026-12-04T19:05:37+00:00",
+ "updated": "2026-12-04T19:10:36+00:00",
  "counts": {
   "year": 382928,
   "upstream_day": 620,
-  "day": 809,
+  "day": 815,
   "day_basis": "midnight"
  },
- "raw_rows": 53,
+ "raw_rows": 46,
  "incidents": [
   {
-   "id": "9847018",
-   "sequence": "2026-12-05576",
-   "type": "Check For A Hazard",
+   "id": "9847027",
+   "sequence": "2026-12-05582",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-04T19:05:16Z",
-   "created": "2026-12-04T19:04:18Z",
-   "jurisdiction": "Red Bank PD",
+   "status_at": "2026-12-04T19:07:34Z",
+   "created": "2026-12-04T19:07:34Z",
+   "jurisdiction": "Soddy Daisy PD",
    "agencies": [
-    "Red Bank PD"
+    "Soddy Daisy PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "2 - 8 EXIT SIGNAL MOUNTAIN RD OFF RAMP NB",
-   "cross": "HIGHWAY 27 NB/SIGNAL MOUNTAIN RD",
-   "city": "RED BANK",
-   "zone": "RED BANK 2",
+   "address": "309 WALMART DR",
+   "cross": "DAYTON PIKE/No Cross Street",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 11",
+   "priority": "PRI 3",
+   "lat": 35.257441,
+   "lon": -85.185111,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9847028",
+   "sequence": "2026-12-05583",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-04T19:07:34Z",
+   "created": "2026-12-04T19:07:34Z",
+   "jurisdiction": "Soddy Daisy FD",
+   "agencies": [
+    "Soddy Daisy FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "309 WALMART DR",
+   "cross": "DAYTON PIKE/No Cross Street",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY FD 1",
    "priority": "PRI 2",
-   "lat": 35.085307,
-   "lon": -85.321935,
+   "lat": 35.257441,
+   "lon": -85.185111,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9847022",
+   "sequence": "2026-12-05581",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-04T19:06:56Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "309 WALMART DR",
+   "cross": "DAYTON PIKE/No Cross Street",
+   "city": "SODDY DAISY",
+   "zone": "MEDIC 12 SD F",
+   "priority": "PRI 1",
+   "lat": 35.257441,
+   "lon": -85.185111,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9847025",
+   "sequence": "2026-12-05580",
+   "type": "Deceptive Practice",
+   "status": "Enroute",
+   "status_at": "2026-12-04T19:10:25Z",
+   "created": "2026-12-04T19:06:42Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "200 CENTRAL AVE",
+   "cross": "BLACKFORD ST/E 3RD ST",
+   "city": "CHATTANOOGA",
+   "zone": "A8",
+   "priority": "PRI 4",
+   "lat": 35.047183,
+   "lon": -85.287756,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,7 +116,7 @@
    "id": "9847020",
    "sequence": "2026-12-05572",
    "type": "MVC No Injuries",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-04T19:04:23Z",
    "created": "2026-12-04T19:04:05Z",
    "jurisdiction": "Chattanooga PD",
@@ -57,40 +135,14 @@
    "lat": 35.101687,
    "lon": -85.321286,
    "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9847013",
-   "sequence": "2026-12-05577",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-04T19:05:16Z",
-   "created": "2026-12-04T19:03:31Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "200 HIGHWAY 27 SB",
-   "cross": "EXIT W 4TH ST OFF RAMP SB/EXIT MANUFACTURERS RD ON RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 2",
-   "lat": 35.05775,
-   "lon": -85.316442,
-   "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
    "id": "9847019",
    "sequence": "2026-12-05571",
    "type": "Traffic Control",
-   "status": "Enroute",
+   "status": "Stacked",
    "status_at": "2026-12-04T19:03:25Z",
    "created": "2026-12-04T19:03:25Z",
    "jurisdiction": "Hamilton Co SO",
@@ -109,7 +161,7 @@
    "lat": 35.38231,
    "lon": -85.108929,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -142,8 +194,8 @@
    "id": "9847017",
    "sequence": "2026-12-05573",
    "type": "Auto Improperly Parked",
-   "status": "Queued",
-   "status_at": "2026-12-04T19:04:29Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-04T19:03:19Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -217,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9847005",
-   "sequence": "2026-12-05564",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-04T18:59:40Z",
-   "created": "2026-12-04T18:56:11Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7617 WALNUT HILLS DR",
-   "cross": "JUNIOR LN/CHEVY LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 01 HC",
-   "priority": "PRI 1",
-   "lat": 35.197545,
-   "lon": -85.05247,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9846997",
    "sequence": "2026-12-05558",
    "type": "Property",
@@ -272,8 +298,8 @@
    "id": "9846995",
    "sequence": "2026-12-05557",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-04T19:09:03Z",
    "created": "2026-12-04T18:50:11Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -321,89 +347,11 @@
    "notable": false
   },
   {
-   "id": "9846988",
-   "sequence": "2026-12-05550",
-   "type": "Deceptive Practice",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-04T18:45:13Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2273 GUNBARREL RD",
-   "cross": "COMMONS BLVD/SHALLOWFORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 4",
-   "lat": 35.039431,
-   "lon": -85.150474,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9846985",
-   "sequence": "2026-12-05547",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-04T18:44:03Z",
-   "created": "2026-12-04T18:44:03Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "727 E 11TH ST",
-   "cross": "BALDWIN ST/PEEPLES ST",
-   "city": "CHATTANOOGA",
-   "zone": "203",
-   "priority": "PRI 1",
-   "lat": 35.040477,
-   "lon": -85.299892,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9846984",
-   "sequence": "2026-12-05546",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-04T18:44:03Z",
-   "created": "2026-12-04T18:44:03Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "727 E 11TH ST",
-   "cross": "BALDWIN ST/PEEPLES ST",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 3",
-   "lat": 35.040477,
-   "lon": -85.299892,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9846981",
    "sequence": "2026-12-05545",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-04T18:52:15Z",
+   "status": "Transporting",
+   "status_at": "2026-12-04T19:07:03Z",
    "created": "2026-12-04T18:43:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -425,37 +373,11 @@
    "notable": false
   },
   {
-   "id": "9846982",
-   "sequence": "2026-12-05544",
-   "type": "AFA Commercial",
-   "status": "On Scene",
-   "status_at": "2026-12-04T18:46:41Z",
-   "created": "2026-12-04T18:43:43Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "107 W MARTIN LUTHER KING BLVD",
-   "cross": "BROAD ST/CHESTNUT ST",
-   "city": "CHATTANOOGA",
-   "zone": "101 B",
-   "priority": "PRI 1",
-   "lat": 35.045972,
-   "lon": -85.311054,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9846980",
    "sequence": "2026-12-05548",
    "type": "Miscellaneous Complaint",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-04T19:08:23Z",
    "created": "2026-12-04T18:43:38Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -524,58 +446,6 @@
    "priority": "PRI 4",
    "lat": 35.03602,
    "lon": -85.146643,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9846967",
-   "sequence": "2026-12-05535",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-04T18:36:54Z",
-   "created": "2026-12-04T18:36:54Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7617 WALNUT HILLS DR",
-   "cross": "JUNIOR LN/CHEVY LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 6",
-   "priority": "PRI 3",
-   "lat": 35.197545,
-   "lon": -85.05247,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9846968",
-   "sequence": "2026-12-05536",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-04T18:53:53Z",
-   "created": "2026-12-04T18:36:54Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7617 WALNUT HILLS DR",
-   "cross": "JUNIOR LN/CHEVY LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 2",
-   "priority": "PRI 2",
-   "lat": 35.197545,
-   "lon": -85.05247,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -662,8 +532,8 @@
    "id": "9846941",
    "sequence": "2026-12-05520",
    "type": "Well Being Check",
-   "status": "Stacked",
-   "status_at": "2026-12-04T18:31:11Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-04T18:30:33Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -681,7 +551,7 @@
    "lat": 35.122724,
    "lon": -85.271157,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -741,7 +611,7 @@
    "sequence": "2026-12-05509",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-04T19:05:57Z",
    "created": "2026-12-04T18:24:31Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -971,32 +841,6 @@
    "notable": false
   },
   {
-   "id": "9846839",
-   "sequence": "2026-12-05450",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-04T18:24:14Z",
-   "created": "2026-12-04T17:53:55Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "979 E 3RD ST",
-   "cross": "HAMPTON ST/WIEHL ST",
-   "city": "CHATTANOOGA",
-   "zone": "A8",
-   "priority": "PRI 3",
-   "lat": 35.04795,
-   "lon": -85.289316,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9846819",
    "sequence": "2026-12-05440",
    "type": "EMS CALL",
@@ -1205,32 +1049,6 @@
    "notable": false
   },
   {
-   "id": "9846637",
-   "sequence": "2026-12-05322",
-   "type": "Property",
-   "status": "On Scene",
-   "status_at": "2026-12-04T17:02:17Z",
-   "created": "2026-12-04T16:04:02Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2280 GUNBARREL RD",
-   "cross": "COMMONS BLVD/SHALLOWFORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 4",
-   "lat": 35.038443,
-   "lon": -85.150484,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9846612",
    "sequence": "2026-12-05300",
    "type": "Property",
@@ -1312,8 +1130,8 @@
    "id": "9846166",
    "sequence": "2026-12-04986",
    "type": "Auto Theft",
-   "status": "Queued",
-   "status_at": "2026-12-04T19:05:03Z",
+   "status": "Enroute",
+   "status_at": "2026-12-04T19:05:44Z",
    "created": "2026-12-04T11:59:29Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
