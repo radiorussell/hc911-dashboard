@@ -1,69 +1,17 @@
 {
- "updated": "2026-12-04T05:15:38+00:00",
+ "updated": "2026-12-04T05:20:37+00:00",
  "counts": {
   "year": 382312,
   "upstream_day": 6,
-  "day": 16,
+  "day": 12,
   "day_basis": "midnight"
  },
- "raw_rows": 13,
+ "raw_rows": 9,
  "incidents": [
-  {
-   "id": "9845919",
-   "sequence": "2026-12-04784",
-   "type": "Noise Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-04T05:13:44Z",
-   "created": "2026-12-04T05:13:44Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1817 BROAD ST",
-   "cross": "W 18TH ST/W 19TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 3",
-   "lat": 35.034336,
-   "lon": -85.313017,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845917",
-   "sequence": "2026-12-04780",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-04T05:09:58Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1805 WILLIAMS ST",
-   "cross": "W 18TH ST/W 19TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "201 A",
-   "priority": "PRI 1",
-   "lat": 35.034103,
-   "lon": -85.310978,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
   {
    "id": "9845916",
    "sequence": "2026-12-04779",
-   "type": "EMS CALL",
+   "type": "Backup EMS Unit",
    "status": "On Scene",
    "status_at": "2026-12-04T05:14:19Z",
    "created": "2026-12-04T05:09:58Z",
@@ -79,7 +27,33 @@
    "cross": "W 18TH ST/W 19TH ST",
    "city": "CHATTANOOGA",
    "zone": "A10",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
+   "lat": 35.034103,
+   "lon": -85.310978,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9845917",
+   "sequence": "2026-12-04780",
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2026-12-04T05:16:12Z",
+   "created": "2026-12-04T05:09:58Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1805 WILLIAMS ST",
+   "cross": "W 18TH ST/W 19TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "201 A",
+   "priority": "PRI 1",
    "lat": 35.034103,
    "lon": -85.310978,
    "units": 1,
@@ -116,8 +90,8 @@
    "id": "9845913",
    "sequence": "2026-12-04777",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-04T05:17:15Z",
    "created": "2026-12-04T05:07:09Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -134,32 +108,6 @@
    "priority": "PRI 3",
    "lat": 35.030901,
    "lon": -85.252879,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845912",
-   "sequence": "2026-12-04776",
-   "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-04T05:06:54Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2000 E 23RD ST",
-   "cross": "S ORCHARD KNOB AVE/S WILLOW ST",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 3",
-   "lat": 35.01856,
-   "lon": -85.28253,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -189,32 +137,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9845901",
-   "sequence": "2026-12-04768",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-04T05:03:33Z",
-   "created": "2026-12-04T04:57:55Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "410 MARKET ST",
-   "cross": "W 4TH ST/W 5TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 3",
-   "lat": 35.051842,
-   "lon": -85.309135,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9845888",
@@ -264,32 +186,6 @@
    "priority": "PRI 3",
    "lat": 35.014802,
    "lon": -85.209229,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845875",
-   "sequence": "2026-12-04745",
-   "type": "Domestic Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-04T04:41:29Z",
-   "created": "2026-12-04T04:30:21Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1807 NEWELL AVE",
-   "cross": "N HAWTHORNE ST/N ORCHARD KNOB AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B3",
-   "priority": "PRI 2",
-   "lat": 35.046954,
-   "lon": -85.269803,
    "units": 1,
    "stacked": false,
    "notable": false
