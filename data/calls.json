@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-04T21:40:40+00:00",
+ "updated": "2026-12-04T21:45:38+00:00",
  "counts": {
-  "year": 383112,
-  "upstream_day": 804,
-  "day": 1067,
+  "year": 383128,
+  "upstream_day": 820,
+  "day": 1069,
   "day_basis": "midnight"
  },
- "raw_rows": 49,
+ "raw_rows": 45,
  "incidents": [
+  {
+   "id": "9847406",
+   "sequence": "2026-12-05836",
+   "type": "AFA Commercial",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-04T21:41:48Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "336 BROOMSEDGE TRL",
+   "cross": "No Cross Street/MOUNTAIN CREEK RD",
+   "city": "CHATTANOOGA",
+   "zone": "1702",
+   "priority": "PRI 1",
+   "lat": 35.111837,
+   "lon": -85.324126,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9847403",
    "sequence": "2026-12-05834",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-04T21:40:30Z",
+   "status": "Enroute",
+   "status_at": "2026-12-04T21:45:16Z",
    "created": "2026-12-04T21:40:30Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -38,8 +64,8 @@
    "id": "9847404",
    "sequence": "2026-12-05835",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-04T21:40:30Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-04T21:40:30Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -90,8 +116,8 @@
    "id": "9847400",
    "sequence": "2026-12-05833",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-04T21:40:30Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-04T21:39:45Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -108,6 +134,32 @@
    "priority": "PRI 1",
    "lat": 35.086576,
    "lon": -85.082488,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9847399",
+   "sequence": "2026-12-05837",
+   "type": "Miscellaneous Complaint",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-04T21:39:05Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3814 FAGAN ST",
+   "cross": "E 38TH ST/E 40TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A12",
+   "priority": "PRI 4",
+   "lat": 35.003623,
+   "lon": -85.308402,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -168,8 +220,8 @@
    "id": "9847395",
    "sequence": "2026-12-05828",
    "type": "Animal Call",
-   "status": "Queued",
-   "status_at": "2026-12-04T21:37:29Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-04T21:36:14Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -246,8 +298,8 @@
    "id": "9847392",
    "sequence": "2026-12-05824",
    "type": "Property",
-   "status": "Queued",
-   "status_at": "2026-12-04T21:34:49Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-04T21:34:49Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -267,58 +319,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9847389",
-   "sequence": "2026-12-05821",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-04T21:34:05Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "SIGNAL MOUNTAIN RD / EXIT SIGNAL MOUNTAIN RD OFF RAMP NB",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 RB C",
-   "priority": "PRI 1",
-   "lat": 35.084703,
-   "lon": -85.322986,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9847390",
-   "sequence": "2026-12-05822",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-04T21:40:17Z",
-   "created": "2026-12-04T21:34:05Z",
-   "jurisdiction": "Red Bank FD",
-   "agencies": [
-    "Red Bank FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "SIGNAL MOUNTAIN RD / EXIT SIGNAL MOUNTAIN RD OFF RAMP NB",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "RED BANK FD 1",
-   "priority": "PRI 1",
-   "lat": 35.084703,
-   "lon": -85.322986,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9847382",
@@ -376,8 +376,8 @@
    "id": "9847377",
    "sequence": "2026-12-05814",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-04T21:45:30Z",
    "created": "2026-12-04T21:30:03Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -501,58 +501,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9847362",
-   "sequence": "2026-12-05805",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-04T21:22:16Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "VINE ST / GEORGIA AVE",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 3",
-   "lat": 35.050032,
-   "lon": -85.305849,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9847358",
-   "sequence": "2026-12-05801",
-   "type": "Burglary",
-   "status": "On Scene",
-   "status_at": "2026-12-04T21:33:13Z",
-   "created": "2026-12-04T21:21:10Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2629 MAROMEDE LN",
-   "cross": "No Cross Street/GRANDA DR",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 4",
-   "lat": 35.059119,
-   "lon": -85.157384,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9847353",
@@ -971,32 +919,6 @@
    "notable": false
   },
   {
-   "id": "9847282",
-   "sequence": "2026-12-05752",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-04T20:55:43Z",
-   "created": "2026-12-04T20:45:29Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "109 SEQUOYAH RD",
-   "cross": "DAYTON PIKE/HWY 27 SB @ SEQUOYAH RD - OFF RAMP",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 3",
-   "lat": 35.253974,
-   "lon": -85.181056,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9847221",
    "sequence": "2026-12-05713",
    "type": "Miscellaneous Complaint",
@@ -1096,32 +1018,6 @@
    "priority": "PRI 1",
    "lat": 35.091559,
    "lon": -85.187288,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9847130",
-   "sequence": "2026-12-05644",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-04T20:24:46Z",
-   "created": "2026-12-04T19:40:48Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6401 SHALLOWFORD RD",
-   "cross": "STANDIFER GAP RD/TETON TRL",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.052227,
-   "lon": -85.174917,
    "units": 1,
    "stacked": false,
    "notable": false
