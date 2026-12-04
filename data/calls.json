@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-04T17:15:39+00:00",
+ "updated": "2026-12-04T17:20:39+00:00",
  "counts": {
   "year": 382787,
   "upstream_day": 480,
-  "day": 630,
+  "day": 632,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 33,
  "incidents": [
+  {
+   "id": "9846754",
+   "sequence": "2026-12-05400",
+   "type": "Auto Improperly Parked",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-04T17:17:39Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "CENTRAL AVE / CEMETERY AVE",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "B5",
+   "priority": "PRI 4",
+   "lat": 35.032302,
+   "lon": -85.296132,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9846750",
    "sequence": "2026-12-05396",
@@ -30,32 +56,6 @@
    "priority": "PRI 1",
    "lat": 35.030673,
    "lon": -85.253784,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9846749",
-   "sequence": "2026-12-05398",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-04T17:15:26Z",
-   "created": "2026-12-04T17:14:31Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6802 LEE HWY",
-   "cross": "HICKORY VALLEY RD/CONNER LN",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 3",
-   "lat": 35.040619,
-   "lon": -85.168462,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -168,8 +168,8 @@
    "id": "9846734",
    "sequence": "2026-12-05385",
    "type": "Odor Investigation",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-04T17:15:58Z",
    "created": "2026-12-04T17:07:03Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -212,32 +212,6 @@
    "priority": "PRI 4",
    "lat": 35.089081,
    "lon": -85.219825,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9846732",
-   "sequence": "2026-12-05383",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-04T17:10:06Z",
-   "created": "2026-12-04T17:05:15Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1014 JOHN ROSS RD",
-   "cross": "RINGGOLD RD/EALY RD",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 1",
-   "priority": "PRI 1",
-   "lat": 34.995914,
-   "lon": -85.249752,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -350,8 +324,8 @@
    "id": "9846723",
    "sequence": "2026-12-05375",
    "type": "Auto Improperly Parked",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-04T17:18:14Z",
    "created": "2026-12-04T16:58:16Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -555,37 +529,11 @@
    "notable": false
   },
   {
-   "id": "9846691",
-   "sequence": "2026-12-05352",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-04T16:38:48Z",
-   "created": "2026-12-04T16:38:48Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5905 PORTVIEW CIR",
-   "cross": "PINELAWN DR/PINELAWN DR",
-   "city": "CHATTANOOGA",
-   "zone": "1303",
-   "priority": "PRI 2",
-   "lat": 35.025666,
-   "lon": -85.201568,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9846690",
    "sequence": "2026-12-05351",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-04T16:43:10Z",
+   "status": "Transporting",
+   "status_at": "2026-12-04T17:17:24Z",
    "created": "2026-12-04T16:38:17Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -735,32 +683,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9846590",
-   "sequence": "2026-12-05288",
-   "type": "MVC Injuries",
-   "status": "At Hospital",
-   "status_at": "2026-12-04T16:21:58Z",
-   "created": "2026-12-04T15:51:35Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "865 E 3RD ST",
-   "cross": "SISKIN DR/COLLINS ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.050422,
-   "lon": -85.294787,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9846545",
