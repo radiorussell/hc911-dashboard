@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-04T12:30:37+00:00",
+ "updated": "2026-12-04T12:35:42+00:00",
  "counts": {
-  "year": 382488,
-  "upstream_day": 182,
-  "day": 248,
+  "year": 382495,
+  "upstream_day": 189,
+  "day": 252,
   "day_basis": "midnight"
  },
  "raw_rows": 23,
  "incidents": [
+  {
+   "id": "9846226",
+   "sequence": "2026-12-05020",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-04T12:33:09Z",
+   "jurisdiction": "Dallas Bay VFD",
+   "agencies": [
+    "Dallas Bay VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7763 LENOX TRACE DR",
+   "cross": "LENOX COVE PL/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "DALLAS BAY FD 1",
+   "priority": "PRI 2",
+   "lat": 35.186397,
+   "lon": -85.195268,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9846225",
+   "sequence": "2026-12-05019",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-04T12:32:42Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7763 LENOX TRACE DR",
+   "cross": "LENOX COVE PL/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 12 HC C",
+   "priority": "PRI 1",
+   "lat": 35.186397,
+   "lon": -85.195268,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9846222",
    "sequence": "2026-12-05016",
@@ -90,7 +142,7 @@
    "id": "9846200",
    "sequence": "2026-12-05011",
    "type": "Property",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-04T12:20:17Z",
    "created": "2026-12-04T12:19:55Z",
    "jurisdiction": "Chattanooga PD",
@@ -109,7 +161,7 @@
    "lat": 35.119697,
    "lon": -85.248637,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -186,32 +238,6 @@
    "priority": "PRI 3",
    "lat": 35.166085,
    "lon": -85.193998,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9846185",
-   "sequence": "2026-12-05000",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-04T12:12:52Z",
-   "created": "2026-12-04T12:12:52Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7400 ALLEMANDE WAY",
-   "cross": "STANDIFER GAP RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.048552,
-   "lon": -85.144504,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -298,8 +324,8 @@
    "id": "9846181",
    "sequence": "2026-12-04999",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-04T12:23:15Z",
+   "status": "Transporting",
+   "status_at": "2026-12-04T12:33:31Z",
    "created": "2026-12-04T12:12:11Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -377,7 +403,7 @@
    "sequence": "2026-12-04984",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-04T12:34:14Z",
    "created": "2026-12-04T11:55:54Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -446,32 +472,6 @@
    "priority": "PRI 3",
    "lat": 34.987733,
    "lon": -85.12742,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9846151",
-   "sequence": "2026-12-04974",
-   "type": "MVC Delayed",
-   "status": "Enroute",
-   "status_at": "2026-12-04T12:19:28Z",
-   "created": "2026-12-04T11:53:09Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3010 WILLIAMS ST",
-   "cross": "No Cross Street/W 31ST ST",
-   "city": "CHATTANOOGA",
-   "zone": "A11",
-   "priority": "PRI 4",
-   "lat": 35.02091,
-   "lon": -85.318027,
    "units": 1,
    "stacked": false,
    "notable": false
