@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-04T16:15:41+00:00",
+ "updated": "2026-12-04T16:20:42+00:00",
  "counts": {
   "year": 382738,
   "upstream_day": 431,
-  "day": 567,
+  "day": 571,
   "day_basis": "midnight"
  },
- "raw_rows": 49,
+ "raw_rows": 41,
  "incidents": [
+  {
+   "id": "9846672",
+   "sequence": "2026-12-05339",
+   "type": "Supplemental Reports",
+   "status": "Queued",
+   "status_at": "2026-12-04T16:20:36Z",
+   "created": "2026-12-04T16:20:04Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2308 NORTHBRIER LN",
+   "cross": "No Cross Street/NORTHBRIER CIR",
+   "city": "CHATTANOOGA",
+   "zone": "C1",
+   "priority": "PRI 4",
+   "lat": 35.062103,
+   "lon": -85.232492,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9846665",
+   "sequence": "2026-12-05333",
+   "type": "Traffic Control",
+   "status": "Enroute",
+   "status_at": "2026-12-04T16:13:43Z",
+   "created": "2026-12-04T16:13:43Z",
+   "jurisdiction": "Collegedale PD",
+   "agencies": [
+    "Collegedale PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "10000 - 10098 TRUCKER LN",
+   "cross": "UNIVERSITY DR/No Cross Street",
+   "city": "COLLEGEDALE",
+   "zone": "COLLEGEDALE SOUTH",
+   "priority": "PRI 4",
+   "lat": 35.052835,
+   "lon": -85.048333,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9846663",
    "sequence": "2026-12-05335",
    "type": "Disorder",
-   "status": "Queued",
-   "status_at": "2026-12-04T16:14:31Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-04T16:13:29Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -30,32 +82,6 @@
    "priority": "PRI 3",
    "lat": 35.006193,
    "lon": -85.224274,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9846661",
-   "sequence": "2026-12-05334",
-   "type": "Miscellaneous Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-04T16:14:30Z",
-   "created": "2026-12-04T16:13:14Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5906 MAIN ST",
-   "cross": "OOLTEWAH INDUSTRIAL DR/LUMBER LN",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 4",
-   "lat": 35.080514,
-   "lon": -85.058979,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +116,8 @@
    "id": "9846657",
    "sequence": "2026-12-05329",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-04T16:17:03Z",
    "created": "2026-12-04T16:11:51Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -116,8 +142,8 @@
    "id": "9846652",
    "sequence": "2026-12-05326",
    "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-04T16:09:44Z",
    "created": "2026-12-04T16:08:03Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -135,7 +161,7 @@
    "lat": 35.040784,
    "lon": -85.265103,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -160,32 +186,6 @@
    "priority": "PRI 1",
    "lat": 35.046953,
    "lon": -85.236117,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9846642",
-   "sequence": "2026-12-05321",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-04T16:08:15Z",
-   "created": "2026-12-04T16:04:27Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1900 SCHMIDT RD",
-   "cross": "LAZARD ST/GREENBRIAR RD",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 1",
-   "priority": "PRI 3",
-   "lat": 34.992126,
-   "lon": -85.2458,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -295,37 +295,11 @@
    "notable": false
   },
   {
-   "id": "9846619",
-   "sequence": "2026-12-05308",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-04T16:13:05Z",
-   "created": "2026-12-04T15:57:57Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "ROCKY RIVER RD / HIGHWAY 58",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 3",
-   "lat": 35.085276,
-   "lon": -85.194515,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9846610",
    "sequence": "2026-12-05309",
    "type": "Property",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-04T16:18:44Z",
    "created": "2026-12-04T15:57:56Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -399,32 +373,6 @@
    "notable": false
   },
   {
-   "id": "9846616",
-   "sequence": "2026-12-05303",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": "2026-12-04T15:57:42Z",
-   "created": "2026-12-04T15:57:42Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4910 SWINYAR DR",
-   "cross": "FOUR CORNERS PL/MESSINGER LN",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 3",
-   "lat": 35.060281,
-   "lon": -85.070921,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9846612",
    "sequence": "2026-12-05300",
    "type": "Property",
@@ -472,32 +420,6 @@
    "priority": "PRI 3",
    "lat": 35.07733,
    "lon": -85.327514,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9846602",
-   "sequence": "2026-12-05297",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-04T15:55:26Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1014 JOHN ROSS RD",
-   "cross": "RINGGOLD RD/EALY RD",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
-   "lat": 34.995914,
-   "lon": -85.249752,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -558,8 +480,8 @@
    "id": "9846590",
    "sequence": "2026-12-05288",
    "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-04T16:08:07Z",
+   "status": "Transporting",
+   "status_at": "2026-12-04T16:20:18Z",
    "created": "2026-12-04T15:51:35Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -763,58 +685,6 @@
    "notable": false
   },
   {
-   "id": "9846559",
-   "sequence": "2026-12-05265",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-04T15:37:05Z",
-   "created": "2026-12-04T15:37:05Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "400 N SEMINOLE DR",
-   "cross": "DONNA LN/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "1508",
-   "priority": "PRI 2",
-   "lat": 35.033886,
-   "lon": -85.252535,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9846555",
-   "sequence": "2026-12-05264",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-04T15:53:01Z",
-   "created": "2026-12-04T15:36:19Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "400 N SEMINOLE DR",
-   "cross": "DONNA LN/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.033886,
-   "lon": -85.252535,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9846554",
    "sequence": "2026-12-05261",
    "type": "Assault PD Only",
@@ -893,32 +763,6 @@
    "notable": true
   },
   {
-   "id": "9846547",
-   "sequence": "2026-12-05255",
-   "type": "Deceptive Practice",
-   "status": "Enroute",
-   "status_at": "2026-12-04T15:31:47Z",
-   "created": "2026-12-04T15:31:16Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2100 HAMILTON PLACE BLVD",
-   "cross": "I-75 SB @ HAMILTON PLACE BLVD - ON RAMP/BAMS DR",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 4",
-   "lat": 35.034528,
-   "lon": -85.158706,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9846545",
    "sequence": "2026-12-05257",
    "type": "MVC Injuries",
@@ -948,8 +792,8 @@
    "id": "9846505",
    "sequence": "2026-12-05229",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-04T15:43:48Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-04T16:19:34Z",
    "created": "2026-12-04T15:12:22Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -1101,32 +945,6 @@
    "notable": false
   },
   {
-   "id": "9846458",
-   "sequence": "2026-12-05192",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-04T15:35:51Z",
-   "created": "2026-12-04T14:52:50Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5933 HIXSON PIKE",
-   "cross": "VALLEYBROOK CIR/CASSANDRA SMITH RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.149651,
-   "lon": -85.20638,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9846457",
    "sequence": "2026-12-05191",
    "type": "Theft",
@@ -1150,32 +968,6 @@
    "lon": -85.204511,
    "units": 1,
    "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9846446",
-   "sequence": "2026-12-05187",
-   "type": "Backup Other Agency",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-04T14:45:57Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8722 SPRINGFIELD RD",
-   "cross": "GRAVITT RD/SPRINGFIELD ST",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 13",
-   "priority": "PRI 2",
-   "lat": 35.227546,
-   "lon": -85.218761,
-   "units": 1,
-   "stacked": false,
    "notable": false
   },
   {
