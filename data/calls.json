@@ -1,20 +1,72 @@
 {
- "updated": "2026-12-04T15:05:38+00:00",
+ "updated": "2026-12-04T15:10:37+00:00",
  "counts": {
   "year": 382645,
   "upstream_day": 338,
-  "day": 442,
+  "day": 452,
   "day_basis": "midnight"
  },
- "raw_rows": 30,
+ "raw_rows": 32,
  "incidents": [
   {
-   "id": "9846481",
-   "sequence": "2026-12-05210",
-   "type": "Abandoned Auto",
+   "id": "9846493",
+   "sequence": "2026-12-05219",
+   "type": "Assault EMS Needed",
    "status": "Queued",
-   "status_at": "2026-12-04T15:03:16Z",
-   "created": "2026-12-04T15:02:30Z",
+   "status_at": "2026-12-04T15:10:29Z",
+   "created": "2026-12-04T15:10:29Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "45 SCRUGGS ST",
+   "cross": "JACKSON AVE/LINCOLN PARK LN",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 14 CH",
+   "priority": "PRI 1",
+   "lat": 35.049046,
+   "lon": -85.284133,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9846494",
+   "sequence": "2026-12-05220",
+   "type": "Assault EMS Needed",
+   "status": "Queued",
+   "status_at": "2026-12-04T15:10:29Z",
+   "created": "2026-12-04T15:10:29Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "45 SCRUGGS ST",
+   "cross": "JACKSON AVE/LINCOLN PARK LN",
+   "city": "CHATTANOOGA",
+   "zone": "204",
+   "priority": "PRI 1",
+   "lat": 35.049046,
+   "lon": -85.284133,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9846491",
+   "sequence": "2026-12-05218",
+   "type": "Assault EMS Needed",
+   "status": "Queued",
+   "status_at": "2026-12-04T15:10:29Z",
+   "created": "2026-12-04T15:10:20Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +75,91 @@
    "agency_types": [
     "Law"
    ],
-   "address": "400 N HOLTZCLAW AVE",
-   "cross": "E 3RD ST/CUMBERLAND ST",
+   "address": "45 SCRUGGS ST",
+   "cross": "JACKSON AVE/LINCOLN PARK LN",
    "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 4",
-   "lat": 35.044091,
-   "lon": -85.279026,
+   "zone": "A8",
+   "priority": "PRI 1",
+   "lat": 35.049046,
+   "lon": -85.284133,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9846487",
+   "sequence": "2026-12-05215",
+   "type": "Auto Broken Down Road",
+   "status": "Enroute",
+   "status_at": "2026-12-04T15:09:57Z",
+   "created": "2026-12-04T15:07:27Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "ROSSVILLE BLVD / E 23RD ST",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "B6A",
+   "priority": "PRI 2",
+   "lat": 35.024506,
+   "lon": -85.297975,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9846485",
+   "sequence": "2026-12-05214",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-04T15:05:58Z",
+   "created": "2026-12-04T15:05:58Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "409 ALICE DR",
+   "cross": "No Cross Street/FRAWLEY ST",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 1T",
+   "priority": "PRI 1",
+   "lat": 35.016832,
+   "lon": -85.253875,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9846482",
+   "sequence": "2026-12-05212",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-04T15:05:04Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "409 ALICE DR",
+   "cross": "No Cross Street/FRAWLEY ST",
+   "city": "EAST RIDGE",
+   "zone": "MEDIC 16 ER",
+   "priority": "PRI 1",
+   "lat": 35.016832,
+   "lon": -85.253875,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +168,8 @@
    "id": "9846480",
    "sequence": "2026-12-05208",
    "type": "Deceptive Practice",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-04T15:02:05Z",
    "created": "2026-12-04T15:02:05Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -57,15 +187,15 @@
    "lat": 35.027335,
    "lon": -85.278957,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
    "id": "9846479",
    "sequence": "2026-12-05209",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-04T15:02:13Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-04T15:01:14Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +246,8 @@
    "id": "9846472",
    "sequence": "2026-12-05202",
    "type": "Deceptive Practice",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-04T15:07:55Z",
    "created": "2026-12-04T14:56:38Z",
    "jurisdiction": "Red Bank PD",
    "agencies": [
@@ -272,8 +402,8 @@
    "id": "9846458",
    "sequence": "2026-12-05192",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-04T15:07:21Z",
    "created": "2026-12-04T14:52:50Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -316,32 +446,6 @@
    "priority": "PRI 4",
    "lat": 35.017446,
    "lon": -85.204511,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9846454",
-   "sequence": "2026-12-05190",
-   "type": "MVC Unknown Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-04T14:59:43Z",
-   "created": "2026-12-04T14:49:21Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2014 GUNBARREL RD",
-   "cross": "GOODWIN RD/LANDRESS DR",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 1",
-   "lat": 35.03161,
-   "lon": -85.153969,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -402,8 +506,8 @@
    "id": "9846438",
    "sequence": "2026-12-05180",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-04T15:10:22Z",
    "created": "2026-12-04T14:41:54Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -607,32 +711,6 @@
    "notable": false
   },
   {
-   "id": "9846385",
-   "sequence": "2026-12-05143",
-   "type": "Harassment",
-   "status": "Stacked",
-   "status_at": "2026-12-04T14:12:57Z",
-   "created": "2026-12-04T14:12:38Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2300 WINDSOR ST",
-   "cross": "DODSON AVE/ARLINGTON AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B3",
-   "priority": "PRI 4",
-   "lat": 35.046787,
-   "lon": -85.261659,
-   "units": 1,
-   "stacked": true,
-   "notable": false
-  },
-  {
    "id": "9846374",
    "sequence": "2026-12-05137",
    "type": "EMS CALL",
@@ -706,32 +784,6 @@
    "priority": "PRI 1",
    "lat": 35.256005,
    "lon": -85.026483,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9846338",
-   "sequence": "2026-12-05111",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-04T14:57:15Z",
-   "created": "2026-12-04T13:50:08Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "340 HIGHWAY 27 NB",
-   "cross": "EXIT DAYTON BLVD OFF RAMP NB/EXIT SIGNAL MOUNTAIN RD OFF RAMP NB",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 3",
-   "lat": 35.077979,
-   "lon": -85.32158,
    "units": 1,
    "stacked": false,
    "notable": false
