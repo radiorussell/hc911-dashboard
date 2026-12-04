@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T18:00:37+00:00",
+ "updated": "2026-12-04T18:05:36+00:00",
  "counts": {
-  "year": 382828,
-  "upstream_day": 521,
+  "year": 382840,
+  "upstream_day": 533,
   "day": 689,
   "day_basis": "midnight"
  },
- "raw_rows": 39,
+ "raw_rows": 35,
  "incidents": [
   {
    "id": "9846856",
@@ -30,32 +30,6 @@
    "priority": "PRI 4",
    "lat": 35.033408,
    "lon": -85.151972,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9846852",
-   "sequence": "2026-12-05456",
-   "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-04T17:59:26Z",
-   "created": "2026-12-04T17:58:52Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8700 - 9989 MAHAN GAP RD",
-   "cross": "FIRETOWER RD/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 4",
-   "priority": "PRI 3",
-   "lat": 35.16959,
-   "lon": -85.015165,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -87,11 +61,37 @@
    "notable": false
   },
   {
+   "id": "9846852",
+   "sequence": "2026-12-05456",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-04T17:58:52Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8700 - 9989 MAHAN GAP RD",
+   "cross": "FIRETOWER RD/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 4",
+   "priority": "PRI 3",
+   "lat": 35.16959,
+   "lon": -85.015165,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9846847",
    "sequence": "2026-12-05454",
    "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-04T17:57:24Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-04T17:56:45Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +116,8 @@
    "id": "9846845",
    "sequence": "2026-12-05451",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-04T18:02:35Z",
    "created": "2026-12-04T17:55:32Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -246,8 +246,8 @@
    "id": "9846823",
    "sequence": "2026-12-05443",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-04T18:02:58Z",
    "created": "2026-12-04T17:49:40Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -425,32 +425,6 @@
    "notable": false
   },
   {
-   "id": "9846794",
-   "sequence": "2026-12-05422",
-   "type": "Supplemental Reports",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-04T17:36:32Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5006 UNIVERSITY DR",
-   "cross": "TAYLOR CIR/HARMONY LN",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE SOUTH",
-   "priority": "PRI 4",
-   "lat": 35.049134,
-   "lon": -85.048615,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9846792",
    "sequence": "2026-12-05421",
    "type": "MVC No Injuries",
@@ -524,32 +498,6 @@
    "priority": "PRI 1",
    "lat": 35.039586,
    "lon": -85.142329,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9846781",
-   "sequence": "2026-12-05415",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-04T17:51:24Z",
-   "created": "2026-12-04T17:32:02Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "309 BRANCHWOOD CIR",
-   "cross": "BRANCH DR/GLADE VIEW LN",
-   "city": "CHATTANOOGA",
-   "zone": "2202",
-   "priority": "PRI 2",
-   "lat": 35.173886,
-   "lon": -85.23855,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -789,32 +737,6 @@
    "notable": false
   },
   {
-   "id": "9846705",
-   "sequence": "2026-12-05360",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-04T17:20:42Z",
-   "created": "2026-12-04T16:43:11Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "624 N GERMANTOWN RD",
-   "cross": "TERRELL ST/MENLO ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.033078,
-   "lon": -85.24138,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9846690",
    "sequence": "2026-12-05351",
    "type": "EMS CALL",
@@ -836,32 +758,6 @@
    "priority": "PRI 1",
    "lat": 35.025666,
    "lon": -85.201568,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9846657",
-   "sequence": "2026-12-05329",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-04T17:53:42Z",
-   "created": "2026-12-04T16:11:51Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1409 ADONNA LN",
-   "cross": "OAKDALE AVE/RINGGOLD RD",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 34.990941,
-   "lon": -85.219235,
    "units": 1,
    "stacked": false,
    "notable": false
