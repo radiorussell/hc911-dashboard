@@ -1,17 +1,43 @@
 {
- "updated": "2026-12-04T20:05:38+00:00",
+ "updated": "2026-12-04T20:10:36+00:00",
  "counts": {
   "year": 383017,
   "upstream_day": 709,
-  "day": 918,
+  "day": 924,
   "day_basis": "midnight"
  },
- "raw_rows": 52,
+ "raw_rows": 49,
  "incidents": [
+  {
+   "id": "9847201",
+   "sequence": "2026-12-05692",
+   "type": "Repossessed Auto",
+   "status": "Queued",
+   "status_at": "2026-12-04T20:10:26Z",
+   "created": "2026-12-04T20:10:26Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7700 LEE HWY",
+   "cross": "BONNY OAKS DR/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 0",
+   "lat": 35.060723,
+   "lon": -85.13237,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9847182",
    "sequence": "2026-12-05686",
-   "type": "Civil Matter",
+   "type": "Property",
    "status": "Queued",
    "status_at": "2026-12-04T20:05:02Z",
    "created": "2026-12-04T20:04:54Z",
@@ -35,30 +61,30 @@
    "notable": false
   },
   {
-   "id": "9847179",
-   "sequence": "2026-12-05682",
-   "type": "Backup EMS Unit",
+   "id": "9847185",
+   "sequence": "2026-12-05687",
+   "type": "Missing Juv Not 21",
    "status": "Enroute",
    "status_at": null,
-   "created": "2026-12-04T20:01:42Z",
-   "jurisdiction": "Chattanooga PD",
+   "created": "2026-12-04T20:03:47Z",
+   "jurisdiction": "Hamilton Co SO",
    "agencies": [
-    "Chattanooga PD"
+    "Hamilton Co SO"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "6320 HANSLEY DR",
-   "cross": "CECELIA DR/NAUTICAL WAY",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 2",
-   "lat": 35.080319,
-   "lon": -85.174433,
+   "address": "2015 OOLTEWAH RINGGOLD RD",
+   "cross": "FROST CREEK DR/LESLIE SANDIDGE DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 1",
+   "priority": "PRI 1",
+   "lat": 35.005729,
+   "lon": -85.096785,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9847180",
@@ -108,32 +134,6 @@
    "priority": "PRI 3",
    "lat": 34.996957,
    "lon": -85.243312,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9847176",
-   "sequence": "2026-12-05681",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-04T20:01:33Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6320 HANSLEY DR",
-   "cross": "CECELIA DR/NAUTICAL WAY",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 03 CH A",
-   "priority": "PRI 1",
-   "lat": 35.080319,
-   "lon": -85.174433,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -194,8 +194,8 @@
    "id": "9847161",
    "sequence": "2026-12-05668",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-04T20:05:56Z",
    "created": "2026-12-04T19:55:14Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -221,7 +221,7 @@
    "sequence": "2026-12-05671",
    "type": "MVC Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-04T20:07:03Z",
    "created": "2026-12-04T19:55:12Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -298,8 +298,8 @@
    "id": "9847156",
    "sequence": "2026-12-05665",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-04T20:06:13Z",
    "created": "2026-12-04T19:53:40Z",
    "jurisdiction": "Highway 58 VFD",
    "agencies": [
@@ -347,63 +347,11 @@
    "notable": true
   },
   {
-   "id": "9847145",
-   "sequence": "2026-12-05657",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-04T19:49:40Z",
-   "created": "2026-12-04T19:49:40Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1812 GUNBARREL RD",
-   "cross": "CRANE RD/IGOU GAP RD",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 3",
-   "lat": 35.023157,
-   "lon": -85.156663,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9847146",
-   "sequence": "2026-12-05658",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-04T19:49:40Z",
-   "created": "2026-12-04T19:49:40Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1812 GUNBARREL RD",
-   "cross": "CRANE RD/IGOU GAP RD",
-   "city": "CHATTANOOGA",
-   "zone": "2101",
-   "priority": "PRI 2",
-   "lat": 35.023157,
-   "lon": -85.156663,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9847144",
    "sequence": "2026-12-05656",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-04T19:54:15Z",
+   "status": "Transporting",
+   "status_at": "2026-12-04T20:10:14Z",
    "created": "2026-12-04T19:48:59Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -555,32 +503,6 @@
    "notable": false
   },
   {
-   "id": "9847133",
-   "sequence": "2026-12-05645",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-04T19:41:46Z",
-   "created": "2026-12-04T19:41:46Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6401 SHALLOWFORD RD",
-   "cross": "STANDIFER GAP RD/TETON TRL",
-   "city": "CHATTANOOGA",
-   "zone": "801 A",
-   "priority": "PRI 1",
-   "lat": 35.052227,
-   "lon": -85.174917,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9847129",
    "sequence": "2026-12-05647",
    "type": "MVC Unknown Injuries",
@@ -610,8 +532,8 @@
    "id": "9847130",
    "sequence": "2026-12-05644",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Transporting",
+   "status_at": "2026-12-04T20:06:27Z",
    "created": "2026-12-04T19:40:48Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -1001,7 +923,7 @@
    "sequence": "2026-12-05590",
    "type": "Supplemental Reports",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-04T20:06:32Z",
    "created": "2026-12-04T19:12:19Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -1208,8 +1130,8 @@
    "id": "9846717",
    "sequence": "2026-12-05369",
    "type": "Theft",
-   "status": "Queued",
-   "status_at": "2026-12-04T16:53:32Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-04T16:52:10Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
