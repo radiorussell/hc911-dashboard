@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-04T06:15:41+00:00",
+ "updated": "2026-12-04T06:20:36+00:00",
  "counts": {
   "year": 382350,
   "upstream_day": 44,
-  "day": 64,
+  "day": 68,
   "day_basis": "midnight"
  },
  "raw_rows": 11,
  "incidents": [
+  {
+   "id": "9845977",
+   "sequence": "2026-12-04836",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-04T06:17:39Z",
+   "created": "2026-12-04T06:17:39Z",
+   "jurisdiction": "Highway 58 VFD",
+   "agencies": [
+    "Highway 58 VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7127 CONDRA DR",
+   "cross": "ANNAVIEW LN/TYSON DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 2",
+   "priority": "PRI 1",
+   "lat": 35.191872,
+   "lon": -85.064307,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9845974",
+   "sequence": "2026-12-04835",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-04T06:16:36Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7127 CONDRA DR",
+   "cross": "ANNAVIEW LN/TYSON DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 01 HC",
+   "priority": "PRI 1",
+   "lat": 35.191872,
+   "lon": -85.064307,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9845971",
    "sequence": "2026-12-04832",
@@ -38,8 +90,8 @@
    "id": "9845968",
    "sequence": "2026-12-04831",
    "type": "Fire Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-04T06:14:50Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-04T06:13:55Z",
    "jurisdiction": "Signal Mountain FD",
    "agencies": [
@@ -65,7 +117,7 @@
    "sequence": "2026-12-04828",
    "type": "Noise Complaint",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-04T06:17:19Z",
    "created": "2026-12-04T06:10:29Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +142,8 @@
    "id": "9845963",
    "sequence": "2026-12-04825",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-04T06:16:10Z",
    "created": "2026-12-04T06:05:47Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -165,32 +217,6 @@
    "notable": true
   },
   {
-   "id": "9845958",
-   "sequence": "2026-12-04821",
-   "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": "2026-12-04T06:14:50Z",
-   "created": "2026-12-04T06:03:24Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "ALABAMA AVE / W 52ND ST",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 3",
-   "lat": 34.991582,
-   "lon": -85.332741,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9845956",
    "sequence": "2026-12-04819",
    "type": "Disorder",
@@ -212,32 +238,6 @@
    "priority": "PRI 3",
    "lat": 35.051245,
    "lon": -85.312336,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845946",
-   "sequence": "2026-12-04811",
-   "type": "Well Being Check",
-   "status": "On Scene",
-   "status_at": "2026-12-04T06:03:57Z",
-   "created": "2026-12-04T05:47:29Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "408 GILLESPIE RD",
-   "cross": "SUNNYSIDE DR/ROGERS RD",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 3",
-   "lat": 35.027946,
-   "lon": -85.241157,
    "units": 1,
    "stacked": false,
    "notable": false
