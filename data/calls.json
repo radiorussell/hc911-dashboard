@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-04T02:50:36+00:00",
+ "updated": "2026-12-04T02:55:37+00:00",
  "counts": {
-  "year": 382226,
+  "year": 382235,
   "upstream_day": 0,
-  "day": 1562,
+  "day": 1564,
   "day_basis": "midnight"
  },
- "raw_rows": 20,
+ "raw_rows": 15,
  "incidents": [
+  {
+   "id": "9845750",
+   "sequence": "2026-12-04656",
+   "type": "Animal Call",
+   "status": "Queued",
+   "status_at": "2026-12-04T02:52:02Z",
+   "created": "2026-12-04T02:52:02Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "479 CAMP JORDAN PKWY",
+   "cross": "CAMP JORDAN RD/BASS PRO DR",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
+   "priority": "PRI 4",
+   "lat": 34.994504,
+   "lon": -85.199854,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9845744",
    "sequence": "2026-12-04654",
    "type": "EMS Standby With FD",
-   "status": "Queued",
-   "status_at": "2026-12-04T02:49:41Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-04T02:49:41Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -38,8 +64,8 @@
    "id": "9845741",
    "sequence": "2026-12-04651",
    "type": "Disorder",
-   "status": "Queued",
-   "status_at": "2026-12-04T02:47:08Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-04T02:45:58Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -113,58 +139,6 @@
    "notable": true
   },
   {
-   "id": "9845729",
-   "sequence": "2026-12-04643",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-04T02:32:33Z",
-   "created": "2026-12-04T02:32:17Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "519 W 19TH ST",
-   "cross": "CHESTNUT ST/REGGIE WHITE BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 3",
-   "lat": 35.034996,
-   "lon": -85.316249,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845724",
-   "sequence": "2026-12-04640",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-04T02:32:03Z",
-   "created": "2026-12-04T02:28:51Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5912 BRAINERD RD",
-   "cross": "GREENWAY VIEW DR/JUBILEE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 3",
-   "lat": 35.014802,
-   "lon": -85.209229,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9845719",
    "sequence": "2026-12-04634",
    "type": "MVC No Injuries",
@@ -194,8 +168,8 @@
    "id": "9845716",
    "sequence": "2026-12-04631",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-04T02:38:01Z",
+   "status": "Transporting",
+   "status_at": "2026-12-04T02:51:56Z",
    "created": "2026-12-04T02:23:07Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -295,58 +269,6 @@
    "notable": false
   },
   {
-   "id": "9845620",
-   "sequence": "2026-12-04567",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-04T02:25:53Z",
-   "created": "2026-12-04T01:36:46Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "9306 OOLTEWAH GEORGETOWN RD",
-   "cross": "WATER TOWER RD/ELBERMAET LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 01 HC",
-   "priority": "PRI 1",
-   "lat": 35.185651,
-   "lon": -85.021929,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845615",
-   "sequence": "2026-12-04562",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-04T02:14:59Z",
-   "created": "2026-12-04T01:34:14Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3706 DORRIS ST",
-   "cross": "E 37TH ST/E 38TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.006342,
-   "lon": -85.308886,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9845529",
    "sequence": "2026-12-04504",
    "type": "EMS CALL",
@@ -368,58 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.286727,
    "lon": -85.258833,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845512",
-   "sequence": "2026-12-04486",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-04T01:29:44Z",
-   "created": "2026-12-04T00:31:00Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6200 HIXSON PIKE",
-   "cross": "CASSANDRA SMITH RD/WINDBROOK LN",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.151116,
-   "lon": -85.200607,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845490",
-   "sequence": "2026-12-04470",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-04T01:08:50Z",
-   "created": "2026-12-04T00:19:43Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "208 BROOKFIELD AVE",
-   "cross": "CONNER ST/ALBEMARLE AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.013725,
-   "lon": -85.239191,
    "units": 1,
    "stacked": false,
    "notable": false
