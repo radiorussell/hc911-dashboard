@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-04T02:25:43+00:00",
+ "updated": "2026-12-04T02:30:36+00:00",
  "counts": {
   "year": 382212,
   "upstream_day": 0,
-  "day": 1542,
+  "day": 1548,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 25,
  "incidents": [
+  {
+   "id": "9845724",
+   "sequence": "2026-12-04640",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-04T02:28:51Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5912 BRAINERD RD",
+   "cross": "GREENWAY VIEW DR/JUBILEE DR",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 3",
+   "lat": 35.014802,
+   "lon": -85.209229,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9845723",
+   "sequence": "2026-12-04638",
+   "type": "Backup Fire Unit",
+   "status": "Enroute",
+   "status_at": "2026-12-04T02:28:55Z",
+   "created": "2026-12-04T02:27:22Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1949 NORTHPOINT BLVD",
+   "cross": "HIGHWAY 153/PRESCHOOL LN",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 2",
+   "lat": 35.139184,
+   "lon": -85.241889,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9845719",
    "sequence": "2026-12-04634",
@@ -38,8 +90,8 @@
    "id": "9845718",
    "sequence": "2026-12-04632",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-04T02:27:50Z",
    "created": "2026-12-04T02:23:14Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -90,8 +142,8 @@
    "id": "9845713",
    "sequence": "2026-12-04628",
    "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-04T02:27:55Z",
    "created": "2026-12-04T02:19:05Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -108,32 +160,6 @@
    "priority": "PRI 2",
    "lat": 35.018564,
    "lon": -85.376509,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845707",
-   "sequence": "2026-12-04623",
-   "type": "Narcotics Violation",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-04T02:16:14Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2008 JACKSON ST",
-   "cross": "ROANOKE AVE/N WILLOW ST",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 3",
-   "lat": 35.043922,
-   "lon": -85.268175,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -212,32 +238,6 @@
    "priority": "PRI 1",
    "lat": 35.08606,
    "lon": -85.183131,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9845657",
-   "sequence": "2026-12-04593",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-04T01:54:47Z",
-   "created": "2026-12-04T01:54:47Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6653 PALMS CT",
-   "cross": "GREENWAY DR/N CONCORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "2101",
-   "priority": "PRI 3",
-   "lat": 35.022397,
-   "lon": -85.173573,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -350,8 +350,8 @@
    "id": "9845620",
    "sequence": "2026-12-04567",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-04T02:01:53Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-04T02:25:53Z",
    "created": "2026-12-04T01:36:46Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -579,32 +579,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9845475",
-   "sequence": "2026-12-04459",
-   "type": "Assault PD Only",
-   "status": "On Scene",
-   "status_at": "2026-12-04T00:33:32Z",
-   "created": "2026-12-04T00:07:12Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "601 JUSTICE WAY",
-   "cross": "STANDIFER GAP RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.050831,
-   "lon": -85.133053,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9845264",
