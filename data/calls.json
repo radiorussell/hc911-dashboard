@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-05T20:00:42+00:00",
+ "updated": "2026-12-05T20:05:36+00:00",
  "counts": {
   "year": 384055,
   "upstream_day": 521,
-  "day": 728,
+  "day": 729,
   "day_basis": "midnight"
  },
- "raw_rows": 31,
+ "raw_rows": 26,
  "incidents": [
   {
-   "id": "9849090",
-   "sequence": "2026-12-07064",
-   "type": "MVC Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-05T19:59:31Z",
-   "created": "2026-12-05T19:59:31Z",
-   "jurisdiction": "Chattanooga FD",
+   "id": "9849091",
+   "sequence": "2026-12-07065",
+   "type": "Shoplifter",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T20:01:52Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Chattanooga FD"
+    "Chattanooga PD"
    ],
-   "agency_type": "Fire",
+   "agency_type": "Law",
    "agency_types": [
-    "Fire"
+    "Law"
    ],
-   "address": "17760 INTERSTATE 24 EB",
-   "cross": "EXIT 175 ON RAMP EB/EXIT 178A OFF RAMP EB",
+   "address": "1816 GUNBARREL RD",
+   "cross": "CRANE RD/IGOU GAP RD",
    "city": "CHATTANOOGA",
-   "zone": "306",
-   "priority": "PRI 1",
-   "lat": 35.019419,
-   "lon": -85.329062,
+   "zone": "C8",
+   "priority": "PRI 4",
+   "lat": 35.024501,
+   "lon": -85.155628,
    "units": 1,
    "stacked": false,
-   "notable": true
+   "notable": false
   },
   {
    "id": "9849088",
@@ -87,37 +87,11 @@
    "notable": true
   },
   {
-   "id": "9849085",
-   "sequence": "2026-12-07059",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-05T19:54:05Z",
-   "created": "2026-12-05T19:53:26Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1517 MITCHELL AVE",
-   "cross": "E MAIN ST/E 16TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 3",
-   "lat": 35.035041,
-   "lon": -85.306551,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9849081",
    "sequence": "2026-12-07054",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T20:01:06Z",
    "created": "2026-12-05T19:51:40Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -131,32 +105,6 @@
    "cross": "SOCIAL CIR/LOCKWOOD TER",
    "city": "CHATTANOOGA",
    "zone": "A3 A",
-   "priority": "PRI 1",
-   "lat": 35.105972,
-   "lon": -85.285349,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849082",
-   "sequence": "2026-12-07055",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-05T19:56:13Z",
-   "created": "2026-12-05T19:51:40Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3303 LOCKWOOD DR",
-   "cross": "SOCIAL CIR/LOCKWOOD TER",
-   "city": "CHATTANOOGA",
-   "zone": "1601",
    "priority": "PRI 1",
    "lat": 35.105972,
    "lon": -85.285349,
@@ -243,32 +191,6 @@
    "notable": true
   },
   {
-   "id": "9849073",
-   "sequence": "2026-12-07051",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-05T19:58:48Z",
-   "created": "2026-12-05T19:50:10Z",
-   "jurisdiction": "Red Bank FD",
-   "agencies": [
-    "Red Bank FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3811 OWEDA TER",
-   "cross": "W LEAWOOD AVE/No Cross Street",
-   "city": "RED BANK",
-   "zone": "RED BANK FD 1",
-   "priority": "PRI 3",
-   "lat": 35.119235,
-   "lon": -85.294945,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9849075",
    "sequence": "2026-12-07047",
    "type": "EMS CALL",
@@ -349,7 +271,7 @@
   {
    "id": "9849061",
    "sequence": "2026-12-07038",
-   "type": "EMS CALL",
+   "type": "Backup EMS Unit",
    "status": "Enroute",
    "status_at": "2026-12-05T19:50:46Z",
    "created": "2026-12-05T19:43:47Z",
@@ -365,7 +287,7 @@
    "cross": "CLIFT CAVE DR/No Cross Street",
    "city": "SODDY DAISY",
    "zone": "SODDY DAISY 12",
-   "priority": "PRI 1",
+   "priority": "PRI 2",
    "lat": 35.276594,
    "lon": -85.131672,
    "units": 1,
@@ -555,32 +477,6 @@
    "notable": false
   },
   {
-   "id": "9849015",
-   "sequence": "2026-12-07005",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-05T19:18:13Z",
-   "created": "2026-12-05T19:08:23Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2420 WILLIAMS ST",
-   "cross": "I-24 EB @ EXIT 178 WILLIAMS ST RAMP/W 25TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 3",
-   "lat": 35.02874,
-   "lon": -85.313273,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9848986",
    "sequence": "2026-12-06983",
    "type": "Theft",
@@ -654,32 +550,6 @@
    "priority": "PRI 2",
    "lat": 35.179464,
    "lon": -85.089225,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9848973",
-   "sequence": "2026-12-06973",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-05T19:23:45Z",
-   "created": "2026-12-05T18:48:24Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6698 PALMS CT",
-   "cross": "GREENWAY DR/N CONCORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.021295,
-   "lon": -85.174428,
    "units": 1,
    "stacked": false,
    "notable": false
