@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-05T20:50:40+00:00",
+ "updated": "2026-12-05T20:55:38+00:00",
  "counts": {
   "year": 384110,
   "upstream_day": 576,
-  "day": 828,
+  "day": 832,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 35,
  "incidents": [
+  {
+   "id": "9849231",
+   "sequence": "2026-12-07168",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-05T20:53:13Z",
+   "created": "2026-12-05T20:52:58Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2090 HAMILTON PLACE BLVD",
+   "cross": "EXIT 4A OFF RAMP NB/EXIT 4A ON RAMP SB",
+   "city": "CHATTANOOGA",
+   "zone": "C7",
+   "priority": "PRI 3",
+   "lat": 35.032761,
+   "lon": -85.16041,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849230",
+   "sequence": "2026-12-07167",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T20:51:25Z",
+   "jurisdiction": "Signal Mountain FD",
+   "agencies": [
+    "Signal Mountain FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "210 N PALISADES DR",
+   "cross": "NORVELL DR/WHIPPOORWILL DR",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN FD 1",
+   "priority": "PRI 3",
+   "lat": 35.116913,
+   "lon": -85.335737,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849229",
+   "sequence": "2026-12-07166",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-05T20:51:24Z",
+   "created": "2026-12-05T20:51:24Z",
+   "jurisdiction": "Signal Mountain PD",
+   "agencies": [
+    "Signal Mountain PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "210 N PALISADES DR",
+   "cross": "NORVELL DR/WHIPPOORWILL DR",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN 2 A",
+   "priority": "PRI 3",
+   "lat": 35.116913,
+   "lon": -85.335737,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849227",
+   "sequence": "2026-12-07165",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T20:50:42Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "210 N PALISADES DR",
+   "cross": "NORVELL DR/WHIPPOORWILL DR",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "MEDIC 08 SM G",
+   "priority": "PRI 1",
+   "lat": 35.116913,
+   "lon": -85.335737,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9849226",
    "sequence": "2026-12-07164",
@@ -82,32 +186,6 @@
    "priority": "PRI 3",
    "lat": 35.008101,
    "lon": -85.286354,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849223",
-   "sequence": "2026-12-07161",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-05T20:47:29Z",
-   "created": "2026-12-05T20:46:38Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4501 AMNICOLA HWY",
-   "cross": "S CREEK RD/S ACCESS RD",
-   "city": "CHATTANOOGA",
-   "zone": "B1 A",
-   "priority": "PRI 3",
-   "lat": 35.101412,
-   "lon": -85.240502,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -194,8 +272,8 @@
    "id": "9849208",
    "sequence": "2026-12-07148",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T20:51:11Z",
    "created": "2026-12-05T20:42:33Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -246,8 +324,8 @@
    "id": "9849203",
    "sequence": "2026-12-07143",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T20:53:25Z",
    "created": "2026-12-05T20:42:05Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -295,32 +373,6 @@
    "notable": true
   },
   {
-   "id": "9849196",
-   "sequence": "2026-12-07141",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-05T20:47:11Z",
-   "created": "2026-12-05T20:41:59Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "18040 - 18078 INTERSTATE 24 EB",
-   "cross": "EXIT 180B N ON RAMP EB/EXIT 181 OFF RAMP EB",
-   "city": "CHATTANOOGA",
-   "zone": "B7A",
-   "priority": "PRI 1",
-   "lat": 35.01858,
-   "lon": -85.28903,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9849198",
    "sequence": "2026-12-07138",
    "type": "MVC Injuries",
@@ -342,6 +394,32 @@
    "priority": "PRI 1",
    "lat": 35.137275,
    "lon": -85.236816,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9849196",
+   "sequence": "2026-12-07141",
+   "type": "MVC Injuries",
+   "status": "On Scene",
+   "status_at": "2026-12-05T20:47:11Z",
+   "created": "2026-12-05T20:41:59Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "18040 - 18078 INTERSTATE 24 EB",
+   "cross": "EXIT 180B N ON RAMP EB/EXIT 181 OFF RAMP EB",
+   "city": "CHATTANOOGA",
+   "zone": "B7A",
+   "priority": "PRI 1",
+   "lat": 35.01858,
+   "lon": -85.28903,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -451,32 +529,6 @@
    "notable": false
   },
   {
-   "id": "9849169",
-   "sequence": "2026-12-07122",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-05T20:45:54Z",
-   "created": "2026-12-05T20:33:27Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4301 AMNICOLA HWY",
-   "cross": "EXIT AMNICOLA HWY W ON RAMP NB/EXIT AMNICOLA HWY E OFF RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "B1 A",
-   "priority": "PRI 3",
-   "lat": 35.098917,
-   "lon": -85.250088,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9849170",
    "sequence": "2026-12-07121",
    "type": "Deceptive Practice",
@@ -533,7 +585,7 @@
    "sequence": "2026-12-07115",
    "type": "Property",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-05T20:53:40Z",
    "created": "2026-12-05T20:29:03Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -555,37 +607,11 @@
    "notable": false
   },
   {
-   "id": "9849159",
-   "sequence": "2026-12-07113",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-05T20:26:23Z",
-   "created": "2026-12-05T20:26:23Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "727 E 11TH ST",
-   "cross": "BALDWIN ST/PEEPLES ST",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 3",
-   "lat": 35.040477,
-   "lon": -85.299892,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9849155",
    "sequence": "2026-12-07111",
    "type": "EMS CALL",
    "status": "Transporting",
-   "status_at": "2026-12-05T20:49:42Z",
+   "status_at": "2026-12-05T20:54:43Z",
    "created": "2026-12-05T20:25:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -685,37 +711,11 @@
    "notable": true
   },
   {
-   "id": "9849098",
-   "sequence": "2026-12-07067",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-05T20:06:41Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1607 E 50TH ST",
-   "cross": "CALHOUN AVE/COVINGTON ST",
-   "city": "CHATTANOOGA",
-   "zone": "B9",
-   "priority": "PRI 3",
-   "lat": 34.986072,
-   "lon": -85.290636,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9849091",
    "sequence": "2026-12-07065",
    "type": "Shoplifter",
-   "status": "On Scene",
-   "status_at": "2026-12-05T20:28:30Z",
+   "status": "Queued",
+   "status_at": "2026-12-05T20:02:07Z",
    "created": "2026-12-05T20:01:52Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -862,32 +862,6 @@
    "priority": "PRI 2",
    "lat": 35.179464,
    "lon": -85.089225,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9848954",
-   "sequence": "2026-12-06955",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-05T18:39:11Z",
-   "created": "2026-12-05T18:24:15Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4736 NORCROSS RD",
-   "cross": "METRO DR/SABRINA LN",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 3",
-   "lat": 35.139393,
-   "lon": -85.251224,
    "units": 1,
    "stacked": false,
    "notable": false
