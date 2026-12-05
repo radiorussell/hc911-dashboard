@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-05T22:55:36+00:00",
+ "updated": "2026-12-05T23:00:36+00:00",
  "counts": {
-  "year": 384243,
-  "upstream_day": 709,
-  "day": 985,
+  "year": 384255,
+  "upstream_day": 721,
+  "day": 991,
   "day_basis": "midnight"
  },
- "raw_rows": 28,
+ "raw_rows": 22,
  "incidents": [
+  {
+   "id": "9849433",
+   "sequence": "2026-12-07327",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-05T22:59:33Z",
+   "created": "2026-12-05T22:59:19Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "150 RIVER ST",
+   "cross": "No Cross Street/TREMONT ST",
+   "city": "CHATTANOOGA",
+   "zone": "A7",
+   "priority": "PRI 3",
+   "lat": 35.061596,
+   "lon": -85.307614,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849425",
+   "sequence": "2026-12-07324",
+   "type": "MVC Unknown Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T22:56:25Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "10417 - 10699 DOLLY POND RD",
+   "cross": "FALCON CREST DR/JAMES BOWMAN TRL",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 6",
+   "priority": "PRI 1",
+   "lat": 35.22905,
+   "lon": -85.02383,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9849422",
    "sequence": "2026-12-07321",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-05T22:54:05Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-05T22:53:51Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -35,12 +87,12 @@
    "notable": false
   },
   {
-   "id": "9849412",
-   "sequence": "2026-12-07314",
-   "type": "Disorder",
+   "id": "9849414",
+   "sequence": "2026-12-07316",
+   "type": "Check For A Hazard",
    "status": "Enroute",
-   "status_at": "2026-12-05T22:47:29Z",
-   "created": "2026-12-05T22:45:41Z",
+   "status_at": "2026-12-05T23:00:06Z",
+   "created": "2026-12-05T22:47:16Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -49,13 +101,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "5860 GRUBB RD",
-   "cross": "WOOD GROVE CIR/THURMAN LN",
+   "address": "1100 PEEPLES ST",
+   "cross": "E 11TH ST/E 12TH ST",
    "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 3",
-   "lat": 35.156717,
-   "lon": -85.245385,
+   "zone": "A9",
+   "priority": "PRI 2",
+   "lat": 35.040024,
+   "lon": -85.29934,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -87,32 +139,6 @@
    "notable": false
   },
   {
-   "id": "9849406",
-   "sequence": "2026-12-07311",
-   "type": "AFA Apartment",
-   "status": "On Scene",
-   "status_at": "2026-12-05T22:51:08Z",
-   "created": "2026-12-05T22:43:43Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "959 BOYNTON DR",
-   "cross": "W MARTIN LUTHER KING BLVD/GATEWAY AVE",
-   "city": "CHATTANOOGA",
-   "zone": "101 A",
-   "priority": "PRI 1",
-   "lat": 35.046528,
-   "lon": -85.320609,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9849407",
    "sequence": "2026-12-07310",
    "type": "EMS CALL",
@@ -134,32 +160,6 @@
    "priority": "PRI 1",
    "lat": 35.24598,
    "lon": -85.26192,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849400",
-   "sequence": "2026-12-07306",
-   "type": "AFA Commercial",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-05T22:43:11Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5707 MAIN ST",
-   "cross": "OCOEE ST/FACTORY ST",
-   "city": "COLLEGEDALE",
-   "zone": "TRI-COMM FD 4 CO C",
-   "priority": "PRI 1",
-   "lat": 35.075316,
-   "lon": -85.06187,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -191,63 +191,11 @@
    "notable": false
   },
   {
-   "id": "9849386",
-   "sequence": "2026-12-07296",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-05T22:32:26Z",
-   "created": "2026-12-05T22:32:26Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1148 MOUNTAIN CREEK RD",
-   "cross": "WELLSTONE DR/SOUTHWOOD DR",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 1",
-   "lat": 35.115468,
-   "lon": -85.31894,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849387",
-   "sequence": "2026-12-07297",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-05T22:32:26Z",
-   "created": "2026-12-05T22:32:26Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1148 MOUNTAIN CREEK RD",
-   "cross": "WELLSTONE DR/SOUTHWOOD DR",
-   "city": "CHATTANOOGA",
-   "zone": "1702",
-   "priority": "PRI 1",
-   "lat": 35.115468,
-   "lon": -85.31894,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9849385",
    "sequence": "2026-12-07295",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-05T22:42:12Z",
+   "status": "Transporting",
+   "status_at": "2026-12-05T22:55:42Z",
    "created": "2026-12-05T22:31:54Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -347,32 +295,6 @@
    "notable": true
   },
   {
-   "id": "9849368",
-   "sequence": "2026-12-07284",
-   "type": "Harassment",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-05T22:22:27Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7325 NOAH REID RD",
-   "cross": "BRICKHOUSE RD/DELMAR LN",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 4",
-   "lat": 35.061367,
-   "lon": -85.175899,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9849371",
    "sequence": "2026-12-07281",
    "type": "MVC Delayed",
@@ -420,32 +342,6 @@
    "priority": "PRI 1",
    "lat": 35.110028,
    "lon": -85.326104,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849358",
-   "sequence": "2026-12-07276",
-   "type": "Property",
-   "status": "Enroute",
-   "status_at": "2026-12-05T22:38:44Z",
-   "created": "2026-12-05T22:16:59Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2905 15TH AVE",
-   "cross": "E 29TH ST/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "B8",
-   "priority": "PRI 4",
-   "lat": 35.00708,
-   "lon": -85.27379,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -607,32 +503,6 @@
    "notable": false
   },
   {
-   "id": "9849328",
-   "sequence": "2026-12-07253",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-05T22:08:49Z",
-   "created": "2026-12-05T22:07:14Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "SHALLOWFORD RD / LIFESTYLE WAY",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 1",
-   "lat": 35.040918,
-   "lon": -85.151559,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9849326",
    "sequence": "2026-12-07252",
    "type": "Fire Special Assign",
@@ -680,32 +550,6 @@
    "priority": "PRI 1",
    "lat": 35.05664,
    "lon": -85.280804,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849275",
-   "sequence": "2026-12-07205",
-   "type": "Disorder Weapon Involve",
-   "status": "On Scene",
-   "status_at": "2026-12-05T21:27:47Z",
-   "created": "2026-12-05T21:23:06Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2621 E 21ST ST",
-   "cross": "12TH AVE/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 1",
-   "lat": 35.0163,
-   "lon": -85.2712,
    "units": 1,
    "stacked": false,
    "notable": false
