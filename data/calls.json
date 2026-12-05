@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-05T13:15:37+00:00",
+ "updated": "2026-12-05T13:20:37+00:00",
  "counts": {
   "year": 383718,
   "upstream_day": 184,
-  "day": 280,
+  "day": 283,
   "day_basis": "midnight"
  },
- "raw_rows": 15,
+ "raw_rows": 12,
  "incidents": [
+  {
+   "id": "9848499",
+   "sequence": "2026-12-06619",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-05T13:19:11Z",
+   "created": "2026-12-05T13:19:11Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2506 DOOLITTLE ST",
+   "cross": "MCARTHUR AVE/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "1503",
+   "priority": "PRI 2",
+   "lat": 35.060312,
+   "lon": -85.227321,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9848496",
+   "sequence": "2026-12-06618",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T13:18:30Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2506 DOOLITTLE ST",
+   "cross": "MCARTHUR AVE/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 11 CH",
+   "priority": "PRI 1",
+   "lat": 35.060312,
+   "lon": -85.227321,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9848494",
    "sequence": "2026-12-06616",
@@ -37,9 +89,9 @@
   {
    "id": "9848487",
    "sequence": "2026-12-06612",
-   "type": "MVC Unknown Injuries",
+   "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-05T13:19:51Z",
    "created": "2026-12-05T13:08:05Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -53,38 +105,12 @@
    "cross": "RIVERSIDE @ 4TH ST EB ON RAMP/WILCOX BLVD",
    "city": "CHATTANOOGA",
    "zone": "B2",
-   "priority": "PRI 1",
+   "priority": "PRI 3",
    "lat": 35.055288,
    "lon": -85.283576,
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9848481",
-   "sequence": "2026-12-06606",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-05T13:04:20Z",
-   "created": "2026-12-05T12:57:31Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5100 HIGHWAY 153",
-   "cross": "HIGHWAY 153 NB/DUPONT PKWY SB",
-   "city": "CHATTANOOGA",
-   "zone": "1901",
-   "priority": "PRI 1",
-   "lat": 35.121052,
-   "lon": -85.237366,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9848480",
@@ -168,76 +194,24 @@
    "id": "9848475",
    "sequence": "2026-12-06601",
    "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Queued",
+   "status_at": "2026-12-05T12:53:22Z",
    "created": "2026-12-05T12:53:09Z",
-   "jurisdiction": "Chattanooga PD",
+   "jurisdiction": "Red Bank PD",
    "agencies": [
-    "Chattanooga PD"
+    "Red Bank PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "204 HIGH ST",
-   "cross": "BLUFF VW/E 3RD ST",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
+   "address": "3200 REDDING RD",
+   "cross": "E NEWBERRY ST/PIEDMONT CIR",
+   "city": "RED BANK",
+   "zone": "RED BANK 1",
    "priority": "PRI 3",
-   "lat": 35.054579,
-   "lon": -85.305338,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9848472",
-   "sequence": "2026-12-06597",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-05T12:49:58Z",
-   "created": "2026-12-05T12:49:58Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "727 E 11TH ST",
-   "cross": "BALDWIN ST/PEEPLES ST",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 3",
-   "lat": 35.040477,
-   "lon": -85.299892,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9848473",
-   "sequence": "2026-12-06598",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-05T12:49:58Z",
-   "created": "2026-12-05T12:49:58Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "727 E 11TH ST",
-   "cross": "BALDWIN ST/PEEPLES ST",
-   "city": "CHATTANOOGA",
-   "zone": "203",
-   "priority": "PRI 2",
-   "lat": 35.040477,
-   "lon": -85.299892,
+   "lat": 35.106892,
+   "lon": -85.29624,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -272,8 +246,8 @@
    "id": "9848459",
    "sequence": "2026-12-06589",
    "type": "MVC Injuries",
-   "status": "Transporting",
-   "status_at": "2026-12-05T12:59:53Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-05T13:16:44Z",
    "created": "2026-12-05T12:36:20Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -287,58 +261,6 @@
    "cross": "",
    "city": "CHATTANOOGA",
    "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.067929,
-   "lon": -85.212006,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9848462",
-   "sequence": "2026-12-06592",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-05T12:40:07Z",
-   "created": "2026-12-05T12:36:20Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "LIGHTFOOT MILL RD / YOUNGSTOWN RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "608",
-   "priority": "PRI 1",
-   "lat": 35.067929,
-   "lon": -85.212006,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9848456",
-   "sequence": "2026-12-06588",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-05T12:42:19Z",
-   "created": "2026-12-05T12:34:53Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "LIGHTFOOT MILL RD / YOUNGSTOWN RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
    "priority": "PRI 1",
    "lat": 35.067929,
    "lon": -85.212006,
@@ -376,8 +298,8 @@
    "id": "9848414",
    "sequence": "2026-12-06564",
    "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2026-12-05T11:30:56Z",
+   "status": "Enroute",
+   "status_at": "2026-12-05T13:18:08Z",
    "created": "2026-12-05T11:28:35Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
