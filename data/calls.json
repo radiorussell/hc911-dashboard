@@ -1,19 +1,97 @@
 {
- "updated": "2026-12-05T03:50:37+00:00",
+ "updated": "2026-12-05T03:55:38+00:00",
  "counts": {
-  "year": 383473,
+  "year": 383480,
   "upstream_day": 0,
-  "day": 1504,
+  "day": 1508,
   "day_basis": "midnight"
  },
  "raw_rows": 26,
  "incidents": [
   {
+   "id": "9848051",
+   "sequence": "2026-12-06276",
+   "type": "Fire Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-05T03:55:32Z",
+   "created": "2026-12-05T03:55:04Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "3342 BONNEVILLE CIR",
+   "cross": "BROWNS FERRY RD/BROWNS FERRY RD",
+   "city": "CHATTANOOGA",
+   "zone": "301",
+   "priority": "PRI 3",
+   "lat": 35.051486,
+   "lon": -85.352258,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9848048",
+   "sequence": "2026-12-06274",
+   "type": "Miscellaneous Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-05T03:53:24Z",
+   "created": "2026-12-05T03:51:57Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1150 CARTER ST",
+   "cross": "W 11TH ST/W 12TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A9",
+   "priority": "PRI 4",
+   "lat": 35.042947,
+   "lon": -85.312144,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9848046",
+   "sequence": "2026-12-06273",
+   "type": "Well Being Check",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T03:51:12Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3910 N QUAIL LN",
+   "cross": "S QUAIL LN/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "A5",
+   "priority": "PRI 3",
+   "lat": 35.125588,
+   "lon": -85.309998,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9848044",
    "sequence": "2026-12-06270",
    "type": "AFA Commercial",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T03:52:51Z",
    "created": "2026-12-05T03:47:39Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -139,37 +217,11 @@
    "notable": false
   },
   {
-   "id": "9848035",
-   "sequence": "2026-12-06265",
-   "type": "AFA Apartment",
-   "status": "On Scene",
-   "status_at": "2026-12-05T03:47:22Z",
-   "created": "2026-12-05T03:42:39Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "631 HAMILTON AVE",
-   "cross": "W BELL AVE/PARAPET TRL",
-   "city": "CHATTANOOGA",
-   "zone": "1202 A",
-   "priority": "PRI 1",
-   "lat": 35.069748,
-   "lon": -85.308397,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9848032",
    "sequence": "2026-12-06263",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T03:52:18Z",
    "created": "2026-12-05T03:42:03Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -194,8 +246,8 @@
    "id": "9848030",
    "sequence": "2026-12-06261",
    "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-05T03:32:48Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-05T03:32:41Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -397,32 +449,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9847941",
-   "sequence": "2026-12-06205",
-   "type": "MVC Injuries",
-   "status": "At Hospital",
-   "status_at": "2026-12-05T03:23:35Z",
-   "created": "2026-12-05T02:35:35Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "371 - 379 W MARTIN LUTHER KING BLVD",
-   "cross": "EXIT W 4TH ST OFF RAMP SB/GATEWAY AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.0472,
-   "lon": -85.31532,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9847933",
@@ -630,32 +656,6 @@
    "lon": -85.224311,
    "units": 1,
    "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9847630",
-   "sequence": "2026-12-05976",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-04T23:34:17Z",
-   "created": "2026-12-04T23:25:10Z",
-   "jurisdiction": "Signal Mountain PD",
-   "agencies": [
-    "Signal Mountain PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "MILES RD / JAMES BLVD",
-   "cross": "",
-   "city": "SIGNAL MOUNTAIN",
-   "zone": "SIGNAL MOUNTAIN 2 A",
-   "priority": "PRI 3",
-   "lat": 35.145368,
-   "lon": -85.32822,
-   "units": 1,
-   "stacked": false,
    "notable": false
   },
   {
