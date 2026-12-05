@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-05T20:40:37+00:00",
+ "updated": "2026-12-05T20:45:38+00:00",
  "counts": {
   "year": 384101,
   "upstream_day": 567,
-  "day": 785,
+  "day": 815,
   "day_basis": "midnight"
  },
- "raw_rows": 25,
+ "raw_rows": 35,
  "incidents": [
   {
-   "id": "9849170",
-   "sequence": "2026-12-07121",
-   "type": "Deceptive Practice",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-05T20:33:10Z",
+   "id": "9849209",
+   "sequence": "2026-12-07149",
+   "type": "MVC Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-05T20:42:33Z",
+   "created": "2026-12-05T20:42:33Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,24 +23,76 @@
    "agency_types": [
     "Law"
    ],
-   "address": "6125 PRESERVATION DR",
-   "cross": "RESOURCE DR/CENTURY OAKS DR",
+   "address": "5000 BRUNSWICK LN",
+   "cross": "HIXSON PIKE/No Cross Street",
    "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 4",
-   "lat": 35.075817,
-   "lon": -85.186574,
+   "zone": "A2",
+   "priority": "PRI 1",
+   "lat": 35.136077,
+   "lon": -85.237288,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9849208",
+   "sequence": "2026-12-07148",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T20:42:33Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "AUSTIN RD / HIXSON PIKE",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 04 CH A",
+   "priority": "PRI 1",
+   "lat": 35.137275,
+   "lon": -85.236816,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9849207",
+   "sequence": "2026-12-07151",
+   "type": "MVC Unknown Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-05T20:43:02Z",
+   "created": "2026-12-05T20:42:29Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5111 - 5137 HIXSON PIKE",
+   "cross": "NORTHPOINT BLVD/BRUNSWICK LN",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 1",
+   "lat": 35.13592,
+   "lon": -85.239,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9849165",
-   "sequence": "2026-12-07118",
-   "type": "Auto Improperly Parked",
-   "status": "Enroute",
-   "status_at": "2026-12-05T20:35:28Z",
-   "created": "2026-12-05T20:30:29Z",
+   "id": "9849199",
+   "sequence": "2026-12-07147",
+   "type": "Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-05T20:42:29Z",
+   "created": "2026-12-05T20:42:07Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -49,13 +101,325 @@
    "agency_types": [
     "Law"
    ],
-   "address": "W 18TH ST / BROAD ST",
+   "address": "5555 HIXSON PIKE",
+   "cross": "LONGVIEW DR/MIDDLE VALLEY RD",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 3",
+   "lat": 35.146429,
+   "lon": -85.222744,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849203",
+   "sequence": "2026-12-07143",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T20:42:05Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "18040 - 18078 INTERSTATE 24 EB",
+   "cross": "EXIT 180B N ON RAMP EB/EXIT 181 OFF RAMP EB",
+   "city": "CHATTANOOGA",
+   "zone": "506",
+   "priority": "PRI 1",
+   "lat": 35.01858,
+   "lon": -85.28903,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9849202",
+   "sequence": "2026-12-07142",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T20:42:05Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "18040 - 18078 INTERSTATE 24 EB",
+   "cross": "EXIT 180B N ON RAMP EB/EXIT 181 OFF RAMP EB",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.01858,
+   "lon": -85.28903,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9849205",
+   "sequence": "2026-12-07146",
+   "type": "MVC Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-05T20:42:05Z",
+   "created": "2026-12-05T20:42:05Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "18030 - 18039 INTERSTATE 24 EB",
+   "cross": "EXIT 180B S ON RAMP EB/EXIT 180B N ON RAMP EB",
+   "city": "CHATTANOOGA",
+   "zone": "905",
+   "priority": "PRI 1",
+   "lat": 35.018467,
+   "lon": -85.29317,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9849194",
+   "sequence": "2026-12-07144",
+   "type": "MVC Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-05T20:42:05Z",
+   "created": "2026-12-05T20:42:00Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "18030 - 18039 INTERSTATE 24 EB",
+   "cross": "EXIT 180B S ON RAMP EB/EXIT 180B N ON RAMP EB",
+   "city": "CHATTANOOGA",
+   "zone": "B7A",
+   "priority": "PRI 1",
+   "lat": 35.018467,
+   "lon": -85.29317,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9849198",
+   "sequence": "2026-12-07138",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": "2026-12-05T20:41:59Z",
+   "created": "2026-12-05T20:41:59Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "AUSTIN RD / HIXSON PIKE",
    "cross": "",
    "city": "CHATTANOOGA",
-   "zone": "A10",
+   "zone": "1901",
+   "priority": "PRI 1",
+   "lat": 35.137275,
+   "lon": -85.236816,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9849196",
+   "sequence": "2026-12-07141",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T20:41:59Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "18040 - 18078 INTERSTATE 24 EB",
+   "cross": "EXIT 180B N ON RAMP EB/EXIT 181 OFF RAMP EB",
+   "city": "CHATTANOOGA",
+   "zone": "B7A",
+   "priority": "PRI 1",
+   "lat": 35.01858,
+   "lon": -85.28903,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9849195",
+   "sequence": "2026-12-07139",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-05T20:42:01Z",
+   "created": "2026-12-05T20:41:54Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5111 - 5137 HIXSON PIKE",
+   "cross": "NORTHPOINT BLVD/BRUNSWICK LN",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 3",
+   "lat": 35.13609,
+   "lon": -85.2387,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849193",
+   "sequence": "2026-12-07140",
+   "type": "MVC Unknown Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T20:41:45Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5143 HIXSON PIKE",
+   "cross": "BRUNSWICK LN/AUSTIN RD",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 1",
+   "lat": 35.137026,
+   "lon": -85.23763,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849191",
+   "sequence": "2026-12-07136",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-05T20:41:41Z",
+   "created": "2026-12-05T20:41:41Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1603 BUSH RD",
+   "cross": "JOHN HENRY RD/HAWK RUN LN",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 3",
+   "lat": 35.016276,
+   "lon": -85.15614,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849187",
+   "sequence": "2026-12-07133",
+   "type": "Odor Investigate",
+   "status": "Queued",
+   "status_at": "2026-12-05T20:41:10Z",
+   "created": "2026-12-05T20:41:10Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8450 PETTY RD",
+   "cross": "WIGMORE WAY/SOUTHERNWOOD DR",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 3",
+   "lat": 35.0147,
+   "lon": -85.130351,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849186",
+   "sequence": "2026-12-07132",
+   "type": "Odor Investigation",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T20:41:03Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "8450 PETTY RD",
+   "cross": "WIGMORE WAY/SOUTHERNWOOD DR",
+   "city": "CHATTANOOGA",
+   "zone": "2101",
+   "priority": "PRI 2",
+   "lat": 35.0147,
+   "lon": -85.130351,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849170",
+   "sequence": "2026-12-07121",
+   "type": "Deceptive Practice",
+   "status": "Queued",
+   "status_at": "2026-12-05T20:33:10Z",
+   "created": "2026-12-05T20:33:10Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2525 IGOU FERRY RD",
+   "cross": "BEAR TRAIL DR/SEQUOYAH ACCESS RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 6",
    "priority": "PRI 4",
-   "lat": 35.035075,
-   "lon": -85.31261,
+   "lat": 35.228519,
+   "lon": -85.098757,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -269,32 +633,6 @@
    "notable": false
   },
   {
-   "id": "9849117",
-   "sequence": "2026-12-07074",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-05T20:18:31Z",
-   "created": "2026-12-05T20:11:11Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "18121 INTERSTATE 24 WB",
-   "cross": "EXIT 181 ON RAMP WB/EXIT 181 OFF RAMP WB",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.015983,
-   "lon": -85.278456,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9849106",
    "sequence": "2026-12-07072",
    "type": "MVC Injuries",
@@ -319,32 +657,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9849099",
-   "sequence": "2026-12-07068",
-   "type": "MVC Delayed",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-05T20:08:11Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1920 CHESTNUT ST",
-   "cross": "W 19TH ST/W 20TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 4",
-   "lat": 35.034346,
-   "lon": -85.315143,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9849098",
@@ -472,58 +784,6 @@
    "priority": "PRI 1",
    "lat": 35.041338,
    "lon": -85.235198,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849056",
-   "sequence": "2026-12-07036",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-05T19:51:05Z",
-   "created": "2026-12-05T19:39:34Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "17760 INTERSTATE 24 EB",
-   "cross": "EXIT 175 ON RAMP EB/EXIT 178A OFF RAMP EB",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 1",
-   "lat": 35.019419,
-   "lon": -85.329062,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9848986",
-   "sequence": "2026-12-06983",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": "2026-12-05T20:25:13Z",
-   "created": "2026-12-05T18:52:55Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5555 HIXSON PIKE",
-   "cross": "LONGVIEW DR/MIDDLE VALLEY RD",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 4",
-   "lat": 35.147364,
-   "lon": -85.221886,
    "units": 1,
    "stacked": false,
    "notable": false
