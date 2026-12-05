@@ -1,46 +1,46 @@
 {
- "updated": "2026-12-05T19:00:42+00:00",
+ "updated": "2026-12-05T19:05:38+00:00",
  "counts": {
   "year": 383992,
   "upstream_day": 458,
-  "day": 659,
+  "day": 661,
   "day_basis": "midnight"
  },
- "raw_rows": 34,
+ "raw_rows": 33,
  "incidents": [
   {
-   "id": "9849005",
-   "sequence": "2026-12-06995",
-   "type": "Private Property Tow",
-   "status": "Queued",
-   "status_at": "2026-12-05T19:00:39Z",
-   "created": "2026-12-05T19:00:39Z",
-   "jurisdiction": "Chattanooga PD",
+   "id": "9849008",
+   "sequence": "2026-12-06997",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T19:03:31Z",
+   "jurisdiction": "Chattanooga FD",
    "agencies": [
-    "Chattanooga PD"
+    "Chattanooga FD"
    ],
-   "agency_type": "Law",
+   "agency_type": "Fire",
    "agency_types": [
-    "Law"
+    "Fire"
    ],
-   "address": "901 E MAIN ST",
-   "cross": "CENTRAL AVE/FAGAN ST",
+   "address": "1703 E 12TH ST",
+   "cross": "S HICKORY ST/S HAWTHORNE ST",
    "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 0",
-   "lat": 35.031998,
-   "lon": -85.295693,
+   "zone": "504",
+   "priority": "PRI 3",
+   "lat": 35.029543,
+   "lon": -85.281116,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
-   "id": "9849004",
-   "sequence": "2026-12-06994",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-05T18:59:45Z",
-   "created": "2026-12-05T18:59:39Z",
+   "id": "9849006",
+   "sequence": "2026-12-06996",
+   "type": "Civil Matter",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T19:02:29Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -49,13 +49,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "4500 - 4599 N ACCESS RD",
-   "cross": "EXIT N ACCESS RD OFF RAMP NB/PINNACLE LN",
+   "address": "3311 - 3399 NAVAJO DR",
+   "cross": "NYE DR/BROUGHTON ST",
    "city": "CHATTANOOGA",
-   "zone": "A3 B",
-   "priority": "PRI 3",
-   "lat": 35.111609,
-   "lon": -85.250154,
+   "zone": "C2",
+   "priority": "PRI 4",
+   "lat": 35.01781,
+   "lon": -85.252525,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -116,8 +116,8 @@
    "id": "9848996",
    "sequence": "2026-12-06989",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-05T18:56:58Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-05T18:56:41Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -127,8 +127,8 @@
    "agency_types": [
     "Law"
    ],
-   "address": "9444 - 9499 E BRAINERD RD",
-   "cross": "TATUM RD/FULLER RD",
+   "address": "100 TATUM RD",
+   "cross": "E BRAINERD RD/No Cross Street",
    "city": "HAMILTON COUNTY",
    "zone": "EAST 1",
    "priority": "PRI 3",
@@ -142,8 +142,8 @@
    "id": "9848992",
    "sequence": "2026-12-06986",
    "type": "Gas Leak",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T19:02:59Z",
    "created": "2026-12-05T18:55:24Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -428,8 +428,8 @@
    "id": "9848973",
    "sequence": "2026-12-06973",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T19:02:30Z",
    "created": "2026-12-05T18:48:24Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -480,8 +480,8 @@
    "id": "9848965",
    "sequence": "2026-12-06962",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-05T18:57:12Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-05T19:04:49Z",
    "created": "2026-12-05T18:34:10Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -558,8 +558,8 @@
    "id": "9848959",
    "sequence": "2026-12-06957",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-05T18:47:27Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-05T19:03:31Z",
    "created": "2026-12-05T18:25:35Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -662,8 +662,8 @@
    "id": "9848951",
    "sequence": "2026-12-06949",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-05T18:46:15Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-05T19:02:43Z",
    "created": "2026-12-05T18:22:49Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -787,32 +787,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9848908",
-   "sequence": "2026-12-06921",
-   "type": "Residential Fire",
-   "status": "On Scene",
-   "status_at": "2026-12-05T17:57:28Z",
-   "created": "2026-12-05T17:52:47Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "523 STERLING AVE",
-   "cross": "DENNIS RD/CARROLL LN",
-   "city": "CHATTANOOGA",
-   "zone": "1202 A",
-   "priority": "PRI 1",
-   "lat": 35.063708,
-   "lon": -85.294686,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9848905",
