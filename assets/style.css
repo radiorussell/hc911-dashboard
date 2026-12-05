@@ -83,8 +83,12 @@ body {
   background: linear-gradient(90deg, rgba(18, 23, 34, .95), rgba(11, 14, 19, .82));
   overflow-x: auto;
   scrollbar-width: thin;
+  scrollbar-color: #2b3547 transparent;
 }
 .wx-strip[hidden] { display: none; }
+.wx-strip::-webkit-scrollbar { height: 6px; }
+.wx-strip::-webkit-scrollbar-thumb { background: #2b3547; border-radius: 3px; }
+.wx-strip::-webkit-scrollbar-track { background: transparent; }
 .wx-key {
   flex: 0 0 auto;
   font-size: 9.5px;
