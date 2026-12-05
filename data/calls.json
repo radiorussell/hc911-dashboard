@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-05T05:30:38+00:00",
+ "updated": "2026-12-05T05:35:36+00:00",
  "counts": {
-  "year": 383546,
-  "upstream_day": 12,
+  "year": 383557,
+  "upstream_day": 23,
   "day": 29,
   "day_basis": "midnight"
  },
- "raw_rows": 29,
+ "raw_rows": 26,
  "incidents": [
   {
    "id": "9848160",
    "sequence": "2026-12-06365",
    "type": "Civil Matter",
-   "status": "Queued",
-   "status_at": "2026-12-05T05:29:20Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-05T05:29:02Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -113,6 +113,32 @@
    "notable": false
   },
   {
+   "id": "9848151",
+   "sequence": "2026-12-06361",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T05:22:41Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "3334 GUNDY LN",
+   "cross": "No Cross Street/O GRADY DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 10 CH A",
+   "priority": "PRI 1",
+   "lat": 35.05263,
+   "lon": -85.353592,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9848152",
    "sequence": "2026-12-06358",
    "type": "EMS CALL",
@@ -165,32 +191,6 @@
    "notable": false
   },
   {
-   "id": "9848151",
-   "sequence": "2026-12-06361",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-05T05:22:41Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3334 GUNDY LN",
-   "cross": "No Cross Street/O GRADY DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 10 CH A",
-   "priority": "PRI 1",
-   "lat": 35.05263,
-   "lon": -85.353592,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9848150",
    "sequence": "2026-12-06357",
    "type": "EMS CALL",
@@ -215,32 +215,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9848147",
-   "sequence": "2026-12-06355",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-05T05:22:57Z",
-   "created": "2026-12-05T05:18:38Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1713 S ORCHARD KNOB AVE",
-   "cross": "E 17TH ST/E 18TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "504",
-   "priority": "PRI 1",
-   "lat": 35.023473,
-   "lon": -85.28175,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9848146",
@@ -376,8 +350,8 @@
    "id": "9848131",
    "sequence": "2026-12-06342",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-05T05:26:23Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-05T05:31:35Z",
    "created": "2026-12-05T05:06:17Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -394,58 +368,6 @@
    "priority": "PRI 1",
    "lat": 35.049199,
    "lon": -85.275837,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9848130",
-   "sequence": "2026-12-06341",
-   "type": "Noise Complaint",
-   "status": "On Scene",
-   "status_at": "2026-12-05T05:26:53Z",
-   "created": "2026-12-05T05:02:46Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1098 N HAWTHORNE ST",
-   "cross": "PORTLAND ST/WILSON ST",
-   "city": "CHATTANOOGA",
-   "zone": "B3",
-   "priority": "PRI 3",
-   "lat": 35.050967,
-   "lon": -85.267415,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9848125",
-   "sequence": "2026-12-06336",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-05T04:58:13Z",
-   "created": "2026-12-05T04:58:13Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "118 MYRTLE LN",
-   "cross": "COLLEGEVIEW DR/No Cross Street",
-   "city": "COLLEGEDALE",
-   "zone": "TRI-COMM FD 1-4 CO B",
-   "priority": "PRI 1",
-   "lat": 35.0571,
-   "lon": -85.037994,
    "units": 1,
    "stacked": false,
    "notable": false
