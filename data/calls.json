@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T00:10:38+00:00",
+ "updated": "2026-12-05T00:15:42+00:00",
  "counts": {
-  "year": 383289,
+  "year": 383296,
   "upstream_day": 0,
-  "day": 1270,
+  "day": 1271,
   "day_basis": "midnight"
  },
- "raw_rows": 38,
+ "raw_rows": 36,
  "incidents": [
   {
    "id": "9847716",
@@ -35,12 +35,12 @@
    "notable": false
   },
   {
-   "id": "9847705",
-   "sequence": "2026-12-06033",
-   "type": "Unknown 911",
+   "id": "9847712",
+   "sequence": "2026-12-06039",
+   "type": "MVC Delayed",
    "status": "Queued",
-   "status_at": "2026-12-05T00:02:36Z",
-   "created": "2026-12-05T00:01:41Z",
+   "status_at": "2026-12-05T00:10:52Z",
+   "created": "2026-12-05T00:10:11Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -49,13 +49,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "3404 MARTIN ST",
-   "cross": "JONES ST/TUNNEL BLVD",
+   "address": "3100 RINGGOLD RD",
+   "cross": "WESTSIDE DR/S SEMINOLE DR",
    "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 3",
-   "lat": 35.04673,
-   "lon": -85.239065,
+   "zone": "B8",
+   "priority": "PRI 4",
+   "lat": 35.009454,
+   "lon": -85.27164,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +64,8 @@
    "id": "9847703",
    "sequence": "2026-12-06032",
    "type": "Property",
-   "status": "Queued",
-   "status_at": "2026-12-05T00:01:42Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-05T00:00:25Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +116,8 @@
    "id": "9847701",
    "sequence": "2026-12-06031",
    "type": "MVC Unknown Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T00:12:46Z",
    "created": "2026-12-04T23:57:27Z",
    "jurisdiction": "Red Bank PD",
    "agencies": [
@@ -272,8 +272,8 @@
    "id": "9847682",
    "sequence": "2026-12-06019",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-05T00:09:59Z",
+   "status": "Transporting",
+   "status_at": "2026-12-05T00:15:22Z",
    "created": "2026-12-04T23:47:55Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -298,8 +298,8 @@
    "id": "9847679",
    "sequence": "2026-12-06015",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-04T23:56:15Z",
+   "status": "Transporting",
+   "status_at": "2026-12-05T00:14:27Z",
    "created": "2026-12-04T23:47:40Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -314,32 +314,6 @@
    "city": "CHATTANOOGA",
    "zone": "MEDIC 10 CH A",
    "priority": "PRI 1",
-   "lat": 34.991242,
-   "lon": -85.326023,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9847680",
-   "sequence": "2026-12-06016",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-04T23:47:40Z",
-   "created": "2026-12-04T23:47:40Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5023 SUNNYSIDE AVE",
-   "cross": "W 50TH ST/W 53RD ST",
-   "city": "CHATTANOOGA",
-   "zone": "1402",
-   "priority": "PRI 2",
    "lat": 34.991242,
    "lon": -85.326023,
    "units": 1,
@@ -375,7 +349,7 @@
   {
    "id": "9847675",
    "sequence": "2026-12-06013",
-   "type": "MVC No Response",
+   "type": "MVC Delayed",
    "status": "Queued",
    "status_at": "2026-12-04T23:46:53Z",
    "created": "2026-12-04T23:46:41Z",
@@ -391,35 +365,9 @@
    "cross": "",
    "city": "CHATTANOOGA",
    "zone": "C8",
-   "priority": "PRI 0",
+   "priority": "PRI 4",
    "lat": 35.015208,
    "lon": -85.163695,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9847673",
-   "sequence": "2026-12-06012",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-04T23:49:38Z",
-   "created": "2026-12-04T23:44:18Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2760 NORTHPOINT BLVD",
-   "cross": "EXECUTIVE DR/ELEVATED VW",
-   "city": "CHATTANOOGA",
-   "zone": "1901",
-   "priority": "PRI 3",
-   "lat": 35.129497,
-   "lon": -85.234984,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -673,13 +621,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "4739 - 4799 ROGERS RD",
-   "cross": "PARKVIEW DR/WOODVALE AVE",
+   "address": "WOODVALE AVE / ROGERS RD",
+   "cross": "",
    "city": "CHATTANOOGA",
    "zone": "C2",
    "priority": "PRI 1",
-   "lat": 35.023665,
-   "lon": -85.224877,
+   "lat": 35.023643,
+   "lon": -85.224816,
    "units": 1,
    "stacked": false,
    "notable": true
