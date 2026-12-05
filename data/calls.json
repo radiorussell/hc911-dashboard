@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-05T20:20:43+00:00",
+ "updated": "2026-12-05T20:25:37+00:00",
  "counts": {
   "year": 384074,
   "upstream_day": 540,
-  "day": 757,
+  "day": 767,
   "day_basis": "midnight"
  },
- "raw_rows": 25,
+ "raw_rows": 24,
  "incidents": [
+  {
+   "id": "9849145",
+   "sequence": "2026-12-07102",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-05T20:22:35Z",
+   "created": "2026-12-05T20:22:04Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "18140 INTERSTATE 24 WB",
+   "cross": "EXIT 181 OFF RAMP WB/EXIT 181A ON RAMP WB",
+   "city": "CHATTANOOGA",
+   "zone": "B6A",
+   "priority": "PRI 3",
+   "lat": 35.014952,
+   "lon": -85.274964,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849144",
+   "sequence": "2026-12-07103",
+   "type": "CON Transport",
+   "status": "Queued",
+   "status_at": "2026-12-05T20:22:47Z",
+   "created": "2026-12-05T20:21:55Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2333 MCCALLIE AVE",
+   "cross": "S LYERLY ST/S WATKINS ST",
+   "city": "CHATTANOOGA",
+   "zone": "B4",
+   "priority": "PRI 3",
+   "lat": 35.034727,
+   "lon": -85.26761,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9849139",
    "sequence": "2026-12-07093",
@@ -38,8 +90,8 @@
    "id": "9849133",
    "sequence": "2026-12-07088",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T20:23:51Z",
    "created": "2026-12-05T20:15:03Z",
    "jurisdiction": "Dallas Bay VFD",
    "agencies": [
@@ -321,37 +373,11 @@
    "notable": false
   },
   {
-   "id": "9849080",
-   "sequence": "2026-12-07053",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-05T19:59:42Z",
-   "created": "2026-12-05T19:51:28Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3303 LOCKWOOD DR",
-   "cross": "SOCIAL CIR/LOCKWOOD TER",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.105972,
-   "lon": -85.285349,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9849076",
    "sequence": "2026-12-07049",
    "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-05T20:06:14Z",
+   "status": "Transporting",
+   "status_at": "2026-12-05T20:21:27Z",
    "created": "2026-12-05T19:50:18Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -373,37 +399,11 @@
    "notable": true
   },
   {
-   "id": "9849075",
-   "sequence": "2026-12-07047",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-05T19:50:09Z",
-   "created": "2026-12-05T19:50:09Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3703 HOYT ST",
-   "cross": "OVERLOOK AVE/CURLEQUE DR",
-   "city": "CHATTANOOGA",
-   "zone": "1506",
-   "priority": "PRI 2",
-   "lat": 35.041338,
-   "lon": -85.235198,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9849072",
    "sequence": "2026-12-07045",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-05T19:59:32Z",
+   "status": "Transporting",
+   "status_at": "2026-12-05T20:23:15Z",
    "created": "2026-12-05T19:49:49Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -455,7 +455,7 @@
    "sequence": "2026-12-06983",
    "type": "Theft",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-05T20:25:13Z",
    "created": "2026-12-05T18:52:55Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -602,32 +602,6 @@
    "priority": "PRI 1",
    "lat": 35.152093,
    "lon": -85.047358,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9848758",
-   "sequence": "2026-12-06813",
-   "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": "2026-12-05T16:22:10Z",
-   "created": "2026-12-05T16:14:20Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6537 HARBOR VIEW DR",
-   "cross": "No Cross Street/ROCK BLUFF RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 4",
-   "priority": "PRI 2",
-   "lat": 35.152488,
-   "lon": -85.174398,
    "units": 1,
    "stacked": false,
    "notable": false
