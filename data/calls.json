@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-05T00:00:37+00:00",
+ "updated": "2026-12-05T00:05:37+00:00",
  "counts": {
-  "year": 383280,
-  "upstream_day": 972,
-  "day": 1263,
+  "year": 383289,
+  "upstream_day": 0,
+  "day": 1265,
   "day_basis": "midnight"
  },
- "raw_rows": 44,
+ "raw_rows": 39,
  "incidents": [
+  {
+   "id": "9847705",
+   "sequence": "2026-12-06033",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-05T00:02:36Z",
+   "created": "2026-12-05T00:01:41Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3404 MARTIN ST",
+   "cross": "JONES ST/TUNNEL BLVD",
+   "city": "CHATTANOOGA",
+   "zone": "C1",
+   "priority": "PRI 3",
+   "lat": 35.04673,
+   "lon": -85.239065,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9847703",
+   "sequence": "2026-12-06032",
+   "type": "Property",
+   "status": "Queued",
+   "status_at": "2026-12-05T00:01:42Z",
+   "created": "2026-12-05T00:00:25Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4431 HANCOCK RD",
+   "cross": "SHOREWOOD DR/JERSEY PIKE",
+   "city": "CHATTANOOGA",
+   "zone": "C5",
+   "priority": "PRI 4",
+   "lat": 35.081746,
+   "lon": -85.186192,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9847700",
    "sequence": "2026-12-06030",
@@ -82,32 +134,6 @@
    "priority": "PRI 4",
    "lat": 35.139164,
    "lon": -85.238985,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9847696",
-   "sequence": "2026-12-06029",
-   "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-04T23:55:00Z",
-   "created": "2026-12-04T23:54:36Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1722 MARKET ST",
-   "cross": "UNDERWOOD ST/W 19TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 3",
-   "lat": 35.033498,
-   "lon": -85.307925,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -323,9 +349,9 @@
   {
    "id": "9847675",
    "sequence": "2026-12-06013",
-   "type": "MVC Delayed",
-   "status": "Enroute",
-   "status_at": null,
+   "type": "MVC No Response",
+   "status": "Queued",
+   "status_at": "2026-12-04T23:46:53Z",
    "created": "2026-12-04T23:46:41Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -339,7 +365,7 @@
    "cross": "",
    "city": "CHATTANOOGA",
    "zone": "C8",
-   "priority": "PRI 4",
+   "priority": "PRI 0",
    "lat": 35.015208,
    "lon": -85.163695,
    "units": 1,
@@ -399,37 +425,11 @@
    "notable": false
   },
   {
-   "id": "9847670",
-   "sequence": "2026-12-06010",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-04T23:47:59Z",
-   "created": "2026-12-04T23:43:25Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "SHALLOWFORD RD / N MOORE RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "1506",
-   "priority": "PRI 1",
-   "lat": 35.043277,
-   "lon": -85.21973,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9847669",
    "sequence": "2026-12-06009",
    "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-04T23:52:59Z",
+   "status": "Transporting",
+   "status_at": "2026-12-05T00:04:09Z",
    "created": "2026-12-04T23:43:25Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -477,37 +477,11 @@
    "notable": true
   },
   {
-   "id": "9847661",
-   "sequence": "2026-12-06001",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-04T23:40:05Z",
-   "created": "2026-12-04T23:40:05Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "950 SISKIN DR",
-   "cross": "E 4TH ST/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "204",
-   "priority": "PRI 2",
-   "lat": 35.050662,
-   "lon": -85.291613,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9847659",
    "sequence": "2026-12-06000",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-04T23:50:58Z",
+   "status": "Transporting",
+   "status_at": "2026-12-05T00:03:38Z",
    "created": "2026-12-04T23:39:04Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -558,8 +532,8 @@
    "id": "9847656",
    "sequence": "2026-12-05998",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-04T23:36:38Z",
+   "status": "On Scene",
+   "status_at": "2026-12-05T00:01:29Z",
    "created": "2026-12-04T23:35:37Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -610,8 +584,8 @@
    "id": "9847653",
    "sequence": "2026-12-05994",
    "type": "MVC Injuries",
-   "status": "Transporting",
-   "status_at": "2026-12-04T23:58:51Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-05T00:04:49Z",
    "created": "2026-12-04T23:34:37Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -737,58 +711,6 @@
    "notable": false
   },
   {
-   "id": "9847628",
-   "sequence": "2026-12-05973",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-04T23:54:02Z",
-   "created": "2026-12-04T23:24:30Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5441 HIGHWAY 153",
-   "cross": "NORTHPOINT BLVD/HELENA DR",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 3",
-   "lat": 35.141198,
-   "lon": -85.249229,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9847597",
-   "sequence": "2026-12-05958",
-   "type": "MVC Unknown Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-04T23:13:35Z",
-   "created": "2026-12-04T23:02:58Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3743 CUMMINGS HWY",
-   "cross": "BIRMINGHAM HWY/I-24 EB @ CUMMINGS HWY - ON RAMP",
-   "city": "CHATTANOOGA",
-   "zone": "A13 A",
-   "priority": "PRI 1",
-   "lat": 35.01849,
-   "lon": -85.380847,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9847595",
    "sequence": "2026-12-05955",
    "type": "EMS CALL",
@@ -810,58 +732,6 @@
    "priority": "PRI 1",
    "lat": 35.080045,
    "lon": -85.132664,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9847576",
-   "sequence": "2026-12-05950",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-04T23:44:41Z",
-   "created": "2026-12-04T22:54:30Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "9209 RIVER OAKS RD",
-   "cross": "VILLAGE WOOD DR/RAMBLEWOOD DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 03 HC B",
-   "priority": "PRI 1",
-   "lat": 35.116452,
-   "lon": -85.139953,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9847547",
-   "sequence": "2026-12-05933",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-04T22:45:44Z",
-   "created": "2026-12-04T22:45:44Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5604 HIXSON PIKE",
-   "cross": "LONGVIEW DR/MIDDLE VALLEY RD",
-   "city": "CHATTANOOGA",
-   "zone": "A2",
-   "priority": "PRI 3",
-   "lat": 35.144917,
-   "lon": -85.22042,
    "units": 1,
    "stacked": false,
    "notable": false
