@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-05T16:00:38+00:00",
+ "updated": "2026-12-05T16:05:37+00:00",
  "counts": {
-  "year": 383854,
-  "upstream_day": 320,
-  "day": 462,
+  "year": 383862,
+  "upstream_day": 328,
+  "day": 466,
   "day_basis": "midnight"
  },
- "raw_rows": 31,
+ "raw_rows": 32,
  "incidents": [
+  {
+   "id": "9848740",
+   "sequence": "2026-12-06802",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-05T16:05:28Z",
+   "created": "2026-12-05T16:04:57Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2 - 8 EXIT HIGHWAY 58 S OFF RAMP NB",
+   "cross": "HIGHWAY 153 NB/HIGHWAY 58",
+   "city": "CHATTANOOGA",
+   "zone": "C5",
+   "priority": "PRI 3",
+   "lat": 35.083273,
+   "lon": -85.207032,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9848738",
+   "sequence": "2026-12-06801",
+   "type": "Backup Fire Unit",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T16:03:44Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "400 - 499 E MAIN ST",
+   "cross": "WASHINGTON ST/ADAMS ST",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
+   "priority": "PRI 2",
+   "lat": 35.034316,
+   "lon": -85.302555,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9848737",
+   "sequence": "2026-12-06800",
+   "type": "Commercial Fire",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T16:03:03Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "400 - 499 E MAIN ST",
+   "cross": "WASHINGTON ST/ADAMS ST",
+   "city": "CHATTANOOGA",
+   "zone": "201 A",
+   "priority": "PRI 1",
+   "lat": 35.034316,
+   "lon": -85.302555,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9848736",
+   "sequence": "2026-12-06799",
+   "type": "Civil Matter",
+   "status": "Queued",
+   "status_at": "2026-12-05T16:02:41Z",
+   "created": "2026-12-05T16:02:25Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7309 NOAH REID RD",
+   "cross": "FRANCES DR/BRICKHOUSE RD",
+   "city": "CHATTANOOGA",
+   "zone": "C6",
+   "priority": "PRI 4",
+   "lat": 35.059051,
+   "lon": -85.177496,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9848734",
    "sequence": "2026-12-06798",
@@ -37,7 +141,7 @@
   {
    "id": "9848733",
    "sequence": "2026-12-06795",
-   "type": "Check For A Hazard",
+   "type": "Well Being Check",
    "status": "Queued",
    "status_at": "2026-12-05T15:57:40Z",
    "created": "2026-12-05T15:57:03Z",
@@ -53,7 +157,7 @@
    "cross": "BRAINERD RD/AIKEN RD",
    "city": "CHATTANOOGA",
    "zone": "C4",
-   "priority": "PRI 2",
+   "priority": "PRI 3",
    "lat": 35.019169,
    "lon": -85.202312,
    "units": 1,
@@ -142,8 +246,8 @@
    "id": "9848726",
    "sequence": "2026-12-06789",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T16:02:15Z",
    "created": "2026-12-05T15:52:57Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -194,8 +298,8 @@
    "id": "9848725",
    "sequence": "2026-12-06788",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-05T15:52:34Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-05T15:52:21Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -272,8 +376,8 @@
    "id": "9848715",
    "sequence": "2026-12-06782",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Transporting",
+   "status_at": "2026-12-05T16:01:51Z",
    "created": "2026-12-05T15:40:36Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -290,32 +394,6 @@
    "priority": "PRI 1",
    "lat": 35.053375,
    "lon": -85.262838,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9848712",
-   "sequence": "2026-12-06779",
-   "type": "Auto Improperly Parked",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-05T15:37:55Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "BROCK RD / NORTHUMBERLAND LN",
-   "cross": "",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 2 A",
-   "priority": "PRI 4",
-   "lat": 35.047837,
-   "lon": -85.120038,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -454,8 +532,8 @@
    "id": "9848690",
    "sequence": "2026-12-06761",
    "type": "Theft",
-   "status": "Stacked",
-   "status_at": "2026-12-05T15:19:04Z",
+   "status": "On Scene",
+   "status_at": "2026-12-05T15:39:15Z",
    "created": "2026-12-05T15:19:04Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -472,32 +550,6 @@
    "priority": "PRI 4",
    "lat": 35.044054,
    "lon": -85.288411,
-   "units": 1,
-   "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9848682",
-   "sequence": "2026-12-06753",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-05T15:12:01Z",
-   "created": "2026-12-05T15:12:01Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5465 HIGHWAY 58",
-   "cross": "CLAUDE RAMSEY PKWY/JEWELL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 1",
-   "priority": "PRI 2",
-   "lat": 35.107019,
-   "lon": -85.157878,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -524,32 +576,6 @@
    "priority": "PRI 1",
    "lat": 35.107019,
    "lon": -85.157878,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9848676",
-   "sequence": "2026-12-06749",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-05T15:13:16Z",
-   "created": "2026-12-05T15:09:21Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "ROCK CREEK RD / PATTERSON RD",
-   "cross": "",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 7",
-   "priority": "PRI 3",
-   "lat": 35.381971,
-   "lon": -85.098126,
    "units": 1,
    "stacked": false,
    "notable": false
