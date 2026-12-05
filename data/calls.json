@@ -1,35 +1,61 @@
 {
- "updated": "2026-12-05T05:40:37+00:00",
+ "updated": "2026-12-05T05:45:37+00:00",
  "counts": {
-  "year": 383557,
-  "upstream_day": 23,
-  "day": 30,
+  "year": 383558,
+  "upstream_day": 24,
+  "day": 36,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 22,
  "incidents": [
   {
-   "id": "9848161",
-   "sequence": "2026-12-06366",
-   "type": "Police Assist Citizen",
+   "id": "9848170",
+   "sequence": "2026-12-06372",
+   "type": "Domestic Disorder",
    "status": "Queued",
-   "status_at": "2026-12-05T05:39:28Z",
-   "created": "2026-12-05T05:39:17Z",
-   "jurisdiction": "Chattanooga PD",
+   "status_at": "2026-12-05T05:44:15Z",
+   "created": "2026-12-05T05:43:16Z",
+   "jurisdiction": "Hamilton Co SO",
    "agencies": [
-    "Chattanooga PD"
+    "Hamilton Co SO"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "408 MARKET ST",
-   "cross": "W 4TH ST/W 5TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 3",
-   "lat": 35.052049,
-   "lon": -85.309311,
+   "address": "1650 CRISWELL CT",
+   "cross": "BLAKESLEE DR/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 6",
+   "priority": "PRI 2",
+   "lat": 35.322782,
+   "lon": -85.105413,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9848166",
+   "sequence": "2026-12-06371",
+   "type": "Domestic Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T05:42:26Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1650 CRISWELL CT",
+   "cross": "BLAKESLEE DR/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 6",
+   "priority": "PRI 2",
+   "lat": 35.322782,
+   "lon": -85.105413,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -142,8 +168,8 @@
    "id": "9848151",
    "sequence": "2026-12-06361",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T05:43:12Z",
    "created": "2026-12-05T05:22:41Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -160,58 +186,6 @@
    "priority": "PRI 1",
    "lat": 35.05263,
    "lon": -85.353592,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9848152",
-   "sequence": "2026-12-06358",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-05T05:22:41Z",
-   "created": "2026-12-05T05:22:41Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2700 PARKWOOD AVE",
-   "cross": "DE SALES AVE/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 3",
-   "lat": 35.03915,
-   "lon": -85.25775,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9848153",
-   "sequence": "2026-12-06359",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-05T05:22:41Z",
-   "created": "2026-12-05T05:22:41Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2700 PARKWOOD AVE",
-   "cross": "DE SALES AVE/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "503",
-   "priority": "PRI 2",
-   "lat": 35.03915,
-   "lon": -85.25775,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -262,58 +236,6 @@
    "city": "CHATTANOOGA",
    "zone": "MEDIC 09 + 13 CH",
    "priority": "PRI 1",
-   "lat": 35.023473,
-   "lon": -85.28175,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9848143",
-   "sequence": "2026-12-06353",
-   "type": "Unknown Trouble",
-   "status": "On Scene",
-   "status_at": "2026-12-05T05:20:03Z",
-   "created": "2026-12-05T05:16:18Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "734 MARLEY WAY",
-   "cross": "No Cross Street/FOUNTAIN AVE",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 1",
-   "lat": 35.008121,
-   "lon": -85.248998,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9848142",
-   "sequence": "2026-12-06351",
-   "type": "Assault Delayed",
-   "status": "On Scene",
-   "status_at": "2026-12-05T05:17:33Z",
-   "created": "2026-12-05T05:14:58Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1713 S ORCHARD KNOB AVE",
-   "cross": "E 17TH ST/E 18TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 4",
    "lat": 35.023473,
    "lon": -85.28175,
    "units": 1,
@@ -394,32 +316,6 @@
    "priority": "PRI 1",
    "lat": 35.049199,
    "lon": -85.275837,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9848119",
-   "sequence": "2026-12-06331",
-   "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": "2026-12-05T04:51:43Z",
-   "created": "2026-12-05T04:51:43Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5300 CAMPGROUND DR",
-   "cross": "No Cross Street/BAY MARINA CIR",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 5",
-   "priority": "PRI 3",
-   "lat": 35.171113,
-   "lon": -85.124883,
    "units": 1,
    "stacked": false,
    "notable": false
