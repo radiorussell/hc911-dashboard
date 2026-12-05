@@ -3,6 +3,7 @@
 // regenerates from the hc911 feed and local RSS. No CORS involved: same origin.
 
 const REFRESH_MS = 60_000;
+const WX_REFRESH_MS = 5 * 60_000;
 const SEEN_CALLS = 'hc911.seenCalls';
 const SEEN_NEWS = 'hc911.seenNews';
 const SCANNER_HIDDEN = 'hc911.scannerHidden';
@@ -12,6 +13,7 @@ const state = {
   news: [],
   filter: 'all',
   query: '',
+  wxAlerts: [],
   seenCalls: new Set(JSON.parse(localStorage.getItem(SEEN_CALLS) || '[]')),
   seenNews: new Set(JSON.parse(localStorage.getItem(SEEN_NEWS) || '[]')),
 };
@@ -136,6 +138,58 @@ async function load() {
   }
 }
 
+/* ---------------- watches & warnings strip ---------------- */
+// NWS alerts are keyless and CORS-open, so the browser fetches them directly.
+// Filtering, kind classification and DMA county attribution live in
+// assets/alerts.js, shared with the weather board.
+const wxStrip = $('#wx-strip');
+const wxChips = $('#wx-chips');
+const wxCap = () => (window.matchMedia('(max-width: 760px)').matches ? 1 : 3);
+
+function renderWxStrip(alerts) {
+  const urgent = alerts.filter((a) => ['warning', 'watch'].includes(HCAlerts.alertKind(a.props)));
+  if (!urgent.length) {
+    wxStrip.hidden = true;
+    wxChips.innerHTML = '';
+    document.body.style.setProperty('--wx-h', '0px');
+    return;
+  }
+  const shown = urgent.slice(0, wxCap());
+  const extra = urgent.length - shown.length;
+  wxChips.innerHTML =
+    shown
+      .map((a) => {
+        const p = a.props;
+        const kind = HCAlerts.alertKind(p);
+        const end = HCAlerts.alertEnd(p);
+        const left = Number.isFinite(end) ? HCAlerts.untilText(end) : '';
+        const tip = `${p.event} — ${HCAlerts.dmaLabel(a, 8)}${Number.isFinite(end) ? ` — until ${HCAlerts.endLabel(end)}` : ''}`;
+        return `<a class="wx-chip ${kind}" href="weather.html" title="${esc(tip)}">
+          <span class="k">${kind === 'warning' ? '<i class="bang" aria-hidden="true">!</i>' : ''}${kind}</span>
+          <span class="e">${esc(p.event)}</span>
+          <span class="a">${esc(HCAlerts.dmaLabel(a, 2))}${left ? ` · ${left}` : ''}</span>
+        </a>`;
+      })
+      .join('') +
+    (extra > 0 ? `<a class="wx-extra" href="weather.html">+${extra} more ↗</a>` : '');
+  wxStrip.hidden = false;
+  // Panels cap their height against the viewport; tell them the strip exists.
+  requestAnimationFrame(() => document.body.style.setProperty('--wx-h', `${wxStrip.offsetHeight}px`));
+}
+
+async function loadWx() {
+  try {
+    state.wxAlerts = await HCAlerts.fetchDmaAlerts();
+    renderWxStrip(state.wxAlerts);
+  } catch (err) {
+    console.error('weather alerts failed', err);
+  }
+}
+
+window.addEventListener('resize', () => {
+  if (state.wxAlerts.length) renderWxStrip(state.wxAlerts);
+});
+
 /* ---------------- interactions ---------------- */
 $('#type-chips').addEventListener('click', (e) => {
   const btn = e.target.closest('button[data-filter]');
@@ -218,3 +272,5 @@ $('#clock').textContent = new Date().toLocaleTimeString([], { hour12: false });
 
 load();
 setInterval(load, REFRESH_MS);
+loadWx();
+setInterval(loadWx, WX_REFRESH_MS);

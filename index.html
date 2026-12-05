@@ -32,6 +32,14 @@
   </div>
 </header>
 
+<!-- Active watches / warnings for the DMA. Hidden unless something is up, so
+     the board layout is unchanged on a quiet day. -->
+<div class="wx-strip" id="wx-strip" hidden>
+  <span class="wx-key">wx</span>
+  <div class="wx-chips" id="wx-chips"></div>
+  <a class="wx-link" href="weather.html">radar &amp; map ↗</a>
+</div>
+
 <main class="board">
   <!-- NEWS -->
   <section class="panel" id="panel-news">
@@ -132,6 +140,7 @@
 </main>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="assets/alerts.js"></script>
 <script src="assets/minimap.js"></script>
 <script src="assets/app.js"></script>
 </body>

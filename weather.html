@@ -19,24 +19,36 @@
   <div class="brand">
     <span class="dot live"></span>
     <h1>Chattanooga DMA — Radar</h1>
-    <span class="sub">live radar loop · NWS alerts · current conditions</span>
+    <span class="sub">live radar loop · 2 h futurecast · watches &amp; warnings</span>
   </div>
   <div class="stats">
     <div class="stat"><a class="backlink" href="index.html">← Ops board</a></div>
     <div class="stat"><span id="radar-stamp">loading radar</span><label>radar</label></div>
-    <div class="stat"><span id="alert-count">—</span><label>alerts</label></div>
+    <div class="stat"><span id="warn-count" class="w0">—</span><label>warnings</label></div>
+    <div class="stat"><span id="watch-count" class="w0">—</span><label>watches</label></div>
     <div class="stat"><span id="clock">--:--:--</span><label>local</label></div>
   </div>
 </header>
 
 <main class="weather-board">
-  <section class="map-shell">
+  <section class="map-shell" id="map-shell">
     <div id="map"></div>
+
+    <!-- active warnings / watches, most severe first -->
+    <div class="alert-strip" id="alert-strip" hidden></div>
+
+    <div class="fc-watermark" id="fc-watermark" hidden>
+      HRRR forecast &middot; simulated reflectivity, not observed
+    </div>
 
     <div class="radar-bar">
       <button id="play" class="play" aria-label="Play radar loop">▶</button>
       <div class="slider-wrap">
         <input id="timeline" type="range" min="0" max="0" value="0" step="1">
+        <div class="segments" id="segments">
+          <span class="seg obs" id="seg-obs">observed</span>
+          <span class="seg fc" id="seg-fc" hidden>forecast</span>
+        </div>
         <div class="slider-meta">
           <span id="frame-time">—</span>
           <span id="frame-mode"></span>
@@ -44,21 +56,25 @@
       </div>
       <div class="toggles">
         <label><input type="checkbox" id="toggle-radar" checked> radar</label>
+        <label><input type="checkbox" id="toggle-forecast" checked> futurecast</label>
         <label><input type="checkbox" id="toggle-alerts" checked> alerts</label>
         <label><input type="checkbox" id="toggle-labels" checked> towns</label>
       </div>
+      <button id="speed" class="chip speed" type="button" title="Loop speed">1×</button>
     </div>
 
     <div class="legend">
       <span>light</span>
       <i class="scale"></i>
       <span>heavy</span>
+      <span class="legend-sep"></span>
+      <span id="fc-note" class="fc-note" hidden>violet = model forecast</span>
     </div>
   </section>
 
   <aside class="weather-side">
     <section class="side-block">
-      <h2>Active NWS alerts</h2>
+      <h2>Watches &amp; warnings</h2>
       <ul id="alerts-list" class="alerts-list"></ul>
       <p class="note" id="alerts-note">Loading…</p>
     </section>
@@ -77,6 +93,7 @@
 </main>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="assets/alerts.js"></script>
 <script src="assets/weather.js"></script>
 </body>
 </html>
