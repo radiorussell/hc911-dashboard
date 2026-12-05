@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-05T20:05:36+00:00",
+ "updated": "2026-12-05T20:10:37+00:00",
  "counts": {
-  "year": 384055,
-  "upstream_day": 521,
-  "day": 729,
+  "year": 384069,
+  "upstream_day": 535,
+  "day": 734,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 24,
  "incidents": [
+  {
+   "id": "9849101",
+   "sequence": "2026-12-07070",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-05T20:09:26Z",
+   "created": "2026-12-05T20:08:52Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1 BROAD ST",
+   "cross": "W AQUARIUM WAY/W 3RD ST",
+   "city": "CHATTANOOGA",
+   "zone": "A7",
+   "priority": "PRI 3",
+   "lat": 35.055843,
+   "lon": -85.311021,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849099",
+   "sequence": "2026-12-07068",
+   "type": "MVC Delayed",
+   "status": "Queued",
+   "status_at": "2026-12-05T20:08:11Z",
+   "created": "2026-12-05T20:08:11Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1920 CHESTNUT ST",
+   "cross": "W 19TH ST/W 20TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
+   "priority": "PRI 4",
+   "lat": 35.034346,
+   "lon": -85.315143,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849098",
+   "sequence": "2026-12-07067",
+   "type": "Police Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T20:06:41Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1607 E 50TH ST",
+   "cross": "CALHOUN AVE/COVINGTON ST",
+   "city": "CHATTANOOGA",
+   "zone": "B9",
+   "priority": "PRI 3",
+   "lat": 34.986072,
+   "lon": -85.290636,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9849091",
    "sequence": "2026-12-07065",
@@ -168,8 +246,8 @@
    "id": "9849076",
    "sequence": "2026-12-07049",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T20:06:14Z",
    "created": "2026-12-05T19:50:18Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -269,58 +347,6 @@
    "notable": false
   },
   {
-   "id": "9849061",
-   "sequence": "2026-12-07038",
-   "type": "Backup EMS Unit",
-   "status": "Enroute",
-   "status_at": "2026-12-05T19:50:46Z",
-   "created": "2026-12-05T19:43:47Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1145 POLING CIR",
-   "cross": "CLIFT CAVE DR/No Cross Street",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 12",
-   "priority": "PRI 2",
-   "lat": 35.276594,
-   "lon": -85.131672,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849062",
-   "sequence": "2026-12-07039",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-05T19:51:49Z",
-   "created": "2026-12-05T19:43:47Z",
-   "jurisdiction": "Soddy Daisy FD",
-   "agencies": [
-    "Soddy Daisy FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1145 POLING CIR",
-   "cross": "CLIFT CAVE DR/No Cross Street",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY FD 2",
-   "priority": "PRI 1",
-   "lat": 35.276594,
-   "lon": -85.131672,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9849059",
    "sequence": "2026-12-07037",
    "type": "EMS CALL",
@@ -373,58 +399,6 @@
    "notable": true
   },
   {
-   "id": "9849030",
-   "sequence": "2026-12-07018",
-   "type": "Property",
-   "status": "Enroute",
-   "status_at": "2026-12-05T19:16:28Z",
-   "created": "2026-12-05T19:16:28Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "490 GREENWAY VIEW DR",
-   "cross": "SKURLOCK RD/CORNELISON RD",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 4",
-   "lat": 35.008709,
-   "lon": -85.205213,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849028",
-   "sequence": "2026-12-07016",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": "2026-12-05T19:43:35Z",
-   "created": "2026-12-05T19:14:09Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6651 LEE HWY",
-   "cross": "CIRCLE DR/BALLARD DR",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 4",
-   "lat": 35.039793,
-   "lon": -85.172126,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9849019",
    "sequence": "2026-12-07007",
    "type": "EMS CALL",
@@ -446,32 +420,6 @@
    "priority": "PRI 1",
    "lat": 35.028564,
    "lon": -85.157063,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849017",
-   "sequence": "2026-12-07006",
-   "type": "Traffic Control",
-   "status": "Enroute",
-   "status_at": "2026-12-05T19:10:21Z",
-   "created": "2026-12-05T19:10:21Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8852 DAYTON PIKE",
-   "cross": "EVENINGSIDE DR/MORNINGSIDE DR",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 13",
-   "priority": "PRI 4",
-   "lat": 35.225982,
-   "lon": -85.214277,
    "units": 1,
    "stacked": false,
    "notable": false
