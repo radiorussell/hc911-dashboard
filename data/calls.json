@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-05T03:55:38+00:00",
+ "updated": "2026-12-05T04:00:40+00:00",
  "counts": {
   "year": 383480,
   "upstream_day": 0,
-  "day": 1508,
+  "day": 1510,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 24,
  "incidents": [
   {
    "id": "9848051",
    "sequence": "2026-12-06276",
    "type": "Fire Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-05T03:55:32Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-05T03:55:04Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -35,11 +35,37 @@
    "notable": true
   },
   {
+   "id": "9848047",
+   "sequence": "2026-12-06278",
+   "type": "Domestic Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T03:51:59Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1612 CAROUSEL RD",
+   "cross": "SIENER LN/MONTEREY DR",
+   "city": "CHATTANOOGA",
+   "zone": "C1",
+   "priority": "PRI 2",
+   "lat": 35.052944,
+   "lon": -85.245261,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9848048",
    "sequence": "2026-12-06274",
    "type": "Miscellaneous Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-05T03:53:24Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-05T03:51:57Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -75,39 +101,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "3910 N QUAIL LN",
-   "cross": "S QUAIL LN/No Cross Street",
+   "address": "900 MOUNTAIN CREEK RD",
+   "cross": "RUSSELL AVE/GLENDALE DR",
    "city": "CHATTANOOGA",
    "zone": "A5",
    "priority": "PRI 3",
-   "lat": 35.125588,
-   "lon": -85.309998,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9848044",
-   "sequence": "2026-12-06270",
-   "type": "AFA Commercial",
-   "status": "On Scene",
-   "status_at": "2026-12-05T03:52:51Z",
-   "created": "2026-12-05T03:47:39Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "919 LINDSAY ST",
-   "cross": "E MARTIN LUTHER KING BLVD/E 10TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "101 B",
-   "priority": "PRI 1",
-   "lat": 35.044514,
-   "lon": -85.307653,
+   "lat": 35.102678,
+   "lon": -85.325203,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -142,8 +142,8 @@
    "id": "9848040",
    "sequence": "2026-12-06269",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T03:59:50Z",
    "created": "2026-12-05T03:46:50Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -194,8 +194,8 @@
    "id": "9848037",
    "sequence": "2026-12-06266",
    "type": "MVC Unknown Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T03:56:14Z",
    "created": "2026-12-05T03:43:24Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -399,32 +399,6 @@
    "notable": false
   },
   {
-   "id": "9847976",
-   "sequence": "2026-12-06232",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-05T03:38:00Z",
-   "created": "2026-12-05T02:52:16Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7995 VOLKSWAGEN DR",
-   "cross": "DISCOVERY DR/FERDINAND PIECH WAY",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 03 CH A",
-   "priority": "PRI 1",
-   "lat": 35.084963,
-   "lon": -85.133251,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9847961",
    "sequence": "2026-12-06222",
    "type": "Domestic Disorder",
@@ -524,32 +498,6 @@
    "priority": "PRI 1",
    "lat": 35.007742,
    "lon": -85.231381,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9847890",
-   "sequence": "2026-12-06165",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-05T02:48:54Z",
-   "created": "2026-12-05T02:10:33Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1826 FOUST ST",
-   "cross": "S HAWTHORNE ST/S ORCHARD KNOB AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.014315,
-   "lon": -85.286403,
    "units": 1,
    "stacked": false,
    "notable": false
