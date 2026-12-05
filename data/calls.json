@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-05T20:30:39+00:00",
+ "updated": "2026-12-05T20:35:36+00:00",
  "counts": {
   "year": 384088,
   "upstream_day": 554,
-  "day": 780,
+  "day": 786,
   "day_basis": "midnight"
  },
  "raw_rows": 28,
  "incidents": [
+  {
+   "id": "9849169",
+   "sequence": "2026-12-07122",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-05T20:33:41Z",
+   "created": "2026-12-05T20:33:27Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4301 AMNICOLA HWY",
+   "cross": "EXIT AMNICOLA HWY W ON RAMP NB/EXIT AMNICOLA HWY E OFF RAMP SB",
+   "city": "CHATTANOOGA",
+   "zone": "B1 A",
+   "priority": "PRI 3",
+   "lat": 35.098917,
+   "lon": -85.250088,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849170",
+   "sequence": "2026-12-07121",
+   "type": "Deceptive Practice",
+   "status": "Queued",
+   "status_at": "2026-12-05T20:33:10Z",
+   "created": "2026-12-05T20:33:10Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6125 PRESERVATION DR",
+   "cross": "RESOURCE DR/CENTURY OAKS DR",
+   "city": "CHATTANOOGA",
+   "zone": "C5",
+   "priority": "PRI 4",
+   "lat": 35.075817,
+   "lon": -85.186574,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849165",
+   "sequence": "2026-12-07118",
+   "type": "Auto Improperly Parked",
+   "status": "Enroute",
+   "status_at": "2026-12-05T20:35:28Z",
+   "created": "2026-12-05T20:30:29Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "W 18TH ST / BROAD ST",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
+   "priority": "PRI 4",
+   "lat": 35.035075,
+   "lon": -85.31261,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9849164",
    "sequence": "2026-12-07116",
@@ -38,7 +116,7 @@
    "id": "9849163",
    "sequence": "2026-12-07115",
    "type": "Property",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-05T20:29:03Z",
    "created": "2026-12-05T20:29:03Z",
    "jurisdiction": "Chattanooga PD",
@@ -57,7 +135,7 @@
    "lat": 35.050549,
    "lon": -85.309791,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -113,32 +191,6 @@
    "notable": false
   },
   {
-   "id": "9849158",
-   "sequence": "2026-12-07112",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-05T20:26:17Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "727 E 11TH ST",
-   "cross": "BALDWIN ST/PEEPLES ST",
-   "city": "CHATTANOOGA",
-   "zone": "203",
-   "priority": "PRI 1",
-   "lat": 35.040477,
-   "lon": -85.299892,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9849155",
    "sequence": "2026-12-07111",
    "type": "EMS CALL",
@@ -165,37 +217,11 @@
    "notable": false
   },
   {
-   "id": "9849154",
-   "sequence": "2026-12-07110",
-   "type": "Auto Broken Down",
-   "status": "On Scene",
-   "status_at": "2026-12-05T20:28:09Z",
-   "created": "2026-12-05T20:25:46Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "MCBRIEN RD / RINGGOLD RD",
-   "cross": "",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 4",
-   "lat": 34.995426,
-   "lon": -85.235372,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9849145",
    "sequence": "2026-12-07102",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-05T20:22:35Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-05T20:22:04Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -480,8 +506,8 @@
    "id": "9849076",
    "sequence": "2026-12-07049",
    "type": "MVC Injuries",
-   "status": "Transporting",
-   "status_at": "2026-12-05T20:21:27Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-05T20:33:37Z",
    "created": "2026-12-05T19:50:18Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -506,8 +532,8 @@
    "id": "9849072",
    "sequence": "2026-12-07045",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-05T20:23:15Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-05T20:34:39Z",
    "created": "2026-12-05T19:49:49Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -628,32 +654,6 @@
    "priority": "PRI 2",
    "lat": 35.179464,
    "lon": -85.089225,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9848962",
-   "sequence": "2026-12-06959",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-05T19:15:44Z",
-   "created": "2026-12-05T18:31:43Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5922 HIXSON PIKE",
-   "cross": "VALLEYBROOK CIR/CASSANDRA SMITH RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.14864,
-   "lon": -85.207423,
    "units": 1,
    "stacked": false,
    "notable": false
