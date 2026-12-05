@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-05T07:50:42+00:00",
+ "updated": "2026-12-05T07:55:36+00:00",
  "counts": {
-  "year": 383613,
-  "upstream_day": 79,
-  "day": 132,
+  "year": 383619,
+  "upstream_day": 85,
+  "day": 136,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 24,
  "incidents": [
   {
-   "id": "9848280",
-   "sequence": "2026-12-06468",
-   "type": "MVC No Injuries",
+   "id": "9848283",
+   "sequence": "2026-12-06472",
+   "type": "Unknown 911",
    "status": "Queued",
-   "status_at": "2026-12-05T07:50:19Z",
-   "created": "2026-12-05T07:50:19Z",
+   "status_at": "2026-12-05T07:54:56Z",
+   "created": "2026-12-05T07:54:52Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,16 +23,42 @@
    "agency_types": [
     "Law"
    ],
-   "address": "5710 LAKE RESORT DR",
-   "cross": "LAKE RESORT TER/NORTHSHORE DR",
+   "address": "7321 KENMOOR DR",
+   "cross": "KENMOOR LN/GUNBARREL RD",
    "city": "CHATTANOOGA",
-   "zone": "A2",
+   "zone": "C8",
    "priority": "PRI 3",
-   "lat": 35.109401,
-   "lon": -85.218625,
+   "lat": 35.013532,
+   "lon": -85.166988,
    "units": 1,
    "stacked": false,
    "notable": false
+  },
+  {
+   "id": "9848281",
+   "sequence": "2026-12-06470",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T07:54:23Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1182 MOUNTAIN CREEK RD",
+   "cross": "SOUTHWOOD DR/VALLEY BRIDGE RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 06 CH A",
+   "priority": "PRI 1",
+   "lat": 35.118812,
+   "lon": -85.3161,
+   "units": 1,
+   "stacked": false,
+   "notable": true
   },
   {
    "id": "9848278",
@@ -115,7 +141,7 @@
   {
    "id": "9848274",
    "sequence": "2026-12-06463",
-   "type": "Disorder",
+   "type": "Assault PD Only",
    "status": "On Scene",
    "status_at": "2026-12-05T07:47:05Z",
    "created": "2026-12-05T07:45:07Z",
@@ -136,14 +162,14 @@
    "lon": -85.311772,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9848273",
    "sequence": "2026-12-06462",
-   "type": "MVC Unknown Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "type": "MVC Injuries",
+   "status": "On Scene",
+   "status_at": "2026-12-05T07:53:19Z",
    "created": "2026-12-05T07:43:49Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -162,33 +188,7 @@
    "lon": -85.3161,
    "units": 1,
    "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9848272",
-   "sequence": "2026-12-06460",
-   "type": "Noise Complaint",
-   "status": "On Scene",
-   "status_at": "2026-12-05T07:49:09Z",
-   "created": "2026-12-05T07:43:40Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1615 S ORCHARD KNOB AVE",
-   "cross": "E 16TH ST/E 17TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 3",
-   "lat": 35.024575,
-   "lon": -85.281122,
-   "units": 1,
-   "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9848270",
@@ -220,8 +220,8 @@
    "id": "9848268",
    "sequence": "2026-12-06457",
    "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-05T07:34:04Z",
+   "status": "On Scene",
+   "status_at": "2026-12-05T07:51:50Z",
    "created": "2026-12-05T07:33:06Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -347,63 +347,11 @@
    "notable": false
   },
   {
-   "id": "9848243",
-   "sequence": "2026-12-06434",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-05T07:18:40Z",
-   "created": "2026-12-05T07:18:40Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7620 SHALLOWFORD RD",
-   "cross": "ASHFORD DR/BASKETTE WAY",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 3",
-   "lat": 35.036243,
-   "lon": -85.140298,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9848244",
-   "sequence": "2026-12-06435",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-05T07:18:40Z",
-   "created": "2026-12-05T07:18:40Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7620 SHALLOWFORD RD",
-   "cross": "ASHFORD DR/BASKETTE WAY",
-   "city": "CHATTANOOGA",
-   "zone": "2101",
-   "priority": "PRI 2",
-   "lat": 35.036243,
-   "lon": -85.140298,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9848242",
    "sequence": "2026-12-06433",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-05T07:31:13Z",
+   "status": "Transporting",
+   "status_at": "2026-12-05T07:51:28Z",
    "created": "2026-12-05T07:17:51Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -428,8 +376,8 @@
    "id": "9848237",
    "sequence": "2026-12-06429",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-05T07:40:32Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-05T07:54:40Z",
    "created": "2026-12-05T07:14:28Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -558,8 +506,8 @@
    "id": "9848212",
    "sequence": "2026-12-06409",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-05T07:39:01Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-05T07:52:46Z",
    "created": "2026-12-05T06:57:44Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
