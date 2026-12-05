@@ -1,35 +1,61 @@
 {
- "updated": "2026-12-05T21:15:37+00:00",
+ "updated": "2026-12-05T21:18:42+00:00",
  "counts": {
-  "year": 384142,
-  "upstream_day": 608,
-  "day": 860,
+  "year": 384150,
+  "upstream_day": 616,
+  "day": 863,
   "day_basis": "midnight"
  },
- "raw_rows": 31,
+ "raw_rows": 29,
  "incidents": [
   {
-   "id": "9849266",
-   "sequence": "2026-12-07196",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-05T21:13:11Z",
-   "created": "2026-12-05T21:13:11Z",
-   "jurisdiction": "Hamilton Co SO",
+   "id": "9849269",
+   "sequence": "2026-12-07199",
+   "type": "AFA Residential",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T21:17:23Z",
+   "jurisdiction": "Chattanooga FD",
    "agencies": [
-    "Hamilton Co SO"
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "3426 CHANDLER AVE",
+   "cross": "W 34TH ST/W 35TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "1402",
+   "priority": "PRI 1",
+   "lat": 35.011319,
+   "lon": -85.31259,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849268",
+   "sequence": "2026-12-07198",
+   "type": "Unknown 911",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T21:16:23Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "1100 HIGHWAY 27 NB",
-   "cross": "EXIT MOUNTAIN CREEK RD ON RAMP NB/EXIT HIGHWAY 153 OFF RAMP NB",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 3 A",
-   "priority": "PRI 2",
-   "lat": 35.176008,
-   "lon": -85.27507,
+   "address": "7604 STANDIFER GAP RD",
+   "cross": "WALKER RD/JUSTICE WAY",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.049091,
+   "lon": -85.134154,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +90,8 @@
    "id": "9849263",
    "sequence": "2026-12-07193",
    "type": "Auto Theft",
-   "status": "Queued",
-   "status_at": "2026-12-05T21:10:04Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-05T21:10:04Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -142,8 +168,8 @@
    "id": "9849258",
    "sequence": "2026-12-07188",
    "type": "Noise Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-05T21:08:58Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-05T21:08:21Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -368,32 +394,6 @@
    "priority": "PRI 1",
    "lat": 35.05035,
    "lon": -85.16446,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849234",
-   "sequence": "2026-12-07169",
-   "type": "Traffic Control",
-   "status": "Enroute",
-   "status_at": "2026-12-05T20:54:29Z",
-   "created": "2026-12-05T20:54:29Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1 - 9 EXIT 183 ON RAMP WB",
-   "cross": "N TERRACE/INTERSTATE 24 WB",
-   "city": "EAST RIDGE",
-   "zone": "C2",
-   "priority": "PRI 4",
-   "lat": 35.014726,
-   "lon": -85.251606,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -732,58 +732,6 @@
    "priority": "PRI 1",
    "lat": 35.105972,
    "lon": -85.285349,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849076",
-   "sequence": "2026-12-07049",
-   "type": "MVC Injuries",
-   "status": "At Hospital",
-   "status_at": "2026-12-05T20:33:37Z",
-   "created": "2026-12-05T19:50:18Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "17820 - 17879 INTERSTATE 24 EB",
-   "cross": "EXIT 178A OFF RAMP EB/EXIT INTERSTATE 24 E OFF RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.025705,
-   "lon": -85.324006,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9849072",
-   "sequence": "2026-12-07045",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-05T20:34:39Z",
-   "created": "2026-12-05T19:49:49Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3703 HOYT ST",
-   "cross": "OVERLOOK AVE/CURLEQUE DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.041338,
-   "lon": -85.235198,
    "units": 1,
    "stacked": false,
    "notable": false
