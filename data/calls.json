@@ -1,38 +1,90 @@
 {
- "updated": "2026-12-05T02:40:37+00:00",
+ "updated": "2026-12-05T02:45:37+00:00",
  "counts": {
-  "year": 383421,
+  "year": 383441,
   "upstream_day": 0,
-  "day": 1450,
+  "day": 1457,
   "day_basis": "midnight"
  },
- "raw_rows": 32,
+ "raw_rows": 29,
  "incidents": [
   {
-   "id": "9847955",
-   "sequence": "2026-12-06218",
-   "type": "MVC No Injuries",
+   "id": "9847965",
+   "sequence": "2026-12-06225",
+   "type": "Alarm Distress",
    "status": "Queued",
-   "status_at": "2026-12-05T02:39:49Z",
-   "created": "2026-12-05T02:39:22Z",
-   "jurisdiction": "Soddy Daisy PD",
+   "status_at": "2026-12-05T02:45:02Z",
+   "created": "2026-12-05T02:44:34Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Soddy Daisy PD"
+    "Chattanooga PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "DALLAS HOLLOW RD / TROJAN RUN DR",
-   "cross": "",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 12",
-   "priority": "PRI 3",
-   "lat": 35.258573,
-   "lon": -85.147706,
+   "address": "2349 WILSON ST",
+   "cross": "DODSON AVE/ARLINGTON AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B3",
+   "priority": "PRI 2",
+   "lat": 35.05022,
+   "lon": -85.259706,
    "units": 1,
    "stacked": false,
    "notable": false
+  },
+  {
+   "id": "9847961",
+   "sequence": "2026-12-06222",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-05T02:43:39Z",
+   "created": "2026-12-05T02:43:36Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8207 CARRIAGE XING",
+   "cross": "ASHLEY MILL DR/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 3",
+   "lat": 35.01013,
+   "lon": -85.139078,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9847958",
+   "sequence": "2026-12-06221",
+   "type": "Missing Juv Not 21",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T02:41:54Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2020 CANNONDALE LOOP",
+   "cross": "ZIEGLER RD/ZIEGLER RD",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 1",
+   "lat": 35.020088,
+   "lon": -85.153362,
+   "units": 1,
+   "stacked": false,
+   "notable": true
   },
   {
    "id": "9847949",
@@ -90,8 +142,8 @@
    "id": "9847942",
    "sequence": "2026-12-06206",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T02:41:47Z",
    "created": "2026-12-05T02:35:35Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -137,32 +189,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9847935",
-   "sequence": "2026-12-06211",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-05T02:35:06Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2037 BASS BAY LN",
-   "cross": "HAVEN BAY LN/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 12 HC C",
-   "priority": "PRI 1",
-   "lat": 35.217989,
-   "lon": -85.130219,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9847933",
@@ -298,8 +324,8 @@
    "id": "9847925",
    "sequence": "2026-12-06196",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T02:40:48Z",
    "created": "2026-12-05T02:31:14Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -350,8 +376,8 @@
    "id": "9847923",
    "sequence": "2026-12-06194",
    "type": "Backup Fire Unit",
-   "status": "Queued",
-   "status_at": "2026-12-05T02:30:41Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-05T02:30:31Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -375,7 +401,7 @@
   {
    "id": "9847921",
    "sequence": "2026-12-06192",
-   "type": "Check For A Hazard",
+   "type": "MVC No Injuries",
    "status": "Enroute",
    "status_at": null,
    "created": "2026-12-05T02:28:31Z",
@@ -391,7 +417,7 @@
    "cross": "TROJAN RUN DR/HIXSON PIKE",
    "city": "SODDY DAISY",
    "zone": "SODDY DAISY 12",
-   "priority": "PRI 2",
+   "priority": "PRI 3",
    "lat": 35.258573,
    "lon": -85.147706,
    "units": 1,
@@ -425,37 +451,11 @@
    "notable": false
   },
   {
-   "id": "9847911",
-   "sequence": "2026-12-06183",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-05T02:21:08Z",
-   "created": "2026-12-05T02:21:08Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2000 E 23RD ST",
-   "cross": "S ORCHARD KNOB AVE/S WILLOW ST",
-   "city": "CHATTANOOGA",
-   "zone": "504",
-   "priority": "PRI 2",
-   "lat": 35.01856,
-   "lon": -85.28253,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9847907",
    "sequence": "2026-12-06181",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-05T02:33:38Z",
+   "status": "Transporting",
+   "status_at": "2026-12-05T02:45:05Z",
    "created": "2026-12-05T02:20:09Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -472,58 +472,6 @@
    "priority": "PRI 1",
    "lat": 35.01856,
    "lon": -85.28253,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9847905",
-   "sequence": "2026-12-06179",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-05T02:29:13Z",
-   "created": "2026-12-05T02:19:40Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2501 MARKET ST",
-   "cross": "W 25TH ST/W 26TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.026499,
-   "lon": -85.311682,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9847906",
-   "sequence": "2026-12-06180",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-05T02:23:22Z",
-   "created": "2026-12-05T02:19:40Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2501 MARKET ST",
-   "cross": "W 25TH ST/W 26TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "201 B",
-   "priority": "PRI 2",
-   "lat": 35.026499,
-   "lon": -85.311682,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -656,32 +604,6 @@
    "lon": -85.267806,
    "units": 1,
    "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9847863",
-   "sequence": "2026-12-06149",
-   "type": "Police Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-05T02:05:28Z",
-   "created": "2026-12-05T01:49:12Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7001 LEE HWY",
-   "cross": "SHALLOWFORD RD/MCCUTCHEON RD",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.045351,
-   "lon": -85.162467,
-   "units": 1,
-   "stacked": false,
    "notable": false
   },
   {
