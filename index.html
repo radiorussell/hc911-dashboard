@@ -27,9 +27,11 @@
     <div class="stat"><span id="count-day">—</span><label>today</label></div>
     <div class="stat"><span id="count-year">—</span><label>YTD</label></div>
     <div class="stat"><span id="stamp">loading</span><label>data</label></div>
-    <div class="stat"><a class="backlink" href="traffic.html">traffic ↗</a><label>roads</label></div>
-    <div class="stat"><a class="backlink" href="weather.html">radar ↗</a><label>weather</label></div>
   </div>
+  <nav class="nav-buttons" aria-label="Sections">
+    <a class="nav-btn" href="traffic.html"><span class="ic" aria-hidden="true">🚗</span>Traffic</a>
+    <a class="nav-btn" href="weather.html"><span class="ic" aria-hidden="true">☁️</span>Weather</a>
+  </nav>
 </header>
 
 <!-- Active watches / warnings for the DMA. Hidden unless something is up, so
@@ -37,6 +39,7 @@
 <div class="wx-strip" id="wx-strip" hidden>
   <span class="wx-key">wx</span>
   <div class="wx-chips" id="wx-chips"></div>
+  <a class="wx-extra" id="wx-extra" href="weather.html" hidden></a>
   <a class="wx-link" href="weather.html">radar &amp; map ↗</a>
 </div>
 

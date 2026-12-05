@@ -103,9 +103,23 @@ function renderNews() {
   localStorage.setItem(SEEN_NEWS, JSON.stringify([...state.seenNews].slice(-500)));
 }
 
+// Compact stamp for the header: "32m ago" reads better in a dense number row
+// than the prose form the headline list uses.
+function agoShort(iso) {
+  if (!iso) return 'unknown';
+  const d = new Date(iso);
+  if (isNaN(d)) return 'unknown';
+  const mins = Math.round((Date.now() - d.getTime()) / 60000);
+  if (mins < 1) return 'now';
+  if (mins < 60) return `${mins}m ago`;
+  const hrs = Math.round(mins / 60);
+  if (hrs < 24) return `${hrs}h ago`;
+  return `${Math.round(hrs / 24)}d ago`;
+}
+
 function renderStamp(iso) {
-  $('#stamp').textContent = iso ? ago(iso) : 'unknown';
-  $('#stamp').title = iso || '';
+  $('#stamp').textContent = agoShort(iso);
+  $('#stamp').title = iso ? new Date(iso).toLocaleString() : '';
 }
 
 /* ---------------- data ---------------- */
@@ -144,10 +158,15 @@ async function load() {
 // assets/alerts.js, shared with the weather board.
 const wxStrip = $('#wx-strip');
 const wxChips = $('#wx-chips');
+const wxExtra = $('#wx-extra');
+// Chips are sized by content, so the cap follows the viewport rather than a
+// measurement: too many chips and the row slides under the links.
 const wxCap = () => {
   const w = window.innerWidth;
-  if (w <= 760) return 1;      // phones: one chip plus a count
-  return w >= 1400 ? 4 : 3;    // desktop has room for the whole watch list most days
+  if (w <= 760) return 1;       // phones: one chip plus a count
+  if (w < 1200) return 2;
+  if (w < 1500) return 3;
+  return 4;
 };
 
 function renderWxStrip(alerts) {
@@ -155,6 +174,7 @@ function renderWxStrip(alerts) {
   if (!urgent.length) {
     wxStrip.hidden = true;
     wxChips.innerHTML = '';
+    wxExtra.hidden = true;
     document.body.style.setProperty('--wx-h', '0px');
     return;
   }
@@ -174,8 +194,9 @@ function renderWxStrip(alerts) {
           <span class="a">${esc(HCAlerts.dmaLabel(a, 2))}${left ? ` · ${left}` : ''}</span>
         </a>`;
       })
-      .join('') +
-    (extra > 0 ? `<a class="wx-extra" href="weather.html">+${extra} more ↗</a>` : '');
+      .join('');
+  wxExtra.hidden = extra <= 0;
+  wxExtra.textContent = extra > 0 ? `+${extra} more ↗` : '';
   wxStrip.hidden = false;
   // Panels cap their height against the viewport; tell them the strip exists.
   requestAnimationFrame(() => document.body.style.setProperty('--wx-h', `${wxStrip.offsetHeight}px`));

@@ -165,6 +165,11 @@ body.weather-page .stat .w0 { color: var(--muted); }
   border-radius: 7px;
 }
 
+/* Leaflet pins the attribution to the map's bottom edge, which the control bar
+   sits on top of once the bar wraps to more rows. Lift it clear — the tile and
+   radar sources have to stay readable. */
+.leaflet-bottom.leaflet-right { bottom: calc(var(--bar-h, 96px) + 2px); }
+
 /* ---------- radar control bar ---------- */
 .radar-bar {
   position: absolute;
@@ -401,6 +406,9 @@ body.weather-page .stat .w0 { color: var(--muted); }
 }
 @media (max-width: 700px) {
   .radar-bar { flex-wrap: wrap; gap: 8px; }
+  /* the legend is nearly full width down here, so it cannot share a row with
+     the attribution — lift it above */
+  .legend { bottom: calc(var(--bar-h, 96px) + 40px); }
   .toggles { width: 100%; justify-content: space-between; }
   .legend { max-width: calc(100% - 24px); }
   .alert-strip { flex-direction: column; align-items: stretch; }
