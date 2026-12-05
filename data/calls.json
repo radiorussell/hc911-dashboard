@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-05T16:25:36+00:00",
+ "updated": "2026-12-05T16:30:36+00:00",
  "counts": {
   "year": 383880,
   "upstream_day": 346,
-  "day": 494,
+  "day": 497,
   "day_basis": "midnight"
  },
- "raw_rows": 33,
+ "raw_rows": 31,
  "incidents": [
+  {
+   "id": "9848782",
+   "sequence": "2026-12-06833",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-05T16:27:14Z",
+   "created": "2026-12-05T16:27:06Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "548 N CREST CT",
+   "cross": "No Cross Street/N CREST RD",
+   "city": "CHATTANOOGA",
+   "zone": "C1",
+   "priority": "PRI 3",
+   "lat": 35.058391,
+   "lon": -85.246737,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9848779",
    "sequence": "2026-12-06830",
@@ -142,8 +168,8 @@
    "id": "9848772",
    "sequence": "2026-12-06824",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T16:29:57Z",
    "created": "2026-12-05T16:21:24Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -272,8 +298,8 @@
    "id": "9848761",
    "sequence": "2026-12-06814",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T16:25:43Z",
    "created": "2026-12-05T16:15:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -428,8 +454,8 @@
    "id": "9848745",
    "sequence": "2026-12-06805",
    "type": "Auto Improperly Parked",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T16:29:25Z",
    "created": "2026-12-05T16:08:39Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -446,32 +472,6 @@
    "priority": "PRI 4",
    "lat": 35.027335,
    "lon": -85.281024,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9848742",
-   "sequence": "2026-12-06804",
-   "type": "Animal Call",
-   "status": "Enroute",
-   "status_at": "2026-12-05T16:21:56Z",
-   "created": "2026-12-05T16:06:32Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8814 TERRACE FALLS DR",
-   "cross": "MONTLAKE RD/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 8",
-   "priority": "PRI 4",
-   "lat": 35.238289,
-   "lon": -85.216925,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -532,8 +532,8 @@
    "id": "9848731",
    "sequence": "2026-12-06796",
    "type": "Theft From a Vehicle",
-   "status": "Stacked",
-   "status_at": "2026-12-05T15:57:45Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-05T15:56:45Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -551,7 +551,7 @@
    "lat": 35.0143,
    "lon": -85.1694,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -711,32 +711,6 @@
    "notable": false
   },
   {
-   "id": "9848665",
-   "sequence": "2026-12-06740",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-05T15:53:28Z",
-   "created": "2026-12-05T15:01:02Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1005 MOUNTAIN CREEK RD",
-   "cross": "W RD/N RUNYAN DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.110028,
-   "lon": -85.326104,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9848659",
    "sequence": "2026-12-06735",
    "type": "MVC Injuries",
@@ -810,32 +784,6 @@
    "priority": "PRI 3",
    "lat": 35.172841,
    "lon": -85.005225,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9848598",
-   "sequence": "2026-12-06692",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-05T15:10:20Z",
-   "created": "2026-12-05T14:16:13Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "825 RUNYAN DR",
-   "cross": "MUNDY ST/N RUNYAN DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.101687,
-   "lon": -85.321286,
    "units": 1,
    "stacked": false,
    "notable": false
