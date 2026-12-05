@@ -1,35 +1,87 @@
 {
- "updated": "2026-12-05T01:25:37+00:00",
+ "updated": "2026-12-05T01:30:38+00:00",
  "counts": {
   "year": 383361,
   "upstream_day": 0,
-  "day": 1355,
+  "day": 1359,
   "day_basis": "midnight"
  },
  "raw_rows": 34,
  "incidents": [
   {
-   "id": "9847827",
-   "sequence": "2026-12-06121",
-   "type": "EMS CALL",
+   "id": "9847833",
+   "sequence": "2026-12-06127",
+   "type": "AFA Apartment",
    "status": "Enroute",
    "status_at": null,
-   "created": "2026-12-05T01:23:43Z",
-   "jurisdiction": "Hamilton Co EMS",
+   "created": "2026-12-05T01:28:53Z",
+   "jurisdiction": "East Ridge FD",
    "agencies": [
-    "Hamilton Co EMS"
+    "East Ridge FD"
    ],
-   "agency_type": "EMS",
+   "agency_type": "Fire",
    "agency_types": [
-    "EMS"
+    "Fire"
    ],
-   "address": "3251 OZARK CIR",
-   "cross": "TIKTIN DR/OZARK PL",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 2",
-   "lat": 35.102644,
-   "lon": -85.287395,
+   "address": "3216 GLEASON DR",
+   "cross": "HARRAH LN/GLEASON TERRACE CT",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 1",
+   "priority": "PRI 1",
+   "lat": 35.01248,
+   "lon": -85.26042,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9847831",
+   "sequence": "2026-12-06125",
+   "type": "Well Being Check",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T01:27:04Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8804 DAYTON PIKE",
+   "cross": "SHEARER ST/EVENINGSIDE DR",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 13",
+   "priority": "PRI 3",
+   "lat": 35.225564,
+   "lon": -85.215291,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9847830",
+   "sequence": "2026-12-06124",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": "2026-12-05T01:29:42Z",
+   "created": "2026-12-05T01:25:38Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "9652 E BRAINERD RD",
+   "cross": "WATERBURY LN/OOLTEWAH RINGGOLD RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 1",
+   "priority": "PRI 3",
+   "lat": 34.999221,
+   "lon": -85.095386,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -61,11 +113,37 @@
    "notable": false
   },
   {
+   "id": "9847827",
+   "sequence": "2026-12-06121",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T01:23:43Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "3251 OZARK CIR",
+   "cross": "TIKTIN DR/OZARK PL",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 06 CH A",
+   "priority": "PRI 2",
+   "lat": 35.102644,
+   "lon": -85.287395,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9847824",
    "sequence": "2026-12-06123",
    "type": "Unknown Trouble",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T01:28:43Z",
    "created": "2026-12-05T01:22:55Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -160,32 +238,6 @@
    "priority": "PRI 2",
    "lat": 34.997471,
    "lon": -85.157197,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9847818",
-   "sequence": "2026-12-06114",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-05T01:19:41Z",
-   "created": "2026-12-05T01:19:28Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7400 - 7469 ALLEMANDE WAY",
-   "cross": "STANDIFER GAP RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.049497,
-   "lon": -85.144805,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -402,8 +454,8 @@
    "id": "9847784",
    "sequence": "2026-12-06092",
    "type": "Narcotics Violation",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T01:28:14Z",
    "created": "2026-12-05T00:59:48Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -558,8 +610,8 @@
    "id": "9847755",
    "sequence": "2026-12-06073",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-05T00:52:12Z",
+   "status": "Transporting",
+   "status_at": "2026-12-05T01:27:36Z",
    "created": "2026-12-05T00:38:22Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -789,32 +841,6 @@
    "notable": false
   },
   {
-   "id": "9847631",
-   "sequence": "2026-12-05979",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-05T00:20:21Z",
-   "created": "2026-12-04T23:25:29Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5806 BUNCH ST",
-   "cross": "PATRICK PL/TALLADEGA DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.042586,
-   "lon": -85.193217,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9847532",
    "sequence": "2026-12-05920",
    "type": "Extra Job",
@@ -838,32 +864,6 @@
    "lon": -85.0504,
    "units": 1,
    "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9847458",
-   "sequence": "2026-12-05868",
-   "type": "Abandoned Auto",
-   "status": "Stacked",
-   "status_at": "2026-12-04T22:07:22Z",
-   "created": "2026-12-04T22:07:22Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3440 LIGHTFOOT MILL RD",
-   "cross": "HIGGS ST/YOUNGSTOWN RD",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 4",
-   "lat": 35.06819,
-   "lon": -85.219654,
-   "units": 1,
-   "stacked": true,
    "notable": false
   },
   {
