@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-05T13:55:37+00:00",
+ "updated": "2026-12-05T14:00:36+00:00",
  "counts": {
   "year": 383751,
   "upstream_day": 217,
-  "day": 332,
+  "day": 338,
   "day_basis": "midnight"
  },
- "raw_rows": 29,
+ "raw_rows": 27,
  "incidents": [
   {
-   "id": "9848561",
-   "sequence": "2026-12-06667",
-   "type": "EMS CALL",
+   "id": "9848568",
+   "sequence": "2026-12-06674",
+   "type": "Abandoned Auto",
    "status": "Queued",
-   "status_at": "2026-12-05T13:54:03Z",
-   "created": "2026-12-05T13:54:03Z",
+   "status_at": "2026-12-05T13:59:02Z",
+   "created": "2026-12-05T13:58:36Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,65 @@
    "agency_types": [
     "Law"
    ],
-   "address": "2700 PARKWOOD AVE",
-   "cross": "DE SALES AVE/No Cross Street",
+   "address": "1150 E 14TH ST",
+   "cross": "GULF ST/S HOLTZCLAW AVE",
    "city": "CHATTANOOGA",
-   "zone": "B4",
+   "zone": "B5",
+   "priority": "PRI 4",
+   "lat": 35.030131,
+   "lon": -85.289191,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9848566",
+   "sequence": "2026-12-06673",
+   "type": "Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-05T13:57:06Z",
+   "created": "2026-12-05T13:56:18Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1966 NORTHPOINT BLVD",
+   "cross": "HIGHWAY 153/PRESCHOOL LN",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
    "priority": "PRI 3",
-   "lat": 35.039157,
-   "lon": -85.257754,
+   "lat": 35.136132,
+   "lon": -85.242141,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9848564",
+   "sequence": "2026-12-06672",
+   "type": "MVC Delayed",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T13:55:28Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3100 RINGGOLD RD",
+   "cross": "WESTSIDE DR/S SEMINOLE DR",
+   "city": "CHATTANOOGA",
+   "zone": "B8",
+   "priority": "PRI 4",
+   "lat": 35.009454,
+   "lon": -85.27164,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -142,8 +194,8 @@
    "id": "9848549",
    "sequence": "2026-12-06659",
    "type": "MVC Unknown Injuries",
-   "status": "Stacked",
-   "status_at": "2026-12-05T13:50:29Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-05T13:50:06Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -161,15 +213,15 @@
    "lat": 35.129047,
    "lon": -85.235996,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
    "id": "9848547",
    "sequence": "2026-12-06658",
    "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T13:55:41Z",
    "created": "2026-12-05T13:49:39Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -220,8 +272,8 @@
    "id": "9848545",
    "sequence": "2026-12-06654",
    "type": "Backup EMS Unit",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T13:59:15Z",
    "created": "2026-12-05T13:48:45Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -272,8 +324,8 @@
    "id": "9848543",
    "sequence": "2026-12-06653",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T13:57:07Z",
    "created": "2026-12-05T13:48:12Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -290,32 +342,6 @@
    "priority": "PRI 1",
    "lat": 35.048934,
    "lon": -85.134971,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9848534",
-   "sequence": "2026-12-06645",
-   "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-05T13:46:54Z",
-   "jurisdiction": "Red Bank PD",
-   "agencies": [
-    "Red Bank PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "114 SIGNAL VIEW ST",
-   "cross": "DAYTON BLVD/FYFFE AVE",
-   "city": "RED BANK",
-   "zone": "RED BANK 2",
-   "priority": "PRI 3",
-   "lat": 35.097936,
-   "lon": -85.305577,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -454,8 +480,8 @@
    "id": "9848525",
    "sequence": "2026-12-06636",
    "type": "MVC No Injuries",
-   "status": "Stacked",
-   "status_at": "2026-12-05T13:41:44Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-05T13:41:24Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -473,7 +499,7 @@
    "lat": 35.015673,
    "lon": -85.277391,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -529,37 +555,11 @@
    "notable": false
   },
   {
-   "id": "9848511",
-   "sequence": "2026-12-06629",
-   "type": "Backup EMS Unit",
-   "status": "On Scene",
-   "status_at": "2026-12-05T13:29:53Z",
-   "created": "2026-12-05T13:28:37Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "727 E 11TH ST",
-   "cross": "BALDWIN ST/PEEPLES ST",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 2",
-   "lat": 35.040477,
-   "lon": -85.299892,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9848510",
    "sequence": "2026-12-06627",
    "type": "Fire Special Assign",
-   "status": "Queued",
-   "status_at": "2026-12-05T13:28:00Z",
+   "status": "Enroute",
+   "status_at": "2026-12-05T13:56:19Z",
    "created": "2026-12-05T13:28:00Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -709,58 +709,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9848479",
-   "sequence": "2026-12-06604",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-05T13:01:39Z",
-   "created": "2026-12-05T12:57:24Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5100 HIGHWAY 153",
-   "cross": "HIGHWAY 153 NB/DUPONT PKWY SB",
-   "city": "CHATTANOOGA",
-   "zone": "A2",
-   "priority": "PRI 1",
-   "lat": 35.121052,
-   "lon": -85.237366,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9848470",
-   "sequence": "2026-12-06595",
-   "type": "Harrassing Threats",
-   "status": "Stacked",
-   "status_at": "2026-12-05T12:48:23Z",
-   "created": "2026-12-05T12:48:23Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7504 OLD LEE HWY",
-   "cross": "EXIT 7B ON RAMP NB/STONEHENGE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.062227,
-   "lon": -85.125807,
-   "units": 1,
-   "stacked": true,
-   "notable": false
   }
  ]
 }
