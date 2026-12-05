@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-05T03:40:36+00:00",
+ "updated": "2026-12-05T03:45:42+00:00",
  "counts": {
-  "year": 383472,
+  "year": 383473,
   "upstream_day": 0,
-  "day": 1493,
+  "day": 1499,
   "day_basis": "midnight"
  },
- "raw_rows": 21,
+ "raw_rows": 22,
  "incidents": [
+  {
+   "id": "9848036",
+   "sequence": "2026-12-06267",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-05T03:45:13Z",
+   "created": "2026-12-05T03:44:00Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "521 CHEROKEE BLVD",
+   "cross": "CHILHOWIE ST/GURLEY ST",
+   "city": "CHATTANOOGA",
+   "zone": "A4 A",
+   "priority": "PRI 3",
+   "lat": 35.067567,
+   "lon": -85.315393,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9848035",
+   "sequence": "2026-12-06265",
+   "type": "AFA Apartment",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T03:42:39Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "631 HAMILTON AVE",
+   "cross": "W BELL AVE/PARAPET TRL",
+   "city": "CHATTANOOGA",
+   "zone": "1202 A",
+   "priority": "PRI 1",
+   "lat": 35.069748,
+   "lon": -85.308397,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9848032",
+   "sequence": "2026-12-06263",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T03:42:03Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "400 - 499 DERBY ST",
+   "cross": "DERBY CIR/SHADY LN",
+   "city": "CHATTANOOGA",
+   "zone": "B4",
+   "priority": "PRI 3",
+   "lat": 35.038535,
+   "lon": -85.265009,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9848030",
    "sequence": "2026-12-06261",
@@ -56,32 +134,6 @@
    "priority": "PRI 4",
    "lat": 34.995434,
    "lon": -85.240092,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9848017",
-   "sequence": "2026-12-06256",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-05T03:29:51Z",
-   "created": "2026-12-05T03:17:30Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "8489 DEWBERRY DR",
-   "cross": "SNOW HILL RD/PRICKLY LOOP",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 4 HC F",
-   "priority": "PRI 1",
-   "lat": 35.110275,
-   "lon": -85.064755,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -321,36 +373,10 @@
    "notable": true
   },
   {
-   "id": "9847930",
-   "sequence": "2026-12-06201",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-05T02:35:16Z",
-   "created": "2026-12-05T02:33:52Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "18200 INTERSTATE 24 WB",
-   "cross": "EXIT 181A ON RAMP WB/EXIT 183 ON RAMP WB",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 1",
-   "lat": 35.019333,
-   "lon": -85.267296,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9847898",
    "sequence": "2026-12-06174",
    "type": "Noise Complaint",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-05T02:14:03Z",
    "created": "2026-12-05T02:14:03Z",
    "jurisdiction": "Chattanooga PD",
@@ -369,7 +395,7 @@
    "lat": 35.038082,
    "lon": -85.275924,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
