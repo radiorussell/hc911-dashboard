@@ -1,13 +1,143 @@
 {
- "updated": "2026-12-05T19:30:37+00:00",
+ "updated": "2026-12-05T19:35:36+00:00",
  "counts": {
   "year": null,
   "upstream_day": null,
-  "day": 686,
+  "day": 695,
   "day_basis": "midnight"
  },
- "raw_rows": 29,
+ "raw_rows": 31,
  "incidents": [
+  {
+   "id": "9849048",
+   "sequence": "2026-12-07030",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-05T19:33:52Z",
+   "created": "2026-12-05T19:33:52Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2528 BROAD ST",
+   "cross": "W 25TH ST/W 26TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
+   "priority": "PRI 1",
+   "lat": 35.02783,
+   "lon": -85.315794,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849049",
+   "sequence": "2026-12-07031",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T19:33:52Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2528 BROAD ST",
+   "cross": "W 25TH ST/W 26TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "201 B",
+   "priority": "PRI 1",
+   "lat": 35.02783,
+   "lon": -85.315794,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849047",
+   "sequence": "2026-12-07029",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T19:33:31Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2528 BROAD ST",
+   "cross": "W 25TH ST/W 26TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.02783,
+   "lon": -85.315794,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849042",
+   "sequence": "2026-12-07026",
+   "type": "Civil Matter",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T19:30:20Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3636 RINGGOLD RD",
+   "cross": "S GERMANTOWN RD/BALES AVE",
+   "city": "EAST RIDGE",
+   "zone": "ERPD WEST",
+   "priority": "PRI 4",
+   "lat": 35.001504,
+   "lon": -85.260055,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849041",
+   "sequence": "2026-12-07028",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-05T19:29:54Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1721 GREEN HILL DR",
+   "cross": "GREENVIEW LN/WILLIAMS RD",
+   "city": "CHATTANOOGA",
+   "zone": "1903",
+   "priority": "PRI 3",
+   "lat": 35.124592,
+   "lon": -85.242242,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9849038",
    "sequence": "2026-12-07022",
@@ -64,8 +194,8 @@
    "id": "9849028",
    "sequence": "2026-12-07016",
    "type": "Theft",
-   "status": "Queued",
-   "status_at": "2026-12-05T19:14:09Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-05T19:14:09Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -82,32 +212,6 @@
    "priority": "PRI 4",
    "lat": 35.039793,
    "lon": -85.172126,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849024",
-   "sequence": "2026-12-07012",
-   "type": "AFA Commercial",
-   "status": "On Scene",
-   "status_at": "2026-12-05T19:27:59Z",
-   "created": "2026-12-05T19:12:17Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "10539 HIGHWAY 58",
-   "cross": "BILL GROSS LN/SNOW HILL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 4",
-   "priority": "PRI 1",
-   "lat": 35.236652,
-   "lon": -85.016462,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -246,8 +350,8 @@
    "id": "9849012",
    "sequence": "2026-12-07003",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T19:33:43Z",
    "created": "2026-12-05T19:06:11Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -399,37 +503,11 @@
    "notable": true
   },
   {
-   "id": "9848985",
-   "sequence": "2026-12-06980",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-05T18:50:44Z",
-   "created": "2026-12-05T18:50:44Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "8688 BRENDA DR",
-   "cross": "BRENDA CT/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 2",
-   "priority": "PRI 3",
-   "lat": 35.179464,
-   "lon": -85.089225,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9848984",
    "sequence": "2026-12-06979",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-05T19:05:53Z",
+   "status": "Transporting",
+   "status_at": "2026-12-05T19:34:04Z",
    "created": "2026-12-05T18:50:40Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -477,32 +555,6 @@
    "notable": true
   },
   {
-   "id": "9848979",
-   "sequence": "2026-12-06974",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-05T18:49:00Z",
-   "created": "2026-12-05T18:49:00Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6698 PALMS CT",
-   "cross": "GREENWAY DR/N CONCORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "2101",
-   "priority": "PRI 2",
-   "lat": 35.021295,
-   "lon": -85.174428,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9848973",
    "sequence": "2026-12-06973",
    "type": "EMS CALL",
@@ -524,6 +576,32 @@
    "priority": "PRI 1",
    "lat": 35.021295,
    "lon": -85.174428,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9848966",
+   "sequence": "2026-12-06965",
+   "type": "Harassment",
+   "status": "Queued",
+   "status_at": "2026-12-05T19:33:33Z",
+   "created": "2026-12-05T18:34:17Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1501 E 37TH ST",
+   "cross": "JEROME AVE/CALHOUN AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B7A",
+   "priority": "PRI 4",
+   "lat": 35.00176,
+   "lon": -85.294258,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -576,32 +654,6 @@
    "priority": "PRI 1",
    "lat": 35.025706,
    "lon": -85.335431,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9848957",
-   "sequence": "2026-12-06953",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-05T18:24:43Z",
-   "created": "2026-12-05T18:24:43Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3703 HOYT ST",
-   "cross": "OVERLOOK AVE/CURLEQUE DR",
-   "city": "CHATTANOOGA",
-   "zone": "1506",
-   "priority": "PRI 2",
-   "lat": 35.041338,
-   "lon": -85.235198,
    "units": 1,
    "stacked": false,
    "notable": false
