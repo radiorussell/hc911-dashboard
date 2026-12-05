@@ -144,7 +144,11 @@ async function load() {
 // assets/alerts.js, shared with the weather board.
 const wxStrip = $('#wx-strip');
 const wxChips = $('#wx-chips');
-const wxCap = () => (window.matchMedia('(max-width: 760px)').matches ? 1 : 3);
+const wxCap = () => {
+  const w = window.innerWidth;
+  if (w <= 760) return 1;      // phones: one chip plus a count
+  return w >= 1400 ? 4 : 3;    // desktop has room for the whole watch list most days
+};
 
 function renderWxStrip(alerts) {
   const urgent = alerts.filter((a) => ['warning', 'watch'].includes(HCAlerts.alertKind(a.props)));
