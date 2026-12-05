@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-05T06:10:38+00:00",
+ "updated": "2026-12-05T06:15:41+00:00",
  "counts": {
-  "year": 383564,
-  "upstream_day": 30,
+  "year": 383574,
+  "upstream_day": 40,
   "day": 50,
   "day_basis": "midnight"
  },
- "raw_rows": 22,
+ "raw_rows": 19,
  "incidents": [
   {
    "id": "9848184",
    "sequence": "2026-12-06386",
    "type": "MVC Unknown Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T06:13:24Z",
    "created": "2026-12-05T06:05:54Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -30,32 +30,6 @@
    "priority": "PRI 1",
    "lat": 35.067559,
    "lon": -85.253262,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9848183",
-   "sequence": "2026-12-06384",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-05T06:08:54Z",
-   "created": "2026-12-05T06:03:53Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4521 HIGHLAND AVE",
-   "cross": "W 45TH ST/W 46TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "1402",
-   "priority": "PRI 3",
-   "lat": 35.000573,
-   "lon": -85.317643,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -87,11 +61,37 @@
    "notable": false
   },
   {
+   "id": "9848183",
+   "sequence": "2026-12-06384",
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2026-12-05T06:08:54Z",
+   "created": "2026-12-05T06:03:53Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4521 HIGHLAND AVE",
+   "cross": "W 45TH ST/W 46TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "1402",
+   "priority": "PRI 3",
+   "lat": 35.000573,
+   "lon": -85.317643,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9848181",
    "sequence": "2026-12-06385",
    "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T06:11:36Z",
    "created": "2026-12-05T06:02:53Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +116,8 @@
    "id": "9848180",
    "sequence": "2026-12-06382",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-05T06:15:09Z",
    "created": "2026-12-05T06:02:51Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -373,32 +373,6 @@
    "notable": false
   },
   {
-   "id": "9848146",
-   "sequence": "2026-12-06354",
-   "type": "MVC Injuries",
-   "status": "At Hospital",
-   "status_at": "2026-12-05T05:58:24Z",
-   "created": "2026-12-05T05:18:38Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1713 S ORCHARD KNOB AVE",
-   "cross": "E 17TH ST/E 18TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.023473,
-   "lon": -85.28175,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9848138",
    "sequence": "2026-12-06347",
    "type": "Well Being Check",
@@ -477,32 +451,6 @@
    "notable": false
   },
   {
-   "id": "9847981",
-   "sequence": "2026-12-06237",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-05T04:26:30Z",
-   "created": "2026-12-05T02:53:37Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "714 E 48TH ST",
-   "cross": "WILSON RD/JEFFERY LN",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 34.992585,
-   "lon": -85.306201,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9847770",
    "sequence": "2026-12-06085",
    "type": "Robbery Of Person",
@@ -527,32 +475,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9847744",
-   "sequence": "2026-12-06061",
-   "type": "Deceptive Practice",
-   "status": "Queued",
-   "status_at": "2026-12-05T00:32:47Z",
-   "created": "2026-12-05T00:32:47Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1210 SANFORD AVE",
-   "cross": "COLLINS CIR/DRUMMOND DR",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 4",
-   "lat": 35.033882,
-   "lon": -85.224311,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9846320",
