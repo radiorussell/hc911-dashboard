@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-06T06:20:37+00:00",
+ "updated": "2026-12-06T06:25:40+00:00",
  "counts": {
   "year": 384663,
   "upstream_day": 41,
-  "day": 65,
+  "day": 66,
   "day_basis": "midnight"
  },
- "raw_rows": 21,
+ "raw_rows": 20,
  "incidents": [
+  {
+   "id": "9850104",
+   "sequence": "2026-12-07855",
+   "type": "Supplemental Reports",
+   "status": "Queued",
+   "status_at": "2026-12-06T06:23:35Z",
+   "created": "2026-12-06T06:23:17Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4214 RINGGOLD RD",
+   "cross": "MARLBORO AVE/TOMBRAS AVE",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 4",
+   "lat": 34.996637,
+   "lon": -85.242414,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9850103",
    "sequence": "2026-12-07854",
    "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-06T06:19:49Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T06:19:33Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -37,7 +63,7 @@
   {
    "id": "9850100",
    "sequence": "2026-12-07851",
-   "type": "EMS CALL",
+   "type": "Backup EMS Unit",
    "status": "Queued",
    "status_at": "2026-12-06T06:19:07Z",
    "created": "2026-12-06T06:19:07Z",
@@ -53,7 +79,7 @@
    "cross": "DODSON AVE/ARLINGTON AVE",
    "city": "CHATTANOOGA",
    "zone": "B3",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 35.046888,
    "lon": -85.261146,
    "units": 1,
@@ -64,8 +90,8 @@
    "id": "9850101",
    "sequence": "2026-12-07852",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T06:25:37Z",
    "created": "2026-12-06T06:19:07Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -160,58 +186,6 @@
    "priority": "PRI 1",
    "lat": 35.06514,
    "lon": -85.310745,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850084",
-   "sequence": "2026-12-07837",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T06:14:40Z",
-   "created": "2026-12-06T05:59:03Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6925 RAMSEYTOWN RD",
-   "cross": "LIVELY LN/HIGHWAY 58",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 2",
-   "priority": "PRI 3",
-   "lat": 35.165999,
-   "lon": -85.094462,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850083",
-   "sequence": "2026-12-07836",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-06T05:59:02Z",
-   "created": "2026-12-06T05:59:02Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6925 RAMSEYTOWN RD",
-   "cross": "LIVELY LN/HIGHWAY 58",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 5",
-   "priority": "PRI 3",
-   "lat": 35.165999,
-   "lon": -85.094462,
    "units": 1,
    "stacked": false,
    "notable": false
