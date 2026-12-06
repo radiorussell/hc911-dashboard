@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-06T15:35:37+00:00",
+ "updated": "2026-12-06T15:40:37+00:00",
  "counts": {
-  "year": 384935,
-  "upstream_day": 312,
-  "day": 421,
+  "year": 384942,
+  "upstream_day": 319,
+  "day": 424,
   "day_basis": "midnight"
  },
- "raw_rows": 41,
+ "raw_rows": 39,
  "incidents": [
+  {
+   "id": "9850632",
+   "sequence": "2026-12-08213",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-06T15:40:35Z",
+   "created": "2026-12-06T15:39:37Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7820 PARKSHORE CIR",
+   "cross": "GOLD POINT CIR N/GOLD POINT CIR N",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 4",
+   "priority": "PRI 3",
+   "lat": 35.175035,
+   "lon": -85.165507,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9850630",
+   "sequence": "2026-12-08212",
+   "type": "Property",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T15:38:03Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5341 RINGGOLD RD",
+   "cross": "REBECCA DR/KARWILL LN",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 4",
+   "lat": 34.994557,
+   "lon": -85.231888,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9850628",
    "sequence": "2026-12-08209",
@@ -64,8 +116,8 @@
    "id": "9850625",
    "sequence": "2026-12-08208",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-06T15:35:36Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T15:35:09Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -165,63 +217,11 @@
    "notable": false
   },
   {
-   "id": "9850622",
-   "sequence": "2026-12-08204",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-06T15:30:41Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2303 GREENWOOD RD",
-   "cross": "DEE DR/N CREST RD",
-   "city": "",
-   "zone": "1502",
-   "priority": "PRI 1",
-   "lat": 35.059957,
-   "lon": -85.242896,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850620",
-   "sequence": "2026-12-08202",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-06T15:30:11Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2303 GREENWOOD RD",
-   "cross": "DEE DR/N CREST RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 0,
-   "lon": 0,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9850618",
    "sequence": "2026-12-08201",
    "type": "Property",
-   "status": "Stacked",
-   "status_at": "2026-12-06T15:29:38Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T15:29:31Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -239,13 +239,13 @@
    "lat": 35.05286,
    "lon": -85.311039,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
    "id": "9850615",
    "sequence": "2026-12-08199",
-   "type": "MVC Injuries",
+   "type": "MVC Entrapment",
    "status": "Enroute",
    "status_at": null,
    "created": "2026-12-06T15:27:53Z",
@@ -271,7 +271,7 @@
   {
    "id": "9850614",
    "sequence": "2026-12-08198",
-   "type": "MVC Injuries",
+   "type": "MVC Entrapment",
    "status": "Enroute",
    "status_at": null,
    "created": "2026-12-06T15:27:53Z",
@@ -299,7 +299,7 @@
    "sequence": "2026-12-08194",
    "type": "Backup Fire Unit",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-06T15:37:28Z",
    "created": "2026-12-06T15:25:53Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -324,8 +324,8 @@
    "id": "9850601",
    "sequence": "2026-12-08193",
    "type": "MVC Unknown Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T15:39:59Z",
    "created": "2026-12-06T15:25:14Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -349,25 +349,25 @@
   {
    "id": "9850599",
    "sequence": "2026-12-08192",
-   "type": "MVC Injuries",
+   "type": "MVC Entrapment",
    "status": "On Scene",
    "status_at": "2026-12-06T15:35:15Z",
    "created": "2026-12-06T15:24:42Z",
-   "jurisdiction": "Soddy Daisy PD",
+   "jurisdiction": "Hamilton Co SO",
    "agencies": [
-    "Soddy Daisy PD"
+    "Hamilton Co SO"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "12108 HIGHWAY 111 SB",
+   "address": "13000 HIGHWAY 111 SB",
    "cross": "EXIT BACK VALLEY RD OFF RAMP SB/EXIT JONES GAP RD ON RAMP SB",
    "city": "HAMILTON COUNTY",
-   "zone": "SODDY DAISY 12",
+   "zone": "WEST 8",
    "priority": "PRI 1",
-   "lat": 35.310934,
-   "lon": -85.163291,
+   "lat": 35.343679,
+   "lon": -85.171222,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -506,8 +506,8 @@
    "id": "9850578",
    "sequence": "2026-12-08177",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T15:37:31Z",
    "created": "2026-12-06T15:06:56Z",
    "jurisdiction": "Highway 58 VFD",
    "agencies": [
@@ -711,32 +711,6 @@
    "notable": false
   },
   {
-   "id": "9850555",
-   "sequence": "2026-12-08162",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-06T15:03:02Z",
-   "created": "2026-12-06T14:41:51Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1966 NORTHPOINT BLVD",
-   "cross": "HIGHWAY 153/PRESCHOOL LN",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 3",
-   "lat": 35.136132,
-   "lon": -85.242141,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9850550",
    "sequence": "2026-12-08156",
    "type": "EMS CALL",
@@ -862,32 +836,6 @@
    "priority": "PRI 1",
    "lat": 35.035088,
    "lon": -85.239268,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850536",
-   "sequence": "2026-12-08146",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-06T14:39:38Z",
-   "created": "2026-12-06T14:32:30Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "800 CHERRY ST",
-   "cross": "E 8TH ST/GEORGIA AVE",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 3",
-   "lat": 35.046881,
-   "lon": -85.308014,
    "units": 1,
    "stacked": false,
    "notable": false
