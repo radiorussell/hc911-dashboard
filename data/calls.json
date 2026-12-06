@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-06T16:35:41+00:00",
+ "updated": "2026-12-06T16:40:36+00:00",
  "counts": {
-  "year": 384965,
-  "upstream_day": 342,
-  "day": 457,
+  "year": 384974,
+  "upstream_day": 351,
+  "day": 468,
   "day_basis": "midnight"
  },
- "raw_rows": 30,
+ "raw_rows": 31,
  "incidents": [
   {
-   "id": "9850686",
-   "sequence": "2026-12-08246",
-   "type": "Well Being Check",
+   "id": "9850700",
+   "sequence": "2026-12-08257",
+   "type": "MVC No Injuries",
    "status": "Queued",
-   "status_at": "2026-12-06T16:34:24Z",
-   "created": "2026-12-06T16:34:06Z",
+   "status_at": "2026-12-06T16:39:40Z",
+   "created": "2026-12-06T16:39:40Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,91 @@
    "agency_types": [
     "Law"
    ],
-   "address": "7301 E BRAINERD RD",
-   "cross": "KENMOOR DR/GUNBARREL RD",
+   "address": "975 E 3RD ST",
+   "cross": "HAMPTON ST/WIEHL ST",
    "city": "CHATTANOOGA",
-   "zone": "C8",
+   "zone": "A8",
    "priority": "PRI 3",
-   "lat": 35.017359,
-   "lon": -85.164827,
+   "lat": 35.048719,
+   "lon": -85.290431,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9850698",
+   "sequence": "2026-12-08256",
+   "type": "EMS Out With (SIA)",
+   "status": "Enroute",
+   "status_at": "2026-12-06T16:38:58Z",
+   "created": "2026-12-06T16:38:58Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "975 E 3RD ST",
+   "cross": "HAMPTON ST/WIEHL ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 14 CH",
+   "priority": "PRI 3",
+   "lat": 35.048719,
+   "lon": -85.290431,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9850687",
+   "sequence": "2026-12-08252",
+   "type": "Theft",
+   "status": "Queued",
+   "status_at": "2026-12-06T16:36:53Z",
+   "created": "2026-12-06T16:33:44Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "345 BROAD ST",
+   "cross": "W 3RD ST/W 4TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A7",
+   "priority": "PRI 4",
+   "lat": 35.05286,
+   "lon": -85.311039,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9850685",
+   "sequence": "2026-12-08247",
+   "type": "Domestic Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T16:33:27Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1313 E 12TH ST",
+   "cross": "S HOLTZCLAW AVE/S GREENWOOD AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B5",
+   "priority": "PRI 2",
+   "lat": 35.031559,
+   "lon": -85.286154,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -116,8 +194,8 @@
    "id": "9850678",
    "sequence": "2026-12-08240",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T16:36:57Z",
    "created": "2026-12-06T16:21:55Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -243,32 +321,6 @@
    "notable": false
   },
   {
-   "id": "9850659",
-   "sequence": "2026-12-08227",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T16:29:24Z",
-   "created": "2026-12-06T16:15:06Z",
-   "jurisdiction": "Dallas Bay VFD",
-   "agencies": [
-    "Dallas Bay VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "438 SHANNON DR",
-   "cross": "PEYTON DR/MCCORMACK DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "DALLAS BAY FD 1",
-   "priority": "PRI 3",
-   "lat": 35.182362,
-   "lon": -85.216813,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9850657",
    "sequence": "2026-12-08228",
    "type": "Well Being Check",
@@ -298,8 +350,8 @@
    "id": "9850656",
    "sequence": "2026-12-08225",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T16:30:39Z",
+   "status": "Transporting",
+   "status_at": "2026-12-06T16:40:22Z",
    "created": "2026-12-06T16:14:45Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -376,8 +428,8 @@
    "id": "9850637",
    "sequence": "2026-12-08215",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-06T16:29:19Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-06T16:40:00Z",
    "created": "2026-12-06T15:47:47Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -550,32 +602,6 @@
    "priority": "PRI 1",
    "lat": 35.047509,
    "lon": -85.129732,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850558",
-   "sequence": "2026-12-08165",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-06T15:34:14Z",
-   "created": "2026-12-06T14:50:54Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3812 LERCH ST",
-   "cross": "HILL TOP DR/BELVOIR AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.015299,
-   "lon": -85.244892,
    "units": 1,
    "stacked": false,
    "notable": false
