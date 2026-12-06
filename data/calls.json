@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-06T21:40:38+00:00",
+ "updated": "2026-12-06T21:45:37+00:00",
  "counts": {
   "year": 385218,
   "upstream_day": 595,
-  "day": 798,
+  "day": 801,
   "day_basis": "midnight"
  },
- "raw_rows": 34,
+ "raw_rows": 31,
  "incidents": [
   {
-   "id": "9851179",
-   "sequence": "2026-12-08587",
-   "type": "Check For A Hazard",
+   "id": "9851182",
+   "sequence": "2026-12-08590",
+   "type": "Unknown 911",
    "status": "Queued",
-   "status_at": "2026-12-06T21:40:14Z",
-   "created": "2026-12-06T21:40:05Z",
+   "status_at": "2026-12-06T21:43:40Z",
+   "created": "2026-12-06T21:43:24Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "SHALLOWFORD RD / JENKINS RD",
-   "cross": "",
+   "address": "925 SHALLOWFORD RD",
+   "cross": "GILLESPIE RD/CURLEQUE DR",
    "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 2",
-   "lat": 35.034249,
-   "lon": -85.13346,
+   "zone": "C1",
+   "priority": "PRI 3",
+   "lat": 35.039162,
+   "lon": -85.236099,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9851180",
+   "sequence": "2026-12-08588",
+   "type": "Abandoned Auto",
+   "status": "Enroute",
+   "status_at": "2026-12-06T21:40:41Z",
+   "created": "2026-12-06T21:40:41Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4600 AMNICOLA HWY",
+   "cross": "S CREEK RD/S ACCESS RD",
+   "city": "CHATTANOOGA",
+   "zone": "B1 A",
+   "priority": "PRI 4",
+   "lat": 35.093368,
+   "lon": -85.22666,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +64,8 @@
    "id": "9851177",
    "sequence": "2026-12-08584",
    "type": "Theft",
-   "status": "Queued",
-   "status_at": "2026-12-06T21:38:17Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T21:38:17Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +116,8 @@
    "id": "9851174",
    "sequence": "2026-12-08583",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-06T21:36:46Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T21:36:31Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -142,8 +168,8 @@
    "id": "9851172",
    "sequence": "2026-12-08581",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T21:45:06Z",
    "created": "2026-12-06T21:33:05Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -243,58 +269,6 @@
    "notable": false
   },
   {
-   "id": "9851160",
-   "sequence": "2026-12-08572",
-   "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": "2026-12-06T21:35:39Z",
-   "created": "2026-12-06T21:29:54Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7144 GARDEN GROVE WAY",
-   "cross": "No Cross Street/HIBISCUS LN",
-   "city": "EAST RIDGE",
-   "zone": "ERPD EAST",
-   "priority": "PRI 3",
-   "lat": 34.995455,
-   "lon": -85.210229,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9851159",
-   "sequence": "2026-12-08571",
-   "type": "Wires Down",
-   "status": "Queued",
-   "status_at": "2026-12-06T21:29:32Z",
-   "created": "2026-12-06T21:29:32Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7729 BILL GROSS LN",
-   "cross": "No Cross Street/HIGHWAY 58",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 6",
-   "priority": "PRI 2",
-   "lat": 35.236855,
-   "lon": -85.025898,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9851158",
    "sequence": "2026-12-08570",
    "type": "Wires Down",
@@ -321,27 +295,27 @@
    "notable": false
   },
   {
-   "id": "9851157",
-   "sequence": "2026-12-08569",
-   "type": "Check For A Hazard",
-   "status": "Enroute",
-   "status_at": "2026-12-06T21:29:13Z",
-   "created": "2026-12-06T21:29:13Z",
-   "jurisdiction": "Collegedale PD",
+   "id": "9851159",
+   "sequence": "2026-12-08571",
+   "type": "Wires Down",
+   "status": "Queued",
+   "status_at": "2026-12-06T21:29:32Z",
+   "created": "2026-12-06T21:29:32Z",
+   "jurisdiction": "Hamilton Co SO",
    "agencies": [
-    "Collegedale PD"
+    "Hamilton Co SO"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "4500 OOLTEWAH RINGGOLD RD",
-   "cross": "SPRINGHILL DR/LEYLAND DR",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
+   "address": "7729 BILL GROSS LN",
+   "cross": "No Cross Street/HIGHWAY 58",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 6",
    "priority": "PRI 2",
-   "lat": 35.052611,
-   "lon": -85.070747,
+   "lat": 35.236855,
+   "lon": -85.025898,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -417,32 +391,6 @@
    "cross": "DARTMOUTH ST/WESTWOOD AVE",
    "city": "CHATTANOOGA",
    "zone": "A4 A",
-   "priority": "PRI 3",
-   "lat": 35.07279,
-   "lon": -85.28981,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9851150",
-   "sequence": "2026-12-08563",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T21:29:38Z",
-   "created": "2026-12-06T21:23:49Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1143 HIGHLAND DR",
-   "cross": "DARTMOUTH ST/WESTWOOD AVE",
-   "city": "CHATTANOOGA",
-   "zone": "1201",
    "priority": "PRI 3",
    "lat": 35.07279,
    "lon": -85.28981,
@@ -610,8 +558,8 @@
    "id": "9851135",
    "sequence": "2026-12-08549",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-06T21:09:43Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T21:09:19Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -836,32 +784,6 @@
    "priority": "PRI 4",
    "lat": 35.089732,
    "lon": -85.181901,
-   "units": 1,
-   "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9851056",
-   "sequence": "2026-12-08505",
-   "type": "Check For A Hazard",
-   "status": "Stacked",
-   "status_at": "2026-12-06T20:27:26Z",
-   "created": "2026-12-06T20:26:58Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "BIRCHWOOD PIKE / CONDRA DR",
-   "cross": "",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 6",
-   "priority": "PRI 2",
-   "lat": 35.18999,
-   "lon": -85.067888,
    "units": 1,
    "stacked": true,
    "notable": false
