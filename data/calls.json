@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-06T12:10:37+00:00",
+ "updated": "2026-12-06T12:15:37+00:00",
  "counts": {
   "year": 384825,
   "upstream_day": 202,
   "day": 277,
   "day_basis": "midnight"
  },
- "raw_rows": 22,
+ "raw_rows": 18,
  "incidents": [
   {
    "id": "9850427",
    "sequence": "2026-12-08064",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-06T12:09:48Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T12:09:48Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +90,8 @@
    "id": "9850423",
    "sequence": "2026-12-08066",
    "type": "Theft From a Vehicle",
-   "status": "Queued",
-   "status_at": "2026-12-06T12:09:50Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T12:09:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -142,8 +142,8 @@
    "id": "9850414",
    "sequence": "2026-12-08060",
    "type": "Property",
-   "status": "Queued",
-   "status_at": "2026-12-06T12:06:51Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T12:06:51Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -160,32 +160,6 @@
    "priority": "PRI 4",
    "lat": 35.041701,
    "lon": -85.260662,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850411",
-   "sequence": "2026-12-08058",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-06T12:05:33Z",
-   "created": "2026-12-06T12:05:25Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3825 HIXSON PIKE",
-   "cross": "MAULDETH RD/W FAIRFAX DR",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 3",
-   "lat": 35.112588,
-   "lon": -85.271034,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -217,37 +191,11 @@
    "notable": false
   },
   {
-   "id": "9850398",
-   "sequence": "2026-12-08053",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T11:57:16Z",
-   "created": "2026-12-06T11:53:27Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2727 ROSSVILLE BLVD",
-   "cross": "E 27TH ST/E 28TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.015639,
-   "lon": -85.293809,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9850395",
    "sequence": "2026-12-08052",
    "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T12:13:12Z",
    "created": "2026-12-06T11:51:56Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -269,63 +217,11 @@
    "notable": false
   },
   {
-   "id": "9850393",
-   "sequence": "2026-12-08050",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-06T11:50:25Z",
-   "created": "2026-12-06T11:50:25Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1936 IGOU CROSSING DR",
-   "cross": "IGOU GAP RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 3",
-   "lat": 35.025521,
-   "lon": -85.148485,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850394",
-   "sequence": "2026-12-08051",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T11:57:27Z",
-   "created": "2026-12-06T11:50:25Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1936 IGOU CROSSING DR",
-   "cross": "IGOU GAP RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "2101",
-   "priority": "PRI 1",
-   "lat": 35.025521,
-   "lon": -85.148485,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9850392",
    "sequence": "2026-12-08049",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T11:59:04Z",
+   "status": "Transporting",
+   "status_at": "2026-12-06T12:15:10Z",
    "created": "2026-12-06T11:49:41Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -506,8 +402,8 @@
    "id": "9850350",
    "sequence": "2026-12-08020",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-06T11:38:22Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-06T12:10:59Z",
    "created": "2026-12-06T10:59:01Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
