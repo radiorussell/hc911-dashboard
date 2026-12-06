@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-06T01:50:41+00:00",
+ "updated": "2026-12-06T01:55:36+00:00",
  "counts": {
   "year": 384454,
   "upstream_day": 0,
-  "day": 1247,
+  "day": 1251,
   "day_basis": "midnight"
  },
- "raw_rows": 32,
+ "raw_rows": 30,
  "incidents": [
+  {
+   "id": "9849765",
+   "sequence": "2026-12-07586",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T01:54:54Z",
+   "jurisdiction": "Dallas Bay VFD",
+   "agencies": [
+    "Dallas Bay VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "9429 BAYVIEW RD",
+   "cross": "LOVE LN/HUNT HEIGHTS DR",
+   "city": "LAKESITE",
+   "zone": "DALLAS BAY FD 2 LAKESITE",
+   "priority": "PRI 2",
+   "lat": 35.210118,
+   "lon": -85.12372,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849766",
+   "sequence": "2026-12-07587",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-06T01:54:54Z",
+   "created": "2026-12-06T01:54:54Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "9429 BAYVIEW RD",
+   "cross": "LOVE LN/HUNT HEIGHTS DR",
+   "city": "LAKESITE",
+   "zone": "WEST 5 LAKESITE",
+   "priority": "PRI 3",
+   "lat": 35.210118,
+   "lon": -85.12372,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849764",
+   "sequence": "2026-12-07585",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T01:54:15Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "9429 BAYVIEW RD",
+   "cross": "LOVE LN/HUNT HEIGHTS DR",
+   "city": "LAKESITE",
+   "zone": "MEDIC 12 LK E",
+   "priority": "PRI 1",
+   "lat": 35.210118,
+   "lon": -85.12372,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9849760",
    "sequence": "2026-12-07583",
@@ -35,37 +113,11 @@
    "notable": false
   },
   {
-   "id": "9849758",
-   "sequence": "2026-12-07581",
-   "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-06T01:48:54Z",
-   "created": "2026-12-06T01:47:59Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "720 INTERSTATE 75 SB",
-   "cross": "EXIT 7 ON RAMP SB/EXIT 7 OFF RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.056822,
-   "lon": -85.135138,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9849754",
    "sequence": "2026-12-07580",
    "type": "MVC Unknown Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T01:54:23Z",
    "created": "2026-12-06T01:46:55Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -221,7 +273,7 @@
    "sequence": "2026-12-07572",
    "type": "Deceptive Practice",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-06T01:53:49Z",
    "created": "2026-12-06T01:38:47Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -272,8 +324,8 @@
    "id": "9849734",
    "sequence": "2026-12-07563",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Transporting",
+   "status_at": "2026-12-06T01:52:59Z",
    "created": "2026-12-06T01:32:50Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -299,7 +351,7 @@
    "sequence": "2026-12-07560",
    "type": "Well Being Check",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-06T01:51:59Z",
    "created": "2026-12-06T01:32:31Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -319,32 +371,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9849732",
-   "sequence": "2026-12-07562",
-   "type": "MVC Injuries",
-   "status": "Stacked",
-   "status_at": "2026-12-06T01:32:50Z",
-   "created": "2026-12-06T01:32:02Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7301 E BRAINERD RD",
-   "cross": "KENMOOR DR/GUNBARREL RD",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 1",
-   "lat": 35.01645,
-   "lon": -85.16447,
-   "units": 1,
-   "stacked": true,
-   "notable": true
   },
   {
    "id": "9849721",
@@ -368,32 +394,6 @@
    "priority": "PRI 2",
    "lat": 35.063493,
    "lon": -85.249766,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849697",
-   "sequence": "2026-12-07536",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T01:31:35Z",
-   "created": "2026-12-06T01:07:53Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4304 KEMP DR",
-   "cross": "TALLEY RD/HARGRAVES AVE",
-   "city": "CHATTANOOGA",
-   "zone": "1301 A",
-   "priority": "PRI 2",
-   "lat": 35.028076,
-   "lon": -85.233684,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -472,32 +472,6 @@
    "priority": "PRI 1",
    "lat": 35.060752,
    "lon": -85.072797,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849672",
-   "sequence": "2026-12-07515",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-06T01:20:18Z",
-   "created": "2026-12-06T00:53:22Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4306 LAZARD ST",
-   "cross": "TOMBRAS AVE/MCBRIEN RD",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 34.990952,
-   "lon": -85.242565,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -584,8 +558,8 @@
    "id": "9849656",
    "sequence": "2026-12-07504",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-06T01:16:34Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-06T01:54:55Z",
    "created": "2026-12-06T00:45:46Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -680,32 +654,6 @@
    "priority": "PRI 1",
    "lat": 35.056432,
    "lon": -85.132776,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849542",
-   "sequence": "2026-12-07411",
-   "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-05T23:51:34Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6220 SHALLOWFORD RD",
-   "cross": "STANDIFER GAP RD/EDGMON FOREST LN",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 3",
-   "lat": 35.048861,
-   "lon": -85.178994,
    "units": 1,
    "stacked": false,
    "notable": false
