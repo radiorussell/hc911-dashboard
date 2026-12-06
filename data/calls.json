@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-06T22:30:39+00:00",
+ "updated": "2026-12-06T22:35:36+00:00",
  "counts": {
   "year": 385272,
   "upstream_day": 649,
-  "day": 872,
+  "day": 874,
   "day_basis": "midnight"
  },
- "raw_rows": 35,
+ "raw_rows": 33,
  "incidents": [
+  {
+   "id": "9851282",
+   "sequence": "2026-12-08663",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T22:31:46Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2119 GUNBARREL RD",
+   "cross": "GOODWIN RD/LANDRESS DR",
+   "city": "CHATTANOOGA",
+   "zone": "2101",
+   "priority": "PRI 1",
+   "lat": 35.035529,
+   "lon": -85.153122,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9851281",
+   "sequence": "2026-12-08662",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T22:31:46Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2119 GUNBARREL RD",
+   "cross": "GOODWIN RD/LANDRESS DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.035529,
+   "lon": -85.153122,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9851276",
    "sequence": "2026-12-08661",
-   "type": "MVC Unknown Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-06T22:30:37Z",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": "2026-12-06T22:32:26Z",
    "created": "2026-12-06T22:30:30Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -32,7 +84,7 @@
    "lon": -85.153122,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9851274",
@@ -41,21 +93,21 @@
    "status": "Queued",
    "status_at": "2026-12-06T22:30:32Z",
    "created": "2026-12-06T22:29:46Z",
-   "jurisdiction": "Soddy Daisy PD",
+   "jurisdiction": "Hamilton Co SO",
    "agencies": [
-    "Soddy Daisy PD"
+    "Hamilton Co SO"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "11210 MCGILL RD",
-   "cross": "BRUMLOW HOLLOW RD/DUCKTOWN ST",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 12",
+   "address": "MCGILL RD / MCCALLIE FERRY RD",
+   "cross": "",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 7",
    "priority": "PRI 2",
-   "lat": 35.280999,
-   "lon": -85.161898,
+   "lat": 35.338932,
+   "lon": -85.123582,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -137,58 +189,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9851263",
-   "sequence": "2026-12-08652",
-   "type": "Auto Improperly Parked",
-   "status": "Enroute",
-   "status_at": "2026-12-06T22:25:46Z",
-   "created": "2026-12-06T22:17:16Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2214 BENNETT AVE",
-   "cross": "S KELLEY ST/S LYERLY ST",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 4",
-   "lat": 35.027349,
-   "lon": -85.272772,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9851262",
-   "sequence": "2026-12-08649",
-   "type": "Residential Fire",
-   "status": "Enroute",
-   "status_at": "2026-12-06T22:28:35Z",
-   "created": "2026-12-06T22:17:02Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3934 CAINE LN",
-   "cross": "SHALLOWFORD RD/CREEKVIEW LN",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 2",
-   "lat": 35.053295,
-   "lon": -85.214844,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9851259",
@@ -347,32 +347,6 @@
    "notable": false
   },
   {
-   "id": "9851238",
-   "sequence": "2026-12-08633",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T22:21:44Z",
-   "created": "2026-12-06T22:08:16Z",
-   "jurisdiction": "Sale Creek VFD",
-   "agencies": [
-    "Sale Creek VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "14405 STORMER RD",
-   "cross": "MAYE HILL LN/SPLIT RAIL WAY",
-   "city": "HAMILTON COUNTY",
-   "zone": "SALE CREEK FD",
-   "priority": "PRI 1",
-   "lat": 35.360542,
-   "lon": -85.105799,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9851237",
    "sequence": "2026-12-08632",
    "type": "EMS CALL",
@@ -418,32 +392,6 @@
    "city": "CHATTANOOGA",
    "zone": "C4",
    "priority": "PRI 3",
-   "lat": 35.022205,
-   "lon": -85.187484,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9851233",
-   "sequence": "2026-12-08628",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T22:13:08Z",
-   "created": "2026-12-06T22:06:54Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6603 GREEN RD",
-   "cross": "VANCE RD/LABREA DR",
-   "city": "CHATTANOOGA",
-   "zone": "802 C",
-   "priority": "PRI 2",
    "lat": 35.022205,
    "lon": -85.187484,
    "units": 1,
@@ -610,8 +558,8 @@
    "id": "9851220",
    "sequence": "2026-12-08619",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T22:15:25Z",
+   "status": "Transporting",
+   "status_at": "2026-12-06T22:33:55Z",
    "created": "2026-12-06T22:03:17Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -636,8 +584,8 @@
    "id": "9851212",
    "sequence": "2026-12-08610",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-06T22:19:26Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-06T22:31:12Z",
    "created": "2026-12-06T21:59:35Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
