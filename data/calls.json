@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-06T15:45:36+00:00",
+ "updated": "2026-12-06T15:50:36+00:00",
  "counts": {
-  "year": 384942,
-  "upstream_day": 319,
-  "day": 425,
+  "year": 384945,
+  "upstream_day": 322,
+  "day": 429,
   "day_basis": "midnight"
  },
  "raw_rows": 33,
  "incidents": [
+  {
+   "id": "9850626",
+   "sequence": "2026-12-08218",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2026-12-06T15:49:33Z",
+   "created": "2026-12-06T15:48:31Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "BACK VALLEY RD / INDUSTRIAL BLVD",
+   "cross": "",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 7",
+   "priority": "PRI 2",
+   "lat": 35.348934,
+   "lon": -85.136407,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9850638",
+   "sequence": "2026-12-08216",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-06T15:48:28Z",
+   "created": "2026-12-06T15:48:28Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3515 LA SALLE ST",
+   "cross": "TUNNEL BLVD/ARCADIA AVE",
+   "city": "CHATTANOOGA",
+   "zone": "C1",
+   "priority": "PRI 3",
+   "lat": 35.041065,
+   "lon": -85.238702,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9850639",
+   "sequence": "2026-12-08217",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-06T15:48:28Z",
+   "created": "2026-12-06T15:48:28Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "3515 LA SALLE ST",
+   "cross": "TUNNEL BLVD/ARCADIA AVE",
+   "city": "CHATTANOOGA",
+   "zone": "1506",
+   "priority": "PRI 1",
+   "lat": 35.041065,
+   "lon": -85.238702,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9850637",
+   "sequence": "2026-12-08215",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T15:47:47Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "3515 LA SALLE ST",
+   "cross": "TUNNEL BLVD/ARCADIA AVE",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 11 CH",
+   "priority": "PRI 1",
+   "lat": 35.041065,
+   "lon": -85.238702,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9850635",
    "sequence": "2026-12-08214",
@@ -23,13 +127,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "360 INTERSTATE 75 NB",
-   "cross": "EXIT 3B OFF RAMP NB/EXIT 4 OFF RAMP NB",
+   "address": "380 INTERSTATE 75 NB",
+   "cross": "EXIT 4 OFF RAMP NB/EXIT 4A OFF RAMP NB",
    "city": "CHATTANOOGA",
    "zone": "C8",
    "priority": "PRI 3",
-   "lat": 35.018984,
-   "lon": -85.177499,
+   "lat": 35.021474,
+   "lon": -85.175789,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +142,8 @@
    "id": "9850632",
    "sequence": "2026-12-08213",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T15:49:14Z",
    "created": "2026-12-06T15:39:37Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -116,8 +220,8 @@
    "id": "9850625",
    "sequence": "2026-12-08208",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T15:48:41Z",
    "created": "2026-12-06T15:35:09Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -220,8 +324,8 @@
    "id": "9850614",
    "sequence": "2026-12-08198",
    "type": "MVC Entrapment",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T15:49:27Z",
    "created": "2026-12-06T15:27:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -399,84 +503,6 @@
    "notable": false
   },
   {
-   "id": "9850578",
-   "sequence": "2026-12-08177",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T15:37:31Z",
-   "created": "2026-12-06T15:06:56Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7416 CHRIS LN",
-   "cross": "MELANIE LN/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 4",
-   "priority": "PRI 3",
-   "lat": 35.26846,
-   "lon": -85.005335,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850576",
-   "sequence": "2026-12-08176",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T15:27:58Z",
-   "created": "2026-12-06T15:06:34Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7416 CHRIS LN",
-   "cross": "MELANIE LN/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 01 HC",
-   "priority": "PRI 2",
-   "lat": 35.26846,
-   "lon": -85.005335,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850575",
-   "sequence": "2026-12-08174",
-   "type": "Fire Assist EMS",
-   "status": "On Scene",
-   "status_at": "2026-12-06T15:24:05Z",
-   "created": "2026-12-06T15:04:54Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "480 GREENWAY VIEW DR",
-   "cross": "MARLIN RD/SKURLOCK RD",
-   "city": "CHATTANOOGA",
-   "zone": "1303",
-   "priority": "PRI 3",
-   "lat": 35.010559,
-   "lon": -85.2044,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9850573",
    "sequence": "2026-12-08173",
    "type": "EMS CALL",
@@ -506,8 +532,8 @@
    "id": "9850568",
    "sequence": "2026-12-08171",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T15:13:48Z",
+   "status": "Transporting",
+   "status_at": "2026-12-06T15:45:55Z",
    "created": "2026-12-06T15:01:43Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -529,37 +555,11 @@
    "notable": false
   },
   {
-   "id": "9850566",
-   "sequence": "2026-12-08170",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-06T15:01:31Z",
-   "created": "2026-12-06T15:00:55Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7719 STANDIFER GAP RD",
-   "cross": "APPLEBROOK LN/AMSTERDAM LN",
-   "city": "CHATTANOOGA",
-   "zone": "701 B",
-   "priority": "PRI 2",
-   "lat": 35.047509,
-   "lon": -85.129732,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9850562",
    "sequence": "2026-12-08167",
    "type": "Well Being Check",
-   "status": "Stacked",
-   "status_at": "2026-12-06T14:58:58Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T14:58:54Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -577,7 +577,7 @@
    "lat": 35.152052,
    "lon": -85.272439,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
