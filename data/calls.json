@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-06T04:35:37+00:00",
+ "updated": "2026-12-06T04:40:36+00:00",
  "counts": {
-  "year": 384600,
+  "year": 384604,
   "upstream_day": 0,
-  "day": 1434,
+  "day": 1439,
   "day_basis": "midnight"
  },
  "raw_rows": 22,
  "incidents": [
+  {
+   "id": "9850006",
+   "sequence": "2026-12-07775",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-06T04:39:04Z",
+   "created": "2026-12-06T04:38:46Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6830 - 7074 HIXSON PIKE",
+   "cross": "FARMSTEAD DR/JACKSON MILL DR",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 3",
+   "lat": 35.16611,
+   "lon": -85.18738,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9850002",
+   "sequence": "2026-12-07772",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-06T04:36:06Z",
+   "created": "2026-12-06T04:35:51Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3515 LA SALLE ST",
+   "cross": "TUNNEL BLVD/ARCADIA AVE",
+   "city": "CHATTANOOGA",
+   "zone": "C1",
+   "priority": "PRI 3",
+   "lat": 35.041065,
+   "lon": -85.238702,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9850000",
    "sequence": "2026-12-07769",
@@ -38,8 +90,8 @@
    "id": "9850001",
    "sequence": "2026-12-07770",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-06T04:33:19Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T04:33:19Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -116,7 +168,7 @@
    "id": "9849985",
    "sequence": "2026-12-07759",
    "type": "Noise Complaint",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-06T04:20:13Z",
    "created": "2026-12-06T04:20:13Z",
    "jurisdiction": "East Ridge PD",
@@ -135,15 +187,15 @@
    "lat": 34.990558,
    "lon": -85.232715,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
    "id": "9849972",
    "sequence": "2026-12-07752",
    "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-06T04:20:40Z",
+   "status": "Transporting",
+   "status_at": "2026-12-06T04:39:16Z",
    "created": "2026-12-06T04:14:54Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -188,32 +240,6 @@
    "lon": -85.3183,
    "units": 1,
    "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849964",
-   "sequence": "2026-12-07748",
-   "type": "Unknown 911",
-   "status": "Stacked",
-   "status_at": "2026-12-06T04:13:05Z",
-   "created": "2026-12-06T04:13:03Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4130 BENNETT RD",
-   "cross": "PIONEER RIDGE TRL/RIDGEFIELD CIR",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
-   "lat": 34.990065,
-   "lon": -85.249954,
-   "units": 1,
-   "stacked": true,
    "notable": false
   },
   {
@@ -264,32 +290,6 @@
    "priority": "PRI 1",
    "lat": 34.993183,
    "lon": -85.306715,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849948",
-   "sequence": "2026-12-07736",
-   "type": "Well Being Check",
-   "status": "On Scene",
-   "status_at": "2026-12-06T04:18:45Z",
-   "created": "2026-12-06T04:04:32Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1 E 11TH ST",
-   "cross": "GEORGIA AVE/COLUMBIA ST",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 3",
-   "lat": 35.043922,
-   "lon": -85.309345,
    "units": 1,
    "stacked": false,
    "notable": false
