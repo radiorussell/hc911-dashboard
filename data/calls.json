@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-06T03:05:38+00:00",
+ "updated": "2026-12-06T03:10:37+00:00",
  "counts": {
-  "year": 384515,
+  "year": 384526,
   "upstream_day": 0,
-  "day": 1327,
+  "day": 1334,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 29,
  "incidents": [
   {
-   "id": "9849857",
-   "sequence": "2026-12-07663",
-   "type": "Noise Complaint",
+   "id": "9849864",
+   "sequence": "2026-12-07670",
+   "type": "Domestic Disorder",
    "status": "Queued",
-   "status_at": "2026-12-06T03:04:40Z",
-   "created": "2026-12-06T03:04:40Z",
+   "status_at": "2026-12-06T03:10:15Z",
+   "created": "2026-12-06T03:09:44Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,117 @@
    "agency_types": [
     "Law"
    ],
-   "address": "340 FRAZIER AVE",
-   "cross": "DELMONT ST/TREMONT ST",
+   "address": "1921 CRYSTAL LAKE LN",
+   "cross": "MIDDLE RIDGE LN/LAKE SHADOWS CIR",
    "city": "CHATTANOOGA",
-   "zone": "A7",
+   "zone": "A2",
+   "priority": "PRI 2",
+   "lat": 35.129109,
+   "lon": -85.191277,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849862",
+   "sequence": "2026-12-07668",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-06T03:08:53Z",
+   "created": "2026-12-06T03:08:53Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7746 NAUTICAL WAY",
+   "cross": "BASSWOOD DR/HOLIDAY HILLS CIR",
+   "city": "CHATTANOOGA",
+   "zone": "C5",
    "priority": "PRI 3",
-   "lat": 35.0617,
-   "lon": -85.305302,
+   "lat": 35.080651,
+   "lon": -85.16787,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849863",
+   "sequence": "2026-12-07669",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T03:08:53Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7746 NAUTICAL WAY",
+   "cross": "BASSWOOD DR/HOLIDAY HILLS CIR",
+   "city": "CHATTANOOGA",
+   "zone": "701 A",
+   "priority": "PRI 3",
+   "lat": 35.080651,
+   "lon": -85.16787,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849859",
+   "sequence": "2026-12-07667",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T03:07:20Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7746 NAUTICAL WAY",
+   "cross": "BASSWOOD DR/HOLIDAY HILLS CIR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 03 CH A",
+   "priority": "PRI 1",
+   "lat": 35.080651,
+   "lon": -85.16787,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849858",
+   "sequence": "2026-12-07664",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T03:06:58Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1328 STRATTON PLACE DR",
+   "cross": "No Cross Street/STRATMAN CIR",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 3",
+   "lat": 35.008923,
+   "lon": -85.161573,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +142,8 @@
    "id": "9849848",
    "sequence": "2026-12-07660",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T03:09:40Z",
    "created": "2026-12-06T02:57:29Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -64,8 +168,8 @@
    "id": "9849846",
    "sequence": "2026-12-07658",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T03:08:52Z",
    "created": "2026-12-06T02:55:50Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -168,8 +272,8 @@
    "id": "9849837",
    "sequence": "2026-12-07649",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T03:08:51Z",
    "created": "2026-12-06T02:49:40Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -220,8 +324,8 @@
    "id": "9849833",
    "sequence": "2026-12-07647",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T03:07:10Z",
    "created": "2026-12-06T02:47:00Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -449,32 +553,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9849801",
-   "sequence": "2026-12-07620",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-06T02:30:09Z",
-   "created": "2026-12-06T02:30:09Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1665 WATERHOUSE ST",
-   "cross": "MCKINLEY ST/STATE LINE RD",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 2",
-   "priority": "PRI 1",
-   "lat": 34.986423,
-   "lon": -85.222202,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9849788",
