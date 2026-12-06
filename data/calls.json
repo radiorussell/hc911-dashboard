@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-06T03:20:36+00:00",
+ "updated": "2026-12-06T03:25:37+00:00",
  "counts": {
   "year": 384529,
   "upstream_day": 0,
-  "day": 1348,
+  "day": 1352,
   "day_basis": "midnight"
  },
- "raw_rows": 32,
+ "raw_rows": 27,
  "incidents": [
   {
-   "id": "9849881",
-   "sequence": "2026-12-07684",
-   "type": "Noise Complaint",
+   "id": "9849886",
+   "sequence": "2026-12-07688",
+   "type": "Unknown 911",
    "status": "Queued",
-   "status_at": "2026-12-06T03:19:52Z",
-   "created": "2026-12-06T03:19:37Z",
+   "status_at": "2026-12-06T03:22:36Z",
+   "created": "2026-12-06T03:22:25Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1220 KING ST",
-   "cross": "E 11TH ST/MARKET ST",
+   "address": "2000 E 23RD ST",
+   "cross": "S ORCHARD KNOB AVE/S WILLOW ST",
+   "city": "CHATTANOOGA",
+   "zone": "B6A",
+   "priority": "PRI 3",
+   "lat": 35.01856,
+   "lon": -85.28253,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849883",
+   "sequence": "2026-12-07686",
+   "type": "Well Being Check",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T03:20:58Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1 E 11TH ST",
+   "cross": "GEORGIA AVE/COLUMBIA ST",
    "city": "CHATTANOOGA",
    "zone": "A9",
    "priority": "PRI 3",
-   "lat": 35.039973,
-   "lon": -85.307073,
+   "lat": 35.043922,
+   "lon": -85.309345,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -61,32 +87,6 @@
    "notable": false
   },
   {
-   "id": "9849876",
-   "sequence": "2026-12-07678",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": "2026-12-06T03:17:31Z",
-   "created": "2026-12-06T03:14:36Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1 - 99 W MAIN ST",
-   "cross": "MARKET ST/LONG ST",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 1",
-   "lat": 35.036137,
-   "lon": -85.307324,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9849877",
    "sequence": "2026-12-07679",
    "type": "EMS CALL",
@@ -106,6 +106,32 @@
    "city": "CHATTANOOGA",
    "zone": "201 A",
    "priority": "PRI 2",
+   "lat": 35.036137,
+   "lon": -85.307324,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849876",
+   "sequence": "2026-12-07678",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": "2026-12-06T03:17:31Z",
+   "created": "2026-12-06T03:14:36Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1 - 99 W MAIN ST",
+   "cross": "MARKET ST/LONG ST",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
+   "priority": "PRI 1",
    "lat": 35.036137,
    "lon": -85.307324,
    "units": 1,
@@ -243,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9849863",
-   "sequence": "2026-12-07669",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T03:16:16Z",
-   "created": "2026-12-06T03:08:53Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7746 NAUTICAL WAY",
-   "cross": "BASSWOOD DR/HOLIDAY HILLS CIR",
-   "city": "CHATTANOOGA",
-   "zone": "701 A",
-   "priority": "PRI 3",
-   "lat": 35.080651,
-   "lon": -85.16787,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9849859",
    "sequence": "2026-12-07667",
    "type": "EMS CALL",
@@ -290,32 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.080651,
    "lon": -85.16787,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849858",
-   "sequence": "2026-12-07664",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-06T03:17:31Z",
-   "created": "2026-12-06T03:06:58Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1328 STRATTON PLACE DR",
-   "cross": "No Cross Street/STRATMAN CIR",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 3",
-   "lat": 35.008923,
-   "lon": -85.161573,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -347,89 +321,11 @@
    "notable": true
   },
   {
-   "id": "9849845",
-   "sequence": "2026-12-07657",
-   "type": "Domestic Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-06T03:05:15Z",
-   "created": "2026-12-06T02:55:36Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4715 BONNY OAKS DR",
-   "cross": "REDLANDS DR/POWERS CT",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 2",
-   "lat": 35.076406,
-   "lon": -85.195298,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849839",
-   "sequence": "2026-12-07651",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T02:55:52Z",
-   "created": "2026-12-06T02:50:14Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2108 CHESTNUT ST",
-   "cross": "W 21ST ST/W 25TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "103 B",
-   "priority": "PRI 1",
-   "lat": 35.033548,
-   "lon": -85.315497,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849838",
-   "sequence": "2026-12-07650",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-06T02:50:13Z",
-   "created": "2026-12-06T02:50:13Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2108 CHESTNUT ST",
-   "cross": "W 21ST ST/W 25TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 3",
-   "lat": 35.033548,
-   "lon": -85.315497,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9849837",
    "sequence": "2026-12-07649",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T03:08:51Z",
+   "status": "Transporting",
+   "status_at": "2026-12-06T03:24:28Z",
    "created": "2026-12-06T02:49:40Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -529,32 +425,6 @@
    "notable": false
   },
   {
-   "id": "9849827",
-   "sequence": "2026-12-07641",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-06T02:41:49Z",
-   "created": "2026-12-06T02:41:49Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "953 BOYNTON DR",
-   "cross": "W MARTIN LUTHER KING BLVD/GATEWAY AVE",
-   "city": "CHATTANOOGA",
-   "zone": "101 A",
-   "priority": "PRI 2",
-   "lat": 35.047388,
-   "lon": -85.320715,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9849824",
    "sequence": "2026-12-07639",
    "type": "EMS CALL",
@@ -621,13 +491,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "DAYTON PIKE / PATTERSON RD",
-   "cross": "",
+   "address": "15000 DAYTON PIKE",
+   "cross": "GOTHARD ST/WIDOW ST",
    "city": "HAMILTON COUNTY",
    "zone": "WEST 7",
    "priority": "PRI 1",
-   "lat": 35.38231,
-   "lon": -85.108929,
+   "lat": 35.38056,
+   "lon": -85.109595,
    "units": 1,
    "stacked": false,
    "notable": false
