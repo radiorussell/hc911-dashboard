@@ -1,20 +1,46 @@
 {
- "updated": "2026-12-06T19:50:37+00:00",
+ "updated": "2026-12-06T19:55:36+00:00",
  "counts": {
   "year": 385122,
   "upstream_day": 499,
-  "day": 669,
+  "day": 673,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 30,
  "incidents": [
   {
-   "id": "9851009",
-   "sequence": "2026-12-08457",
-   "type": "Check For A Hazard",
+   "id": "9851012",
+   "sequence": "2026-12-08462",
+   "type": "Smoke Investigation",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T19:54:02Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2835 SILVERDALE RD",
+   "cross": "LEE HWY/WALKER RD",
+   "city": "CHATTANOOGA",
+   "zone": "701 A",
+   "priority": "PRI 1",
+   "lat": 35.059308,
+   "lon": -85.139933,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9851010",
+   "sequence": "2026-12-08459",
+   "type": "Theft",
    "status": "Queued",
-   "status_at": "2026-12-06T19:49:59Z",
-   "created": "2026-12-06T19:49:59Z",
+   "status_at": "2026-12-06T19:50:41Z",
+   "created": "2026-12-06T19:50:28Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +49,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "HIGHWAY 153 / HAMILL RD",
-   "cross": "",
+   "address": "2020 GUNBARREL RD",
+   "cross": "GOODWIN RD/LANDRESS DR",
    "city": "CHATTANOOGA",
-   "zone": "A3 A",
+   "zone": "C7",
+   "priority": "PRI 4",
+   "lat": 35.030081,
+   "lon": -85.153146,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9851008",
+   "sequence": "2026-12-08460",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2026-12-06T19:50:52Z",
+   "created": "2026-12-06T19:50:19Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6600 HUNTER RD",
+   "cross": "ROCKY ACRES LN/SHORT TAIL SPRINGS RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 8 A",
    "priority": "PRI 2",
-   "lat": 35.123068,
-   "lon": -85.239486,
+   "lat": 35.134229,
+   "lon": -85.11441,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +90,8 @@
    "id": "9851007",
    "sequence": "2026-12-08458",
    "type": "Carbon Monoxide Alarm",
-   "status": "Queued",
-   "status_at": "2026-12-06T19:50:19Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T19:49:14Z",
    "jurisdiction": "Highway 58 VFD",
    "agencies": [
@@ -64,8 +116,8 @@
    "id": "9851006",
    "sequence": "2026-12-08456",
    "type": "Carbon Monoxide Alarm",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T19:55:11Z",
    "created": "2026-12-06T19:48:49Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -90,8 +142,8 @@
    "id": "9851004",
    "sequence": "2026-12-08455",
    "type": "Alarm Distress",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T19:53:48Z",
    "created": "2026-12-06T19:47:43Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +168,8 @@
    "id": "9851002",
    "sequence": "2026-12-08452",
    "type": "Check For A Hazard",
-   "status": "Enroute",
-   "status_at": "2026-12-06T19:49:05Z",
+   "status": "Queued",
+   "status_at": "2026-12-06T19:46:52Z",
    "created": "2026-12-06T19:46:46Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -142,8 +194,8 @@
    "id": "9850995",
    "sequence": "2026-12-08451",
    "type": "Backup Fire Unit",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T19:51:46Z",
    "created": "2026-12-06T19:44:07Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -163,32 +215,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9850993",
-   "sequence": "2026-12-08449",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-06T19:43:42Z",
-   "created": "2026-12-06T19:43:26Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5936 WINDING LN",
-   "cross": "OYLER LN/CHASE MEADOWS CIR",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 2",
-   "lat": 35.150034,
-   "lon": -85.245347,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9850991",
@@ -347,32 +373,6 @@
    "notable": false
   },
   {
-   "id": "9850975",
-   "sequence": "2026-12-08440",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-06T19:36:01Z",
-   "created": "2026-12-06T19:35:42Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "326 BRADFORD PLACE DR",
-   "cross": "No Cross Street/GRUBB RD",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 2",
-   "lat": 35.160393,
-   "lon": -85.251216,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9850976",
    "sequence": "2026-12-08441",
    "type": "Missing Endangered",
@@ -397,84 +397,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9850972",
-   "sequence": "2026-12-08439",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-06T19:34:45Z",
-   "created": "2026-12-06T19:34:07Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "487 - 533 GADD RD",
-   "cross": "EMERALD TRL/ROYAL CREST DR",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 2",
-   "lat": 35.143105,
-   "lon": -85.264582,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850969",
-   "sequence": "2026-12-08438",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-06T19:33:38Z",
-   "created": "2026-12-06T19:33:27Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "HAMILL RD / HIGHWAY 153",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 2",
-   "lat": 35.123068,
-   "lon": -85.239486,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850971",
-   "sequence": "2026-12-08437",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-06T19:33:34Z",
-   "created": "2026-12-06T19:33:24Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1252 LOWER MILL RD",
-   "cross": "OLD LOWER MILL RD/OLDE MILL LN",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 2",
-   "lat": 35.167374,
-   "lon": -85.223791,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9850968",
@@ -506,8 +428,8 @@
    "id": "9850967",
    "sequence": "2026-12-08435",
    "type": "Check For A Hazard",
-   "status": "Stacked",
-   "status_at": "2026-12-06T19:31:15Z",
+   "status": "Enroute",
+   "status_at": "2026-12-06T19:54:54Z",
    "created": "2026-12-06T19:30:58Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -525,7 +447,7 @@
    "lat": 35.02575,
    "lon": -85.284129,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -555,37 +477,11 @@
    "notable": false
   },
   {
-   "id": "9850963",
-   "sequence": "2026-12-08433",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-06T19:29:59Z",
-   "created": "2026-12-06T19:29:27Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1252 LOWER MILL RD",
-   "cross": "OLD LOWER MILL RD/OLDE MILL LN",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 2",
-   "lat": 35.167374,
-   "lon": -85.223791,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9850959",
    "sequence": "2026-12-08428",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-06T19:46:15Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-06T19:55:01Z",
    "created": "2026-12-06T19:26:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -602,32 +498,6 @@
    "priority": "PRI 1",
    "lat": 35.001504,
    "lon": -85.260055,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850954",
-   "sequence": "2026-12-08431",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-06T19:27:50Z",
-   "created": "2026-12-06T19:26:47Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "OLD LOWER MILL RD / LOWER MILL RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 2",
-   "lat": 35.164476,
-   "lon": -85.232949,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -659,37 +529,11 @@
    "notable": true
   },
   {
-   "id": "9850955",
-   "sequence": "2026-12-08423",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-06T19:26:26Z",
-   "created": "2026-12-06T19:26:26Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "364 NORTHGATE MALL DR",
-   "cross": "EXECUTIVE DR/MEADOW LN",
-   "city": "CHATTANOOGA",
-   "zone": "A2",
-   "priority": "PRI 3",
-   "lat": 35.127445,
-   "lon": -85.237336,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9850953",
    "sequence": "2026-12-08422",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-06T19:47:59Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-06T19:51:06Z",
    "created": "2026-12-06T19:26:22Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
