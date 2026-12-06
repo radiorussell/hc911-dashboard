@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-06T19:05:38+00:00",
+ "updated": "2026-12-06T19:10:39+00:00",
  "counts": {
-  "year": 385076,
-  "upstream_day": 453,
-  "day": 617,
+  "year": 385086,
+  "upstream_day": 463,
+  "day": 619,
   "day_basis": "midnight"
  },
  "raw_rows": 24,
  "incidents": [
   {
+   "id": "9850929",
+   "sequence": "2026-12-08408",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T19:07:45Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6574 E BRAINERD RD",
+   "cross": "BENHAM DR/PREMIER DR",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 3",
+   "lat": 35.016317,
+   "lon": -85.190807,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9850926",
    "sequence": "2026-12-08405",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-06T19:05:10Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T19:05:10Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -90,8 +116,8 @@
    "id": "9850923",
    "sequence": "2026-12-08401",
    "type": "AFA Commercial",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T19:06:22Z",
    "created": "2026-12-06T19:01:35Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -116,8 +142,8 @@
    "id": "9850920",
    "sequence": "2026-12-08400",
    "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-06T19:00:53Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T19:00:43Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -134,32 +160,6 @@
    "priority": "PRI 3",
    "lat": 35.049509,
    "lon": -85.260288,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850919",
-   "sequence": "2026-12-08399",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-06T19:00:51Z",
-   "created": "2026-12-06T19:00:40Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "501 S MOORE RD",
-   "cross": "ANDERSON AVE/MADONNA AVE",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
-   "lat": 35.005537,
-   "lon": -85.233605,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -272,8 +272,8 @@
    "id": "9850890",
    "sequence": "2026-12-08382",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-06T18:57:09Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-06T19:09:06Z",
    "created": "2026-12-06T18:33:38Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
