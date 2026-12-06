@@ -1,38 +1,90 @@
 {
- "updated": "2026-12-06T21:50:36+00:00",
+ "updated": "2026-12-06T21:55:36+00:00",
  "counts": {
   "year": 385229,
   "upstream_day": 606,
-  "day": 809,
+  "day": 813,
   "day_basis": "midnight"
  },
- "raw_rows": 38,
+ "raw_rows": 34,
  "incidents": [
   {
-   "id": "9851192",
-   "sequence": "2026-12-08597",
-   "type": "Check For A Hazard",
-   "status": "Enroute",
-   "status_at": "2026-12-06T21:48:31Z",
-   "created": "2026-12-06T21:48:31Z",
-   "jurisdiction": "Hamilton Co SO",
+   "id": "9851201",
+   "sequence": "2026-12-08602",
+   "type": "Fire Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-06T21:52:47Z",
+   "created": "2026-12-06T21:52:47Z",
+   "jurisdiction": "Signal Mountain PD",
    "agencies": [
-    "Hamilton Co SO"
+    "Signal Mountain PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "HARRISON BAY RD / RAMSEY FORGEY RD",
-   "cross": "",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 5",
-   "priority": "PRI 2",
-   "lat": 35.176825,
-   "lon": -85.114764,
+   "address": "488 ALEXIAN WAY",
+   "cross": "OHIO AVE/SIGNAL POINT RD",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN 1",
+   "priority": "PRI 3",
+   "lat": 35.124182,
+   "lon": -85.366435,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
+  },
+  {
+   "id": "9851195",
+   "sequence": "2026-12-08601",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T21:51:04Z",
+   "jurisdiction": "Signal Mountain FD",
+   "agencies": [
+    "Signal Mountain FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "488 ALEXIAN WAY",
+   "cross": "OHIO AVE/SIGNAL POINT RD",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN FD 1",
+   "priority": "PRI 3",
+   "lat": 35.124182,
+   "lon": -85.366435,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9851194",
+   "sequence": "2026-12-08599",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T21:50:53Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "562 MELWOOD LN",
+   "cross": "MIKEMON DR/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 5-3 HC",
+   "priority": "PRI 3",
+   "lat": 34.992883,
+   "lon": -85.107183,
+   "units": 1,
+   "stacked": false,
+   "notable": true
   },
   {
    "id": "9851191",
@@ -90,8 +142,8 @@
    "id": "9851190",
    "sequence": "2026-12-08596",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T21:52:52Z",
    "created": "2026-12-06T21:47:07Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -243,32 +295,6 @@
    "notable": false
   },
   {
-   "id": "9851177",
-   "sequence": "2026-12-08584",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-06T21:38:17Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1849 UNION AVE",
-   "cross": "S HAWTHORNE ST/S ORCHARD KNOB AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 4",
-   "lat": 35.032899,
-   "lon": -85.276558,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9851175",
    "sequence": "2026-12-08586",
    "type": "Check For A Hazard",
@@ -375,7 +401,7 @@
   {
    "id": "9851169",
    "sequence": "2026-12-08578",
-   "type": "EMS CALL",
+   "type": "Backup EMS Unit",
    "status": "On Scene",
    "status_at": "2026-12-06T21:38:05Z",
    "created": "2026-12-06T21:31:51Z",
@@ -391,7 +417,7 @@
    "cross": "W 33RD ST/CHANDLER PL",
    "city": "CHATTANOOGA",
    "zone": "A11",
-   "priority": "PRI 1",
+   "priority": "PRI 2",
    "lat": 35.01151,
    "lon": -85.311209,
    "units": 1,
@@ -446,32 +472,6 @@
    "priority": "PRI 1",
    "lat": 35.01151,
    "lon": -85.311209,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9851159",
-   "sequence": "2026-12-08571",
-   "type": "Wires Down",
-   "status": "Queued",
-   "status_at": "2026-12-06T21:29:32Z",
-   "created": "2026-12-06T21:29:32Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7729 BILL GROSS LN",
-   "cross": "No Cross Street/HIGHWAY 58",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 6",
-   "priority": "PRI 2",
-   "lat": 35.236855,
-   "lon": -85.025898,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -555,32 +555,6 @@
    "notable": false
   },
   {
-   "id": "9851149",
-   "sequence": "2026-12-08562",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-06T21:23:49Z",
-   "created": "2026-12-06T21:23:49Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1143 HIGHLAND DR",
-   "cross": "DARTMOUTH ST/WESTWOOD AVE",
-   "city": "CHATTANOOGA",
-   "zone": "A4 A",
-   "priority": "PRI 3",
-   "lat": 35.07279,
-   "lon": -85.28981,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9851140",
    "sequence": "2026-12-08560",
    "type": "Police Assist Citizen",
@@ -610,8 +584,8 @@
    "id": "9851148",
    "sequence": "2026-12-08561",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T21:34:01Z",
+   "status": "Transporting",
+   "status_at": "2026-12-06T21:54:06Z",
    "created": "2026-12-06T21:23:03Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -657,84 +631,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9851141",
-   "sequence": "2026-12-08554",
-   "type": "Unknown 911",
-   "status": "On Scene",
-   "status_at": "2026-12-06T21:25:11Z",
-   "created": "2026-12-06T21:12:27Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7729 BILL GROSS LN",
-   "cross": "No Cross Street/HIGHWAY 58",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 6",
-   "priority": "PRI 3",
-   "lat": 35.236855,
-   "lon": -85.025898,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9851137",
-   "sequence": "2026-12-08551",
-   "type": "Brush Fire",
-   "status": "On Scene",
-   "status_at": "2026-12-06T21:22:04Z",
-   "created": "2026-12-06T21:10:53Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "674 OSAGE DR",
-   "cross": "SODDY VIEW LN/UNION FORK RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 12",
-   "priority": "PRI 3",
-   "lat": 35.295473,
-   "lon": -85.138136,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9851136",
-   "sequence": "2026-12-08550",
-   "type": "Brush Fire",
-   "status": "On Scene",
-   "status_at": "2026-12-06T21:20:37Z",
-   "created": "2026-12-06T21:10:32Z",
-   "jurisdiction": "Soddy Daisy FD",
-   "agencies": [
-    "Soddy Daisy FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "674 OSAGE DR",
-   "cross": "SODDY VIEW LN/UNION FORK RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY FD 2",
-   "priority": "PRI 2",
-   "lat": 35.295473,
-   "lon": -85.138136,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9851135",
