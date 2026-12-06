@@ -1,19 +1,123 @@
 {
- "updated": "2026-12-06T04:40:36+00:00",
+ "updated": "2026-12-06T04:45:41+00:00",
  "counts": {
   "year": 384604,
   "upstream_day": 0,
-  "day": 1439,
+  "day": 1445,
   "day_basis": "midnight"
  },
- "raw_rows": 22,
+ "raw_rows": 24,
  "incidents": [
+  {
+   "id": "9850010",
+   "sequence": "2026-12-07781",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-06T04:43:59Z",
+   "created": "2026-12-06T04:43:38Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7504 OLD LEE HWY",
+   "cross": "EXIT 7B ON RAMP NB/STONEHENGE DR",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.062227,
+   "lon": -85.125807,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9850011",
+   "sequence": "2026-12-07779",
+   "type": "Shooting/Person Shot",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T04:43:37Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7504 OLD LEE HWY",
+   "cross": "EXIT 7B ON RAMP NB/STONEHENGE DR",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 1",
+   "lat": 35.062227,
+   "lon": -85.125807,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9850012",
+   "sequence": "2026-12-07780",
+   "type": "Shooting/Person Shot",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T04:43:37Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7504 OLD LEE HWY",
+   "cross": "EXIT 7B ON RAMP NB/STONEHENGE DR",
+   "city": "CHATTANOOGA",
+   "zone": "701 B",
+   "priority": "PRI 1",
+   "lat": 35.062227,
+   "lon": -85.125807,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9850009",
+   "sequence": "2026-12-07778",
+   "type": "Shooting/Person Shot",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T04:43:15Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7504 OLD LEE HWY",
+   "cross": "EXIT 7B ON RAMP NB/STONEHENGE DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.062227,
+   "lon": -85.125807,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9850006",
    "sequence": "2026-12-07775",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-06T04:39:04Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T04:38:46Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +142,8 @@
    "id": "9850002",
    "sequence": "2026-12-07772",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-06T04:36:06Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T04:35:51Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -65,7 +169,7 @@
    "sequence": "2026-12-07769",
    "type": "EMS CALL",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-06T04:40:50Z",
    "created": "2026-12-06T04:33:19Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -90,8 +194,8 @@
    "id": "9850001",
    "sequence": "2026-12-07770",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T04:43:02Z",
    "created": "2026-12-06T04:33:19Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -116,8 +220,8 @@
    "id": "9849997",
    "sequence": "2026-12-07768",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T04:43:51Z",
    "created": "2026-12-06T04:32:15Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -194,8 +298,8 @@
    "id": "9849972",
    "sequence": "2026-12-07752",
    "type": "MVC Injuries",
-   "status": "Transporting",
-   "status_at": "2026-12-06T04:39:16Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-06T04:43:52Z",
    "created": "2026-12-06T04:14:54Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -246,8 +350,8 @@
    "id": "9849957",
    "sequence": "2026-12-07742",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-06T04:32:54Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-06T04:41:00Z",
    "created": "2026-12-06T04:08:52Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -272,8 +376,8 @@
    "id": "9849950",
    "sequence": "2026-12-07737",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-06T04:23:36Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-06T04:43:28Z",
    "created": "2026-12-06T04:05:36Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -373,32 +477,6 @@
    "notable": false
   },
   {
-   "id": "9849924",
-   "sequence": "2026-12-07715",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-06T04:03:52Z",
-   "created": "2026-12-06T03:50:51Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "230 N HIGHLAND PARK AVE",
-   "cross": "IVY ST/E 5TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.040877,
-   "lon": -85.278393,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9849920",
    "sequence": "2026-12-07712",
    "type": "Backup Police",
@@ -446,32 +524,6 @@
    "priority": "PRI 1",
    "lat": 35.035607,
    "lon": -85.306373,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849909",
-   "sequence": "2026-12-07708",
-   "type": "Burglary",
-   "status": "Enroute",
-   "status_at": "2026-12-06T03:54:38Z",
-   "created": "2026-12-06T03:42:02Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "952 TIFTONIA VIEW RD",
-   "cross": "TIFTONIA DR/DREHER LN",
-   "city": "CHATTANOOGA",
-   "zone": "A13 A",
-   "priority": "PRI 4",
-   "lat": 35.049723,
-   "lon": -85.35581,
    "units": 1,
    "stacked": false,
    "notable": false
