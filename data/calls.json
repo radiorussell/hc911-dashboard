@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-06T02:40:37+00:00",
+ "updated": "2026-12-06T02:45:37+00:00",
  "counts": {
   "year": 384492,
   "upstream_day": 0,
-  "day": 1300,
+  "day": 1309,
   "day_basis": "midnight"
  },
- "raw_rows": 23,
+ "raw_rows": 26,
  "incidents": [
+  {
+   "id": "9849831",
+   "sequence": "2026-12-07645",
+   "type": "Unknown Trouble",
+   "status": "Queued",
+   "status_at": "2026-12-06T02:43:53Z",
+   "created": "2026-12-06T02:43:49Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1200 KING ST",
+   "cross": "E 11TH ST/MARKET ST",
+   "city": "CHATTANOOGA",
+   "zone": "A9",
+   "priority": "PRI 1",
+   "lat": 35.040344,
+   "lon": -85.306645,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849826",
+   "sequence": "2026-12-07640",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-06T02:41:49Z",
+   "created": "2026-12-06T02:41:49Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "953 BOYNTON DR",
+   "cross": "W MARTIN LUTHER KING BLVD/GATEWAY AVE",
+   "city": "CHATTANOOGA",
+   "zone": "A6",
+   "priority": "PRI 3",
+   "lat": 35.047388,
+   "lon": -85.320715,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849827",
+   "sequence": "2026-12-07641",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-06T02:41:49Z",
+   "created": "2026-12-06T02:41:49Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "953 BOYNTON DR",
+   "cross": "W MARTIN LUTHER KING BLVD/GATEWAY AVE",
+   "city": "CHATTANOOGA",
+   "zone": "101 A",
+   "priority": "PRI 2",
+   "lat": 35.047388,
+   "lon": -85.320715,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849824",
+   "sequence": "2026-12-07639",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T02:40:44Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "953 BOYNTON DR",
+   "cross": "W MARTIN LUTHER KING BLVD/GATEWAY AVE",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.047388,
+   "lon": -85.320715,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9849814",
    "sequence": "2026-12-07636",
@@ -116,8 +220,8 @@
    "id": "9849809",
    "sequence": "2026-12-07629",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T02:42:25Z",
    "created": "2026-12-06T02:33:48Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -350,8 +454,8 @@
    "id": "9849779",
    "sequence": "2026-12-07601",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T02:16:11Z",
+   "status": "Transporting",
+   "status_at": "2026-12-06T02:43:20Z",
    "created": "2026-12-06T02:05:10Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -368,6 +472,32 @@
    "priority": "PRI 1",
    "lat": 35.121057,
    "lon": -85.316985,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849762",
+   "sequence": "2026-12-07588",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-06T02:40:40Z",
+   "created": "2026-12-06T01:55:01Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7083 ANNAVIEW LN",
+   "cross": "No Cross Street/CONDRA DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 6",
+   "priority": "PRI 3",
+   "lat": 35.189609,
+   "lon": -85.06497,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -425,32 +555,6 @@
    "notable": false
   },
   {
-   "id": "9849751",
-   "sequence": "2026-12-07577",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-06T02:17:21Z",
-   "created": "2026-12-06T01:42:07Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1215 TUNNEL BLVD",
-   "cross": "HOYT ST/THROUGH ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.043354,
-   "lon": -85.238347,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9849743",
    "sequence": "2026-12-07573",
    "type": "EMS CALL",
@@ -472,32 +576,6 @@
    "priority": "PRI 1",
    "lat": 34.988833,
    "lon": -85.148634,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849696",
-   "sequence": "2026-12-07535",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-06T01:58:42Z",
-   "created": "2026-12-06T01:07:04Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4304 KEMP DR",
-   "cross": "TALLEY RD/HARGRAVES AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.028076,
-   "lon": -85.233684,
    "units": 1,
    "stacked": false,
    "notable": false
