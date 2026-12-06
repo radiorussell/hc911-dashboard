@@ -1,20 +1,46 @@
 {
- "updated": "2026-12-06T01:35:36+00:00",
+ "updated": "2026-12-06T01:40:37+00:00",
  "counts": {
-  "year": 384432,
+  "year": 384441,
   "upstream_day": 0,
-  "day": 1229,
+  "day": 1240,
   "day_basis": "midnight"
  },
- "raw_rows": 31,
+ "raw_rows": 33,
  "incidents": [
   {
-   "id": "9849737",
-   "sequence": "2026-12-07565",
-   "type": "Private Property Tow",
+   "id": "9849745",
+   "sequence": "2026-12-07576",
+   "type": "Noise Complaint",
    "status": "Queued",
-   "status_at": "2026-12-06T01:34:18Z",
-   "created": "2026-12-06T01:34:18Z",
+   "status_at": "2026-12-06T01:39:41Z",
+   "created": "2026-12-06T01:39:29Z",
+   "jurisdiction": "Signal Mountain PD",
+   "agencies": [
+    "Signal Mountain PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "211 DAWN ST",
+   "cross": "ROBIN HOOD TRL/WHIPPOORWILL DR",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN 2 A",
+   "priority": "PRI 3",
+   "lat": 35.117767,
+   "lon": -85.336998,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849747",
+   "sequence": "2026-12-07574",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-06T01:39:18Z",
+   "created": "2026-12-06T01:39:18Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +49,91 @@
    "agency_types": [
     "Law"
    ],
-   "address": "901 E MAIN ST",
-   "cross": "CENTRAL AVE/FAGAN ST",
+   "address": "742 NEIGHBORHOOD RD",
+   "cross": "JULIAN RD/KARR ST",
    "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 0",
-   "lat": 35.031998,
-   "lon": -85.295693,
+   "zone": "C8",
+   "priority": "PRI 3",
+   "lat": 34.988833,
+   "lon": -85.148634,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849748",
+   "sequence": "2026-12-07575",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-06T01:39:18Z",
+   "created": "2026-12-06T01:39:18Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "742 NEIGHBORHOOD RD",
+   "cross": "JULIAN RD/KARR ST",
+   "city": "CHATTANOOGA",
+   "zone": "2101",
+   "priority": "PRI 1",
+   "lat": 34.988833,
+   "lon": -85.148634,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849744",
+   "sequence": "2026-12-07572",
+   "type": "Deceptive Practice",
+   "status": "Queued",
+   "status_at": "2026-12-06T01:39:11Z",
+   "created": "2026-12-06T01:38:47Z",
+   "jurisdiction": "Collegedale PD",
+   "agencies": [
+    "Collegedale PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4462 FORSYTHIA WAY",
+   "cross": "No Cross Street/ILENE CT",
+   "city": "COLLEGEDALE",
+   "zone": "COLLEGEDALE WEST",
+   "priority": "PRI 4",
+   "lat": 35.053114,
+   "lon": -85.075474,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9849743",
+   "sequence": "2026-12-07573",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T01:38:31Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "742 NEIGHBORHOOD RD",
+   "cross": "JULIAN RD/KARR ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 34.988833,
+   "lon": -85.148634,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +194,8 @@
    "id": "9849731",
    "sequence": "2026-12-07560",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-06T01:32:36Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T01:32:31Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -116,8 +220,8 @@
    "id": "9849732",
    "sequence": "2026-12-07562",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-06T01:34:04Z",
+   "status": "Stacked",
+   "status_at": "2026-12-06T01:32:50Z",
    "created": "2026-12-06T01:32:02Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -135,7 +239,7 @@
    "lat": 35.01645,
    "lon": -85.16447,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": true
   },
   {
@@ -212,32 +316,6 @@
    "priority": "PRI 2",
    "lat": 35.082181,
    "lon": -85.187803,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849718",
-   "sequence": "2026-12-07551",
-   "type": "Auto Broken Down",
-   "status": "Enroute",
-   "status_at": "2026-12-06T01:28:13Z",
-   "created": "2026-12-06T01:21:28Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "280 INTERSTATE 75 SB",
-   "cross": "EXIT 2 OFF RAMP SB/EXIT 3 ON RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 4",
-   "lat": 35.012027,
-   "lon": -85.186655,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -350,8 +428,8 @@
    "id": "9849695",
    "sequence": "2026-12-07534",
    "type": "Alarm Vehicle",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T01:37:17Z",
    "created": "2026-12-06T01:06:24Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -576,32 +654,6 @@
    "priority": "PRI 3",
    "lat": 35.004766,
    "lon": -85.328846,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849580",
-   "sequence": "2026-12-07443",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-06T01:04:48Z",
-   "created": "2026-12-06T00:10:07Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2220 HAMILTON PLACE BLVD",
-   "cross": "BAMS DR/PINE GROVE DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.03851,
-   "lon": -85.15428,
    "units": 1,
    "stacked": false,
    "notable": false
