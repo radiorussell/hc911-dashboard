@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-06T03:30:38+00:00",
+ "updated": "2026-12-06T03:35:40+00:00",
  "counts": {
   "year": 384543,
   "upstream_day": 0,
-  "day": 1358,
+  "day": 1362,
   "day_basis": "midnight"
  },
- "raw_rows": 28,
+ "raw_rows": 30,
  "incidents": [
+  {
+   "id": "9849899",
+   "sequence": "2026-12-07698",
+   "type": "Domestic Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-06T03:34:45Z",
+   "created": "2026-12-06T03:34:29Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6102 MARIETTA ST",
+   "cross": "TRUMAN AVE/CASTLEBERRY AVE",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
+   "priority": "PRI 2",
+   "lat": 34.98795,
+   "lon": -85.2148,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9849890",
    "sequence": "2026-12-07694",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-06T03:28:41Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T03:28:00Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -37,9 +63,9 @@
   {
    "id": "9849891",
    "sequence": "2026-12-07693",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-06T03:28:04Z",
+   "type": "Unknown Trouble",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T03:27:50Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -53,7 +79,7 @@
    "cross": "PEMBROOK LN/MURRAY LN",
    "city": "CHATTANOOGA",
    "zone": "C9",
-   "priority": "PRI 3",
+   "priority": "PRI 1",
    "lat": 35.039366,
    "lon": -85.142716,
    "units": 1,
@@ -65,7 +91,7 @@
    "sequence": "2026-12-07692",
    "type": "Unknown Trouble",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-06T03:32:59Z",
    "created": "2026-12-06T03:27:33Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +116,8 @@
    "id": "9849889",
    "sequence": "2026-12-07691",
    "type": "Disorder",
-   "status": "Queued",
-   "status_at": "2026-12-06T03:26:58Z",
+   "status": "On Scene",
+   "status_at": "2026-12-06T03:34:38Z",
    "created": "2026-12-06T03:26:47Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +142,8 @@
    "id": "9849883",
    "sequence": "2026-12-07686",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-06T03:21:32Z",
    "created": "2026-12-06T03:20:58Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -134,6 +160,32 @@
    "priority": "PRI 3",
    "lat": 35.043922,
    "lon": -85.309345,
+   "units": 1,
+   "stacked": true,
+   "notable": false
+  },
+  {
+   "id": "9849881",
+   "sequence": "2026-12-07684",
+   "type": "Noise Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-06T03:31:28Z",
+   "created": "2026-12-06T03:19:37Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1220 KING ST",
+   "cross": "E 11TH ST/MARKET ST",
+   "city": "CHATTANOOGA",
+   "zone": "A9",
+   "priority": "PRI 3",
+   "lat": 35.039973,
+   "lon": -85.307073,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -298,8 +350,8 @@
    "id": "9849859",
    "sequence": "2026-12-07667",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T03:18:20Z",
+   "status": "Transporting",
+   "status_at": "2026-12-06T03:30:43Z",
    "created": "2026-12-06T03:07:20Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -402,8 +454,8 @@
    "id": "9849833",
    "sequence": "2026-12-07647",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T03:07:10Z",
+   "status": "Transporting",
+   "status_at": "2026-12-06T03:35:10Z",
    "created": "2026-12-06T02:47:00Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
