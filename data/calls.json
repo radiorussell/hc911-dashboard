@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-06T19:40:36+00:00",
+ "updated": "2026-12-06T19:45:42+00:00",
  "counts": {
   "year": 385114,
   "upstream_day": 491,
-  "day": 657,
+  "day": 662,
   "day_basis": "midnight"
  },
- "raw_rows": 31,
+ "raw_rows": 35,
  "incidents": [
+  {
+   "id": "9850995",
+   "sequence": "2026-12-08451",
+   "type": "Backup Fire Unit",
+   "status": "Queued",
+   "status_at": "2026-12-06T19:44:07Z",
+   "created": "2026-12-06T19:44:07Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6574 E BRAINERD RD",
+   "cross": "BENHAM DR/PREMIER DR",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 2",
+   "lat": 35.016777,
+   "lon": -85.19147,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9850993",
+   "sequence": "2026-12-08449",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2026-12-06T19:43:42Z",
+   "created": "2026-12-06T19:43:26Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5936 WINDING LN",
+   "cross": "OYLER LN/CHASE MEADOWS CIR",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 2",
+   "lat": 35.150034,
+   "lon": -85.245347,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9850991",
+   "sequence": "2026-12-08448",
+   "type": "Odor Investigate",
+   "status": "Queued",
+   "status_at": "2026-12-06T19:41:32Z",
+   "created": "2026-12-06T19:41:32Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1931 WILKES AVE",
+   "cross": "WREN ST/NELSON RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 5 C",
+   "priority": "PRI 3",
+   "lat": 35.208189,
+   "lon": -85.146469,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9850990",
+   "sequence": "2026-12-08447",
+   "type": "Odor Investigation",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T19:41:12Z",
+   "jurisdiction": "Dallas Bay VFD",
+   "agencies": [
+    "Dallas Bay VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1931 WILKES AVE",
+   "cross": "WREN ST/NELSON RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "DALLAS BAY FD 2",
+   "priority": "PRI 2",
+   "lat": 35.208189,
+   "lon": -85.146469,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9850985",
    "sequence": "2026-12-08446",
@@ -142,8 +246,8 @@
    "id": "9850976",
    "sequence": "2026-12-08441",
    "type": "Missing Endangered",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T19:41:01Z",
    "created": "2026-12-06T19:35:35Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -272,8 +376,8 @@
    "id": "9850967",
    "sequence": "2026-12-08435",
    "type": "Check For A Hazard",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-06T19:31:15Z",
    "created": "2026-12-06T19:30:58Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -291,7 +395,7 @@
    "lat": 35.02575,
    "lon": -85.284129,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -532,8 +636,8 @@
    "id": "9850942",
    "sequence": "2026-12-08417",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T19:29:54Z",
+   "status": "Transporting",
+   "status_at": "2026-12-06T19:41:38Z",
    "created": "2026-12-06T19:18:36Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -585,7 +689,7 @@
    "sequence": "2026-12-08410",
    "type": "Disorder",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-06T19:44:12Z",
    "created": "2026-12-06T19:10:35Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -740,8 +844,8 @@
    "id": "9850719",
    "sequence": "2026-12-08269",
    "type": "Property",
-   "status": "On Scene",
-   "status_at": "2026-12-06T18:40:19Z",
+   "status": "Stacked",
+   "status_at": "2026-12-06T16:47:24Z",
    "created": "2026-12-06T16:47:12Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -759,7 +863,7 @@
    "lat": 35.041886,
    "lon": -85.151679,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
