@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-06T14:50:37+00:00",
+ "updated": "2026-12-06T14:55:37+00:00",
  "counts": {
   "year": 384910,
   "upstream_day": 287,
-  "day": 375,
+  "day": 377,
   "day_basis": "midnight"
  },
- "raw_rows": 25,
+ "raw_rows": 24,
  "incidents": [
+  {
+   "id": "9850559",
+   "sequence": "2026-12-08166",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-06T14:52:25Z",
+   "created": "2026-12-06T14:52:25Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "3812 LERCH ST",
+   "cross": "HILL TOP DR/BELVOIR AVE",
+   "city": "CHATTANOOGA",
+   "zone": "1304 A",
+   "priority": "PRI 2",
+   "lat": 35.015299,
+   "lon": -85.244892,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9850558",
+   "sequence": "2026-12-08165",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T14:50:54Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "3812 LERCH ST",
+   "cross": "HILL TOP DR/BELVOIR AVE",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 11 CH",
+   "priority": "PRI 1",
+   "lat": 35.015299,
+   "lon": -85.244892,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9850557",
    "sequence": "2026-12-08164",
    "type": "Open Door or Window",
-   "status": "Queued",
-   "status_at": "2026-12-06T14:50:00Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T14:49:37Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -38,8 +90,8 @@
    "id": "9850555",
    "sequence": "2026-12-08162",
    "type": "Disorder",
-   "status": "Stacked",
-   "status_at": "2026-12-06T14:42:52Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T14:41:51Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -57,34 +109,8 @@
    "lat": 35.136132,
    "lon": -85.242141,
    "units": 1,
-   "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9850553",
-   "sequence": "2026-12-08160",
-   "type": "Assault EMS Needed",
-   "status": "On Scene",
-   "status_at": "2026-12-06T14:49:35Z",
-   "created": "2026-12-06T14:41:03Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "727 E 11TH ST",
-   "cross": "BALDWIN ST/PEEPLES ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.040477,
-   "lon": -85.299892,
-   "units": 1,
    "stacked": false,
-   "notable": true
+   "notable": false
   },
   {
    "id": "9850554",
@@ -321,63 +347,11 @@
    "notable": true
   },
   {
-   "id": "9850539",
-   "sequence": "2026-12-08149",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": "2026-12-06T14:47:27Z",
-   "created": "2026-12-06T14:34:10Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "306 GLENDALE DR",
-   "cross": "COMBS TRL/MOUNTAIN CREEK RD",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 3",
-   "lat": 35.107228,
-   "lon": -85.327586,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850538",
-   "sequence": "2026-12-08148",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T14:45:59Z",
-   "created": "2026-12-06T14:33:57Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "603 SYLVAN DR",
-   "cross": "BELLE VISTA AVE/BALES CIR",
-   "city": "CHATTANOOGA",
-   "zone": "1506",
-   "priority": "PRI 2",
-   "lat": 35.035088,
-   "lon": -85.239268,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9850537",
    "sequence": "2026-12-08147",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T14:39:52Z",
+   "status": "Transporting",
+   "status_at": "2026-12-06T14:55:29Z",
    "created": "2026-12-06T14:33:27Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
