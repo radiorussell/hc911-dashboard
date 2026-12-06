@@ -1,46 +1,20 @@
 {
- "updated": "2026-12-06T23:30:38+00:00",
+ "updated": "2026-12-06T23:35:37+00:00",
  "counts": {
   "year": 385331,
   "upstream_day": 708,
-  "day": 953,
+  "day": 960,
   "day_basis": "midnight"
  },
- "raw_rows": 22,
+ "raw_rows": 21,
  "incidents": [
   {
-   "id": "9851391",
-   "sequence": "2026-12-08742",
-   "type": "Residential Fire",
+   "id": "9851401",
+   "sequence": "2026-12-08749",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-06T23:29:06Z",
-   "created": "2026-12-06T23:29:06Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1602 E 14TH ST",
-   "cross": "S HOLLY ST/S HICKORY ST",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 2",
-   "lat": 35.028056,
-   "lon": -85.283592,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9851390",
-   "sequence": "2026-12-08741",
-   "type": "Residential Fire",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-06T23:29:00Z",
+   "status_at": "2026-12-06T23:34:05Z",
+   "created": "2026-12-06T23:34:05Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
     "Chattanooga FD"
@@ -49,16 +23,120 @@
    "agency_types": [
     "Fire"
    ],
-   "address": "1602 E 14TH ST",
-   "cross": "S HOLLY ST/S HICKORY ST",
+   "address": "713 MOUNTAIN CREEK RD",
+   "cross": "SIGNAL MOUNTAIN RD/CROSS ST",
    "city": "CHATTANOOGA",
-   "zone": "504",
-   "priority": "PRI 1",
-   "lat": 35.028056,
-   "lon": -85.283592,
+   "zone": "1701 A",
+   "priority": "PRI 2",
+   "lat": 35.099895,
+   "lon": -85.327938,
    "units": 1,
    "stacked": false,
-   "notable": true
+   "notable": false
+  },
+  {
+   "id": "9851399",
+   "sequence": "2026-12-08748",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T23:33:49Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "713 MOUNTAIN CREEK RD",
+   "cross": "SIGNAL MOUNTAIN RD/CROSS ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 06 CH A",
+   "priority": "PRI 1",
+   "lat": 35.099895,
+   "lon": -85.327938,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9851398",
+   "sequence": "2026-12-08747",
+   "type": "Wires Down",
+   "status": "Queued",
+   "status_at": "2026-12-06T23:33:35Z",
+   "created": "2026-12-06T23:33:35Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "BOYLSTON ST / ALBANY ST",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "A4 A",
+   "priority": "PRI 2",
+   "lat": 35.071443,
+   "lon": -85.298657,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9851396",
+   "sequence": "2026-12-08746",
+   "type": "Wires Down",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T23:33:06Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "BOYLSTON ST / ALBANY ST",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "1202 A",
+   "priority": "PRI 2",
+   "lat": 35.071443,
+   "lon": -85.298657,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9851394",
+   "sequence": "2026-12-08744",
+   "type": "AFA Commercial",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T23:31:17Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2110 HAMILTON PLACE BLVD",
+   "cross": "EXIT 4A ON RAMP SB/BAMS DR",
+   "city": "CHATTANOOGA",
+   "zone": "802 B",
+   "priority": "PRI 1",
+   "lat": 35.0341,
+   "lon": -85.156043,
+   "units": 1,
+   "stacked": false,
+   "notable": false
   },
   {
    "id": "9851387",
@@ -90,8 +168,8 @@
    "id": "9851386",
    "sequence": "2026-12-08739",
    "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-06T23:27:33Z",
+   "status": "On Scene",
+   "status_at": "2026-12-06T23:34:52Z",
    "created": "2026-12-06T23:27:24Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -142,8 +220,8 @@
    "id": "9851371",
    "sequence": "2026-12-08733",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-06T23:24:03Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T23:23:29Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -269,32 +347,6 @@
    "notable": false
   },
   {
-   "id": "9851354",
-   "sequence": "2026-12-08719",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": "2026-12-06T23:22:51Z",
-   "created": "2026-12-06T23:10:05Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "805 MERRIMAC CIR",
-   "cross": "CLAREMONT AVE/No Cross Street",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 3",
-   "lat": 35.00666,
-   "lon": -85.257654,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9851344",
    "sequence": "2026-12-08709",
    "type": "EMS CALL",
@@ -342,32 +394,6 @@
    "priority": "PRI 4",
    "lat": 34.990115,
    "lon": -85.20144,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9851299",
-   "sequence": "2026-12-08676",
-   "type": "Harrassing Threats",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-06T22:39:45Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "976 GORGE VIEW LN",
-   "cross": "No Cross Street/N RUNYAN DR",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 3",
-   "lat": 35.108314,
-   "lon": -85.314857,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -477,32 +503,6 @@
    "notable": false
   },
   {
-   "id": "9851209",
-   "sequence": "2026-12-08608",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-06T23:23:29Z",
-   "created": "2026-12-06T21:58:29Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "GRUBB RD / GLENRIDGE LN",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 2",
-   "lat": 35.158028,
-   "lon": -85.247897,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9851172",
    "sequence": "2026-12-08581",
    "type": "EMS CALL",
@@ -524,32 +524,6 @@
    "priority": "PRI 1",
    "lat": 35.045324,
    "lon": -85.261604,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9851146",
-   "sequence": "2026-12-08559",
-   "type": "Shoplifter",
-   "status": "Enroute",
-   "status_at": "2026-12-06T21:21:24Z",
-   "created": "2026-12-06T21:21:24Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2020 GUNBARREL RD",
-   "cross": "GOODWIN RD/LANDRESS DR",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 4",
-   "lat": 35.030081,
-   "lon": -85.153146,
    "units": 1,
    "stacked": false,
    "notable": false
