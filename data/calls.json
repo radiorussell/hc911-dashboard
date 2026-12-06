@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-06T05:10:36+00:00",
+ "updated": "2026-12-06T05:15:36+00:00",
  "counts": {
   "year": 384622,
   "upstream_day": 0,
-  "day": 0,
+  "day": 11,
   "day_basis": "midnight"
  },
- "raw_rows": 15,
+ "raw_rows": 16,
  "incidents": [
+  {
+   "id": "9850032",
+   "sequence": "2026-12-07799",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-06T05:15:25Z",
+   "created": "2026-12-06T05:15:25Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5602 NATIONS RD",
+   "cross": "FARMER RD/MCMAHON RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 8 B",
+   "priority": "PRI 3",
+   "lat": 35.078027,
+   "lon": -85.077707,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9850033",
+   "sequence": "2026-12-07800",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-06T05:15:25Z",
+   "created": "2026-12-06T05:15:25Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5602 NATIONS RD",
+   "cross": "FARMER RD/MCMAHON RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 4 HC E",
+   "priority": "PRI 1",
+   "lat": 35.078027,
+   "lon": -85.077707,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9850031",
+   "sequence": "2026-12-07798",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-06T05:15:25Z",
+   "created": "2026-12-06T05:15:07Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5602 NATIONS RD",
+   "cross": "FARMER RD/MCMAHON RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 05 HC H",
+   "priority": "PRI 1",
+   "lat": 35.078027,
+   "lon": -85.077707,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9850028",
+   "sequence": "2026-12-07796",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-06T05:14:06Z",
+   "created": "2026-12-06T05:13:57Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2000 E 23RD ST",
+   "cross": "S ORCHARD KNOB AVE/S WILLOW ST",
+   "city": "CHATTANOOGA",
+   "zone": "B6A",
+   "priority": "PRI 3",
+   "lat": 35.01856,
+   "lon": -85.28253,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9850019",
    "sequence": "2026-12-07788",
@@ -113,32 +217,6 @@
    "notable": true
   },
   {
-   "id": "9850006",
-   "sequence": "2026-12-07775",
-   "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": "2026-12-06T05:07:42Z",
-   "created": "2026-12-06T04:38:46Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6830 - 7074 HIXSON PIKE",
-   "cross": "FARMSTEAD DR/JACKSON MILL DR",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 3",
-   "lat": 35.16611,
-   "lon": -85.18738,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9850002",
    "sequence": "2026-12-07772",
    "type": "Well Being Check",
@@ -191,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9849972",
-   "sequence": "2026-12-07752",
-   "type": "MVC Injuries",
-   "status": "At Hospital",
-   "status_at": "2026-12-06T04:43:52Z",
-   "created": "2026-12-06T04:14:54Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2101 - 2299 MILNE ST",
-   "cross": "N WILLOW ST/DODSON AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 14 CH",
-   "priority": "PRI 1",
-   "lat": 35.0473,
-   "lon": -85.26493,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9849965",
    "sequence": "2026-12-07749",
    "type": "MVC Unknown Injuries",
@@ -238,32 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.064906,
    "lon": -85.3183,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849950",
-   "sequence": "2026-12-07737",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-06T04:43:28Z",
-   "created": "2026-12-06T04:05:36Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "707 E 48TH ST",
-   "cross": "WILSON RD/JEFFERY LN",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 34.993183,
-   "lon": -85.306715,
    "units": 1,
    "stacked": false,
    "notable": false
