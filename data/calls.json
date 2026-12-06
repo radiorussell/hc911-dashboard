@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-06T21:05:38+00:00",
+ "updated": "2026-12-06T21:10:38+00:00",
  "counts": {
-  "year": 385179,
-  "upstream_day": 556,
-  "day": 754,
+  "year": 385189,
+  "upstream_day": 566,
+  "day": 760,
   "day_basis": "midnight"
  },
- "raw_rows": 28,
+ "raw_rows": 30,
  "incidents": [
+  {
+   "id": "9851135",
+   "sequence": "2026-12-08549",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-06T21:09:43Z",
+   "created": "2026-12-06T21:09:19Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3410 AMNICOLA HWY",
+   "cross": "RIVERPORT RD/JUDD RD",
+   "city": "CHATTANOOGA",
+   "zone": "B1 A",
+   "priority": "PRI 3",
+   "lat": 35.081783,
+   "lon": -85.26321,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9851133",
+   "sequence": "2026-12-08546",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-06T21:07:52Z",
+   "created": "2026-12-06T21:07:52Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1401 MUELLER AVE",
+   "cross": "No Cross Street/N HAWTHORNE ST",
+   "city": "CHATTANOOGA",
+   "zone": "B1 A",
+   "priority": "PRI 3",
+   "lat": 35.085769,
+   "lon": -85.255206,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9851134",
+   "sequence": "2026-12-08547",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T21:07:52Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1401 MUELLER AVE",
+   "cross": "No Cross Street/N HAWTHORNE ST",
+   "city": "CHATTANOOGA",
+   "zone": "1003",
+   "priority": "PRI 1",
+   "lat": 35.085769,
+   "lon": -85.255206,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9851132",
+   "sequence": "2026-12-08545",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T21:07:29Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1401 MUELLER AVE",
+   "cross": "No Cross Street/N HAWTHORNE ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 14 CH",
+   "priority": "PRI 1",
+   "lat": 35.085769,
+   "lon": -85.255206,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9851128",
    "sequence": "2026-12-08542",
@@ -64,8 +168,8 @@
    "id": "9851125",
    "sequence": "2026-12-08541",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-06T21:05:23Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T21:04:35Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -194,8 +298,8 @@
    "id": "9851112",
    "sequence": "2026-12-08532",
    "type": "Check For A Hazard",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T21:08:59Z",
    "created": "2026-12-06T20:48:19Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -264,32 +368,6 @@
    "priority": "PRI 2",
    "lat": 35.411598,
    "lon": -85.07318,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9851099",
-   "sequence": "2026-12-08521",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-06T20:41:24Z",
-   "created": "2026-12-06T20:41:08Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1800 GREENWOOD RD",
-   "cross": "GENEAL LN/EMMA KATE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 2",
-   "lat": 35.056309,
-   "lon": -85.241216,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -543,13 +621,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "3604 BRAINERD RD",
-   "cross": "S GERMANTOWN RD/ORIOLE DR",
+   "address": "605 TUNNEL BLVD",
+   "cross": "MAY ST/SHALLOWFORD RD",
    "city": "CHATTANOOGA",
    "zone": "C2",
    "priority": "PRI 3",
-   "lat": 35.023303,
-   "lon": -85.245707,
+   "lat": 35.037171,
+   "lon": -85.240979,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -628,32 +706,6 @@
    "priority": "PRI 3",
    "lat": 35.004129,
    "lon": -85.218901,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850983",
-   "sequence": "2026-12-08443",
-   "type": "Deceptive Practice",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-06T19:39:15Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2289 GUNBARREL RD",
-   "cross": "COMMONS BLVD/SHALLOWFORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 4",
-   "lat": 35.040129,
-   "lon": -85.150941,
    "units": 1,
    "stacked": false,
    "notable": false
