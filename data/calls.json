@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-06T17:35:37+00:00",
+ "updated": "2026-12-06T17:40:37+00:00",
  "counts": {
-  "year": 385020,
-  "upstream_day": 397,
-  "day": 544,
+  "year": 385029,
+  "upstream_day": 406,
+  "day": 546,
   "day_basis": "midnight"
  },
- "raw_rows": 29,
+ "raw_rows": 25,
  "incidents": [
+  {
+   "id": "9850816",
+   "sequence": "2026-12-08335",
+   "type": "CON Transport",
+   "status": "Queued",
+   "status_at": "2026-12-06T17:39:16Z",
+   "created": "2026-12-06T17:39:02Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "975 E 3RD ST",
+   "cross": "HAMPTON ST/WIEHL ST",
+   "city": "CHATTANOOGA",
+   "zone": "A8",
+   "priority": "PRI 3",
+   "lat": 35.048719,
+   "lon": -85.290431,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9850809",
    "sequence": "2026-12-08333",
    "type": "Fire Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-06T17:35:02Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T17:34:33Z",
    "jurisdiction": "East Ridge FD",
    "agencies": [
@@ -35,63 +61,11 @@
    "notable": true
   },
   {
-   "id": "9850805",
-   "sequence": "2026-12-08330",
-   "type": "Residential Fire",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-06T17:32:34Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1810 WHEELER AVE",
-   "cross": "OLIVE ST/GILBERT ST",
-   "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 2",
-   "lat": 35.056148,
-   "lon": -85.25499,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9850804",
-   "sequence": "2026-12-08331",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-06T17:32:59Z",
-   "created": "2026-12-06T17:32:16Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "MCCALLIE FERRY RD / MAY RD",
-   "cross": "",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 7",
-   "priority": "PRI 2",
-   "lat": 35.340238,
-   "lon": -85.095909,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9850803",
    "sequence": "2026-12-08329",
    "type": "Residential Fire",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T17:35:54Z",
    "created": "2026-12-06T17:31:50Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -116,8 +90,8 @@
    "id": "9850801",
    "sequence": "2026-12-08328",
    "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-06T17:30:35Z",
+   "status": "Enroute",
+   "status_at": "2026-12-06T17:39:07Z",
    "created": "2026-12-06T17:30:29Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -217,32 +191,6 @@
    "notable": false
   },
   {
-   "id": "9850794",
-   "sequence": "2026-12-08321",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-06T17:25:25Z",
-   "created": "2026-12-06T17:25:25Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "804 N HOLTZCLAW AVE",
-   "cross": "CITICO AVE/WILSON ST",
-   "city": "CHATTANOOGA",
-   "zone": "401",
-   "priority": "PRI 2",
-   "lat": 35.049199,
-   "lon": -85.275837,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9850793",
    "sequence": "2026-12-08323",
    "type": "Check For A Hazard",
@@ -272,8 +220,8 @@
    "id": "9850791",
    "sequence": "2026-12-08320",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T17:31:20Z",
+   "status": "Transporting",
+   "status_at": "2026-12-06T17:39:37Z",
    "created": "2026-12-06T17:25:01Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -314,8 +262,8 @@
    "city": "CHATTANOOGA",
    "zone": "",
    "priority": "PRI 2",
-   "lat": 35.056516,
-   "lon": -85.406459,
+   "lat": 35.056509,
+   "lon": -85.406455,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -347,37 +295,11 @@
    "notable": false
   },
   {
-   "id": "9850784",
-   "sequence": "2026-12-08316",
-   "type": "Auto Broken Down Road",
-   "status": "On Scene",
-   "status_at": "2026-12-06T17:28:47Z",
-   "created": "2026-12-06T17:20:07Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4496 W RD",
-   "cross": "SEAGLE DR/E BROW RD",
-   "city": "WALDEN",
-   "zone": "WEST 2 WALDEN",
-   "priority": "PRI 2",
-   "lat": 35.144283,
-   "lon": -85.315663,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9850776",
    "sequence": "2026-12-08310",
-   "type": "Robbery Of Person",
-   "status": "Enroute",
-   "status_at": null,
+   "type": "Disorder",
+   "status": "On Scene",
+   "status_at": "2026-12-06T17:38:35Z",
    "created": "2026-12-06T17:16:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -391,12 +313,12 @@
    "cross": "SPRING CREEK RD/EASTGATE LOOP",
    "city": "CHATTANOOGA",
    "zone": "C3 A",
-   "priority": "PRI 1",
+   "priority": "PRI 3",
    "lat": 35.010725,
    "lon": -85.219474,
    "units": 1,
    "stacked": false,
-   "notable": true
+   "notable": false
   },
   {
    "id": "9850768",
@@ -555,32 +477,6 @@
    "notable": false
   },
   {
-   "id": "9850687",
-   "sequence": "2026-12-08252",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-06T16:33:44Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "345 BROAD ST",
-   "cross": "W 3RD ST/W 4TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 4",
-   "lat": 35.05286,
-   "lon": -85.311039,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9850685",
    "sequence": "2026-12-08247",
    "type": "Domestic Disorder",
@@ -636,8 +532,8 @@
    "id": "9850662",
    "sequence": "2026-12-08229",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-06T16:56:49Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-06T17:36:57Z",
    "created": "2026-12-06T16:17:02Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
