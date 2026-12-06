@@ -1,19 +1,97 @@
 {
- "updated": "2026-12-06T12:30:38+00:00",
+ "updated": "2026-12-06T12:35:36+00:00",
  "counts": {
   "year": 384840,
   "upstream_day": 217,
-  "day": 287,
+  "day": 292,
   "day_basis": "midnight"
  },
- "raw_rows": 22,
+ "raw_rows": 20,
  "incidents": [
+  {
+   "id": "9850447",
+   "sequence": "2026-12-08081",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T12:32:31Z",
+   "jurisdiction": "Highway 58 VFD",
+   "agencies": [
+    "Highway 58 VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "6271 MORNING GLORY DR",
+   "cross": "BRYAN RD/KEVIN LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 2",
+   "priority": "PRI 1",
+   "lat": 35.191191,
+   "lon": -85.086714,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9850446",
+   "sequence": "2026-12-08080",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-06T12:32:31Z",
+   "created": "2026-12-06T12:32:31Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6271 MORNING GLORY DR",
+   "cross": "BRYAN RD/KEVIN LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 6",
+   "priority": "PRI 3",
+   "lat": 35.191191,
+   "lon": -85.086714,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9850445",
+   "sequence": "2026-12-08079",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T12:32:15Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "6271 MORNING GLORY DR",
+   "cross": "BRYAN RD/KEVIN LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 01 HC",
+   "priority": "PRI 1",
+   "lat": 35.191191,
+   "lon": -85.086714,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9850440",
    "sequence": "2026-12-08076",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-06T12:34:41Z",
    "created": "2026-12-06T12:25:50Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +194,8 @@
    "id": "9850435",
    "sequence": "2026-12-08071",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T12:33:33Z",
    "created": "2026-12-06T12:21:05Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -137,58 +215,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9850434",
-   "sequence": "2026-12-08069",
-   "type": "Fire Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-06T12:20:23Z",
-   "created": "2026-12-06T12:20:23Z",
-   "jurisdiction": "Signal Mountain PD",
-   "agencies": [
-    "Signal Mountain PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1006 CROWN POINT RD E",
-   "cross": "ECHO WAY/HATHAWAY DR",
-   "city": "SIGNAL MOUNTAIN",
-   "zone": "SIGNAL MOUNTAIN 1",
-   "priority": "PRI 3",
-   "lat": 35.136966,
-   "lon": -85.338786,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9850433",
-   "sequence": "2026-12-08068",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-06T12:25:43Z",
-   "created": "2026-12-06T12:20:09Z",
-   "jurisdiction": "Signal Mountain FD",
-   "agencies": [
-    "Signal Mountain FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1006 CROWN POINT RD E",
-   "cross": "ECHO WAY/HATHAWAY DR",
-   "city": "SIGNAL MOUNTAIN",
-   "zone": "SIGNAL MOUNTAIN FD 1",
-   "priority": "PRI 3",
-   "lat": 35.136966,
-   "lon": -85.338786,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9850432",
@@ -221,7 +247,7 @@
    "sequence": "2026-12-08067",
    "type": "Unknown Trouble",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-06T12:32:17Z",
    "created": "2026-12-06T12:16:11Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -238,32 +264,6 @@
    "priority": "PRI 1",
    "lat": 35.02649,
    "lon": -85.273219,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850427",
-   "sequence": "2026-12-08064",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T12:23:35Z",
-   "created": "2026-12-06T12:09:48Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7301 E BRAINERD RD",
-   "cross": "KENMOOR DR/GUNBARREL RD",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 3",
-   "lat": 35.016271,
-   "lon": -85.163561,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -298,8 +298,8 @@
    "id": "9850422",
    "sequence": "2026-12-08063",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T12:20:27Z",
+   "status": "Transporting",
+   "status_at": "2026-12-06T12:34:36Z",
    "created": "2026-12-06T12:09:19Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -451,32 +451,6 @@
    "notable": false
   },
   {
-   "id": "9850388",
-   "sequence": "2026-12-08046",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T11:53:14Z",
-   "created": "2026-12-06T11:46:31Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2727 ROSSVILLE BLVD",
-   "cross": "E 27TH ST/E 28TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B7A",
-   "priority": "PRI 1",
-   "lat": 35.015639,
-   "lon": -85.293809,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9850387",
    "sequence": "2026-12-08045",
    "type": "Domestic Disorder",
@@ -550,32 +524,6 @@
    "priority": "PRI 1",
    "lat": 35.164582,
    "lon": -85.242041,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850350",
-   "sequence": "2026-12-08020",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-06T12:10:59Z",
-   "created": "2026-12-06T10:59:01Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5216 ALABAMA RD",
-   "cross": "BATES RD/LAKE HOUSE LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 05 HC C",
-   "priority": "PRI 1",
-   "lat": 35.031001,
-   "lon": -84.997169,
    "units": 1,
    "stacked": false,
    "notable": false
