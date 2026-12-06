@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-06T13:00:37+00:00",
+ "updated": "2026-12-06T13:05:36+00:00",
  "counts": {
   "year": 384850,
   "upstream_day": 227,
-  "day": 305,
+  "day": 308,
   "day_basis": "midnight"
  },
  "raw_rows": 16,
  "incidents": [
+  {
+   "id": "9850471",
+   "sequence": "2026-12-08097",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-06T13:05:34Z",
+   "created": "2026-12-06T13:05:34Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "825 RUNYAN DR",
+   "cross": "MUNDY ST/N RUNYAN DR",
+   "city": "CHATTANOOGA",
+   "zone": "1701 A",
+   "priority": "PRI 2",
+   "lat": 35.101687,
+   "lon": -85.321286,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9850470",
+   "sequence": "2026-12-08096",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-06T13:05:34Z",
+   "created": "2026-12-06T13:04:54Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "825 RUNYAN DR",
+   "cross": "MUNDY ST/N RUNYAN DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 06 CH A",
+   "priority": "PRI 1",
+   "lat": 35.101687,
+   "lon": -85.321286,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9850469",
+   "sequence": "2026-12-08095",
+   "type": "Theft From a Vehicle",
+   "status": "Queued",
+   "status_at": "2026-12-06T13:03:13Z",
+   "created": "2026-12-06T13:01:51Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5862 GRUBB RD",
+   "cross": "WOOD GROVE CIR/THURMAN LN",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 4",
+   "lat": 35.156965,
+   "lon": -85.245666,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9850467",
    "sequence": "2026-12-08094",
@@ -139,37 +217,11 @@
    "notable": false
   },
   {
-   "id": "9850446",
-   "sequence": "2026-12-08080",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-06T12:32:31Z",
-   "created": "2026-12-06T12:32:31Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6271 MORNING GLORY DR",
-   "cross": "BRYAN RD/KEVIN LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 6",
-   "priority": "PRI 3",
-   "lat": 35.191191,
-   "lon": -85.086714,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9850445",
    "sequence": "2026-12-08079",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T12:52:46Z",
+   "status": "Transporting",
+   "status_at": "2026-12-06T13:02:03Z",
    "created": "2026-12-06T12:32:15Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -194,8 +246,8 @@
    "id": "9850439",
    "sequence": "2026-12-08075",
    "type": "Theft From a Vehicle",
-   "status": "Stacked",
-   "status_at": "2026-12-06T12:23:33Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T12:23:33Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -213,7 +265,7 @@
    "lat": 35.045617,
    "lon": -85.257789,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -238,32 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.03064,
    "lon": -85.183996,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850432",
-   "sequence": "2026-12-08070",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-06T12:52:01Z",
-   "created": "2026-12-06T12:19:43Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "11 - 19 EXIT 178A OFF RAMP EB",
-   "cross": "EXIT BROAD ST OFF RAMP SB/BROAD ST",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 3",
-   "lat": 35.030509,
-   "lon": -85.31568,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -342,32 +368,6 @@
    "priority": "PRI 4",
    "lat": 35.043676,
    "lon": -85.30225,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850414",
-   "sequence": "2026-12-08060",
-   "type": "Property",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-06T12:06:51Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2525 DE SALES AVE",
-   "cross": "PARKWOOD AVE/KILMER ST",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 4",
-   "lat": 35.041701,
-   "lon": -85.260662,
    "units": 1,
    "stacked": false,
    "notable": false
