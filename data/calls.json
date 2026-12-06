@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-06T01:10:38+00:00",
+ "updated": "2026-12-06T01:15:36+00:00",
  "counts": {
   "year": 384414,
   "upstream_day": 0,
-  "day": 1203,
+  "day": 1204,
   "day_basis": "midnight"
  },
- "raw_rows": 44,
+ "raw_rows": 42,
  "incidents": [
+  {
+   "id": "9849701",
+   "sequence": "2026-12-07540",
+   "type": "Well Being Check",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T01:11:15Z",
+   "jurisdiction": "Signal Mountain PD",
+   "agencies": [
+    "Signal Mountain PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "211 DAWN ST",
+   "cross": "ROBIN HOOD TRL/WHIPPOORWILL DR",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN 2 A",
+   "priority": "PRI 3",
+   "lat": 35.117767,
+   "lon": -85.336998,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9849700",
    "sequence": "2026-12-07539",
@@ -38,8 +64,8 @@
    "id": "9849699",
    "sequence": "2026-12-07538",
    "type": "Property",
-   "status": "Queued",
-   "status_at": "2026-12-06T01:09:02Z",
+   "status": "Enroute",
+   "status_at": "2026-12-06T01:11:58Z",
    "created": "2026-12-06T01:09:02Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -64,8 +90,8 @@
    "id": "9849698",
    "sequence": "2026-12-07537",
    "type": "Burglary",
-   "status": "Queued",
-   "status_at": "2026-12-06T01:08:49Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T01:08:20Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -160,32 +186,6 @@
    "priority": "PRI 3",
    "lat": 35.210751,
    "lon": -85.121394,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849691",
-   "sequence": "2026-12-07533",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-06T01:05:42Z",
-   "created": "2026-12-06T01:05:01Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "FOUNTAIN AVE / BELVOIR AVE",
-   "cross": "",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 2",
-   "lat": 35.004551,
-   "lon": -85.244603,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -376,8 +376,8 @@
    "id": "9849672",
    "sequence": "2026-12-07515",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T01:05:59Z",
+   "status": "Transporting",
+   "status_at": "2026-12-06T01:15:03Z",
    "created": "2026-12-06T00:53:22Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -711,32 +711,6 @@
    "notable": false
   },
   {
-   "id": "9849627",
-   "sequence": "2026-12-07480",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-06T00:30:49Z",
-   "created": "2026-12-06T00:26:57Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "VALLEYWOOD DR / MIDDLE VALLEY RD",
-   "cross": "",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 3 B",
-   "priority": "PRI 3",
-   "lat": 35.181525,
-   "lon": -85.196688,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9849619",
    "sequence": "2026-12-07471",
    "type": "Assault Delayed",
@@ -766,8 +740,8 @@
    "id": "9849621",
    "sequence": "2026-12-07472",
    "type": "Theft From a Vehicle",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T01:13:05Z",
    "created": "2026-12-06T00:23:03Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -836,32 +810,6 @@
    "priority": "PRI 3",
    "lat": 34.999394,
    "lon": -85.09552,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9849582",
-   "sequence": "2026-12-07455",
-   "type": "Miscellaneous Complaint",
-   "status": "Enroute",
-   "status_at": "2026-12-06T01:00:59Z",
-   "created": "2026-12-06T00:14:35Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5010 16TH AVE",
-   "cross": "E 50TH ST/E 51ST ST",
-   "city": "CHATTANOOGA",
-   "zone": "B9",
-   "priority": "PRI 4",
-   "lat": 34.984991,
-   "lon": -85.282047,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -948,8 +896,8 @@
    "id": "9849571",
    "sequence": "2026-12-07436",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-06T00:49:15Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-06T01:15:30Z",
    "created": "2026-12-06T00:06:05Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
