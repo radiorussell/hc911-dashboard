@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T13:05:36+00:00",
+ "updated": "2026-12-06T13:10:36+00:00",
  "counts": {
-  "year": 384850,
-  "upstream_day": 227,
+  "year": 384855,
+  "upstream_day": 232,
   "day": 308,
   "day_basis": "midnight"
  },
- "raw_rows": 16,
+ "raw_rows": 14,
  "incidents": [
   {
    "id": "9850471",
@@ -38,8 +38,8 @@
    "id": "9850470",
    "sequence": "2026-12-08096",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-06T13:05:34Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T13:04:54Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -64,8 +64,8 @@
    "id": "9850469",
    "sequence": "2026-12-08095",
    "type": "Theft From a Vehicle",
-   "status": "Queued",
-   "status_at": "2026-12-06T13:03:13Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T13:01:51Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,7 +90,7 @@
    "id": "9850467",
    "sequence": "2026-12-08094",
    "type": "Theft From a Vehicle",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-06T13:00:33Z",
    "created": "2026-12-06T13:00:33Z",
    "jurisdiction": "Chattanooga PD",
@@ -109,7 +109,7 @@
    "lat": 35.041701,
    "lon": -85.260662,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -168,8 +168,8 @@
    "id": "9850464",
    "sequence": "2026-12-08092",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T13:06:02Z",
    "created": "2026-12-06T12:57:45Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -194,8 +194,8 @@
    "id": "9850462",
    "sequence": "2026-12-08090",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T13:10:17Z",
    "created": "2026-12-06T12:57:14Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -295,32 +295,6 @@
    "notable": false
   },
   {
-   "id": "9850431",
-   "sequence": "2026-12-08067",
-   "type": "Unknown Trouble",
-   "status": "Enroute",
-   "status_at": "2026-12-06T12:32:17Z",
-   "created": "2026-12-06T12:16:11Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2214 E 12TH ST",
-   "cross": "S KELLEY ST/S LYERLY ST",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 1",
-   "lat": 35.02649,
-   "lon": -85.273219,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9850422",
    "sequence": "2026-12-08063",
    "type": "EMS CALL",
@@ -368,32 +342,6 @@
    "priority": "PRI 4",
    "lat": 35.043676,
    "lon": -85.30225,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850392",
-   "sequence": "2026-12-08049",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-06T12:22:35Z",
-   "created": "2026-12-06T11:49:41Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1936 IGOU CROSSING DR",
-   "cross": "IGOU GAP RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.025521,
-   "lon": -85.148485,
    "units": 1,
    "stacked": false,
    "notable": false
