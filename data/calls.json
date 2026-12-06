@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-06T16:55:38+00:00",
+ "updated": "2026-12-06T17:00:38+00:00",
  "counts": {
-  "year": 384987,
-  "upstream_day": 364,
-  "day": 494,
+  "year": 384997,
+  "upstream_day": 374,
+  "day": 500,
   "day_basis": "midnight"
  },
- "raw_rows": 40,
+ "raw_rows": 33,
  "incidents": [
+  {
+   "id": "9850748",
+   "sequence": "2026-12-08289",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2026-12-06T17:00:26Z",
+   "created": "2026-12-06T17:00:00Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6001 - 6199 SNOW HILL RD",
+   "cross": "MITCHELL MILL RD/AMOS RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 8 A",
+   "priority": "PRI 2",
+   "lat": 35.094709,
+   "lon": -85.063899,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9850747",
+   "sequence": "2026-12-08288",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2026-12-06T16:59:54Z",
+   "created": "2026-12-06T16:58:59Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6123 MOUNTAIN VIEW RD",
+   "cross": "SNOW HILL RD/AMOS RD",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 2",
+   "lat": 35.093487,
+   "lon": -85.06273,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9850741",
    "sequence": "2026-12-08283",
@@ -61,32 +113,6 @@
    "notable": false
   },
   {
-   "id": "9850736",
-   "sequence": "2026-12-08281",
-   "type": "Animal Call",
-   "status": "Queued",
-   "status_at": "2026-12-06T16:54:24Z",
-   "created": "2026-12-06T16:53:08Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1305 JOHN ROSS RD",
-   "cross": "COLEMAN CIR/EDWARDS TER",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 4",
-   "lat": 34.993005,
-   "lon": -85.261069,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9850735",
    "sequence": "2026-12-08278",
    "type": "Well Being Check",
@@ -113,32 +139,6 @@
    "notable": false
   },
   {
-   "id": "9850733",
-   "sequence": "2026-12-08277",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-06T16:52:11Z",
-   "created": "2026-12-06T16:51:59Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5958 SNOW HILL RD",
-   "cross": "MOUNTAIN VIEW RD/MITCHELL MILL RD",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 2",
-   "lat": 35.090978,
-   "lon": -85.064975,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9850734",
    "sequence": "2026-12-08276",
    "type": "Alarm Distress",
@@ -160,58 +160,6 @@
    "priority": "PRI 2",
    "lat": 35.000554,
    "lon": -85.15494,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850727",
-   "sequence": "2026-12-08272",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T16:54:29Z",
-   "created": "2026-12-06T16:47:53Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "316 N HIGHLAND PARK AVE",
-   "cross": "E 5TH ST/E 3RD ST",
-   "city": "CHATTANOOGA",
-   "zone": "501",
-   "priority": "PRI 2",
-   "lat": 35.042053,
-   "lon": -85.278236,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850720",
-   "sequence": "2026-12-08270",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-06T16:47:29Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "316 N HIGHLAND PARK AVE",
-   "cross": "E 5TH ST/E 3RD ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.042053,
-   "lon": -85.278236,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -298,8 +246,8 @@
    "id": "9850712",
    "sequence": "2026-12-08265",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T16:55:42Z",
    "created": "2026-12-06T16:45:14Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -517,13 +465,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "6715 WATER ACRES RD",
-   "cross": "SHIRLEY POND RD/No Cross Street",
+   "address": "6700 SHIRLEY POND RD",
+   "cross": "WATER ACRES RD/RAMSEY ACRES RD",
    "city": "HAMILTON COUNTY",
    "zone": "EAST 5",
    "priority": "PRI 4",
-   "lat": 35.173175,
-   "lon": -85.091233,
+   "lat": 35.1738,
+   "lon": -85.089319,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -555,63 +503,11 @@
    "notable": false
   },
   {
-   "id": "9850664",
-   "sequence": "2026-12-08230",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-06T16:17:27Z",
-   "created": "2026-12-06T16:17:27Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8211 SMITH RD",
-   "cross": "MEADOWVIEW RD/OOLTEWAH GEORGETOWN RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 7",
-   "priority": "PRI 3",
-   "lat": 35.235872,
-   "lon": -84.996257,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850665",
-   "sequence": "2026-12-08231",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T16:26:23Z",
-   "created": "2026-12-06T16:17:27Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "8211 SMITH RD",
-   "cross": "MEADOWVIEW RD/OOLTEWAH GEORGETOWN RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 4",
-   "priority": "PRI 1",
-   "lat": 35.235872,
-   "lon": -84.996257,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9850662",
    "sequence": "2026-12-08229",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T16:23:34Z",
+   "status": "Transporting",
+   "status_at": "2026-12-06T16:56:49Z",
    "created": "2026-12-06T16:17:02Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -636,8 +532,8 @@
    "id": "9850656",
    "sequence": "2026-12-08225",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-06T16:40:22Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-06T16:57:08Z",
    "created": "2026-12-06T16:14:45Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -654,32 +550,6 @@
    "priority": "PRI 1",
    "lat": 35.182362,
    "lon": -85.216813,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850655",
-   "sequence": "2026-12-08224",
-   "type": "Theft",
-   "status": "On Scene",
-   "status_at": "2026-12-06T16:30:53Z",
-   "created": "2026-12-06T16:13:16Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "190 ATOMIC RDG",
-   "cross": "SHERIDAN AVE/No Cross Street",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 4",
-   "lat": 35.018435,
-   "lon": -85.261988,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -815,32 +685,6 @@
    "notable": false
   },
   {
-   "id": "9850568",
-   "sequence": "2026-12-08171",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-06T15:59:09Z",
-   "created": "2026-12-06T15:01:43Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7719 STANDIFER GAP RD",
-   "cross": "APPLEBROOK LN/AMSTERDAM LN",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.047509,
-   "lon": -85.129732,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9850548",
    "sequence": "2026-12-08155",
    "type": "Assault EMS Needed",
@@ -917,32 +761,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9850529",
-   "sequence": "2026-12-08141",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-06T15:10:46Z",
-   "created": "2026-12-06T14:17:22Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4332 LAKESHORE LN",
-   "cross": "LAKE RESORT TER/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.108358,
-   "lon": -85.20925,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9850523",
