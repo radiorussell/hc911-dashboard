@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-06T21:15:38+00:00",
+ "updated": "2026-12-06T21:20:43+00:00",
  "counts": {
-  "year": 385189,
-  "upstream_day": 566,
-  "day": 766,
+  "year": 385198,
+  "upstream_day": 575,
+  "day": 769,
   "day_basis": "midnight"
  },
- "raw_rows": 32,
+ "raw_rows": 26,
  "incidents": [
+  {
+   "id": "9851144",
+   "sequence": "2026-12-08558",
+   "type": "AFA Residential",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T21:16:58Z",
+   "jurisdiction": "Soddy Daisy FD",
+   "agencies": [
+    "Soddy Daisy FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "10101 LOVELL RD",
+   "cross": "PONDEROSA DR/LOVELADY RD",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY FD 1",
+   "priority": "PRI 1",
+   "lat": 35.243948,
+   "lon": -85.1629,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9851142",
    "sequence": "2026-12-08555",
@@ -38,8 +64,8 @@
    "id": "9851141",
    "sequence": "2026-12-08554",
    "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-06T21:12:30Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T21:12:27Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -56,32 +82,6 @@
    "priority": "PRI 3",
    "lat": 35.236855,
    "lon": -85.025898,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9851138",
-   "sequence": "2026-12-08553",
-   "type": "MVC Unknown Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-06T21:12:27Z",
-   "created": "2026-12-06T21:12:12Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "10 - 29 INTERSTATE 75 NB",
-   "cross": "EXIT 1 OFF RAMP NB/EXIT 1A ON RAMP NB",
-   "city": "EAST RIDGE",
-   "zone": "ERPD EAST",
-   "priority": "PRI 1",
-   "lat": 34.986814,
-   "lon": -85.201835,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -116,8 +116,8 @@
    "id": "9851136",
    "sequence": "2026-12-08550",
    "type": "Brush Fire",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T21:20:37Z",
    "created": "2026-12-06T21:10:32Z",
    "jurisdiction": "Soddy Daisy FD",
    "agencies": [
@@ -191,37 +191,11 @@
    "notable": false
   },
   {
-   "id": "9851134",
-   "sequence": "2026-12-08547",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-06T21:07:52Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1401 MUELLER AVE",
-   "cross": "No Cross Street/N HAWTHORNE ST",
-   "city": "CHATTANOOGA",
-   "zone": "1003",
-   "priority": "PRI 1",
-   "lat": 35.085769,
-   "lon": -85.255206,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9851132",
    "sequence": "2026-12-08545",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T21:16:50Z",
    "created": "2026-12-06T21:07:29Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -238,32 +212,6 @@
    "priority": "PRI 1",
    "lat": 35.085769,
    "lon": -85.255206,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9851128",
-   "sequence": "2026-12-08542",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-06T21:05:23Z",
-   "created": "2026-12-06T21:05:23Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5911 SNOW HILL RD",
-   "cross": "MOUNTAIN VIEW RD/MITCHELL MILL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 8 A",
-   "priority": "PRI 3",
-   "lat": 35.09006,
-   "lon": -85.066629,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -402,7 +350,7 @@
    "id": "9851114",
    "sequence": "2026-12-08533",
    "type": "Deceptive Practice",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-06T20:51:55Z",
    "created": "2026-12-06T20:51:55Z",
    "jurisdiction": "Chattanooga PD",
@@ -421,7 +369,7 @@
    "lat": 35.008704,
    "lon": -85.156033,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -531,7 +479,7 @@
   {
    "id": "9851085",
    "sequence": "2026-12-08514",
-   "type": "Auto Theft",
+   "type": "Miscellaneous Complaint",
    "status": "Enroute",
    "status_at": null,
    "created": "2026-12-06T20:35:23Z",
@@ -584,8 +532,8 @@
    "id": "9851056",
    "sequence": "2026-12-08505",
    "type": "Check For A Hazard",
-   "status": "On Scene",
-   "status_at": "2026-12-06T20:37:49Z",
+   "status": "Stacked",
+   "status_at": "2026-12-06T20:27:26Z",
    "created": "2026-12-06T20:26:58Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -603,119 +551,15 @@
    "lat": 35.18999,
    "lon": -85.067888,
    "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9851068",
-   "sequence": "2026-12-08504",
-   "type": "Assault Delayed",
-   "status": "On Scene",
-   "status_at": "2026-12-06T20:45:54Z",
-   "created": "2026-12-06T20:24:48Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "260 WATER ST",
-   "cross": "KIRKLAND AVE/HIGHLAND AVE",
-   "city": "CHATTANOOGA",
-   "zone": "A11",
-   "priority": "PRI 4",
-   "lat": 35.006988,
-   "lon": -85.312948,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9851062",
-   "sequence": "2026-12-08493",
-   "type": "Supplemental Reports",
-   "status": "Enroute",
-   "status_at": "2026-12-06T20:26:20Z",
-   "created": "2026-12-06T20:22:12Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "190 ATOMIC RDG",
-   "cross": "SHERIDAN AVE/No Cross Street",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 4",
-   "lat": 35.018435,
-   "lon": -85.261988,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9851058",
-   "sequence": "2026-12-08490",
-   "type": "Assault PD Only",
-   "status": "Enroute",
-   "status_at": "2026-12-06T20:29:12Z",
-   "created": "2026-12-06T20:17:36Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "605 TUNNEL BLVD",
-   "cross": "MAY ST/SHALLOWFORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 3",
-   "lat": 35.037171,
-   "lon": -85.240979,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9851048",
-   "sequence": "2026-12-08482",
-   "type": "Check For A Hazard",
-   "status": "Enroute",
-   "status_at": "2026-12-06T20:27:35Z",
-   "created": "2026-12-06T20:07:22Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2000 DODSON AVE",
-   "cross": "CURTIS ST/INFANTRY RD",
-   "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 2",
-   "lat": 35.059421,
-   "lon": -85.256588,
-   "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
    "id": "9851020",
    "sequence": "2026-12-08466",
    "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-06T19:56:34Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T19:56:25Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
