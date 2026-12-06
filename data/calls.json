@@ -1,46 +1,20 @@
 {
- "updated": "2026-12-06T06:25:40+00:00",
+ "updated": "2026-12-06T06:30:36+00:00",
  "counts": {
-  "year": 384663,
-  "upstream_day": 41,
-  "day": 66,
+  "year": 384669,
+  "upstream_day": 47,
+  "day": 71,
   "day_basis": "midnight"
  },
- "raw_rows": 20,
+ "raw_rows": 18,
  "incidents": [
   {
-   "id": "9850104",
-   "sequence": "2026-12-07855",
-   "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2026-12-06T06:23:35Z",
-   "created": "2026-12-06T06:23:17Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4214 RINGGOLD RD",
-   "cross": "MARLBORO AVE/TOMBRAS AVE",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 4",
-   "lat": 34.996637,
-   "lon": -85.242414,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850103",
-   "sequence": "2026-12-07854",
+   "id": "9850118",
+   "sequence": "2026-12-07860",
    "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-06T06:19:33Z",
+   "status": "Queued",
+   "status_at": "2026-12-06T06:30:01Z",
+   "created": "2026-12-06T06:28:51Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -49,13 +23,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "118 HOLLYBERRY LN",
-   "cross": "N TUXEDO AVE/CHERRYTON DR",
+   "address": "1602 VANCE AVE",
+   "cross": "S HOLLY ST/S HICKORY ST",
    "city": "CHATTANOOGA",
-   "zone": "C2",
+   "zone": "B5",
    "priority": "PRI 3",
-   "lat": 35.019865,
-   "lon": -85.236895,
+   "lat": 35.032185,
+   "lon": -85.281391,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9850104",
+   "sequence": "2026-12-07855",
+   "type": "Supplemental Reports",
+   "status": "Queued",
+   "status_at": "2026-12-06T06:23:35Z",
+   "created": "2026-12-06T06:23:17Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1832 HICKORY VALLEY RD",
+   "cross": "HICKORY MANOR CIR/CHISWICK DR",
+   "city": "CHATTANOOGA",
+   "zone": "C6",
+   "priority": "PRI 4",
+   "lat": 35.031167,
+   "lon": -85.173428,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +64,8 @@
    "id": "9850100",
    "sequence": "2026-12-07851",
    "type": "Backup EMS Unit",
-   "status": "Queued",
-   "status_at": "2026-12-06T06:19:07Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T06:19:07Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -139,37 +139,11 @@
    "notable": false
   },
   {
-   "id": "9850090",
-   "sequence": "2026-12-07841",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-06T06:05:01Z",
-   "created": "2026-12-06T06:05:01Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "207 SPEARS AVE",
-   "cross": "CHEROKEE BLVD/W KENT ST",
-   "city": "CHATTANOOGA",
-   "zone": "A4 A",
-   "priority": "PRI 3",
-   "lat": 35.06514,
-   "lon": -85.310745,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9850089",
    "sequence": "2026-12-07840",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T06:12:44Z",
+   "status": "Transporting",
+   "status_at": "2026-12-06T06:27:36Z",
    "created": "2026-12-06T06:04:41Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -241,32 +215,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9850052",
-   "sequence": "2026-12-07812",
-   "type": "Abandoned Auto",
-   "status": "Enroute",
-   "status_at": "2026-12-06T05:38:10Z",
-   "created": "2026-12-06T05:35:30Z",
-   "jurisdiction": "Red Bank PD",
-   "agencies": [
-    "Red Bank PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "ASHMORE AVE / HIDDEN CAMP LN",
-   "cross": "",
-   "city": "RED BANK",
-   "zone": "RED BANK 2",
-   "priority": "PRI 4",
-   "lat": 35.086614,
-   "lon": -85.31161,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9850041",
