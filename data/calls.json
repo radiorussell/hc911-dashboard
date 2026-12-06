@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-06T07:30:37+00:00",
+ "updated": "2026-12-06T07:35:38+00:00",
  "counts": {
   "year": 384702,
   "upstream_day": 79,
-  "day": 115,
+  "day": 118,
   "day_basis": "midnight"
  },
- "raw_rows": 17,
+ "raw_rows": 18,
  "incidents": [
+  {
+   "id": "9850194",
+   "sequence": "2026-12-07907",
+   "type": "Backup Fire Unit",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T07:32:54Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "201 EADS ST",
+   "cross": "No Cross Street/BEULAH DR",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
+   "priority": "PRI 2",
+   "lat": 35.00742,
+   "lon": -85.188348,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9850192",
+   "sequence": "2026-12-07906",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T07:31:53Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "201 EADS ST",
+   "cross": "No Cross Street/BEULAH DR",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 2",
+   "priority": "PRI 3",
+   "lat": 35.00742,
+   "lon": -85.188348,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9850190",
    "sequence": "2026-12-07904",
@@ -89,7 +141,7 @@
   {
    "id": "9850183",
    "sequence": "2026-12-07899",
-   "type": "Child Found",
+   "type": "Supplemental Reports",
    "status": "Enroute",
    "status_at": null,
    "created": "2026-12-06T07:22:48Z",
@@ -105,7 +157,7 @@
    "cross": "WILDWOOD ST/DOOLITTLE ST",
    "city": "CHATTANOOGA",
    "zone": "C1",
-   "priority": "PRI 3",
+   "priority": "PRI 4",
    "lat": 35.055168,
    "lon": -85.231287,
    "units": 1,
@@ -134,6 +186,32 @@
    "priority": "PRI 2",
    "lat": 35.123085,
    "lon": -85.287854,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9850178",
+   "sequence": "2026-12-07895",
+   "type": "Theft",
+   "status": "Enroute",
+   "status_at": "2026-12-06T07:20:05Z",
+   "created": "2026-12-06T07:20:05Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "928 MARKET ST",
+   "cross": "E MARTIN LUTHER KING BLVD/W 10TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A9",
+   "priority": "PRI 4",
+   "lat": 35.045384,
+   "lon": -85.308894,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -217,32 +295,6 @@
    "notable": false
   },
   {
-   "id": "9850168",
-   "sequence": "2026-12-07888",
-   "type": "Police Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-06T07:26:35Z",
-   "created": "2026-12-06T07:11:39Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1305 DODSON AVE",
-   "cross": "WILSON ST/WILCOX BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "B3",
-   "priority": "PRI 3",
-   "lat": 35.051779,
-   "lon": -85.261629,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9850152",
    "sequence": "2026-12-07879",
    "type": "EMS CALL",
@@ -262,32 +314,6 @@
    "city": "CHATTANOOGA",
    "zone": "MEDIC 10 CH A",
    "priority": "PRI 1",
-   "lat": 35.020439,
-   "lon": -85.378873,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850151",
-   "sequence": "2026-12-07878",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-06T06:52:12Z",
-   "created": "2026-12-06T06:52:04Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "22 STARVIEW LN",
-   "cross": "CUMMINGS HWY/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "A13 A",
-   "priority": "PRI 3",
    "lat": 35.020439,
    "lon": -85.378873,
    "units": 1,
@@ -324,8 +350,8 @@
    "id": "9850139",
    "sequence": "2026-12-07871",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-06T07:08:52Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-06T07:32:26Z",
    "created": "2026-12-06T06:45:01Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -350,8 +376,8 @@
    "id": "9850125",
    "sequence": "2026-12-07866",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-06T07:17:28Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-06T07:34:59Z",
    "created": "2026-12-06T06:33:30Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
