@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-06T08:05:39+00:00",
+ "updated": "2026-12-06T08:10:36+00:00",
  "counts": {
-  "year": 384724,
-  "upstream_day": 101,
-  "day": 146,
+  "year": 384729,
+  "upstream_day": 106,
+  "day": 148,
   "day_basis": "midnight"
  },
- "raw_rows": 24,
+ "raw_rows": 21,
  "incidents": [
+  {
+   "id": "9850229",
+   "sequence": "2026-12-07937",
+   "type": "AFA Commercial",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T08:06:04Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7049 POPULUS LOOP",
+   "cross": "MIN TOM DR/GUNBARREL RD",
+   "city": "CHATTANOOGA",
+   "zone": "802 B",
+   "priority": "PRI 1",
+   "lat": 35.047611,
+   "lon": -85.147113,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9850226",
    "sequence": "2026-12-07934",
    "type": "Disorder",
-   "status": "Queued",
-   "status_at": "2026-12-06T07:57:26Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-06T07:57:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +64,8 @@
    "id": "9850227",
    "sequence": "2026-12-07935",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T08:07:10Z",
    "created": "2026-12-06T07:56:54Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -142,8 +168,8 @@
    "id": "9850223",
    "sequence": "2026-12-07930",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-06T08:07:18Z",
    "created": "2026-12-06T07:53:23Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -183,32 +209,6 @@
    "cross": "LATTA ST/WHEELER AVE",
    "city": "CHATTANOOGA",
    "zone": "MEDIC 14 CH",
-   "priority": "PRI 1",
-   "lat": 35.06491,
-   "lon": -85.251239,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850215",
-   "sequence": "2026-12-07922",
-   "type": "Pedestrian Struck",
-   "status": "On Scene",
-   "status_at": "2026-12-06T07:52:23Z",
-   "created": "2026-12-06T07:48:08Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2407 GLASS ST",
-   "cross": "LATTA ST/WHEELER AVE",
-   "city": "CHATTANOOGA",
-   "zone": "404",
    "priority": "PRI 1",
    "lat": 35.06491,
    "lon": -85.251239,
@@ -298,8 +298,8 @@
    "id": "9850197",
    "sequence": "2026-12-07912",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T07:47:35Z",
+   "status": "Transporting",
+   "status_at": "2026-12-06T08:06:09Z",
    "created": "2026-12-06T07:37:42Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -316,32 +316,6 @@
    "priority": "PRI 1",
    "lat": 35.018546,
    "lon": -85.174043,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850198",
-   "sequence": "2026-12-07911",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-06T07:37:42Z",
-   "created": "2026-12-06T07:37:35Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2901 - 2999 ROSSVILLE BLVD",
-   "cross": "E 29TH ST/E 30TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B7A",
-   "priority": "PRI 3",
-   "lat": 35.01044,
-   "lon": -85.29408,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -503,32 +477,6 @@
    "notable": false
   },
   {
-   "id": "9850152",
-   "sequence": "2026-12-07879",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-06T07:44:17Z",
-   "created": "2026-12-06T06:52:38Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "22 STARVIEW LN",
-   "cross": "CUMMINGS HWY/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 10 CH A",
-   "priority": "PRI 1",
-   "lat": 35.020439,
-   "lon": -85.378873,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9850139",
    "sequence": "2026-12-07871",
    "type": "EMS CALL",
@@ -550,32 +498,6 @@
    "priority": "PRI 1",
    "lat": 35.081942,
    "lon": -85.052025,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850125",
-   "sequence": "2026-12-07866",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-06T07:34:59Z",
-   "created": "2026-12-06T06:33:30Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4126 WOODLAND DR",
-   "cross": "ROCHA LN/NIKKI LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 05 HC C",
-   "priority": "PRI 1",
-   "lat": 35.048925,
-   "lon": -85.094489,
    "units": 1,
    "stacked": false,
    "notable": false
