@@ -1,20 +1,72 @@
 {
- "updated": "2026-12-06T15:20:36+00:00",
+ "updated": "2026-12-06T15:25:36+00:00",
  "counts": {
   "year": 384926,
   "upstream_day": 303,
-  "day": 394,
+  "day": 404,
   "day_basis": "midnight"
  },
- "raw_rows": 29,
+ "raw_rows": 32,
  "incidents": [
   {
-   "id": "9850584",
-   "sequence": "2026-12-08183",
-   "type": "CON Transport",
+   "id": "9850601",
+   "sequence": "2026-12-08193",
+   "type": "MVC Unknown Injuries",
    "status": "Queued",
-   "status_at": "2026-12-06T15:18:37Z",
-   "created": "2026-12-06T15:18:05Z",
+   "status_at": "2026-12-06T15:25:21Z",
+   "created": "2026-12-06T15:25:14Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "12108 - 13099 HIGHWAY 111 SB",
+   "cross": "EXIT BACK VALLEY RD OFF RAMP SB/EXIT JONES GAP RD ON RAMP SB",
+   "city": "HAMILTON COUNTY",
+   "zone": "SODDY DAISY 12",
+   "priority": "PRI 1",
+   "lat": 35.310934,
+   "lon": -85.163291,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9850599",
+   "sequence": "2026-12-08192",
+   "type": "MVC Unknown Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-06T15:24:59Z",
+   "created": "2026-12-06T15:24:42Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "12108 - 13098 HIGHWAY 111 NB",
+   "cross": "EXIT BACK VALLEY RD ON RAMP NB/EXIT JONES GAP RD OFF RAMP NB",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 8",
+   "priority": "PRI 1",
+   "lat": 35.326658,
+   "lon": -85.162347,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9850596",
+   "sequence": "2026-12-08188",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T15:22:20Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +75,117 @@
    "agency_types": [
     "Law"
    ],
-   "address": "2333 MCCALLIE AVE",
-   "cross": "S LYERLY ST/S WATKINS ST",
+   "address": "7127 LEE HWY",
+   "cross": "ST STEPHENS PL/ROBIN DR",
    "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 3",
-   "lat": 35.034727,
-   "lon": -85.26761,
+   "zone": "C9",
+   "priority": "PRI 1",
+   "lat": 35.049087,
+   "lon": -85.156569,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9850597",
+   "sequence": "2026-12-08189",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-06T15:22:20Z",
+   "created": "2026-12-06T15:22:20Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7127 LEE HWY",
+   "cross": "ST STEPHENS PL/ROBIN DR",
+   "city": "CHATTANOOGA",
+   "zone": "801 A",
+   "priority": "PRI 1",
+   "lat": 35.049087,
+   "lon": -85.156569,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9850595",
+   "sequence": "2026-12-08186",
+   "type": "Explosion",
+   "status": "Queued",
+   "status_at": "2026-12-06T15:21:54Z",
+   "created": "2026-12-06T15:21:54Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "11300 - 11425 THATCH RD",
+   "cross": "BIRCHWOOD PIKE/HINKLE RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 6",
+   "priority": "PRI 1",
+   "lat": 35.254699,
+   "lon": -85.068034,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9850594",
+   "sequence": "2026-12-08185",
+   "type": "Explosion",
+   "status": "Queued",
+   "status_at": "2026-12-06T15:21:54Z",
+   "created": "2026-12-06T15:21:54Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "11300 - 11425 THATCH RD",
+   "cross": "BIRCHWOOD PIKE/HINKLE RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 01 HC",
+   "priority": "PRI 1",
+   "lat": 35.254699,
+   "lon": -85.068034,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9850592",
+   "sequence": "2026-12-08187",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-06T15:21:36Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7127 LEE HWY",
+   "cross": "ST STEPHENS PL/ROBIN DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.049087,
+   "lon": -85.156569,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -141,9 +297,9 @@
   {
    "id": "9850575",
    "sequence": "2026-12-08174",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-06T15:04:54Z",
+   "type": "Fire Assist EMS",
+   "status": "On Scene",
+   "status_at": "2026-12-06T15:24:05Z",
    "created": "2026-12-06T15:04:54Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -157,12 +313,12 @@
    "cross": "MARLIN RD/SKURLOCK RD",
    "city": "CHATTANOOGA",
    "zone": "1303",
-   "priority": "PRI 2",
+   "priority": "PRI 3",
    "lat": 35.010559,
    "lon": -85.2044,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9850573",
@@ -210,32 +366,6 @@
    "city": "CHATTANOOGA",
    "zone": "MEDIC 07 CH A",
    "priority": "PRI 1",
-   "lat": 35.047509,
-   "lon": -85.129732,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850569",
-   "sequence": "2026-12-08172",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-06T15:01:43Z",
-   "created": "2026-12-06T15:01:43Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7719 STANDIFER GAP RD",
-   "cross": "APPLEBROOK LN/AMSTERDAM LN",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
    "lat": 35.047509,
    "lon": -85.129732,
    "units": 1,
@@ -373,32 +503,6 @@
    "notable": false
   },
   {
-   "id": "9850549",
-   "sequence": "2026-12-08159",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-06T14:45:38Z",
-   "created": "2026-12-06T14:40:19Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2111 GUNBARREL RD",
-   "cross": "GOODWIN RD/LANDRESS DR",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 3",
-   "lat": 35.032843,
-   "lon": -85.154691,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9850550",
    "sequence": "2026-12-08156",
    "type": "EMS CALL",
@@ -454,8 +558,8 @@
    "id": "9850542",
    "sequence": "2026-12-08151",
    "type": "Assault EMS Needed",
-   "status": "Transporting",
-   "status_at": "2026-12-06T15:02:44Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-06T15:21:08Z",
    "created": "2026-12-06T14:36:45Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -706,32 +810,6 @@
    "priority": "PRI 4",
    "lat": 35.015591,
    "lon": -85.376588,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9850477",
-   "sequence": "2026-12-08100",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-06T14:17:24Z",
-   "created": "2026-12-06T13:17:50Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "12230 BACK VALLEY RD",
-   "cross": "CROCKETT LN/HIGHWATER RD",
-   "city": "SODDY DAISY",
-   "zone": "MEDIC 02 SD B",
-   "priority": "PRI 1",
-   "lat": 35.31638,
-   "lon": -85.156517,
    "units": 1,
    "stacked": false,
    "notable": false
