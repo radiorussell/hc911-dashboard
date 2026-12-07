@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-07T06:20:38+00:00",
+ "updated": "2026-12-07T06:25:43+00:00",
  "counts": {
-  "year": 385582,
-  "upstream_day": 35,
-  "day": 53,
+  "year": 385584,
+  "upstream_day": 37,
+  "day": 60,
   "day_basis": "midnight"
  },
- "raw_rows": 16,
+ "raw_rows": 18,
  "incidents": [
+  {
+   "id": "9851824",
+   "sequence": "2026-12-09078",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-07T06:24:48Z",
+   "created": "2026-12-07T06:24:48Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "633 LOVELADY RD",
+   "cross": "BRICKHILL LN/LOVELL RD",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 11",
+   "priority": "PRI 3",
+   "lat": 35.255168,
+   "lon": -85.166716,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9851825",
+   "sequence": "2026-12-09079",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-07T06:24:48Z",
+   "created": "2026-12-07T06:24:48Z",
+   "jurisdiction": "Soddy Daisy FD",
+   "agencies": [
+    "Soddy Daisy FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "633 LOVELADY RD",
+   "cross": "BRICKHILL LN/LOVELL RD",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY FD 1",
+   "priority": "PRI 2",
+   "lat": 35.255168,
+   "lon": -85.166716,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9851823",
+   "sequence": "2026-12-09080",
+   "type": "Unknown Trouble",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-07T06:24:47Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2206 SPENCER AVE",
+   "cross": "No Cross Street/GARY LN",
+   "city": "CHATTANOOGA",
+   "zone": "C6",
+   "priority": "PRI 1",
+   "lat": 35.04484,
+   "lon": -85.172467,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9851822",
+   "sequence": "2026-12-09077",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-07T06:24:23Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "633 LOVELADY RD",
+   "cross": "BRICKHILL LN/LOVELL RD",
+   "city": "SODDY DAISY",
+   "zone": "MEDIC 12 SD F",
+   "priority": "PRI 1",
+   "lat": 35.255168,
+   "lon": -85.166716,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9851816",
    "sequence": "2026-12-09073",
@@ -64,8 +168,8 @@
    "id": "9851811",
    "sequence": "2026-12-09071",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T06:25:38Z",
    "created": "2026-12-07T06:15:17Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -106,32 +210,6 @@
    "city": "SODDY DAISY",
    "zone": "SODDY DAISY 12",
    "priority": "PRI 3",
-   "lat": 35.260583,
-   "lon": -85.147464,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9851808",
-   "sequence": "2026-12-09068",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-07T06:05:28Z",
-   "created": "2026-12-07T05:55:38Z",
-   "jurisdiction": "Soddy Daisy FD",
-   "agencies": [
-    "Soddy Daisy FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "10811 DALLAS HOLLOW RD",
-   "cross": "TROJAN RUN DR/HIXSON PIKE",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY FD 2",
-   "priority": "PRI 1",
    "lat": 35.260583,
    "lon": -85.147464,
    "units": 1,
@@ -246,8 +324,8 @@
    "id": "9851795",
    "sequence": "2026-12-09058",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-07T06:18:06Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-07T06:22:15Z",
    "created": "2026-12-07T05:45:21Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -293,32 +371,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9851785",
-   "sequence": "2026-12-09048",
-   "type": "Assault PD Only",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-07T05:32:18Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "975 E 3RD ST",
-   "cross": "HAMPTON ST/WIEHL ST",
-   "city": "CHATTANOOGA",
-   "zone": "A8",
-   "priority": "PRI 3",
-   "lat": 35.048719,
-   "lon": -85.290431,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9851769",
