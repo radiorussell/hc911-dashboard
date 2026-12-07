@@ -1,35 +1,217 @@
 {
- "updated": "2026-12-07T11:35:39+00:00",
+ "updated": "2026-12-07T11:40:37+00:00",
  "counts": {
   "year": 385711,
   "upstream_day": 164,
-  "day": 240,
+  "day": 252,
   "day_basis": "midnight"
  },
- "raw_rows": 16,
+ "raw_rows": 21,
  "incidents": [
   {
-   "id": "9852079",
-   "sequence": "2026-12-09260",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-07T11:34:57Z",
-   "created": "2026-12-07T11:34:19Z",
-   "jurisdiction": "Soddy Daisy PD",
+   "id": "9852095",
+   "sequence": "2026-12-09272",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-07T11:39:34Z",
+   "jurisdiction": "Chattanooga FD",
    "agencies": [
-    "Soddy Daisy PD"
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "3641 FAITH RD",
+   "cross": "YOUNGSTOWN RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "605",
+   "priority": "PRI 3",
+   "lat": 35.074445,
+   "lon": -85.220052,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9852094",
+   "sequence": "2026-12-09271",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-07T11:39:34Z",
+   "created": "2026-12-07T11:39:34Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "641 SNEED RD",
-   "cross": "No Cross Street/LOVELL RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
+   "address": "3641 FAITH RD",
+   "cross": "YOUNGSTOWN RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "B1 A",
    "priority": "PRI 3",
-   "lat": 35.245919,
-   "lon": -85.170404,
+   "lat": 35.074445,
+   "lon": -85.220052,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9852093",
+   "sequence": "2026-12-09270",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-07T11:38:55Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "3641 FAITH RD",
+   "cross": "YOUNGSTOWN RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 14 CH",
+   "priority": "PRI 1",
+   "lat": 35.074445,
+   "lon": -85.220052,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9852092",
+   "sequence": "2026-12-09269",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-07T11:37:58Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "100 MOCCASIN BEND RD",
+   "cross": "No Cross Street/HAMM RD",
+   "city": "CHATTANOOGA",
+   "zone": "1204 A",
+   "priority": "PRI 2",
+   "lat": 35.025706,
+   "lon": -85.335431,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9852089",
+   "sequence": "2026-12-09266",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-07T11:37:32Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1 - 9 EXIT BONNY OAKS DR ON RAMP NB",
+   "cross": "EXIT BONNY OAKS DR E OFF RAMP SB/HIGHWAY 153 NB",
+   "city": "CHATTANOOGA",
+   "zone": "606",
+   "priority": "PRI 1",
+   "lat": 35.07513,
+   "lon": -85.19821,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9852088",
+   "sequence": "2026-12-09265",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-07T11:37:32Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1 - 9 EXIT BONNY OAKS DR ON RAMP NB",
+   "cross": "EXIT BONNY OAKS DR E OFF RAMP SB/HIGHWAY 153 NB",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 03 CH A",
+   "priority": "PRI 1",
+   "lat": 35.07513,
+   "lon": -85.19821,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9852085",
+   "sequence": "2026-12-09263",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-07T11:36:44Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4560 - 4599 BONNY OAKS DR",
+   "cross": "EXIT BONNY OAKS DR ON RAMP SB/EXIT BONNY OAKS DR E OFF RAMP SB",
+   "city": "CHATTANOOGA",
+   "zone": "C5",
+   "priority": "PRI 1",
+   "lat": 35.075464,
+   "lon": -85.200793,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9852084",
+   "sequence": "2026-12-09268",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-07T11:36:26Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "100 MOCCASIN BEND RD",
+   "cross": "No Cross Street/HAMM RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 06 CH A",
+   "priority": "PRI 1",
+   "lat": 35.025706,
+   "lon": -85.335431,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +246,8 @@
    "id": "9852074",
    "sequence": "2026-12-09257",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T11:36:13Z",
    "created": "2026-12-07T11:30:27Z",
    "jurisdiction": "East Ridge FD",
    "agencies": [
@@ -90,8 +272,8 @@
    "id": "9852071",
    "sequence": "2026-12-09255",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T11:39:09Z",
    "created": "2026-12-07T11:30:17Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -108,32 +290,6 @@
    "priority": "PRI 1",
    "lat": 34.993775,
    "lon": -85.260048,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9852069",
-   "sequence": "2026-12-09253",
-   "type": "Check For A Hazard",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-07T11:26:34Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "DALLAS HOLLOW RD / CLAY HILL DR",
-   "cross": "",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 12",
-   "priority": "PRI 2",
-   "lat": 35.247841,
-   "lon": -85.15336,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -194,8 +350,8 @@
    "id": "9852065",
    "sequence": "2026-12-09249",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T11:39:05Z",
    "created": "2026-12-07T11:24:50Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -264,32 +420,6 @@
    "priority": "PRI 1",
    "lat": 35.195078,
    "lon": -85.202953,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9852054",
-   "sequence": "2026-12-09240",
-   "type": "Animal Call",
-   "status": "Enroute",
-   "status_at": "2026-12-07T11:28:00Z",
-   "created": "2026-12-07T11:11:15Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5723 HIXSON PIKE",
-   "cross": "MIDDLE VALLEY RD/OLD HIXSON PIKE",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 4",
-   "lat": 35.152037,
-   "lon": -85.218099,
    "units": 1,
    "stacked": false,
    "notable": false
