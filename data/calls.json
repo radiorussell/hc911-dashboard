@@ -1,20 +1,46 @@
 {
- "updated": "2026-12-07T14:25:38+00:00",
+ "updated": "2026-12-07T14:30:38+00:00",
  "counts": {
   "year": 385872,
   "upstream_day": 325,
-  "day": 449,
+  "day": 455,
   "day_basis": "midnight"
  },
- "raw_rows": 22,
+ "raw_rows": 21,
  "incidents": [
   {
-   "id": "9852348",
-   "sequence": "2026-12-09469",
-   "type": "Check For A Hazard",
+   "id": "9852354",
+   "sequence": "2026-12-09475",
+   "type": "Police Assist Citizen",
    "status": "Queued",
-   "status_at": "2026-12-07T14:24:47Z",
-   "created": "2026-12-07T14:24:47Z",
+   "status_at": "2026-12-07T14:28:24Z",
+   "created": "2026-12-07T14:28:08Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2123 STANDARD DR",
+   "cross": "N FORK DR/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 6",
+   "priority": "PRI 3",
+   "lat": 35.221935,
+   "lon": -85.135609,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9852351",
+   "sequence": "2026-12-09471",
+   "type": "Auto Improperly Parked",
+   "status": "Queued",
+   "status_at": "2026-12-07T14:26:35Z",
+   "created": "2026-12-07T14:26:35Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +49,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "W RD / MOUNTAIN CREEK RD",
+   "address": "W 39TH ST / OLD MOUNTAIN RD",
    "cross": "",
    "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 2",
-   "lat": 35.107344,
-   "lon": -85.326167,
+   "zone": "A12",
+   "priority": "PRI 4",
+   "lat": 35.009868,
+   "lon": -85.328849,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9852350",
+   "sequence": "2026-12-09470",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-07T14:26:17Z",
+   "created": "2026-12-07T14:26:13Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2512 JENKINS RD",
+   "cross": "PINEWOOD DR/STANDIFER GAP RD",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.044023,
+   "lon": -85.128248,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +116,8 @@
    "id": "9852322",
    "sequence": "2026-12-09452",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T14:29:21Z",
    "created": "2026-12-07T14:12:13Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -91,7 +143,7 @@
    "sequence": "2026-12-09451",
    "type": "Police Assist Citizen",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-07T14:29:04Z",
    "created": "2026-12-07T14:09:18Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +168,8 @@
    "id": "9852312",
    "sequence": "2026-12-09444",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-07T14:16:27Z",
+   "status": "Transporting",
+   "status_at": "2026-12-07T14:29:42Z",
    "created": "2026-12-07T14:03:57Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -402,8 +454,8 @@
    "id": "9852224",
    "sequence": "2026-12-09369",
    "type": "Not Endangered",
-   "status": "On Scene",
-   "status_at": "2026-12-07T13:42:03Z",
+   "status": "Queued",
+   "status_at": "2026-12-07T12:55:42Z",
    "created": "2026-12-07T12:53:41Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -423,32 +475,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9852215",
-   "sequence": "2026-12-09362",
-   "type": "Auto Theft",
-   "status": "Stacked",
-   "status_at": "2026-12-07T12:46:55Z",
-   "created": "2026-12-07T12:46:23Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1001 S HIGHLAND PARK AVE",
-   "cross": "ANDERSON AVE/BENNETT AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 4",
-   "lat": 35.032082,
-   "lon": -85.283685,
-   "units": 1,
-   "stacked": true,
-   "notable": false
   },
   {
    "id": "9852213",
@@ -472,58 +498,6 @@
    "priority": "",
    "lat": 35.072936,
    "lon": -85.24227,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9852186",
-   "sequence": "2026-12-09336",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-07T13:48:53Z",
-   "created": "2026-12-07T12:33:34Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5483 LITTLE DEBBIE PKWY",
-   "cross": "INTEGRA HILLS LN/JAC CATE RD",
-   "city": "COLLEGEDALE",
-   "zone": "MEDIC 05 CO B",
-   "priority": "PRI 1",
-   "lat": 35.08085,
-   "lon": -85.06999,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9852184",
-   "sequence": "2026-12-09335",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": "2026-12-07T12:43:51Z",
-   "created": "2026-12-07T12:31:18Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2615 LONG ST",
-   "cross": "W 26TH ST/W 27TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 3",
-   "lat": 35.025978,
-   "lon": -85.314322,
    "units": 1,
    "stacked": false,
    "notable": false
