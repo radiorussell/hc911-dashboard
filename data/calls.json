@@ -1,19 +1,97 @@
 {
- "updated": "2026-12-07T02:45:43+00:00",
+ "updated": "2026-12-07T02:50:40+00:00",
  "counts": {
-  "year": 385466,
+  "year": 385477,
   "upstream_day": 0,
-  "day": 1136,
+  "day": 1144,
   "day_basis": "midnight"
  },
- "raw_rows": 15,
+ "raw_rows": 18,
  "incidents": [
+  {
+   "id": "9851638",
+   "sequence": "2026-12-08932",
+   "type": "Noise Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-07T02:49:46Z",
+   "created": "2026-12-07T02:49:46Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8789 CODY DAN CT",
+   "cross": "No Cross Street/KAYLA BETH CT",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 8 A",
+   "priority": "PRI 3",
+   "lat": 35.117875,
+   "lon": -85.052554,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9851635",
+   "sequence": "2026-12-08931",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-07T02:49:01Z",
+   "created": "2026-12-07T02:48:54Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "712 BROOKFIELD AVE",
+   "cross": "WADE DR/FOUNTAIN AVE",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 3",
+   "lat": 35.005867,
+   "lon": -85.242231,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9851637",
+   "sequence": "2026-12-08933",
+   "type": "Missing Juv Not 21",
+   "status": "Queued",
+   "status_at": "2026-12-07T02:49:53Z",
+   "created": "2026-12-07T02:48:52Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1913 WALKER AVE",
+   "cross": "N ORCHARD KNOB AVE/ROANOKE AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B4",
+   "priority": "PRI 1",
+   "lat": 35.045235,
+   "lon": -85.269101,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9851629",
    "sequence": "2026-12-08925",
    "type": "MVC Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-07T02:45:41Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-07T02:45:41Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -38,8 +116,8 @@
    "id": "9851628",
    "sequence": "2026-12-08924",
    "type": "MVC Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-07T02:45:41Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-07T02:45:41Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -64,8 +142,8 @@
    "id": "9851626",
    "sequence": "2026-12-08923",
    "type": "MVC Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-07T02:45:41Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-07T02:45:07Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -87,11 +165,37 @@
    "notable": true
   },
   {
+   "id": "9851627",
+   "sequence": "2026-12-08927",
+   "type": "MVC Unknown Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-07T02:44:47Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "380 - 409 HIGHWAY 153 SB",
+   "cross": "EXIT BONNY OAKS DR ON RAMP SB/EXIT BONNY OAKS DR E OFF RAMP SB",
+   "city": "CHATTANOOGA",
+   "zone": "C5",
+   "priority": "PRI 1",
+   "lat": 35.072111,
+   "lon": -85.197709,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9851625",
    "sequence": "2026-12-08922",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T02:50:33Z",
    "created": "2026-12-07T02:44:08Z",
    "jurisdiction": "Red Bank PD",
    "agencies": [
@@ -116,8 +220,8 @@
    "id": "9851624",
    "sequence": "2026-12-08921",
    "type": "Disorder Weapon Involve",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T02:46:35Z",
    "created": "2026-12-07T02:42:55Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -371,32 +475,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9851574",
-   "sequence": "2026-12-08875",
-   "type": "Auto Broken Down",
-   "status": "Enroute",
-   "status_at": "2026-12-07T02:35:47Z",
-   "created": "2026-12-07T01:48:03Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "160 INTERSTATE 75 SB",
-   "cross": "EXIT 2 OFF RAMP SB/EXIT 3 ON RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 4",
-   "lat": 35.007242,
-   "lon": -85.20401,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   }
  ]
 }
