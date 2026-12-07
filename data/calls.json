@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-07T10:25:37+00:00",
+ "updated": "2026-12-07T10:30:38+00:00",
  "counts": {
   "year": 385677,
   "upstream_day": 130,
-  "day": 191,
+  "day": 193,
   "day_basis": "midnight"
  },
- "raw_rows": 20,
+ "raw_rows": 16,
  "incidents": [
+  {
+   "id": "9852019",
+   "sequence": "2026-12-09213",
+   "type": "Intoxicated Person",
+   "status": "Enroute",
+   "status_at": "2026-12-07T10:29:39Z",
+   "created": "2026-12-07T10:29:39Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "100 SPRING CREEK RD",
+   "cross": "VISTON AVE/WOODLAWN DR",
+   "city": "CHATTANOOGA",
+   "zone": "C3 A",
+   "priority": "PRI 2",
+   "lat": 35.009498,
+   "lon": -85.220121,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9852014",
    "sequence": "2026-12-09211",
@@ -64,8 +90,8 @@
    "id": "9852009",
    "sequence": "2026-12-09209",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-07T10:25:29Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-07T10:23:39Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -90,8 +116,8 @@
    "id": "9852004",
    "sequence": "2026-12-09206",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T10:27:16Z",
    "created": "2026-12-07T10:21:47Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +142,8 @@
    "id": "9851998",
    "sequence": "2026-12-09203",
    "type": "Property",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T10:27:52Z",
    "created": "2026-12-07T10:18:15Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -217,63 +243,11 @@
    "notable": false
   },
   {
-   "id": "9851992",
-   "sequence": "2026-12-09196",
-   "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": "2026-12-07T10:13:50Z",
-   "created": "2026-12-07T10:08:57Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1008 SHERIDAN AVE",
-   "cross": "PORTLAND ST/WILSON ST",
-   "city": "CHATTANOOGA",
-   "zone": "B3",
-   "priority": "PRI 3",
-   "lat": 35.050844,
-   "lon": -85.268757,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9851986",
-   "sequence": "2026-12-09190",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-07T09:59:38Z",
-   "created": "2026-12-07T09:59:38Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "975 E 3RD ST",
-   "cross": "HAMPTON ST/WIEHL ST",
-   "city": "CHATTANOOGA",
-   "zone": "A8",
-   "priority": "PRI 1",
-   "lat": 35.048719,
-   "lon": -85.290431,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9851984",
    "sequence": "2026-12-09189",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-07T10:13:31Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-07T10:28:23Z",
    "created": "2026-12-07T09:59:12Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -373,58 +347,6 @@
    "notable": false
   },
   {
-   "id": "9851960",
-   "sequence": "2026-12-09168",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-07T10:09:38Z",
-   "created": "2026-12-07T09:34:46Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1 E 11TH ST",
-   "cross": "GEORGIA AVE/COLUMBIA ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.044078,
-   "lon": -85.309082,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9851951",
-   "sequence": "2026-12-09162",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-07T10:08:02Z",
-   "created": "2026-12-07T09:27:14Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1718 EAGLE DR",
-   "cross": "STAR LITE RD/HIXSON PIKE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 12 CH A",
-   "priority": "PRI 1",
-   "lat": 35.163774,
-   "lon": -85.197848,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9851948",
    "sequence": "2026-12-09161",
    "type": "MVC No Injuries",
@@ -446,32 +368,6 @@
    "priority": "PRI 3",
    "lat": 35.009912,
    "lon": -85.220209,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9851947",
-   "sequence": "2026-12-09158",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-07T10:04:50Z",
-   "created": "2026-12-07T09:25:55Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6845 BACON LN",
-   "cross": "OLD STAGE RD/ELMAR DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.032572,
-   "lon": -85.169836,
    "units": 1,
    "stacked": false,
    "notable": false
