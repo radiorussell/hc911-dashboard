@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-07T13:55:36+00:00",
+ "updated": "2026-12-07T14:00:40+00:00",
  "counts": {
   "year": 385845,
   "upstream_day": 298,
   "day": 415,
   "day_basis": "midnight"
  },
- "raw_rows": 30,
+ "raw_rows": 28,
  "incidents": [
   {
    "id": "9852303",
    "sequence": "2026-12-09435",
    "type": "Robbery Of Person",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T13:55:40Z",
    "created": "2026-12-07T13:51:18Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +38,8 @@
    "id": "9852301",
    "sequence": "2026-12-09433",
    "type": "Property",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T14:00:21Z",
    "created": "2026-12-07T13:49:45Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +90,8 @@
    "id": "9852292",
    "sequence": "2026-12-09424",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T14:00:02Z",
    "created": "2026-12-07T13:42:47Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -165,32 +165,6 @@
    "notable": false
   },
   {
-   "id": "9852284",
-   "sequence": "2026-12-09415",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-07T13:30:52Z",
-   "created": "2026-12-07T13:30:52Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "13319 BELLACOOLA RD",
-   "cross": "NATIVE TRL/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 6",
-   "priority": "PRI 3",
-   "lat": 35.313862,
-   "lon": -85.094889,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9852285",
    "sequence": "2026-12-09416",
    "type": "EMS CALL",
@@ -210,6 +184,32 @@
    "city": "HAMILTON COUNTY",
    "zone": "SALE CREEK FD",
    "priority": "PRI 2",
+   "lat": 35.313862,
+   "lon": -85.094889,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9852284",
+   "sequence": "2026-12-09415",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-07T13:30:52Z",
+   "created": "2026-12-07T13:30:52Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "13319 BELLACOOLA RD",
+   "cross": "NATIVE TRL/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 6",
+   "priority": "PRI 3",
    "lat": 35.313862,
    "lon": -85.094889,
    "units": 1,
@@ -272,8 +272,8 @@
    "id": "9852253",
    "sequence": "2026-12-09392",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-07T13:30:08Z",
+   "status": "Transporting",
+   "status_at": "2026-12-07T13:55:58Z",
    "created": "2026-12-07T13:13:47Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -298,8 +298,8 @@
    "id": "9852242",
    "sequence": "2026-12-09386",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-07T13:42:00Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-07T13:55:43Z",
    "created": "2026-12-07T13:11:26Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -368,32 +368,6 @@
    "priority": "PRI 4",
    "lat": 35.021775,
    "lon": -85.266078,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9852236",
-   "sequence": "2026-12-09380",
-   "type": "MVC Delayed",
-   "status": "On Scene",
-   "status_at": "2026-12-07T13:31:11Z",
-   "created": "2026-12-07T13:05:33Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5707 MOODY SAWYER RD",
-   "cross": "RAGNAR DR/TAGGART DR",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 4",
-   "lat": 35.157551,
-   "lon": -85.256025,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -706,32 +680,6 @@
    "priority": "PRI 4",
    "lat": 35.047216,
    "lon": -85.310177,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9852119",
-   "sequence": "2026-12-09293",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-07T13:08:38Z",
-   "created": "2026-12-07T12:02:45Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "160 HAWKINS OAK LN",
-   "cross": "CENTRAL AVE/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 10 CH A",
-   "priority": "PRI 1",
-   "lat": 34.99533,
-   "lon": -85.318445,
    "units": 1,
    "stacked": false,
    "notable": false
