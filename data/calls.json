@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-07T15:15:40+00:00",
+ "updated": "2026-12-07T15:20:41+00:00",
  "counts": {
   "year": 385920,
   "upstream_day": 373,
-  "day": 522,
+  "day": 527,
   "day_basis": "midnight"
  },
  "raw_rows": 26,
  "incidents": [
+  {
+   "id": "9852452",
+   "sequence": "2026-12-09547",
+   "type": "Backup Other Agency",
+   "status": "Enroute",
+   "status_at": "2026-12-07T15:18:46Z",
+   "created": "2026-12-07T15:18:46Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "FOUNTAIN AVE / S GERMANTOWN RD",
+   "cross": "",
+   "city": "EAST RIDGE",
+   "zone": "ERPD WEST",
+   "priority": "PRI 2",
+   "lat": 35.007059,
+   "lon": -85.255776,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9852447",
+   "sequence": "2026-12-09545",
+   "type": "Property",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-07T15:16:45Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1915 MORRIS HILL RD",
+   "cross": "IGOU GAP RD/CARAN DR",
+   "city": "CHATTANOOGA",
+   "zone": "C7",
+   "priority": "PRI 4",
+   "lat": 35.017361,
+   "lon": -85.12567,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9852444",
    "sequence": "2026-12-09542",
@@ -38,8 +90,8 @@
    "id": "9852438",
    "sequence": "2026-12-09539",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T15:16:07Z",
    "created": "2026-12-07T15:11:44Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -90,8 +142,8 @@
    "id": "9852436",
    "sequence": "2026-12-09538",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T15:19:03Z",
    "created": "2026-12-07T15:10:55Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -139,32 +191,6 @@
    "notable": false
   },
   {
-   "id": "9852428",
-   "sequence": "2026-12-09532",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-07T15:14:31Z",
-   "created": "2026-12-07T15:06:57Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "400 E 11TH ST",
-   "cross": "FOSTER ST/DOUGLAS ST",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 3",
-   "lat": 35.041869,
-   "lon": -85.304752,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9852426",
    "sequence": "2026-12-09528",
    "type": "Supplemental Reports",
@@ -186,32 +212,6 @@
    "priority": "PRI 4",
    "lat": 34.989282,
    "lon": -85.222437,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9852423",
-   "sequence": "2026-12-09524",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-07T15:04:41Z",
-   "created": "2026-12-07T15:04:41Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2620 BOYCE ST",
-   "cross": "MEADOW LN/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "B1 A",
-   "priority": "PRI 3",
-   "lat": 35.083023,
-   "lon": -85.233365,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -243,11 +243,37 @@
    "notable": false
   },
   {
+   "id": "9852423",
+   "sequence": "2026-12-09524",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-07T15:04:41Z",
+   "created": "2026-12-07T15:04:41Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2620 BOYCE ST",
+   "cross": "MEADOW LN/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "B1 A",
+   "priority": "PRI 3",
+   "lat": 35.083023,
+   "lon": -85.233365,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9852421",
    "sequence": "2026-12-09523",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T15:17:36Z",
    "created": "2026-12-07T15:03:38Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -298,8 +324,8 @@
    "id": "9852414",
    "sequence": "2026-12-09519",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-07T15:05:42Z",
+   "status": "Transporting",
+   "status_at": "2026-12-07T15:18:34Z",
    "created": "2026-12-07T15:00:29Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -345,32 +371,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9852400",
-   "sequence": "2026-12-09510",
-   "type": "Property",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-07T14:53:59Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5821 RINGGOLD RD",
-   "cross": "ADONNA LN/BURNS AVE",
-   "city": "EAST RIDGE",
-   "zone": "ERPD EAST",
-   "priority": "PRI 4",
-   "lat": 34.9908,
-   "lon": -85.218403,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9852396",
