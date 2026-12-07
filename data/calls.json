@@ -1,19 +1,97 @@
 {
- "updated": "2026-12-07T00:20:38+00:00",
+ "updated": "2026-12-07T00:25:36+00:00",
  "counts": {
   "year": 385376,
   "upstream_day": 0,
-  "day": 1008,
+  "day": 1011,
   "day_basis": "midnight"
  },
- "raw_rows": 20,
+ "raw_rows": 21,
  "incidents": [
+  {
+   "id": "9851470",
+   "sequence": "2026-12-08800",
+   "type": "MVC Delayed",
+   "status": "Queued",
+   "status_at": "2026-12-07T00:25:15Z",
+   "created": "2026-12-07T00:25:15Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6220 SHALLOWFORD RD",
+   "cross": "STANDIFER GAP RD/EDGMON FOREST LN",
+   "city": "CHATTANOOGA",
+   "zone": "C6",
+   "priority": "PRI 4",
+   "lat": 35.048861,
+   "lon": -85.178994,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9851469",
+   "sequence": "2026-12-08799",
+   "type": "MVC Unknown Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-07T00:25:08Z",
+   "jurisdiction": "Signal Mountain FD",
+   "agencies": [
+    "Signal Mountain FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "310 ALEXIAN WAY",
+   "cross": "OHIO AVE/SIGNAL POINT RD",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN FD 1",
+   "priority": "PRI 2",
+   "lat": 35.12492,
+   "lon": -85.36318,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9851468",
+   "sequence": "2026-12-08798",
+   "type": "MVC Unknown Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-07T00:25:03Z",
+   "jurisdiction": "Signal Mountain PD",
+   "agencies": [
+    "Signal Mountain PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "310 ALEXIAN WAY",
+   "cross": "OHIO AVE/SIGNAL POINT RD",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN 1",
+   "priority": "PRI 1",
+   "lat": 35.12492,
+   "lon": -85.36318,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9851467",
    "sequence": "2026-12-08797",
-   "type": "MVC Unknown Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-07T00:19:57Z",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-07T00:19:08Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -27,7 +105,7 @@
    "cross": "CARD RD/MCAFEE RD",
    "city": "SODDY DAISY",
    "zone": "SODDY DAISY 11",
-   "priority": "PRI 1",
+   "priority": "PRI 3",
    "lat": 35.260324,
    "lon": -85.176186,
    "units": 1,
@@ -37,9 +115,9 @@
   {
    "id": "9851466",
    "sequence": "2026-12-08796",
-   "type": "MVC Unknown Injuries",
+   "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-07T00:21:56Z",
    "created": "2026-12-07T00:17:34Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -53,7 +131,7 @@
    "cross": "",
    "city": "CHATTANOOGA",
    "zone": "C1",
-   "priority": "PRI 1",
+   "priority": "PRI 3",
    "lat": 35.046923,
    "lon": -85.235033,
    "units": 1,
@@ -160,32 +238,6 @@
    "priority": "PRI 3",
    "lat": 35.026014,
    "lon": -85.274786,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9851457",
-   "sequence": "2026-12-08788",
-   "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-07T00:06:14Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "40 HAWKINS OAK LN",
-   "cross": "CENTRAL AVE/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 3",
-   "lat": 34.994013,
-   "lon": -85.317614,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -324,8 +376,8 @@
    "id": "9851432",
    "sequence": "2026-12-08772",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-07T00:17:34Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-07T00:24:40Z",
    "created": "2026-12-06T23:50:25Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -350,8 +402,8 @@
    "id": "9851414",
    "sequence": "2026-12-08759",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-07T00:07:08Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-07T00:22:04Z",
    "created": "2026-12-06T23:39:48Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -394,32 +446,6 @@
    "priority": "PRI 3",
    "lat": 35.031559,
    "lon": -85.286154,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9851407",
-   "sequence": "2026-12-08757",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-06T23:37:03Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1060 PINEVILLE RD",
-   "cross": "HUDSON RD/MCKEEL LN",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 4",
-   "lat": 35.077815,
-   "lon": -85.326662,
    "units": 1,
    "stacked": false,
    "notable": false
