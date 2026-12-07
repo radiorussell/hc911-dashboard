@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-07T01:30:37+00:00",
+ "updated": "2026-12-07T01:35:43+00:00",
  "counts": {
   "year": 385427,
   "upstream_day": 0,
   "day": 1077,
   "day_basis": "midnight"
  },
- "raw_rows": 16,
+ "raw_rows": 15,
  "incidents": [
   {
    "id": "9851560",
    "sequence": "2026-12-08865",
    "type": "Well Being Check",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-07T01:29:52Z",
    "created": "2026-12-07T01:29:36Z",
    "jurisdiction": "East Ridge PD",
@@ -31,7 +31,7 @@
    "lat": 34.994037,
    "lon": -85.231478,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -90,8 +90,8 @@
    "id": "9851556",
    "sequence": "2026-12-08861",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T01:33:34Z",
    "created": "2026-12-07T01:24:50Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -342,32 +342,6 @@
    "priority": "PRI 1",
    "lat": 35.006757,
    "lon": -85.229095,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9851454",
-   "sequence": "2026-12-08785",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-07T01:09:37Z",
-   "created": "2026-12-07T00:04:28Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1020 RUNYAN DR",
-   "cross": "MUNDY ST/N RUNYAN DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.108153,
-   "lon": -85.317953,
    "units": 1,
    "stacked": false,
    "notable": false
