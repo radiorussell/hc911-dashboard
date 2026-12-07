@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-07T12:05:38+00:00",
+ "updated": "2026-12-07T12:10:37+00:00",
  "counts": {
   "year": 385741,
   "upstream_day": 194,
-  "day": 276,
+  "day": 280,
   "day_basis": "midnight"
  },
- "raw_rows": 21,
+ "raw_rows": 18,
  "incidents": [
   {
-   "id": "9852122",
-   "sequence": "2026-12-09296",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-07T12:05:36Z",
-   "created": "2026-12-07T12:04:24Z",
-   "jurisdiction": "Chattanooga PD",
+   "id": "9852130",
+   "sequence": "2026-12-09300",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-07T12:08:54Z",
+   "jurisdiction": "East Ridge FD",
    "agencies": [
-    "Chattanooga PD"
+    "East Ridge FD"
    ],
-   "agency_type": "Law",
+   "agency_type": "Fire",
    "agency_types": [
-    "Law"
+    "Fire"
    ],
-   "address": "11 - 49 DOWLEN RD",
-   "cross": "DAYTON BLVD/CRESTVIEW DR",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 2",
-   "lat": 35.167611,
-   "lon": -85.253478,
+   "address": "4112 LAZARD ST",
+   "cross": "No Cross Street/SCHMIDT RD",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 1",
+   "priority": "PRI 3",
+   "lat": 34.992433,
+   "lon": -85.246692,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9852120",
@@ -64,8 +64,8 @@
    "id": "9852119",
    "sequence": "2026-12-09293",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-07T12:03:28Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-07T12:02:45Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -168,8 +168,8 @@
    "id": "9852109",
    "sequence": "2026-12-09284",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T12:06:54Z",
    "created": "2026-12-07T11:48:40Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -212,58 +212,6 @@
    "priority": "PRI 1",
    "lat": 35.036249,
    "lon": -85.264323,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9852105",
-   "sequence": "2026-12-09280",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-07T11:51:23Z",
-   "created": "2026-12-07T11:47:27Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2405 E 5TH ST",
-   "cross": "DERBY ST/KILMER ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.036249,
-   "lon": -85.264323,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9852101",
-   "sequence": "2026-12-09275",
-   "type": "Traffic Control",
-   "status": "Enroute",
-   "status_at": "2026-12-07T11:44:41Z",
-   "created": "2026-12-07T11:44:41Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "200 TURNER RD",
-   "cross": "WALDEN ST/No Cross Street",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 4",
-   "lat": 35.262808,
-   "lon": -85.171632,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -472,32 +420,6 @@
    "priority": "PRI 1",
    "lat": 34.986972,
    "lon": -85.322302,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9852027",
-   "sequence": "2026-12-09219",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-07T11:17:22Z",
-   "created": "2026-12-07T10:35:39Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3211 OSWEGO ST",
-   "cross": "SALUDA ST/WAUCHULA ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 14 CH",
-   "priority": "PRI 1",
-   "lat": 35.073277,
-   "lon": -85.230045,
    "units": 1,
    "stacked": false,
    "notable": false
