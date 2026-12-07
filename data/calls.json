@@ -1,46 +1,98 @@
 {
- "updated": "2026-12-07T12:30:38+00:00",
+ "updated": "2026-12-07T12:35:37+00:00",
  "counts": {
-  "year": 385752,
-  "upstream_day": 205,
-  "day": 313,
+  "year": 385766,
+  "upstream_day": 219,
+  "day": 318,
   "day_basis": "midnight"
  },
- "raw_rows": 22,
+ "raw_rows": 25,
  "incidents": [
   {
-   "id": "9852181",
-   "sequence": "2026-12-09333",
-   "type": "Check For A Hazard",
+   "id": "9852187",
+   "sequence": "2026-12-09337",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-07T12:29:36Z",
-   "created": "2026-12-07T12:28:30Z",
-   "jurisdiction": "Chattanooga PD",
+   "status_at": "2026-12-07T12:34:13Z",
+   "created": "2026-12-07T12:34:13Z",
+   "jurisdiction": "Collegedale PD",
    "agencies": [
-    "Chattanooga PD"
+    "Collegedale PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "DOWLEN RD / DAYTON BLVD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 2",
-   "lat": 35.170225,
-   "lon": -85.256875,
+   "address": "5483 LITTLE DEBBIE PKWY",
+   "cross": "INTEGRA HILLS LN/JAC CATE RD",
+   "city": "COLLEGEDALE",
+   "zone": "COLLEGEDALE WEST",
+   "priority": "PRI 3",
+   "lat": 35.08085,
+   "lon": -85.06999,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9852179",
-   "sequence": "2026-12-09332",
-   "type": "Check For A Hazard",
+   "id": "9852188",
+   "sequence": "2026-12-09338",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-07T12:28:42Z",
-   "created": "2026-12-07T12:28:11Z",
+   "status_at": "2026-12-07T12:34:13Z",
+   "created": "2026-12-07T12:34:13Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5483 LITTLE DEBBIE PKWY",
+   "cross": "INTEGRA HILLS LN/JAC CATE RD",
+   "city": "COLLEGEDALE",
+   "zone": "TRI-COMM FD 4 CO C",
+   "priority": "PRI 1",
+   "lat": 35.08085,
+   "lon": -85.06999,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9852186",
+   "sequence": "2026-12-09336",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-07T12:33:34Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5483 LITTLE DEBBIE PKWY",
+   "cross": "INTEGRA HILLS LN/JAC CATE RD",
+   "city": "COLLEGEDALE",
+   "zone": "MEDIC 05 CO B",
+   "priority": "PRI 1",
+   "lat": 35.08085,
+   "lon": -85.06999,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9852184",
+   "sequence": "2026-12-09335",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-07T12:31:18Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -49,13 +101,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1250 LOWER MILL RD",
-   "cross": "OLD LOWER MILL RD/OLDE MILL LN",
+   "address": "2615 LONG ST",
+   "cross": "W 26TH ST/W 27TH ST",
    "city": "CHATTANOOGA",
-   "zone": "A1",
+   "zone": "A10",
+   "priority": "PRI 3",
+   "lat": 35.025978,
+   "lon": -85.314322,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9852185",
+   "sequence": "2026-12-09334",
+   "type": "Domestic Disorder",
+   "status": "On Scene",
+   "status_at": "2026-12-07T12:33:54Z",
+   "created": "2026-12-07T12:31:16Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6519 RINGGOLD RD",
+   "cross": "MACK SMITH RD/MCDONALD RD",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
    "priority": "PRI 2",
-   "lat": 35.167296,
-   "lon": -85.224065,
+   "lat": 34.990478,
+   "lon": -85.206593,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -116,8 +194,8 @@
    "id": "9852171",
    "sequence": "2026-12-09327",
    "type": "Property",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T12:33:26Z",
    "created": "2026-12-07T12:25:43Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -194,8 +272,8 @@
    "id": "9852154",
    "sequence": "2026-12-09314",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T12:35:00Z",
    "created": "2026-12-07T12:21:14Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -220,8 +298,8 @@
    "id": "9852146",
    "sequence": "2026-12-09310",
    "type": "Property",
-   "status": "Queued",
-   "status_at": "2026-12-07T12:20:07Z",
+   "status": "Enroute",
+   "status_at": "2026-12-07T12:33:31Z",
    "created": "2026-12-07T12:19:44Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -272,8 +350,8 @@
    "id": "9852119",
    "sequence": "2026-12-09293",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T12:32:39Z",
    "created": "2026-12-07T12:02:45Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
