@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-07T09:50:38+00:00",
+ "updated": "2026-12-07T09:55:36+00:00",
  "counts": {
-  "year": 385654,
-  "upstream_day": 107,
-  "day": 163,
+  "year": 385657,
+  "upstream_day": 110,
+  "day": 167,
   "day_basis": "midnight"
  },
- "raw_rows": 21,
+ "raw_rows": 20,
  "incidents": [
+  {
+   "id": "9851981",
+   "sequence": "2026-12-09187",
+   "type": "Wires Down",
+   "status": "Queued",
+   "status_at": "2026-12-07T09:54:14Z",
+   "created": "2026-12-07T09:54:14Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1712 BRADT ST",
+   "cross": "OCOEE ST/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "B2",
+   "priority": "PRI 2",
+   "lat": 35.057052,
+   "lon": -85.260538,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9851980",
+   "sequence": "2026-12-09186",
+   "type": "Wires Down",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-07T09:53:48Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1712 BRADT ST",
+   "cross": "OCOEE ST/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "403",
+   "priority": "PRI 2",
+   "lat": 35.057052,
+   "lon": -85.260538,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9851973",
    "sequence": "2026-12-09183",
-   "type": "AFA Commercial",
-   "status": "Queued",
-   "status_at": "2026-12-07T09:50:22Z",
+   "type": "AFA Nursing Home",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-07T09:49:52Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -90,8 +142,8 @@
    "id": "9851970",
    "sequence": "2026-12-09178",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T09:52:31Z",
    "created": "2026-12-07T09:48:58Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -142,8 +194,8 @@
    "id": "9851967",
    "sequence": "2026-12-09176",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T09:55:29Z",
    "created": "2026-12-07T09:41:38Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -210,32 +262,6 @@
    "city": "CHATTANOOGA",
    "zone": "A9",
    "priority": "PRI 3",
-   "lat": 35.044078,
-   "lon": -85.309082,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9851962",
-   "sequence": "2026-12-09170",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-07T09:35:17Z",
-   "created": "2026-12-07T09:35:17Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1 E 11TH ST",
-   "cross": "GEORGIA AVE/COLUMBIA ST",
-   "city": "CHATTANOOGA",
-   "zone": "101 B",
-   "priority": "PRI 1",
    "lat": 35.044078,
    "lon": -85.309082,
    "units": 1,
@@ -347,58 +373,6 @@
    "notable": false
   },
   {
-   "id": "9851949",
-   "sequence": "2026-12-09159",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-07T09:26:32Z",
-   "created": "2026-12-07T09:26:32Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6845 BACON LN",
-   "cross": "OLD STAGE RD/ELMAR DR",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 3",
-   "lat": 35.032572,
-   "lon": -85.169836,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9851950",
-   "sequence": "2026-12-09160",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-07T09:26:32Z",
-   "created": "2026-12-07T09:26:32Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6845 BACON LN",
-   "cross": "OLD STAGE RD/ELMAR DR",
-   "city": "CHATTANOOGA",
-   "zone": "802 A",
-   "priority": "PRI 1",
-   "lat": 35.032572,
-   "lon": -85.169836,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9851948",
    "sequence": "2026-12-09161",
    "type": "MVC No Injuries",
@@ -428,8 +402,8 @@
    "id": "9851947",
    "sequence": "2026-12-09158",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-07T09:42:55Z",
+   "status": "Transporting",
+   "status_at": "2026-12-07T09:53:35Z",
    "created": "2026-12-07T09:25:55Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
