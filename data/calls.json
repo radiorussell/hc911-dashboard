@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-07T18:25:37+00:00",
+ "updated": "2026-12-07T18:30:38+00:00",
  "counts": {
   "year": 386182,
   "upstream_day": 635,
   "day": 861,
   "day_basis": "midnight"
  },
- "raw_rows": 53,
+ "raw_rows": 47,
  "incidents": [
   {
    "id": "9852940",
    "sequence": "2026-12-09881",
    "type": "Theft",
-   "status": "Queued",
-   "status_at": "2026-12-07T18:25:13Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-07T18:25:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -143,7 +143,7 @@
    "sequence": "2026-12-09873",
    "type": "Vehicle Fire",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-07T18:26:54Z",
    "created": "2026-12-07T18:17:44Z",
    "jurisdiction": "Dallas Bay VFD",
    "agencies": [
@@ -191,32 +191,6 @@
    "notable": false
   },
   {
-   "id": "9852918",
-   "sequence": "2026-12-09865",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-07T18:12:07Z",
-   "created": "2026-12-07T18:12:07Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3810 BRAINERD RD",
-   "cross": "ORIOLE DR/TALLEY RD",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 3",
-   "lat": 35.021878,
-   "lon": -85.243221,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9852919",
    "sequence": "2026-12-09866",
    "type": "EMS CALL",
@@ -246,8 +220,8 @@
    "id": "9852915",
    "sequence": "2026-12-09864",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T18:26:11Z",
    "created": "2026-12-07T18:11:20Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -298,8 +272,8 @@
    "id": "9852906",
    "sequence": "2026-12-09857",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-07T18:19:47Z",
+   "status": "Transporting",
+   "status_at": "2026-12-07T18:29:53Z",
    "created": "2026-12-07T18:06:50Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -376,8 +350,8 @@
    "id": "9852900",
    "sequence": "2026-12-09851",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T18:28:06Z",
    "created": "2026-12-07T18:05:58Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -480,8 +454,8 @@
    "id": "9852895",
    "sequence": "2026-12-09847",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T18:28:46Z",
    "created": "2026-12-07T18:05:08Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -506,7 +480,7 @@
    "id": "9852897",
    "sequence": "2026-12-09844",
    "type": "Supplemental Reports",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-07T18:05:01Z",
    "created": "2026-12-07T18:05:01Z",
    "jurisdiction": "Chattanooga PD",
@@ -525,7 +499,7 @@
    "lat": 35.009003,
    "lon": -85.159414,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -628,32 +602,6 @@
    "priority": "PRI 4",
    "lat": 35.040764,
    "lon": -85.24299,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9852851",
-   "sequence": "2026-12-09817",
-   "type": "Theft",
-   "status": "On Scene",
-   "status_at": "2026-12-07T18:12:46Z",
-   "created": "2026-12-07T17:44:11Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5764 HIGHWAY 153",
-   "cross": "CARMACK RD/GWYN RD",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 4",
-   "lat": 35.152975,
-   "lon": -85.24562,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -815,84 +763,6 @@
    "notable": false
   },
   {
-   "id": "9852812",
-   "sequence": "2026-12-09790",
-   "type": "Vehicle Fire",
-   "status": "Queued",
-   "status_at": "2026-12-07T17:34:04Z",
-   "created": "2026-12-07T17:34:04Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "437 DALEMONT LN",
-   "cross": "No Cross Street/HILLBROOK LN",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 2",
-   "lat": 35.167897,
-   "lon": -85.23654,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9852811",
-   "sequence": "2026-12-09789",
-   "type": "Vehicle Fire",
-   "status": "On Scene",
-   "status_at": "2026-12-07T17:39:48Z",
-   "created": "2026-12-07T17:33:36Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "437 DALEMONT LN",
-   "cross": "No Cross Street/HILLBROOK LN",
-   "city": "CHATTANOOGA",
-   "zone": "2202",
-   "priority": "PRI 1",
-   "lat": 35.167897,
-   "lon": -85.23654,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9852796",
-   "sequence": "2026-12-09784",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-07T18:03:29Z",
-   "created": "2026-12-07T17:28:35Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3005 FOX DR",
-   "cross": "ST PAUL ST/MCCORD AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.047486,
-   "lon": -85.247587,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9852793",
    "sequence": "2026-12-09782",
    "type": "EMS CALL",
@@ -914,32 +784,6 @@
    "priority": "PRI 1",
    "lat": 35.052474,
    "lon": -85.164898,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9852784",
-   "sequence": "2026-12-09775",
-   "type": "CON Transport",
-   "status": "Queued",
-   "status_at": "2026-12-07T17:51:56Z",
-   "created": "2026-12-07T17:23:20Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1803 MARA DR",
-   "cross": "MEE MEE RD/IGOU GAP RD",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 3",
-   "lat": 35.019375,
-   "lon": -85.139491,
    "units": 1,
    "stacked": false,
    "notable": false
