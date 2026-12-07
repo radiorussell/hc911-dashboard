@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-07T13:45:38+00:00",
+ "updated": "2026-12-07T13:50:38+00:00",
  "counts": {
   "year": 385837,
   "upstream_day": 290,
-  "day": 405,
+  "day": 413,
   "day_basis": "midnight"
  },
- "raw_rows": 34,
+ "raw_rows": 33,
  "incidents": [
+  {
+   "id": "9852301",
+   "sequence": "2026-12-09433",
+   "type": "Property",
+   "status": "Queued",
+   "status_at": "2026-12-07T13:50:07Z",
+   "created": "2026-12-07T13:49:45Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1402 E 12TH ST",
+   "cross": "S GREENWOOD AVE/S HIGHLAND PARK AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B5",
+   "priority": "PRI 4",
+   "lat": 35.030332,
+   "lon": -85.285058,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9852296",
+   "sequence": "2026-12-09429",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2026-12-07T13:46:12Z",
+   "created": "2026-12-07T13:46:03Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "MAY CIR / GADD RD",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "A3 A",
+   "priority": "PRI 2",
+   "lat": 35.141616,
+   "lon": -85.260057,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9852293",
    "sequence": "2026-12-09425",
@@ -113,32 +165,6 @@
    "notable": false
   },
   {
-   "id": "9852279",
-   "sequence": "2026-12-09418",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-07T13:31:32Z",
-   "created": "2026-12-07T13:30:53Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3404 AMNICOLA HWY",
-   "cross": "RIVERPORT RD/JUDD RD",
-   "city": "CHATTANOOGA",
-   "zone": "B1 A",
-   "priority": "PRI 3",
-   "lat": 35.081426,
-   "lon": -85.263454,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9852284",
    "sequence": "2026-12-09415",
    "type": "EMS CALL",
@@ -194,8 +220,8 @@
    "id": "9852281",
    "sequence": "2026-12-09414",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T13:47:54Z",
    "created": "2026-12-07T13:29:49Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -607,58 +633,6 @@
    "notable": false
   },
   {
-   "id": "9852205",
-   "sequence": "2026-12-09352",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-07T13:31:19Z",
-   "created": "2026-12-07T12:41:51Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7158 WILL DR",
-   "cross": "No Cross Street/SIR CHARLES CT",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 01 HC",
-   "priority": "PRI 1",
-   "lat": 35.188014,
-   "lon": -85.060365,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9852200",
-   "sequence": "2026-12-09348",
-   "type": "MVC Injuries",
-   "status": "At Hospital",
-   "status_at": "2026-12-07T13:23:06Z",
-   "created": "2026-12-07T12:39:26Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "17881 - 17949 INTERSTATE 24 EB",
-   "cross": "EXIT INTERSTATE 24 E OFF RAMP SB/EXIT 179 N ON RAMP EB",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.0299,
-   "lon": -85.312922,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9852196",
    "sequence": "2026-12-09343",
    "type": "Check For A Hazard",
@@ -714,8 +688,8 @@
    "id": "9852186",
    "sequence": "2026-12-09336",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-07T13:22:04Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-07T13:48:53Z",
    "created": "2026-12-07T12:33:34Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
