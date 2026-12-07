@@ -1,35 +1,87 @@
 {
- "updated": "2026-12-07T00:00:41+00:00",
+ "updated": "2026-12-07T00:05:37+00:00",
  "counts": {
   "year": 385364,
   "upstream_day": 741,
-  "day": 994,
+  "day": 998,
   "day_basis": "midnight"
  },
- "raw_rows": 23,
+ "raw_rows": 21,
  "incidents": [
   {
-   "id": "9851451",
-   "sequence": "2026-12-08783",
-   "type": "MVC Unknown Injuries",
+   "id": "9851455",
+   "sequence": "2026-12-08786",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-07T00:00:26Z",
-   "created": "2026-12-06T23:59:56Z",
-   "jurisdiction": "East Ridge PD",
+   "status_at": "2026-12-07T00:04:53Z",
+   "created": "2026-12-07T00:04:53Z",
+   "jurisdiction": "Chattanooga FD",
    "agencies": [
-    "East Ridge PD"
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1020 RUNYAN DR",
+   "cross": "MUNDY ST/N RUNYAN DR",
+   "city": "CHATTANOOGA",
+   "zone": "1701 A",
+   "priority": "PRI 2",
+   "lat": 35.108153,
+   "lon": -85.317953,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9851453",
+   "sequence": "2026-12-08787",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2026-12-07T00:04:56Z",
+   "created": "2026-12-07T00:04:48Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "100 INTERSTATE 75 NB",
-   "cross": "EXIT 2 OFF RAMP NB/EXIT 185B OFF RAMP EB",
-   "city": "EAST RIDGE",
-   "zone": "ERPD EAST",
+   "address": "200 HARRISON LN",
+   "cross": "FRONTAGE RD/DAISY DALLAS RD",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 11",
+   "priority": "PRI 2",
+   "lat": 35.232284,
+   "lon": -85.194249,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9851454",
+   "sequence": "2026-12-08785",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-07T00:04:28Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1020 RUNYAN DR",
+   "cross": "MUNDY ST/N RUNYAN DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 06 CH A",
    "priority": "PRI 1",
-   "lat": 34.996074,
-   "lon": -85.206733,
+   "lat": 35.108153,
+   "lon": -85.317953,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -217,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9851416",
-   "sequence": "2026-12-08761",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T23:52:25Z",
-   "created": "2026-12-06T23:40:01Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1414 JENKINS RD",
-   "cross": "E BRAINERD RD/GRAY RD",
-   "city": "CHATTANOOGA",
-   "zone": "2101",
-   "priority": "PRI 3",
-   "lat": 35.00821,
-   "lon": -85.15254,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9851413",
    "sequence": "2026-12-08763",
    "type": "EMS CALL",
@@ -290,32 +316,6 @@
    "priority": "PRI 1",
    "lat": 35.00821,
    "lon": -85.15254,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9851409",
-   "sequence": "2026-12-08755",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-06T23:38:04Z",
-   "created": "2026-12-06T23:37:21Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "673 BROWNS FERRY RD",
-   "cross": "ANGELA LN/WATERFRONT DR",
-   "city": "CHATTANOOGA",
-   "zone": "A13 A",
-   "priority": "PRI 2",
-   "lat": 35.043497,
-   "lon": -85.355748,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -373,58 +373,6 @@
    "notable": false
   },
   {
-   "id": "9851405",
-   "sequence": "2026-12-08753",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-06T23:45:35Z",
-   "created": "2026-12-06T23:36:10Z",
-   "jurisdiction": "Waldens Ridge Emergency Srv",
-   "agencies": [
-    "Waldens Ridge Emergency Srv"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2308 HOLLY ST",
-   "cross": "LAUREL ST/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "WALDEN FD HC B",
-   "priority": "PRI 1",
-   "lat": 35.193,
-   "lon": -85.324764,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9851404",
-   "sequence": "2026-12-08752",
-   "type": "Backup EMS Unit",
-   "status": "On Scene",
-   "status_at": "2026-12-06T23:57:24Z",
-   "created": "2026-12-06T23:36:10Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2308 HOLLY ST",
-   "cross": "LAUREL ST/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 2 A",
-   "priority": "PRI 2",
-   "lat": 35.193,
-   "lon": -85.324764,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9851403",
    "sequence": "2026-12-08751",
    "type": "EMS CALL",
@@ -454,8 +402,8 @@
    "id": "9851399",
    "sequence": "2026-12-08748",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-06T23:54:28Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-07T00:01:40Z",
    "created": "2026-12-06T23:33:49Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
