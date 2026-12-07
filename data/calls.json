@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-07T14:35:37+00:00",
+ "updated": "2026-12-07T14:40:38+00:00",
  "counts": {
   "year": 385878,
   "upstream_day": 331,
-  "day": 465,
+  "day": 466,
   "day_basis": "midnight"
  },
- "raw_rows": 23,
+ "raw_rows": 24,
  "incidents": [
+  {
+   "id": "9852368",
+   "sequence": "2026-12-09486",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-07T14:37:09Z",
+   "jurisdiction": "Dallas Bay VFD",
+   "agencies": [
+    "Dallas Bay VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2123 STANDARD DR",
+   "cross": "N FORK DR/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "DALLAS BAY FD 2",
+   "priority": "PRI 3",
+   "lat": 35.221935,
+   "lon": -85.135609,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9852366",
    "sequence": "2026-12-09483",
@@ -91,7 +117,7 @@
    "sequence": "2026-12-09475",
    "type": "Police Assist Citizen",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-07T14:40:01Z",
    "created": "2026-12-07T14:28:08Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -376,8 +402,8 @@
    "id": "9852281",
    "sequence": "2026-12-09414",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-07T14:06:15Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-07T14:39:02Z",
    "created": "2026-12-07T13:29:49Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -506,7 +532,7 @@
    "id": "9852224",
    "sequence": "2026-12-09369",
    "type": "Not Endangered",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-07T12:55:42Z",
    "created": "2026-12-07T12:53:41Z",
    "jurisdiction": "Chattanooga PD",
@@ -525,7 +551,7 @@
    "lat": 35.039739,
    "lon": -85.151941,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": true
   },
   {
