@@ -1,20 +1,124 @@
 {
- "updated": "2026-12-07T02:40:36+00:00",
+ "updated": "2026-12-07T02:45:43+00:00",
  "counts": {
   "year": 385466,
   "upstream_day": 0,
-  "day": 1127,
+  "day": 1136,
   "day_basis": "midnight"
  },
- "raw_rows": 12,
+ "raw_rows": 15,
  "incidents": [
   {
-   "id": "9851618",
-   "sequence": "2026-12-08916",
-   "type": "Unknown 911",
+   "id": "9851629",
+   "sequence": "2026-12-08925",
+   "type": "MVC Injuries",
    "status": "Queued",
-   "status_at": "2026-12-07T02:39:04Z",
-   "created": "2026-12-07T02:38:52Z",
+   "status_at": "2026-12-07T02:45:41Z",
+   "created": "2026-12-07T02:45:41Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2150 - 2199 SWANSON RD",
+   "cross": "OOLTEWAH RINGGOLD RD/ANDREW RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 5-3 HC",
+   "priority": "PRI 1",
+   "lat": 34.986562,
+   "lon": -85.124292,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9851628",
+   "sequence": "2026-12-08924",
+   "type": "MVC Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-07T02:45:41Z",
+   "created": "2026-12-07T02:45:41Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2150 - 2199 SWANSON RD",
+   "cross": "OOLTEWAH RINGGOLD RD/ANDREW RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 07 HC B",
+   "priority": "PRI 1",
+   "lat": 34.986562,
+   "lon": -85.124292,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9851626",
+   "sequence": "2026-12-08923",
+   "type": "MVC Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-07T02:45:41Z",
+   "created": "2026-12-07T02:45:07Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2150 - 2199 SWANSON RD",
+   "cross": "OOLTEWAH RINGGOLD RD/ANDREW RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 1",
+   "priority": "PRI 1",
+   "lat": 34.986562,
+   "lon": -85.124292,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9851625",
+   "sequence": "2026-12-08922",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-07T02:44:08Z",
+   "jurisdiction": "Red Bank PD",
+   "agencies": [
+    "Red Bank PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "632 MORRISON SPRINGS RD",
+   "cross": "TOM WEATHERS DR/PRICELESS VW",
+   "city": "RED BANK",
+   "zone": "RED BANK 1",
+   "priority": "PRI 3",
+   "lat": 35.123407,
+   "lon": -85.302088,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9851624",
+   "sequence": "2026-12-08921",
+   "type": "Disorder Weapon Involve",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-07T02:42:55Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +127,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "2014 HAMILTON PLACE BLVD",
-   "cross": "FRANKS RD/I-75 NB @ EXIT 4A RAMP",
+   "address": "1410 W 46TH ST",
+   "cross": "TENNESSEE AVE/VIRGINIA AVE",
    "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 3",
-   "lat": 35.032725,
-   "lon": -85.163681,
+   "zone": "A12",
+   "priority": "PRI 1",
+   "lat": 34.998254,
+   "lon": -85.328431,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,7 +168,7 @@
    "id": "9851616",
    "sequence": "2026-12-08914",
    "type": "MVC Delayed",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-07T02:38:31Z",
    "created": "2026-12-07T02:36:18Z",
    "jurisdiction": "Chattanooga PD",
@@ -83,7 +187,7 @@
    "lat": 35.045936,
    "lon": -85.285551,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -293,32 +397,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9851556",
-   "sequence": "2026-12-08861",
-   "type": "MVC Injuries",
-   "status": "At Hospital",
-   "status_at": "2026-12-07T02:16:30Z",
-   "created": "2026-12-07T01:24:50Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "S GERMANTOWN RD / IDA BELLE LN",
-   "cross": "",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 35.005951,
-   "lon": -85.256401,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   }
  ]
 }
