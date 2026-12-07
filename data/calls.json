@@ -1,13 +1,169 @@
 {
- "updated": "2026-12-07T14:00:40+00:00",
+ "updated": "2026-12-07T14:05:46+00:00",
  "counts": {
-  "year": 385845,
-  "upstream_day": 298,
-  "day": 415,
+  "year": 385849,
+  "upstream_day": 302,
+  "day": 425,
   "day_basis": "midnight"
  },
- "raw_rows": 28,
+ "raw_rows": 31,
  "incidents": [
+  {
+   "id": "9852312",
+   "sequence": "2026-12-09444",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-07T14:03:57Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "925 SHALLOWFORD RD",
+   "cross": "GILLESPIE RD/CURLEQUE DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 11 CH",
+   "priority": "PRI 1",
+   "lat": 35.038968,
+   "lon": -85.235726,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9852313",
+   "sequence": "2026-12-09445",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-07T14:03:57Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "925 SHALLOWFORD RD",
+   "cross": "GILLESPIE RD/CURLEQUE DR",
+   "city": "CHATTANOOGA",
+   "zone": "1506",
+   "priority": "PRI 2",
+   "lat": 35.038968,
+   "lon": -85.235726,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9852308",
+   "sequence": "2026-12-09440",
+   "type": "Auto Broken Down Road",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-07T14:01:50Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2000 - 2123 GUNBARREL RD",
+   "cross": "GOODWIN RD/LANDRESS DR",
+   "city": "CHATTANOOGA",
+   "zone": "C7",
+   "priority": "PRI 2",
+   "lat": 35.030214,
+   "lon": -85.155541,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9852309",
+   "sequence": "2026-12-09441",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-07T14:02:10Z",
+   "created": "2026-12-07T14:01:28Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "925 SHALLOWFORD RD",
+   "cross": "GILLESPIE RD/CURLEQUE DR",
+   "city": "CHATTANOOGA",
+   "zone": "C1",
+   "priority": "PRI 3",
+   "lat": 35.038968,
+   "lon": -85.235726,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9852306",
+   "sequence": "2026-12-09442",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-07T14:02:21Z",
+   "created": "2026-12-07T14:00:00Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "MARKET ST / EXIT 179 N ON RAMP EB",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
+   "priority": "PRI 3",
+   "lat": 35.028353,
+   "lon": -85.310051,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9852305",
+   "sequence": "2026-12-09439",
+   "type": "Civil Matter",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-07T13:56:21Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "734 E HENDERSON DR",
+   "cross": "W HENDERSON DR/HARVEY LN",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
+   "priority": "PRI 4",
+   "lat": 35.029445,
+   "lon": -85.226054,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9852303",
    "sequence": "2026-12-09435",
@@ -59,32 +215,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9852293",
-   "sequence": "2026-12-09425",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-07T13:51:54Z",
-   "created": "2026-12-07T13:42:47Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "18151 - 18249 INTERSTATE 24 WB",
-   "cross": "EXIT 181A ON RAMP WB/EXIT 183 ON RAMP WB",
-   "city": "CHATTANOOGA",
-   "zone": "505",
-   "priority": "PRI 1",
-   "lat": 35.016233,
-   "lon": -85.269901,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9852292",
@@ -165,32 +295,6 @@
    "notable": false
   },
   {
-   "id": "9852285",
-   "sequence": "2026-12-09416",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-07T13:30:52Z",
-   "created": "2026-12-07T13:30:52Z",
-   "jurisdiction": "Sale Creek VFD",
-   "agencies": [
-    "Sale Creek VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "13319 BELLACOOLA RD",
-   "cross": "NATIVE TRL/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "SALE CREEK FD",
-   "priority": "PRI 2",
-   "lat": 35.313862,
-   "lon": -85.094889,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9852284",
    "sequence": "2026-12-09415",
    "type": "EMS CALL",
@@ -210,6 +314,32 @@
    "city": "HAMILTON COUNTY",
    "zone": "WEST 6",
    "priority": "PRI 3",
+   "lat": 35.313862,
+   "lon": -85.094889,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9852285",
+   "sequence": "2026-12-09416",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-07T13:30:52Z",
+   "created": "2026-12-07T13:30:52Z",
+   "jurisdiction": "Sale Creek VFD",
+   "agencies": [
+    "Sale Creek VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "13319 BELLACOOLA RD",
+   "cross": "NATIVE TRL/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "SALE CREEK FD",
+   "priority": "PRI 2",
    "lat": 35.313862,
    "lon": -85.094889,
    "units": 1,
@@ -373,32 +503,6 @@
    "notable": false
   },
   {
-   "id": "9852235",
-   "sequence": "2026-12-09379",
-   "type": "Assault PD Only",
-   "status": "On Scene",
-   "status_at": "2026-12-07T13:26:31Z",
-   "created": "2026-12-07T13:03:21Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "315 GILLESPIE RD",
-   "cross": "MONTVIEW DR/SUNNYSIDE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 3",
-   "lat": 35.028391,
-   "lon": -85.242139,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9852232",
    "sequence": "2026-12-09375",
    "type": "EMS CALL",
@@ -428,8 +532,8 @@
    "id": "9852226",
    "sequence": "2026-12-09370",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-07T13:35:31Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-07T14:01:59Z",
    "created": "2026-12-07T12:57:23Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -680,32 +784,6 @@
    "priority": "PRI 4",
    "lat": 35.047216,
    "lon": -85.310177,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9852106",
-   "sequence": "2026-12-09281",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-07T11:49:54Z",
-   "created": "2026-12-07T11:47:43Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2405 E 5TH ST",
-   "cross": "DERBY ST/KILMER ST",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 1",
-   "lat": 35.036249,
-   "lon": -85.264323,
    "units": 1,
    "stacked": false,
    "notable": false
