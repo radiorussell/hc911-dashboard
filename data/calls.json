@@ -1,19 +1,97 @@
 {
- "updated": "2026-12-07T02:35:37+00:00",
+ "updated": "2026-12-07T02:40:36+00:00",
  "counts": {
-  "year": 385461,
+  "year": 385466,
   "upstream_day": 0,
-  "day": 1123,
+  "day": 1127,
   "day_basis": "midnight"
  },
- "raw_rows": 11,
+ "raw_rows": 12,
  "incidents": [
+  {
+   "id": "9851618",
+   "sequence": "2026-12-08916",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-07T02:39:04Z",
+   "created": "2026-12-07T02:38:52Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2014 HAMILTON PLACE BLVD",
+   "cross": "FRANKS RD/I-75 NB @ EXIT 4A RAMP",
+   "city": "CHATTANOOGA",
+   "zone": "C7",
+   "priority": "PRI 3",
+   "lat": 35.032725,
+   "lon": -85.163681,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9851617",
+   "sequence": "2026-12-08915",
+   "type": "Noise Complaint",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-07T02:37:59Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4685 ARDMORE DR",
+   "cross": "OLD LEE HWY/OLD LEE HWY",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 2 A",
+   "priority": "PRI 3",
+   "lat": 35.067787,
+   "lon": -85.109051,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9851616",
+   "sequence": "2026-12-08914",
+   "type": "MVC Delayed",
+   "status": "Queued",
+   "status_at": "2026-12-07T02:38:31Z",
+   "created": "2026-12-07T02:36:18Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1127 - 1199 E 3RD ST",
+   "cross": "O NEAL ST/SCRUGGS ST",
+   "city": "CHATTANOOGA",
+   "zone": "A8",
+   "priority": "PRI 4",
+   "lat": 35.045936,
+   "lon": -85.285551,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9851615",
    "sequence": "2026-12-08912",
    "type": "Disorder Weapon Involve",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T02:37:46Z",
    "created": "2026-12-07T02:33:30Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -87,32 +165,6 @@
    "notable": false
   },
   {
-   "id": "9851605",
-   "sequence": "2026-12-08905",
-   "type": "Noise Complaint",
-   "status": "On Scene",
-   "status_at": "2026-12-07T02:31:46Z",
-   "created": "2026-12-07T02:20:50Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "201 EADS ST",
-   "cross": "No Cross Street/BEULAH DR",
-   "city": "EAST RIDGE",
-   "zone": "ERPD EAST",
-   "priority": "PRI 3",
-   "lat": 35.006021,
-   "lon": -85.188491,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9851583",
    "sequence": "2026-12-08886",
    "type": "EMS CALL",
@@ -168,8 +220,8 @@
    "id": "9851578",
    "sequence": "2026-12-08879",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-07T02:18:46Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-07T02:37:35Z",
    "created": "2026-12-07T01:54:22Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -221,7 +273,7 @@
    "sequence": "2026-12-08875",
    "type": "Auto Broken Down",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-07T02:35:47Z",
    "created": "2026-12-07T01:48:03Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -267,32 +319,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9851403",
-   "sequence": "2026-12-08751",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-07T00:45:24Z",
-   "created": "2026-12-06T23:35:51Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2308 HOLLY ST",
-   "cross": "LAUREL ST/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 08 HC B",
-   "priority": "PRI 1",
-   "lat": 35.193,
-   "lon": -85.324764,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   }
  ]
 }
