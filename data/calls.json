@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-07T11:30:40+00:00",
+ "updated": "2026-12-07T11:35:39+00:00",
  "counts": {
-  "year": 385705,
-  "upstream_day": 158,
-  "day": 237,
+  "year": 385711,
+  "upstream_day": 164,
+  "day": 240,
   "day_basis": "midnight"
  },
- "raw_rows": 17,
+ "raw_rows": 16,
  "incidents": [
+  {
+   "id": "9852079",
+   "sequence": "2026-12-09260",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-07T11:34:57Z",
+   "created": "2026-12-07T11:34:19Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "641 SNEED RD",
+   "cross": "No Cross Street/LOVELL RD",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 11",
+   "priority": "PRI 3",
+   "lat": 35.245919,
+   "lon": -85.170404,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9852073",
    "sequence": "2026-12-09256",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-07T11:30:27Z",
+   "status": "On Scene",
+   "status_at": "2026-12-07T11:33:17Z",
    "created": "2026-12-07T11:30:27Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -38,8 +64,8 @@
    "id": "9852074",
    "sequence": "2026-12-09257",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-07T11:30:27Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-07T11:30:27Z",
    "jurisdiction": "East Ridge FD",
    "agencies": [
@@ -64,8 +90,8 @@
    "id": "9852071",
    "sequence": "2026-12-09255",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-07T11:30:27Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-07T11:30:17Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -116,8 +142,8 @@
    "id": "9852066",
    "sequence": "2026-12-09250",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T11:34:00Z",
    "created": "2026-12-07T11:24:55Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -142,8 +168,8 @@
    "id": "9852067",
    "sequence": "2026-12-09251",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-07T11:31:33Z",
    "created": "2026-12-07T11:24:55Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -194,8 +220,8 @@
    "id": "9852062",
    "sequence": "2026-12-09247",
    "type": "Miscellaneous Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-07T11:24:35Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-07T11:24:00Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -212,32 +238,6 @@
    "priority": "PRI 4",
    "lat": 35.069015,
    "lon": -85.173122,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9852057",
-   "sequence": "2026-12-09242",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-07T11:28:19Z",
-   "created": "2026-12-07T11:13:05Z",
-   "jurisdiction": "Dallas Bay VFD",
-   "agencies": [
-    "Dallas Bay VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7701 E VILLAGE LN",
-   "cross": "No Cross Street/VILLAGE WAY DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "DALLAS BAY FD 1",
-   "priority": "PRI 2",
-   "lat": 35.195078,
-   "lon": -85.202953,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -342,32 +342,6 @@
    "priority": "PRI 1",
    "lat": 35.073277,
    "lon": -85.230045,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9852009",
-   "sequence": "2026-12-09209",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-07T11:15:32Z",
-   "created": "2026-12-07T10:23:39Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "9210 APISON PIKE",
-   "cross": "LITTLE DEBBIE PKWY/SWINYAR DR",
-   "city": "COLLEGEDALE",
-   "zone": "MEDIC 05 CO B",
-   "priority": "PRI 1",
-   "lat": 35.062053,
-   "lon": -85.073704,
    "units": 1,
    "stacked": false,
    "notable": false
