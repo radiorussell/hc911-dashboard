@@ -1,17 +1,43 @@
 {
- "updated": "2026-12-09T22:45:38+00:00",
+ "updated": "2026-12-09T22:50:38+00:00",
  "counts": {
   "year": 388754,
   "upstream_day": 859,
-  "day": 592,
+  "day": 593,
   "day_basis": "bootstrap"
  },
- "raw_rows": 34,
+ "raw_rows": 30,
  "incidents": [
+  {
+   "id": "9857694",
+   "sequence": "2026-12-13277",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-09T22:46:28Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "8109 KARR ST",
+   "cross": "LINDSAY AVE/CANEADEA TRL",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 34.991835,
+   "lon": -85.152009,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9857692",
    "sequence": "2026-12-13276",
-   "type": "Unknown 911",
+   "type": "EMS CALL",
    "status": "Queued",
    "status_at": "2026-12-09T22:45:14Z",
    "created": "2026-12-09T22:45:10Z",
@@ -37,7 +63,7 @@
   {
    "id": "9857690",
    "sequence": "2026-12-13275",
-   "type": "Fire Assist Citizen",
+   "type": "EMS CALL",
    "status": "Enroute",
    "status_at": null,
    "created": "2026-12-09T22:43:04Z",
@@ -53,12 +79,12 @@
    "cross": "LINDSAY AVE/CANEADEA TRL",
    "city": "CHATTANOOGA",
    "zone": "2101",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 34.991835,
    "lon": -85.152009,
    "units": 1,
    "stacked": false,
-   "notable": true
+   "notable": false
   },
   {
    "id": "9857680",
@@ -165,32 +191,6 @@
    "notable": false
   },
   {
-   "id": "9857669",
-   "sequence": "2026-12-13260",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-09T22:31:34Z",
-   "created": "2026-12-09T22:31:34Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "804 N HOLTZCLAW AVE",
-   "cross": "CITICO AVE/WILSON ST",
-   "city": "CHATTANOOGA",
-   "zone": "B3",
-   "priority": "PRI 3",
-   "lat": 35.049199,
-   "lon": -85.275837,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9857670",
    "sequence": "2026-12-13261",
    "type": "EMS CALL",
@@ -264,32 +264,6 @@
    "priority": "PRI 3",
    "lat": 35.088148,
    "lon": -85.288618,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9857665",
-   "sequence": "2026-12-13256",
-   "type": "Unknown 911",
-   "status": "On Scene",
-   "status_at": "2026-12-09T22:36:08Z",
-   "created": "2026-12-09T22:28:38Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6133 SASHA LN",
-   "cross": "RIVER GLADE DR/W LOTTIE LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 5",
-   "priority": "PRI 3",
-   "lat": 35.131168,
-   "lon": -85.158937,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -399,63 +373,11 @@
    "notable": false
   },
   {
-   "id": "9857651",
-   "sequence": "2026-12-13244",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-09T22:25:05Z",
-   "created": "2026-12-09T22:25:05Z",
-   "jurisdiction": "Sale Creek VFD",
-   "agencies": [
-    "Sale Creek VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "808 DAUGHERTY FERRY RD",
-   "cross": "SHIPLEY HOLLOW RD/FALLEN OAK TRL",
-   "city": "HAMILTON COUNTY",
-   "zone": "SALE CREEK FD",
-   "priority": "PRI 2",
-   "lat": 35.393972,
-   "lon": -85.085059,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9857649",
-   "sequence": "2026-12-13242",
-   "type": "AFA Commercial",
-   "status": "On Scene",
-   "status_at": "2026-12-09T22:31:20Z",
-   "created": "2026-12-09T22:24:34Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "200 W 38TH ST",
-   "cross": "HUGHES AVE/KIRKLAND AVE",
-   "city": "CHATTANOOGA",
-   "zone": "1402",
-   "priority": "PRI 1",
-   "lat": 35.005769,
-   "lon": -85.312336,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9857650",
    "sequence": "2026-12-13243",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-09T22:39:25Z",
+   "status": "Transporting",
+   "status_at": "2026-12-09T22:49:38Z",
    "created": "2026-12-09T22:24:29Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -480,8 +402,8 @@
    "id": "9857640",
    "sequence": "2026-12-13236",
    "type": "Auto Broken Down",
-   "status": "Queued",
-   "status_at": "2026-12-09T22:14:24Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-09T22:14:24Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -533,7 +455,7 @@
    "sequence": "2026-12-13228",
    "type": "Miscellaneous Complaint",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-09T22:47:30Z",
    "created": "2026-12-09T22:06:21Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -636,8 +558,8 @@
    "id": "9857580",
    "sequence": "2026-12-13200",
    "type": "MVC Injuries",
-   "status": "Transporting",
-   "status_at": "2026-12-09T22:20:35Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-09T22:49:50Z",
    "created": "2026-12-09T21:41:47Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -810,32 +732,6 @@
    "priority": "PRI 3",
    "lat": 35.019033,
    "lon": -85.339344,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9857206",
-   "sequence": "2026-12-12941",
-   "type": "Deceptive Practice",
-   "status": "On Scene",
-   "status_at": "2026-12-09T19:41:52Z",
-   "created": "2026-12-09T19:04:09Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2735 SHEPHERD VIEW DR",
-   "cross": "SHEPHERD VIEW CIR/TYNER RD",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 4",
-   "lat": 35.059077,
-   "lon": -85.149804,
    "units": 1,
    "stacked": false,
    "notable": false
