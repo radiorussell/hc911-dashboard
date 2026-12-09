@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-09T19:15:44+00:00",
+ "updated": "2026-12-09T19:20:37+00:00",
  "counts": {
   "year": 388495,
   "upstream_day": 600,
-  "day": 276,
+  "day": 280,
   "day_basis": "bootstrap"
  },
  "raw_rows": 35,
  "incidents": [
+  {
+   "id": "9857236",
+   "sequence": "2026-12-12963",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-09T19:16:09Z",
+   "created": "2026-12-09T19:16:09Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "480 GREENWAY VIEW DR",
+   "cross": "MARLIN RD/SKURLOCK RD",
+   "city": "CHATTANOOGA",
+   "zone": "C3 A",
+   "priority": "PRI 3",
+   "lat": 35.010559,
+   "lon": -85.2044,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9857237",
+   "sequence": "2026-12-12964",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-09T19:16:09Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "480 GREENWAY VIEW DR",
+   "cross": "MARLIN RD/SKURLOCK RD",
+   "city": "CHATTANOOGA",
+   "zone": "1303",
+   "priority": "PRI 3",
+   "lat": 35.010559,
+   "lon": -85.2044,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9857235",
+   "sequence": "2026-12-12962",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-09T19:15:48Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "480 GREENWAY VIEW DR",
+   "cross": "MARLIN RD/SKURLOCK RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 11 CH",
+   "priority": "PRI 1",
+   "lat": 35.010559,
+   "lon": -85.2044,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9857233",
    "sequence": "2026-12-12960",
@@ -87,63 +165,11 @@
    "notable": false
   },
   {
-   "id": "9857227",
-   "sequence": "2026-12-12955",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-09T19:12:24Z",
-   "created": "2026-12-09T19:12:24Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1800 - 1899 E 13TH ST",
-   "cross": "S HAWTHORNE ST/S ORCHARD KNOB AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 2",
-   "lat": 35.028161,
-   "lon": -85.280572,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9857225",
-   "sequence": "2026-12-12954",
-   "type": "Wires Down",
-   "status": "Queued",
-   "status_at": "2026-12-09T19:12:24Z",
-   "created": "2026-12-09T19:12:02Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1800 - 1899 E 13TH ST",
-   "cross": "S HAWTHORNE ST/S ORCHARD KNOB AVE",
-   "city": "CHATTANOOGA",
-   "zone": "504",
-   "priority": "PRI 2",
-   "lat": 35.028161,
-   "lon": -85.280572,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9857222",
    "sequence": "2026-12-12953",
    "type": "Deceptive Practice",
-   "status": "Queued",
-   "status_at": "2026-12-09T19:11:41Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-09T19:10:35Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -220,8 +246,8 @@
    "id": "9857215",
    "sequence": "2026-12-12943",
    "type": "Property",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-09T19:19:29Z",
    "created": "2026-12-09T19:06:12Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -293,32 +319,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9857190",
-   "sequence": "2026-12-12923",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-09T19:05:29Z",
-   "created": "2026-12-09T18:54:51Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "9287 N HICKORY VALLEY RD",
-   "cross": "SUNNY SHORE LN/LAKE SHORE TRL",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 1",
-   "priority": "PRI 1",
-   "lat": 35.122783,
-   "lon": -85.150309,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9857189",
@@ -428,8 +428,8 @@
    "id": "9857184",
    "sequence": "2026-12-12914",
    "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-09T19:02:55Z",
+   "status": "Transporting",
+   "status_at": "2026-12-09T19:19:35Z",
    "created": "2026-12-09T18:54:28Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -506,8 +506,8 @@
    "id": "9857168",
    "sequence": "2026-12-12905",
    "type": "Harrassing Threats",
-   "status": "Queued",
-   "status_at": "2026-12-09T18:48:27Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-09T18:48:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -688,8 +688,8 @@
    "id": "9857132",
    "sequence": "2026-12-12879",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-09T19:00:07Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-09T19:17:37Z",
    "created": "2026-12-09T18:32:33Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
