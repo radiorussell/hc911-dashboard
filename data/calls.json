@@ -1,35 +1,87 @@
 {
- "updated": "2026-12-09T23:15:45+00:00",
+ "updated": "2026-12-09T23:20:36+00:00",
  "counts": {
   "year": 388783,
   "upstream_day": 887,
-  "day": 637,
+  "day": 640,
   "day_basis": "bootstrap"
  },
- "raw_rows": 42,
+ "raw_rows": 41,
  "incidents": [
   {
-   "id": "9857755",
-   "sequence": "2026-12-13319",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-09T23:14:57Z",
-   "created": "2026-12-09T23:14:57Z",
-   "jurisdiction": "Chattanooga PD",
+   "id": "9857757",
+   "sequence": "2026-12-13323",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-09T23:18:42Z",
+   "jurisdiction": "Highway 58 VFD",
    "agencies": [
-    "Chattanooga PD"
+    "Highway 58 VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "6937 BARTER DR",
+   "cross": "SPORTSMAN DR/YIELDING RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 1",
+   "priority": "PRI 2",
+   "lat": 35.124192,
+   "lon": -85.114661,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9857758",
+   "sequence": "2026-12-13324",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-09T23:18:42Z",
+   "created": "2026-12-09T23:18:42Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "924 SIGNAL MOUNTAIN RD",
-   "cross": "RUSSELL AVE/SUCK CREEK RD",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 2",
-   "lat": 35.103374,
-   "lon": -85.331567,
+   "address": "6937 BARTER DR",
+   "cross": "SPORTSMAN DR/YIELDING RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 8 A",
+   "priority": "PRI 3",
+   "lat": 35.124192,
+   "lon": -85.114661,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9857756",
+   "sequence": "2026-12-13322",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-09T23:18:32Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "6937 BARTER DR",
+   "cross": "SPORTSMAN DR/YIELDING RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 15 HC",
+   "priority": "PRI 1",
+   "lat": 35.124192,
+   "lon": -85.114661,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +90,8 @@
    "id": "9857754",
    "sequence": "2026-12-13320",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-09T23:14:58Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-09T23:14:47Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -142,8 +194,8 @@
    "id": "9857752",
    "sequence": "2026-12-13317",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-09T23:20:16Z",
    "created": "2026-12-09T23:13:35Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -194,8 +246,8 @@
    "id": "9857746",
    "sequence": "2026-12-13312",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-09T23:11:38Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-09T23:11:29Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -246,8 +298,8 @@
    "id": "9857741",
    "sequence": "2026-12-13307",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-09T23:08:15Z",
+   "status": "On Scene",
+   "status_at": "2026-12-09T23:19:39Z",
    "created": "2026-12-09T23:08:15Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -298,8 +350,8 @@
    "id": "9857737",
    "sequence": "2026-12-13306",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-09T23:19:29Z",
    "created": "2026-12-09T23:07:23Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -316,32 +368,6 @@
    "priority": "PRI 1",
    "lat": 34.993329,
    "lon": -85.30601,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9857734",
-   "sequence": "2026-12-13302",
-   "type": "Sex Offense",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-09T23:05:50Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1902 E 14TH ST",
-   "cross": "S ORCHARD KNOB AVE/S BEECH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 3",
-   "lat": 35.026503,
-   "lon": -85.279446,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -402,8 +428,8 @@
    "id": "9857729",
    "sequence": "2026-12-13297",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-09T23:08:30Z",
+   "status": "Transporting",
+   "status_at": "2026-12-09T23:19:30Z",
    "created": "2026-12-09T23:03:24Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -428,8 +454,8 @@
    "id": "9857720",
    "sequence": "2026-12-13292",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-09T23:00:15Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-09T23:00:12Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -532,8 +558,8 @@
    "id": "9857709",
    "sequence": "2026-12-13288",
    "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-09T22:57:50Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-09T22:56:22Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -555,37 +581,11 @@
    "notable": false
   },
   {
-   "id": "9857702",
-   "sequence": "2026-12-13284",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-09T22:53:16Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "300 INTERSTATE 75 NB",
-   "cross": "EXIT 185B OFF RAMP EB/EXIT 3A OFF RAMP NB",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 3",
-   "lat": 35.012476,
-   "lon": -85.184617,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9857699",
    "sequence": "2026-12-13279",
    "type": "MVC No Injuries",
-   "status": "Stacked",
-   "status_at": "2026-12-09T22:51:10Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-09T22:50:04Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -603,7 +603,7 @@
    "lat": 35.062244,
    "lon": -85.314585,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -740,8 +740,8 @@
    "id": "9857656",
    "sequence": "2026-12-13250",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-09T22:44:29Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-09T23:18:02Z",
    "created": "2026-12-09T22:27:11Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -862,32 +862,6 @@
    "priority": "PRI 4",
    "lat": 35.120873,
    "lon": -85.20362,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9857614",
-   "sequence": "2026-12-13222",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-09T22:53:46Z",
-   "created": "2026-12-09T22:03:15Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "8120 HANCOCK RD",
-   "cross": "OAKWOOD DR/UPSHAW DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 03 CH A",
-   "priority": "PRI 1",
-   "lat": 35.087323,
-   "lon": -85.172311,
    "units": 1,
    "stacked": false,
    "notable": false
