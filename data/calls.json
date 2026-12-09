@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-09T18:40:39+00:00",
+ "updated": "2026-12-09T18:45:38+00:00",
  "counts": {
-  "year": 388434,
-  "upstream_day": 539,
-  "day": 208,
+  "year": 388449,
+  "upstream_day": 554,
+  "day": 215,
   "day_basis": "bootstrap"
  },
- "raw_rows": 29,
+ "raw_rows": 31,
  "incidents": [
+  {
+   "id": "9857161",
+   "sequence": "2026-12-12899",
+   "type": "Traffic Control",
+   "status": "Enroute",
+   "status_at": "2026-12-09T18:45:18Z",
+   "created": "2026-12-09T18:45:18Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "618 SEQUOYAH RD",
+   "cross": "SUNSET VALLEY DR/W RIDGE TRAIL RD",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 11",
+   "priority": "PRI 4",
+   "lat": 35.234563,
+   "lon": -85.17947,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9857156",
+   "sequence": "2026-12-12895",
+   "type": "Noise Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-09T18:42:32Z",
+   "created": "2026-12-09T18:42:09Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "709 MYSTIC TRL",
+   "cross": "No Cross Street/PRICELESS VW",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 3",
+   "lat": 35.127517,
+   "lon": -85.307441,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9857150",
    "sequence": "2026-12-12892",
    "type": "Noise Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-09T18:39:53Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-09T18:39:00Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -30,6 +82,32 @@
    "priority": "PRI 3",
    "lat": 35.233794,
    "lon": -85.190157,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9857139",
+   "sequence": "2026-12-12897",
+   "type": "Auto Theft",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-09T18:38:19Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6321 E BRAINERD RD",
+   "cross": "OSBORNE DR/WILLIAMS DR",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 4",
+   "lat": 35.017696,
+   "lon": -85.196691,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -116,8 +194,8 @@
    "id": "9857141",
    "sequence": "2026-12-12885",
    "type": "Gas Leak",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-09T18:44:06Z",
    "created": "2026-12-09T18:36:32Z",
    "jurisdiction": "Mowbray VFD",
    "agencies": [
@@ -194,8 +272,8 @@
    "id": "9857134",
    "sequence": "2026-12-12881",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-09T18:42:56Z",
    "created": "2026-12-09T18:33:08Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -220,8 +298,8 @@
    "id": "9857132",
    "sequence": "2026-12-12879",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-09T18:44:55Z",
    "created": "2026-12-09T18:32:33Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -376,8 +454,8 @@
    "id": "9857058",
    "sequence": "2026-12-12830",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-09T18:33:41Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-09T18:41:45Z",
    "created": "2026-12-09T18:03:37Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -454,8 +532,8 @@
    "id": "9857027",
    "sequence": "2026-12-12812",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-09T18:26:16Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-09T18:42:48Z",
    "created": "2026-12-09T17:52:42Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -602,32 +680,6 @@
    "priority": "PRI 1",
    "lat": 35.063107,
    "lon": -85.031685,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9856940",
-   "sequence": "2026-12-12756",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-09T17:45:51Z",
-   "created": "2026-12-09T17:06:28Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6705 BALLARD DR",
-   "cross": "BALLARD PL/VADEN VILLAGE DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.041281,
-   "lon": -85.171521,
    "units": 1,
    "stacked": false,
    "notable": false
