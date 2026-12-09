@@ -1,45 +1,71 @@
 {
- "updated": "2026-12-09T22:40:39+00:00",
+ "updated": "2026-12-09T22:45:38+00:00",
  "counts": {
-  "year": 388740,
-  "upstream_day": 845,
-  "day": 588,
+  "year": 388754,
+  "upstream_day": 859,
+  "day": 592,
   "day_basis": "bootstrap"
  },
- "raw_rows": 38,
+ "raw_rows": 34,
  "incidents": [
   {
-   "id": "9857685",
-   "sequence": "2026-12-13272",
-   "type": "Auto Broken Down",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-09T22:38:45Z",
-   "jurisdiction": "Soddy Daisy PD",
+   "id": "9857692",
+   "sequence": "2026-12-13276",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-09T22:45:14Z",
+   "created": "2026-12-09T22:45:10Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Soddy Daisy PD"
+    "Chattanooga PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "11247 HIXSON PIKE",
-   "cross": "CLIFT CAVE DR/FRITTS RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 12",
-   "priority": "PRI 4",
-   "lat": 35.273249,
-   "lon": -85.136159,
+   "address": "8109 KARR ST",
+   "cross": "LINDSAY AVE/CANEADEA TRL",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 3",
+   "lat": 34.991835,
+   "lon": -85.152009,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
+   "id": "9857690",
+   "sequence": "2026-12-13275",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-09T22:43:04Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "8109 KARR ST",
+   "cross": "LINDSAY AVE/CANEADEA TRL",
+   "city": "CHATTANOOGA",
+   "zone": "2101",
+   "priority": "PRI 3",
+   "lat": 34.991835,
+   "lon": -85.152009,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
    "id": "9857680",
    "sequence": "2026-12-13267",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-09T22:41:25Z",
    "created": "2026-12-09T22:36:47Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -64,8 +90,8 @@
    "id": "9857679",
    "sequence": "2026-12-13266",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-09T22:44:28Z",
    "created": "2026-12-09T22:36:47Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -116,8 +142,8 @@
    "id": "9857673",
    "sequence": "2026-12-13264",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-09T22:35:50Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-09T22:35:18Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -194,8 +220,8 @@
    "id": "9857667",
    "sequence": "2026-12-13259",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-09T22:41:23Z",
    "created": "2026-12-09T22:31:22Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -269,37 +295,11 @@
    "notable": false
   },
   {
-   "id": "9857660",
-   "sequence": "2026-12-13251",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-09T22:27:18Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1303 SPRINGVIEW DR",
-   "cross": "EVERETT DR/E BRAINERD RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 1",
-   "priority": "PRI 3",
-   "lat": 35.002552,
-   "lon": -85.122589,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9857656",
    "sequence": "2026-12-13250",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-09T22:34:26Z",
+   "status": "Transporting",
+   "status_at": "2026-12-09T22:44:29Z",
    "created": "2026-12-09T22:27:11Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -529,32 +529,6 @@
    "notable": false
   },
   {
-   "id": "9857626",
-   "sequence": "2026-12-13229",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-09T22:30:08Z",
-   "created": "2026-12-09T22:09:22Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1160 TOWNE HILLS DR",
-   "cross": "WINDING LN/TOWNE HILLS LN",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.148062,
-   "lon": -85.246932,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9857619",
    "sequence": "2026-12-13228",
    "type": "Miscellaneous Complaint",
@@ -610,8 +584,8 @@
    "id": "9857608",
    "sequence": "2026-12-13219",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-09T22:33:59Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-09T22:42:19Z",
    "created": "2026-12-09T22:00:51Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -628,32 +602,6 @@
    "priority": "PRI 2",
    "lat": 34.986514,
    "lon": -85.183347,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9857599",
-   "sequence": "2026-12-13218",
-   "type": "Animal Call",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-09T21:57:18Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9022 KESLER LN",
-   "cross": "No Cross Street/JENNIFER LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 1",
-   "priority": "PRI 4",
-   "lat": 34.994907,
-   "lon": -85.118059,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -685,32 +633,6 @@
    "notable": true
   },
   {
-   "id": "9857583",
-   "sequence": "2026-12-13204",
-   "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-09T21:45:41Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7310 STANDIFER GAP RD",
-   "cross": "LEE HWY/COURAGE WAY",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.051313,
-   "lon": -85.147882,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9857580",
    "sequence": "2026-12-13200",
    "type": "MVC Injuries",
@@ -735,32 +657,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9857574",
-   "sequence": "2026-12-13195",
-   "type": "MVC Delayed",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-09T21:39:29Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2100 HAMILTON PLACE BLVD",
-   "cross": "I-75 SB @ HAMILTON PLACE BLVD - ON RAMP/BAMS DR",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 4",
-   "lat": 35.034528,
-   "lon": -85.158706,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9857565",
