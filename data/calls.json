@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-09T23:30:37+00:00",
+ "updated": "2026-12-09T23:35:38+00:00",
  "counts": {
-  "year": 388797,
-  "upstream_day": 901,
-  "day": 665,
+  "year": 388813,
+  "upstream_day": 917,
+  "day": 668,
   "day_basis": "bootstrap"
  },
- "raw_rows": 47,
+ "raw_rows": 44,
  "incidents": [
+  {
+   "id": "9857789",
+   "sequence": "2026-12-13352",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-09T23:33:13Z",
+   "created": "2026-12-09T23:32:23Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "620 NORTHGATE MALL DR",
+   "cross": "MEADOW LN/TRINITY LN",
+   "city": "CHATTANOOGA",
+   "zone": "A2",
+   "priority": "PRI 3",
+   "lat": 35.132249,
+   "lon": -85.242397,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9857786",
+   "sequence": "2026-12-13351",
+   "type": "Miscellaneous Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-09T23:32:44Z",
+   "created": "2026-12-09T23:29:45Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6642 RINGGOLD RD",
+   "cross": "I-75 NB @ EXIT 1A RAMP/CAMP JORDAN PKWY",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
+   "priority": "PRI 4",
+   "lat": 34.988215,
+   "lon": -85.201172,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9857783",
    "sequence": "2026-12-13349",
@@ -90,8 +142,8 @@
    "id": "9857770",
    "sequence": "2026-12-13334",
    "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2026-12-09T23:25:12Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-09T23:25:12Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -139,63 +191,11 @@
    "notable": true
   },
   {
-   "id": "9857768",
-   "sequence": "2026-12-13332",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-09T23:25:06Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "MORRISON SPRINGS RD / DAYTON BLVD",
-   "cross": "",
-   "city": "RED BANK",
-   "zone": "MEDIC 06 RB C",
-   "priority": "PRI 1",
-   "lat": 35.119742,
-   "lon": -85.289503,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9857767",
-   "sequence": "2026-12-13335",
-   "type": "Unknown Trouble",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-09T23:24:53Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7014 SHALLOWFORD RD",
-   "cross": "CENTER ST/SHALLOWFORD VILLAGE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 1",
-   "lat": 35.043087,
-   "lon": -85.15911,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9857766",
    "sequence": "2026-12-13337",
    "type": "Gas Leak",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-09T23:34:55Z",
    "created": "2026-12-09T23:24:53Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -272,8 +272,8 @@
    "id": "9857759",
    "sequence": "2026-12-13325",
    "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-09T23:20:53Z",
    "created": "2026-12-09T23:20:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -291,15 +291,15 @@
    "lat": 35.033141,
    "lon": -85.145593,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
    "id": "9857757",
    "sequence": "2026-12-13323",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-09T23:31:08Z",
    "created": "2026-12-09T23:18:42Z",
    "jurisdiction": "Highway 58 VFD",
    "agencies": [
@@ -350,8 +350,8 @@
    "id": "9857756",
    "sequence": "2026-12-13322",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-09T23:34:05Z",
    "created": "2026-12-09T23:18:32Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -451,32 +451,6 @@
    "notable": false
   },
   {
-   "id": "9857752",
-   "sequence": "2026-12-13317",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-09T23:20:16Z",
-   "created": "2026-12-09T23:13:35Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3606 BRASS LANTERN WAY",
-   "cross": "MOUNTAIN CREEK RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "1702",
-   "priority": "PRI 1",
-   "lat": 35.126235,
-   "lon": -85.311171,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9857746",
    "sequence": "2026-12-13312",
    "type": "MVC No Injuries",
@@ -529,32 +503,6 @@
    "notable": false
   },
   {
-   "id": "9857742",
-   "sequence": "2026-12-13308",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-09T23:08:15Z",
-   "created": "2026-12-09T23:08:15Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "720 HOOKER RD",
-   "cross": "WILSON RD/EDINGBURG DR",
-   "city": "CHATTANOOGA",
-   "zone": "903",
-   "priority": "PRI 1",
-   "lat": 34.993329,
-   "lon": -85.30601,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9857733",
    "sequence": "2026-12-13303",
    "type": "Missing Endangered",
@@ -584,8 +532,8 @@
    "id": "9857721",
    "sequence": "2026-12-13299",
    "type": "Unknown 911",
-   "status": "On Scene",
-   "status_at": "2026-12-09T23:14:45Z",
+   "status": "Queued",
+   "status_at": "2026-12-09T23:04:23Z",
    "created": "2026-12-09T23:04:17Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -662,8 +610,8 @@
    "id": "9857719",
    "sequence": "2026-12-13291",
    "type": "Repossessed Auto",
-   "status": "Queued",
-   "status_at": "2026-12-09T22:59:07Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-09T22:59:07Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -789,37 +737,11 @@
    "notable": false
   },
   {
-   "id": "9857692",
-   "sequence": "2026-12-13276",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-09T22:45:14Z",
-   "created": "2026-12-09T22:45:10Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8109 KARR ST",
-   "cross": "LINDSAY AVE/CANEADEA TRL",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 3",
-   "lat": 34.991835,
-   "lon": -85.152009,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9857679",
    "sequence": "2026-12-13266",
    "type": "MVC Injuries",
-   "status": "Transporting",
-   "status_at": "2026-12-09T23:05:03Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-09T23:32:45Z",
    "created": "2026-12-09T22:36:47Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
