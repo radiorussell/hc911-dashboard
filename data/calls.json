@@ -1,20 +1,46 @@
 {
- "updated": "2026-12-09T19:40:39+00:00",
+ "updated": "2026-12-09T19:45:40+00:00",
  "counts": {
-  "year": 388515,
-  "upstream_day": 620,
-  "day": 323,
+  "year": 388534,
+  "upstream_day": 639,
+  "day": 331,
   "day_basis": "bootstrap"
  },
- "raw_rows": 37,
+ "raw_rows": 38,
  "incidents": [
   {
-   "id": "9857303",
-   "sequence": "2026-12-13006",
-   "type": "Repossessed Auto",
+   "id": "9857312",
+   "sequence": "2026-12-13015",
+   "type": "Backup Other Agency",
    "status": "Queued",
-   "status_at": "2026-12-09T19:40:16Z",
-   "created": "2026-12-09T19:40:16Z",
+   "status_at": "2026-12-09T19:44:27Z",
+   "created": "2026-12-09T19:42:36Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2001 BENNETT AVE",
+   "cross": "S BEECH ST/S WILLOW ST",
+   "city": "CHATTANOOGA",
+   "zone": "B5",
+   "priority": "PRI 2",
+   "lat": 35.028919,
+   "lon": -85.276989,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9857306",
+   "sequence": "2026-12-13009",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-09T19:40:47Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
     "Hamilton Co SO"
@@ -23,13 +49,65 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1509 THRASHER PIKE",
-   "cross": "HIGGINS LN/BROWN HORSE TRL",
+   "address": "657 FULLER GLEN CIR",
+   "cross": "FULLER RD/No Cross Street",
    "city": "HAMILTON COUNTY",
-   "zone": "WEST 4",
-   "priority": "PRI 0",
-   "lat": 35.195091,
-   "lon": -85.19574,
+   "zone": "EAST 1",
+   "priority": "PRI 3",
+   "lat": 34.996423,
+   "lon": -85.123464,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9857307",
+   "sequence": "2026-12-13010",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-09T19:40:47Z",
+   "created": "2026-12-09T19:40:47Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "657 FULLER GLEN CIR",
+   "cross": "FULLER RD/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 5-3 HC",
+   "priority": "PRI 1",
+   "lat": 34.996423,
+   "lon": -85.123464,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9857302",
+   "sequence": "2026-12-13008",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-09T19:40:11Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "657 FULLER GLEN CIR",
+   "cross": "FULLER RD/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 07 HC B",
+   "priority": "PRI 1",
+   "lat": 34.996423,
+   "lon": -85.123464,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,7 +116,7 @@
    "id": "9857301",
    "sequence": "2026-12-13007",
    "type": "MVC No Injuries",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-09T19:40:17Z",
    "created": "2026-12-09T19:40:02Z",
    "jurisdiction": "Chattanooga PD",
@@ -57,15 +135,15 @@
    "lat": 35.149886,
    "lon": -85.248603,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
    "id": "9857300",
    "sequence": "2026-12-13005",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-09T19:39:46Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-09T19:39:33Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -87,10 +165,36 @@
    "notable": false
   },
   {
+   "id": "9857299",
+   "sequence": "2026-12-13012",
+   "type": "Miscellaneous Complaint",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-09T19:39:02Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1219 W MISSISSIPPI AVE",
+   "cross": "DARTMOUTH ST/DALLAS RD",
+   "city": "CHATTANOOGA",
+   "zone": "A4 A",
+   "priority": "PRI 4",
+   "lat": 35.077021,
+   "lon": -85.301371,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9857287",
    "sequence": "2026-12-13003",
    "type": "Supplemental Reports",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-09T19:37:45Z",
    "created": "2026-12-09T19:37:34Z",
    "jurisdiction": "Chattanooga PD",
@@ -109,7 +213,7 @@
    "lat": 35.028765,
    "lon": -85.292433,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -143,7 +247,7 @@
    "sequence": "2026-12-12998",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-09T19:41:15Z",
    "created": "2026-12-09T19:36:48Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -186,32 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.03625,
    "lon": -85.140302,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9857284",
-   "sequence": "2026-12-12994",
-   "type": "Supplemental Reports",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-09T19:35:51Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "190 ATOMIC RDG",
-   "cross": "SHERIDAN AVE/No Cross Street",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 4",
-   "lat": 35.018435,
-   "lon": -85.261988,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -272,8 +350,8 @@
    "id": "9857278",
    "sequence": "2026-12-12991",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-09T19:45:09Z",
    "created": "2026-12-09T19:35:01Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -428,8 +506,8 @@
    "id": "9857235",
    "sequence": "2026-12-12962",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-09T19:23:52Z",
+   "status": "Transporting",
+   "status_at": "2026-12-09T19:44:36Z",
    "created": "2026-12-09T19:15:48Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -446,32 +524,6 @@
    "priority": "PRI 1",
    "lat": 35.010559,
    "lon": -85.2044,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9857233",
-   "sequence": "2026-12-12960",
-   "type": "Traffic Control",
-   "status": "Enroute",
-   "status_at": "2026-12-09T19:14:57Z",
-   "created": "2026-12-09T19:14:57Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "15000 DAYTON PIKE",
-   "cross": "GOTHARD ST/WIDOW ST",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 7",
-   "priority": "PRI 4",
-   "lat": 35.38056,
-   "lon": -85.109595,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -498,32 +550,6 @@
    "priority": "PRI 3",
    "lat": 35.038681,
    "lon": -85.143212,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9857222",
-   "sequence": "2026-12-12953",
-   "type": "Deceptive Practice",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-09T19:10:35Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2120 CHESTNUT ST",
-   "cross": "W 21ST ST/W 25TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 4",
-   "lat": 35.032315,
-   "lon": -85.3163,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -584,8 +610,8 @@
    "id": "9857206",
    "sequence": "2026-12-12941",
    "type": "Deceptive Practice",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-09T19:41:52Z",
    "created": "2026-12-09T19:04:09Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
