@@ -1,20 +1,46 @@
 {
- "updated": "2026-12-09T18:35:38+00:00",
+ "updated": "2026-12-09T18:40:39+00:00",
  "counts": {
   "year": 388434,
   "upstream_day": 539,
-  "day": 199,
+  "day": 208,
   "day_basis": "bootstrap"
  },
  "raw_rows": 29,
  "incidents": [
   {
-   "id": "9857137",
-   "sequence": "2026-12-12883",
-   "type": "Interpreter Call",
+   "id": "9857150",
+   "sequence": "2026-12-12892",
+   "type": "Noise Complaint",
    "status": "Queued",
-   "status_at": "2026-12-09T18:35:02Z",
-   "created": "2026-12-09T18:34:40Z",
+   "status_at": "2026-12-09T18:39:53Z",
+   "created": "2026-12-09T18:39:00Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "334 POPLAR ST",
+   "cross": "DAISY DALLAS RD/WILLIAMS ST",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 11",
+   "priority": "PRI 3",
+   "lat": 35.233794,
+   "lon": -85.190157,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9857149",
+   "sequence": "2026-12-12891",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-09T18:38:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +49,91 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1641 HAMILL RD",
-   "cross": "BOB RAY DR/BAGWELL AVE",
+   "address": "MARKET ST / ALTON PARK BLVD",
+   "cross": "",
    "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 0",
-   "lat": 35.118343,
-   "lon": -85.247071,
+   "zone": "A11",
+   "priority": "PRI 3",
+   "lat": 35.019021,
+   "lon": -85.312065,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9857148",
+   "sequence": "2026-12-12890",
+   "type": "MVC Delayed",
+   "status": "Queued",
+   "status_at": "2026-12-09T18:38:32Z",
+   "created": "2026-12-09T18:37:44Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1944 NORTHPOINT BLVD",
+   "cross": "HIGHWAY 153/PRESCHOOL LN",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 4",
+   "lat": 35.137205,
+   "lon": -85.243167,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9857142",
+   "sequence": "2026-12-12886",
+   "type": "Gas Leak",
+   "status": "Queued",
+   "status_at": "2026-12-09T18:36:53Z",
+   "created": "2026-12-09T18:36:53Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "11071 OLD HOTWATER RD",
+   "cross": "SNYDER TRL/ROCKERY WAY",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 8",
+   "priority": "PRI 2",
+   "lat": 35.286616,
+   "lon": -85.196943,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9857141",
+   "sequence": "2026-12-12885",
+   "type": "Gas Leak",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-09T18:36:32Z",
+   "jurisdiction": "Mowbray VFD",
+   "agencies": [
+    "Mowbray VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "11071 OLD HOTWATER RD",
+   "cross": "SNYDER TRL/ROCKERY WAY",
+   "city": "HAMILTON COUNTY",
+   "zone": "MOWBRAY MOUNTAIN FD",
+   "priority": "PRI 2",
+   "lat": 35.286616,
+   "lon": -85.196943,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -139,32 +243,6 @@
    "notable": false
   },
   {
-   "id": "9857123",
-   "sequence": "2026-12-12873",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-09T18:35:32Z",
-   "created": "2026-12-09T18:28:43Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3011 E 41ST ST",
-   "cross": "13TH AVE/14TH AVE",
-   "city": "CHATTANOOGA",
-   "zone": "901",
-   "priority": "PRI 3",
-   "lat": 34.99443,
-   "lon": -85.281078,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9857118",
    "sequence": "2026-12-12875",
    "type": "Assault Delayed",
@@ -194,8 +272,8 @@
    "id": "9857116",
    "sequence": "2026-12-12865",
    "type": "Backup Other Agency",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-09T18:36:17Z",
    "created": "2026-12-09T18:25:44Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -316,32 +394,6 @@
    "priority": "PRI 1",
    "lat": 35.045533,
    "lon": -85.278558,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9857039",
-   "sequence": "2026-12-12820",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-09T18:22:59Z",
-   "created": "2026-12-09T17:56:47Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7230 LEE HWY",
-   "cross": "ROBIN DR/STANDIFER GAP RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.051373,
-   "lon": -85.150741,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -477,32 +529,6 @@
    "notable": false
   },
   {
-   "id": "9856994",
-   "sequence": "2026-12-12787",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-09T17:35:34Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4510 HIGHWAY 58",
-   "cross": "INNWOOD LN/OAKHILL RD",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 4",
-   "lat": 35.083886,
-   "lon": -85.197621,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9856991",
    "sequence": "2026-12-12785",
    "type": "Property",
@@ -602,32 +628,6 @@
    "priority": "PRI 1",
    "lat": 35.041281,
    "lon": -85.171521,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9856912",
-   "sequence": "2026-12-12734",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-09T18:04:39Z",
-   "created": "2026-12-09T16:56:48Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "10916 HIGHWAY 58",
-   "cross": "RUNYAN RD/THOMAS LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 01 HC",
-   "priority": "PRI 1",
-   "lat": 35.247099,
-   "lon": -85.005276,
    "units": 1,
    "stacked": false,
    "notable": false
