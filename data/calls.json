@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-09T20:45:39+00:00",
+ "updated": "2026-12-09T20:50:38+00:00",
  "counts": {
   "year": 388619,
   "upstream_day": 724,
-  "day": 435,
+  "day": 437,
   "day_basis": "bootstrap"
  },
  "raw_rows": 47,
  "incidents": [
+  {
+   "id": "9857464",
+   "sequence": "2026-12-13121",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-09T20:48:06Z",
+   "created": "2026-12-09T20:47:37Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7501 W CLEARWATER RD",
+   "cross": "No Cross Street/THRASHER PIKE",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 4",
+   "priority": "PRI 3",
+   "lat": 35.176262,
+   "lon": -85.18375,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9857462",
+   "sequence": "2026-12-13120",
+   "type": "Property",
+   "status": "Queued",
+   "status_at": "2026-12-09T20:45:43Z",
+   "created": "2026-12-09T20:45:07Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "664 KINSER CIR",
+   "cross": "PROVENCE ST/PROVENCE ST",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 4",
+   "lat": 35.026783,
+   "lon": -85.196058,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9857463",
    "sequence": "2026-12-13119",
@@ -38,8 +90,8 @@
    "id": "9857461",
    "sequence": "2026-12-13118",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-09T20:44:06Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-09T20:43:33Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -169,7 +221,7 @@
    "sequence": "2026-12-13112",
    "type": "Civil Matter",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-09T20:49:55Z",
    "created": "2026-12-09T20:36:43Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -246,8 +298,8 @@
    "id": "9857447",
    "sequence": "2026-12-13106",
    "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-09T20:34:55Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-09T20:34:40Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -321,37 +373,11 @@
    "notable": false
   },
   {
-   "id": "9857432",
-   "sequence": "2026-12-13094",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-09T20:35:24Z",
-   "created": "2026-12-09T20:28:12Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "932 SPRING CREEK RD",
-   "cross": "S TERRACE/N MACK SMITH RD",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 2",
-   "priority": "PRI 3",
-   "lat": 34.999763,
-   "lon": -85.217379,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9857428",
    "sequence": "2026-12-13092",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-09T20:46:14Z",
    "created": "2026-12-09T20:27:46Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -792,8 +818,8 @@
    "id": "9857353",
    "sequence": "2026-12-13041",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-09T20:41:58Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-09T20:45:58Z",
    "created": "2026-12-09T20:06:34Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -1046,32 +1072,6 @@
    "lon": -85.031002,
    "units": 1,
    "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9857267",
-   "sequence": "2026-12-12997",
-   "type": "Check For A Hazard",
-   "status": "Stacked",
-   "status_at": "2026-12-09T19:36:58Z",
-   "created": "2026-12-09T19:32:59Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3424 GLENDON DR",
-   "cross": "DAUPHIN WAY/VISTA DR",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 2",
-   "lat": 35.02028,
-   "lon": -85.250826,
-   "units": 1,
-   "stacked": true,
    "notable": false
   },
   {
