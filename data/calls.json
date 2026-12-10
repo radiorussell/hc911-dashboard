@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-10T04:55:37+00:00",
+ "updated": "2026-12-10T05:00:38+00:00",
  "counts": {
   "year": 389009,
   "upstream_day": 0,
-  "day": 926,
-  "day_basis": "bootstrap"
+  "day": 0,
+  "day_basis": "midnight"
  },
- "raw_rows": 7,
+ "raw_rows": 8,
  "incidents": [
+  {
+   "id": "9858119",
+   "sequence": "2026-12-13613",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-10T04:58:25Z",
+   "created": "2026-12-10T04:58:25Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "30 TUNNEL BLVD",
+   "cross": "BRAINERD RD/MONTVIEW DR",
+   "city": "CHATTANOOGA",
+   "zone": "1508",
+   "priority": "PRI 2",
+   "lat": 35.026486,
+   "lon": -85.247623,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9858118",
+   "sequence": "2026-12-13612",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-10T04:57:44Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "30 TUNNEL BLVD",
+   "cross": "BRAINERD RD/MONTVIEW DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 11 CH",
+   "priority": "PRI 1",
+   "lat": 35.026486,
+   "lon": -85.247623,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9858116",
    "sequence": "2026-12-13610",
@@ -38,8 +90,8 @@
    "id": "9858106",
    "sequence": "2026-12-13602",
    "type": "Theft",
-   "status": "Queued",
-   "status_at": "2026-12-10T04:36:08Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-10T04:36:08Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -65,7 +117,7 @@
    "sequence": "2026-12-13601",
    "type": "Miscellaneous Complaint",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-10T04:56:58Z",
    "created": "2026-12-10T04:34:37Z",
    "jurisdiction": "Red Bank PD",
    "agencies": [
@@ -108,32 +160,6 @@
    "priority": "PRI 1",
    "lat": 34.988101,
    "lon": -85.205348,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9858043",
-   "sequence": "2026-12-13551",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-10T04:10:40Z",
-   "created": "2026-12-10T03:18:08Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1106 TIMESVILLE RD",
-   "cross": "BELL AVE/LANE DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 08 HC F",
-   "priority": "PRI 1",
-   "lat": 35.15261,
-   "lon": -85.32461,
    "units": 1,
    "stacked": false,
    "notable": false
