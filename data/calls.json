@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-10T11:20:38+00:00",
+ "updated": "2026-12-10T11:25:38+00:00",
  "counts": {
-  "year": 389130,
-  "upstream_day": 117,
+  "year": 389136,
+  "upstream_day": 123,
   "day": 169,
   "day_basis": "midnight"
  },
- "raw_rows": 19,
+ "raw_rows": 15,
  "incidents": [
   {
    "id": "9858339",
    "sequence": "2026-12-13782",
    "type": "Property",
-   "status": "Queued",
-   "status_at": "2026-12-10T11:18:32Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-10T11:17:57Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -64,8 +64,8 @@
    "id": "9858336",
    "sequence": "2026-12-13780",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-10T11:23:57Z",
    "created": "2026-12-10T11:15:48Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -139,63 +139,11 @@
    "notable": false
   },
   {
-   "id": "9858330",
-   "sequence": "2026-12-13773",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-10T11:17:25Z",
-   "created": "2026-12-10T11:08:59Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5555 HIXSON PIKE",
-   "cross": "LONGVIEW DR/MIDDLE VALLEY RD",
-   "city": "CHATTANOOGA",
-   "zone": "1902",
-   "priority": "PRI 3",
-   "lat": 35.146429,
-   "lon": -85.222744,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9858317",
-   "sequence": "2026-12-13767",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-10T11:02:47Z",
-   "created": "2026-12-10T11:02:47Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7301 E BRAINERD RD",
-   "cross": "KENMOOR DR/GUNBARREL RD",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 3",
-   "lat": 35.016146,
-   "lon": -85.164304,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9858316",
    "sequence": "2026-12-13766",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-10T11:10:58Z",
+   "status": "Transporting",
+   "status_at": "2026-12-10T11:24:36Z",
    "created": "2026-12-10T11:02:31Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -212,58 +160,6 @@
    "priority": "PRI 1",
    "lat": 35.016146,
    "lon": -85.164304,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9858310",
-   "sequence": "2026-12-13764",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-10T11:09:23Z",
-   "created": "2026-12-10T10:59:39Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "500 W MARTIN LUTHER KING BLVD",
-   "cross": "GATEWAY AVE/BOYNTON DR",
-   "city": "CHATTANOOGA",
-   "zone": "101 A",
-   "priority": "PRI 3",
-   "lat": 35.047873,
-   "lon": -85.319044,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9858304",
-   "sequence": "2026-12-13760",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-10T10:48:06Z",
-   "created": "2026-12-10T10:48:06Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4869 LONE HILL RD",
-   "cross": "SEDGEWOOD DR/WILLOW LAWN DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 1",
-   "priority": "PRI 1",
-   "lat": 35.123567,
-   "lon": -85.161761,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -288,6 +184,32 @@
    "city": "HAMILTON COUNTY",
    "zone": "EAST 5",
    "priority": "PRI 3",
+   "lat": 35.123567,
+   "lon": -85.161761,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9858304",
+   "sequence": "2026-12-13760",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-10T10:48:06Z",
+   "created": "2026-12-10T10:48:06Z",
+   "jurisdiction": "Highway 58 VFD",
+   "agencies": [
+    "Highway 58 VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4869 LONE HILL RD",
+   "cross": "SEDGEWOOD DR/WILLOW LAWN DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 1",
+   "priority": "PRI 1",
    "lat": 35.123567,
    "lon": -85.161761,
    "units": 1,
@@ -340,32 +262,6 @@
    "city": "CHATTANOOGA",
    "zone": "C9",
    "priority": "PRI 3",
-   "lat": 35.074148,
-   "lon": -85.103428,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9858295",
-   "sequence": "2026-12-13753",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-10T11:05:11Z",
-   "created": "2026-12-10T10:36:48Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5076 SUMMIT SPRING WAY",
-   "cross": "APISON PIKE/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "TRI-COMM FD 23-4 CH",
-   "priority": "PRI 2",
    "lat": 35.074148,
    "lon": -85.103428,
    "units": 1,
