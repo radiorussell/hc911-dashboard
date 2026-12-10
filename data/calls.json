@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-10T21:55:37+00:00",
+ "updated": "2026-12-10T22:00:39+00:00",
  "counts": {
   "year": 389774,
   "upstream_day": 759,
-  "day": 1036,
+  "day": 1045,
   "day_basis": "midnight"
  },
- "raw_rows": 46,
+ "raw_rows": 44,
  "incidents": [
+  {
+   "id": "9859600",
+   "sequence": "2026-12-14658",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-10T21:59:57Z",
+   "created": "2026-12-10T21:59:52Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2145 CHESTNUT ST",
+   "cross": "W 21ST ST/W 25TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
+   "priority": "PRI 3",
+   "lat": 35.032844,
+   "lon": -85.316815,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9859595",
+   "sequence": "2026-12-14653",
+   "type": "Deceptive Practice",
+   "status": "Queued",
+   "status_at": "2026-12-10T21:56:05Z",
+   "created": "2026-12-10T21:56:05Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "275 CROLL CT",
+   "cross": "W 33RD ST/CHANDLER PL",
+   "city": "CHATTANOOGA",
+   "zone": "A11",
+   "priority": "PRI 4",
+   "lat": 35.011372,
+   "lon": -85.310852,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9859594",
+   "sequence": "2026-12-14652",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-10T21:55:51Z",
+   "created": "2026-12-10T21:55:51Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "735 E 10TH ST",
+   "cross": "PEEPLES ST/WALL ST",
+   "city": "CHATTANOOGA",
+   "zone": "203",
+   "priority": "PRI 2",
+   "lat": 35.041015,
+   "lon": -85.297953,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9859592",
    "sequence": "2026-12-14649",
@@ -30,6 +108,32 @@
    "priority": "PRI 4",
    "lat": 35.033668,
    "lon": -85.232554,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9859591",
+   "sequence": "2026-12-14651",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-10T21:55:07Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "735 E 10TH ST",
+   "cross": "PEEPLES ST/WALL ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.041015,
+   "lon": -85.297953,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +194,8 @@
    "id": "9859583",
    "sequence": "2026-12-14644",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-10T21:57:16Z",
    "created": "2026-12-10T21:49:55Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +220,8 @@
    "id": "9859580",
    "sequence": "2026-12-14642",
    "type": "Miscellaneous Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-10T21:49:32Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-10T21:49:14Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -194,8 +298,8 @@
    "id": "9859571",
    "sequence": "2026-12-14636",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-10T21:57:42Z",
    "created": "2026-12-10T21:45:34Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -321,58 +425,6 @@
    "notable": false
   },
   {
-   "id": "9859556",
-   "sequence": "2026-12-14625",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-10T21:40:50Z",
-   "created": "2026-12-10T21:40:50Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4001 ROSSVILLE BLVD",
-   "cross": "E 40TH ST/E 41ST ST",
-   "city": "CHATTANOOGA",
-   "zone": "903",
-   "priority": "PRI 2",
-   "lat": 34.997326,
-   "lon": -85.291694,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9859553",
-   "sequence": "2026-12-14624",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-10T21:49:57Z",
-   "created": "2026-12-10T21:39:55Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4001 ROSSVILLE BLVD",
-   "cross": "E 40TH ST/E 41ST ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 34.997326,
-   "lon": -85.291694,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9859550",
    "sequence": "2026-12-14620",
    "type": "EMS CALL",
@@ -451,32 +503,6 @@
    "notable": false
   },
   {
-   "id": "9859534",
-   "sequence": "2026-12-14611",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-10T21:36:37Z",
-   "created": "2026-12-10T21:36:37Z",
-   "jurisdiction": "Sale Creek VFD",
-   "agencies": [
-    "Sale Creek VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "14821 DAYTON PIKE",
-   "cross": "SALE CREEK LN/REAVLEY RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "SALE CREEK FD",
-   "priority": "PRI 1",
-   "lat": 35.376025,
-   "lon": -85.112873,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9859533",
    "sequence": "2026-12-14610",
    "type": "EMS CALL",
@@ -496,6 +522,32 @@
    "city": "HAMILTON COUNTY",
    "zone": "WEST 7",
    "priority": "PRI 3",
+   "lat": 35.376025,
+   "lon": -85.112873,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9859534",
+   "sequence": "2026-12-14611",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-10T21:36:37Z",
+   "created": "2026-12-10T21:36:37Z",
+   "jurisdiction": "Sale Creek VFD",
+   "agencies": [
+    "Sale Creek VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "14821 DAYTON PIKE",
+   "cross": "SALE CREEK LN/REAVLEY RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "SALE CREEK FD",
+   "priority": "PRI 1",
    "lat": 35.376025,
    "lon": -85.112873,
    "units": 1,
@@ -581,32 +633,6 @@
    "notable": false
   },
   {
-   "id": "9859521",
-   "sequence": "2026-12-14599",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-10T21:32:39Z",
-   "created": "2026-12-10T21:32:39Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2288 GUNBARREL RD",
-   "cross": "COMMONS BLVD/SHALLOWFORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 3",
-   "lat": 35.039981,
-   "lon": -85.150172,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9859519",
    "sequence": "2026-12-14596",
    "type": "Miscellaneous Complaint",
@@ -636,8 +662,8 @@
    "id": "9859517",
    "sequence": "2026-12-14598",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-10T21:42:29Z",
+   "status": "Transporting",
+   "status_at": "2026-12-10T21:57:48Z",
    "created": "2026-12-10T21:31:18Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -685,32 +711,6 @@
    "notable": false
   },
   {
-   "id": "9859505",
-   "sequence": "2026-12-14589",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-10T21:31:46Z",
-   "created": "2026-12-10T21:29:00Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6409 BONNY OAKS DR",
-   "cross": "HOLIDAY HILLS DR/AUSTIN DR",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 3",
-   "lat": 35.074864,
-   "lon": -85.169278,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9859497",
    "sequence": "2026-12-14584",
    "type": "Property",
@@ -735,58 +735,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9859494",
-   "sequence": "2026-12-14583",
-   "type": "Well Being Check",
-   "status": "On Scene",
-   "status_at": "2026-12-10T21:34:48Z",
-   "created": "2026-12-10T21:23:07Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "727 W MAIN ST",
-   "cross": "EXIT W MAIN ST ON RAMP SB/W MAIN STREET CT",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 3",
-   "lat": 35.040451,
-   "lon": -85.318901,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9859490",
-   "sequence": "2026-12-14581",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-10T21:33:22Z",
-   "created": "2026-12-10T21:20:59Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2338 ASHFORD DR",
-   "cross": "ASHERTON LN/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "802 B",
-   "priority": "PRI 3",
-   "lat": 35.040931,
-   "lon": -85.1389,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9859479",
