@@ -1,38 +1,116 @@
 {
- "updated": "2026-12-10T00:00:37+00:00",
+ "updated": "2026-12-10T00:05:38+00:00",
  "counts": {
-  "year": 388829,
-  "upstream_day": 933,
-  "day": 692,
+  "year": 388836,
+  "upstream_day": 0,
+  "day": 699,
   "day_basis": "bootstrap"
  },
- "raw_rows": 33,
+ "raw_rows": 31,
  "incidents": [
   {
-   "id": "9857818",
-   "sequence": "2026-12-13376",
-   "type": "Smoke Investigation",
-   "status": "On Scene",
-   "status_at": "2026-12-09T23:57:11Z",
-   "created": "2026-12-09T23:52:12Z",
-   "jurisdiction": "Chattanooga FD",
+   "id": "9857827",
+   "sequence": "2026-12-13383",
+   "type": "Theft",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-10T00:03:45Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Chattanooga FD"
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2038 S WILLOW ST",
+   "cross": "E 20TH ST/E 23RD ST",
+   "city": "CHATTANOOGA",
+   "zone": "B6A",
+   "priority": "PRI 4",
+   "lat": 35.018994,
+   "lon": -85.279976,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9857825",
+   "sequence": "2026-12-13381",
+   "type": "Assault EMS Needed",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-10T00:03:20Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "8607 RAMSEY ACRES RD",
+   "cross": "SHIRLEY POND RD/ROY ACRES TRL",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 01 HC",
+   "priority": "PRI 1",
+   "lat": 35.175146,
+   "lon": -85.088433,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9857826",
+   "sequence": "2026-12-13382",
+   "type": "Assault EMS Needed",
+   "status": "Queued",
+   "status_at": "2026-12-10T00:03:20Z",
+   "created": "2026-12-10T00:03:20Z",
+   "jurisdiction": "Highway 58 VFD",
+   "agencies": [
+    "Highway 58 VFD"
    ],
    "agency_type": "Fire",
    "agency_types": [
     "Fire"
    ],
-   "address": "5030 ELEVATED VW",
-   "cross": "No Cross Street/NORTHPOINT BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "1901",
+   "address": "8607 RAMSEY ACRES RD",
+   "cross": "SHIRLEY POND RD/ROY ACRES TRL",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 2",
    "priority": "PRI 1",
-   "lat": 35.128021,
-   "lon": -85.236209,
+   "lat": 35.175146,
+   "lon": -85.088433,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
+  },
+  {
+   "id": "9857823",
+   "sequence": "2026-12-13379",
+   "type": "Assault EMS Needed",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-10T00:00:23Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8607 RAMSEY ACRES RD",
+   "cross": "SHIRLEY POND RD/ROY ACRES TRL",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 6",
+   "priority": "PRI 1",
+   "lat": 35.175146,
+   "lon": -85.088433,
+   "units": 1,
+   "stacked": false,
+   "notable": true
   },
   {
    "id": "9857816",
@@ -117,7 +195,7 @@
    "sequence": "2026-12-13368",
    "type": "Domestic Disorder",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-10T00:05:13Z",
    "created": "2026-12-09T23:43:53Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -194,8 +272,8 @@
    "id": "9857797",
    "sequence": "2026-12-13360",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-09T23:55:10Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-10T00:04:25Z",
    "created": "2026-12-09T23:40:31Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -373,32 +451,6 @@
    "notable": false
   },
   {
-   "id": "9857762",
-   "sequence": "2026-12-13330",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-09T23:53:36Z",
-   "created": "2026-12-09T23:22:26Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7200 SHALLOWFORD RD",
-   "cross": "EXIT 5 ON RAMP NB/NAPIER DR",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 3",
-   "lat": 35.041554,
-   "lon": -85.15481,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9857763",
    "sequence": "2026-12-13326",
    "type": "MVC Injuries",
@@ -472,32 +524,6 @@
    "priority": "PRI 1",
    "lat": 35.124192,
    "lon": -85.114661,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9857753",
-   "sequence": "2026-12-13321",
-   "type": "Auto Broken Down",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-09T23:14:14Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "17370 - 17399 INTERSTATE 24 EB",
-   "cross": "EXIT 174 OFF RAMP EB/EXIT 174 ON RAMP EB",
-   "city": "CHATTANOOGA",
-   "zone": "A13 A",
-   "priority": "PRI 4",
-   "lat": 35.016258,
-   "lon": -85.385661,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -581,32 +607,6 @@
    "notable": false
   },
   {
-   "id": "9857729",
-   "sequence": "2026-12-13297",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-09T23:29:52Z",
-   "created": "2026-12-09T23:03:24Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "520 SHARONDALE RD",
-   "cross": "S TERRACE/MADONNA AVE",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 35.005358,
-   "lon": -85.236343,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9857720",
    "sequence": "2026-12-13292",
    "type": "MVC No Injuries",
@@ -685,32 +685,6 @@
    "notable": false
   },
   {
-   "id": "9857699",
-   "sequence": "2026-12-13279",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-09T22:50:04Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "316 - 593 MANUFACTURERS RD",
-   "cross": "MIDDLE RIVER  RD/EXIT MANUFACTURERS RD ON RAMP NB",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 3",
-   "lat": 35.062244,
-   "lon": -85.314585,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9857653",
    "sequence": "2026-12-13246",
    "type": "Gas Leak",
@@ -761,32 +735,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9857554",
-   "sequence": "2026-12-13179",
-   "type": "Missing Endangered",
-   "status": "On Scene",
-   "status_at": "2026-12-09T21:36:43Z",
-   "created": "2026-12-09T21:27:59Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1723 SANTA BARBARA CIR",
-   "cross": "BRETTON DR/TANOKA CT",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 6",
-   "priority": "PRI 1",
-   "lat": 35.326692,
-   "lon": -85.083754,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9857025",
