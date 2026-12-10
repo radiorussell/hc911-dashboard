@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-10T23:25:44+00:00",
+ "updated": "2026-12-10T23:30:37+00:00",
  "counts": {
   "year": 389886,
   "upstream_day": 871,
-  "day": 1169,
+  "day": 1173,
   "day_basis": "midnight"
  },
- "raw_rows": 37,
+ "raw_rows": 38,
  "incidents": [
+  {
+   "id": "9859775",
+   "sequence": "2026-12-14786",
+   "type": "Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-10T23:29:52Z",
+   "created": "2026-12-10T23:29:42Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2509 LONG ST",
+   "cross": "W 25TH ST/W 26TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
+   "priority": "PRI 3",
+   "lat": 35.027017,
+   "lon": -85.313662,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9859773",
+   "sequence": "2026-12-14785",
+   "type": "MVC Delayed",
+   "status": "Queued",
+   "status_at": "2026-12-10T23:28:40Z",
+   "created": "2026-12-10T23:27:32Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6209 HUNTER VALLEY RD",
+   "cross": "HUNTER GLEN DR/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 8 A",
+   "priority": "PRI 4",
+   "lat": 35.11843,
+   "lon": -85.103212,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9859772",
+   "sequence": "2026-12-14784",
+   "type": "Prowler",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-10T23:27:09Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1721 VERONA DR",
+   "cross": "SKYLINE DR/GENOA DR",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 1",
+   "lat": 35.024397,
+   "lon": -85.164573,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9859765",
    "sequence": "2026-12-14782",
@@ -38,8 +116,8 @@
    "id": "9859764",
    "sequence": "2026-12-14780",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-10T23:30:25Z",
    "created": "2026-12-10T23:21:39Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -137,32 +215,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9859755",
-   "sequence": "2026-12-14770",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-10T23:23:04Z",
-   "created": "2026-12-10T23:14:19Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7003 GENOA DR",
-   "cross": "N CONCORD RD/SKYLINE DR",
-   "city": "CHATTANOOGA",
-   "zone": "2101",
-   "priority": "PRI 3",
-   "lat": 35.029167,
-   "lon": -85.168108,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9859753",
@@ -454,8 +506,8 @@
    "id": "9859709",
    "sequence": "2026-12-14735",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-10T23:17:10Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-10T23:28:17Z",
    "created": "2026-12-10T22:56:44Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -480,8 +532,8 @@
    "id": "9859708",
    "sequence": "2026-12-14738",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-10T23:18:35Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-10T23:30:28Z",
    "created": "2026-12-10T22:56:31Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -498,32 +550,6 @@
    "priority": "PRI 1",
    "lat": 35.123818,
    "lon": -85.295972,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9859707",
-   "sequence": "2026-12-14734",
-   "type": "Property",
-   "status": "On Scene",
-   "status_at": "2026-12-10T23:07:19Z",
-   "created": "2026-12-10T22:56:15Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "PARK AVE / E 11TH ST",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 4",
-   "lat": 35.038724,
-   "lon": -85.296023,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -740,8 +766,8 @@
    "id": "9859561",
    "sequence": "2026-12-14631",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-10T23:08:06Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-10T23:28:30Z",
    "created": "2026-12-10T21:42:45Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
