@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-10T20:00:38+00:00",
+ "updated": "2026-12-10T20:05:39+00:00",
  "counts": {
-  "year": 389641,
-  "upstream_day": 626,
-  "day": 868,
+  "year": 389657,
+  "upstream_day": 642,
+  "day": 873,
   "day_basis": "midnight"
  },
- "raw_rows": 52,
+ "raw_rows": 50,
  "incidents": [
   {
-   "id": "9859333",
-   "sequence": "2026-12-14481",
-   "type": "Backup EMS Unit",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-10T19:58:12Z",
+   "id": "9859341",
+   "sequence": "2026-12-14485",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-10T20:04:40Z",
+   "created": "2026-12-10T20:04:40Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,65 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1924 RANDOLPH ST",
-   "cross": "E 19TH ST/E 21ST ST",
+   "address": "1207 DUNCAN AVE",
+   "cross": "SPRUCE ST/S HOLTZCLAW AVE",
    "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 2",
-   "lat": 35.017084,
-   "lon": -85.273331,
+   "zone": "B5",
+   "priority": "PRI 3",
+   "lat": 35.038499,
+   "lon": -85.283978,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9859342",
+   "sequence": "2026-12-14486",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-10T20:04:40Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1207 DUNCAN AVE",
+   "cross": "SPRUCE ST/S HOLTZCLAW AVE",
+   "city": "CHATTANOOGA",
+   "zone": "501",
+   "priority": "PRI 3",
+   "lat": 35.038499,
+   "lon": -85.283978,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9859339",
+   "sequence": "2026-12-14484",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-10T20:03:42Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1207 DUNCAN AVE",
+   "cross": "SPRUCE ST/S HOLTZCLAW AVE",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 06 CH A",
+   "priority": "",
+   "lat": 35.038499,
+   "lon": -85.283978,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -116,8 +168,8 @@
    "id": "9859321",
    "sequence": "2026-12-14471",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-10T20:01:53Z",
    "created": "2026-12-10T19:54:12Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -217,32 +269,6 @@
    "notable": true
   },
   {
-   "id": "9859299",
-   "sequence": "2026-12-14456",
-   "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-10T19:46:12Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3652 CHATEAU LN",
-   "cross": "S GERMANTOWN RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 3",
-   "lat": 35.022339,
-   "lon": -85.246265,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9859297",
    "sequence": "2026-12-14455",
    "type": "EMS CALL",
@@ -262,32 +288,6 @@
    "city": "SODDY DAISY",
    "zone": "SODDY DAISY FD 1",
    "priority": "PRI 2",
-   "lat": 35.233251,
-   "lon": -85.174425,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9859296",
-   "sequence": "2026-12-14454",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-10T19:45:35Z",
-   "created": "2026-12-10T19:45:35Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "701 SEQUOYAH RD",
-   "cross": "SUNSET VALLEY DR/W RIDGE TRAIL RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 3",
    "lat": 35.233251,
    "lon": -85.174425,
    "units": 1,
@@ -766,8 +766,8 @@
    "id": "9859172",
    "sequence": "2026-12-14375",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-10T19:39:40Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-10T20:01:39Z",
    "created": "2026-12-10T19:00:58Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -1023,32 +1023,6 @@
    "notable": false
   },
   {
-   "id": "9858976",
-   "sequence": "2026-12-14240",
-   "type": "Street Status",
-   "status": "Queued",
-   "status_at": "2026-12-10T17:40:47Z",
-   "created": "2026-12-10T17:40:47Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "ALFORD HILL DR / CUMMINGS HWY",
-   "cross": "",
-   "city": "HAMILTON COUNTY",
-   "zone": "2003 A",
-   "priority": "PRI 3",
-   "lat": 35.019792,
-   "lon": -85.351462,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9858966",
    "sequence": "2026-12-14232",
    "type": "ROAD CLOSURE",
@@ -1073,32 +1047,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9858937",
-   "sequence": "2026-12-14214",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": "2026-12-10T18:44:33Z",
-   "created": "2026-12-10T17:26:35Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "901 CARTER ST",
-   "cross": "W MARTIN LUTHER KING BLVD/W 10TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "",
-   "priority": "PRI 4",
-   "lat": 35.045291,
-   "lon": -85.312407,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9858889",
