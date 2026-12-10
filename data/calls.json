@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-10T16:00:38+00:00",
+ "updated": "2026-12-10T16:05:38+00:00",
  "counts": {
-  "year": 389352,
-  "upstream_day": 338,
-  "day": 491,
+  "year": 389362,
+  "upstream_day": 348,
+  "day": 502,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 31,
  "incidents": [
+  {
+   "id": "9858796",
+   "sequence": "2026-12-14115",
+   "type": "Domestic Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-10T16:03:59Z",
+   "created": "2026-12-10T16:03:35Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3440 WILCOX BLVD",
+   "cross": "MOSS DR/TUNNEL BLVD",
+   "city": "CHATTANOOGA",
+   "zone": "C1",
+   "priority": "PRI 2",
+   "lat": 35.046965,
+   "lon": -85.238216,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9858793",
+   "sequence": "2026-12-14113",
+   "type": "Abandoned Auto",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-10T16:02:05Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "73 SHALLOWFORD RD",
+   "cross": "OBEY ST/MISSION CREST LN",
+   "city": "CHATTANOOGA",
+   "zone": "B4",
+   "priority": "PRI 4",
+   "lat": 35.034419,
+   "lon": -85.257352,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9858775",
    "sequence": "2026-12-14104",
    "type": "Property",
-   "status": "Queued",
-   "status_at": "2026-12-10T15:55:47Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-10T15:55:47Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -26,36 +78,10 @@
    "address": "7205 AVENTINE WAY",
    "cross": "PANORAMA DR/PANORAMA DR",
    "city": "CHATTANOOGA",
-   "zone": "C8",
+   "zone": "",
    "priority": "PRI 4",
    "lat": 35.016396,
    "lon": -85.168561,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9858774",
-   "sequence": "2026-12-14103",
-   "type": "Odor Investigate",
-   "status": "Queued",
-   "status_at": "2026-12-10T15:55:45Z",
-   "created": "2026-12-10T15:55:45Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "TREMONT ST / LYTLE ST",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A4 A",
-   "priority": "PRI 3",
-   "lat": 35.066305,
-   "lon": -85.299599,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -87,37 +113,11 @@
    "notable": false
   },
   {
-   "id": "9858761",
-   "sequence": "2026-12-14097",
-   "type": "AFA HighRise",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-10T15:52:45Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2501 MARKET ST",
-   "cross": "W 25TH ST/W 26TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "201 B",
-   "priority": "PRI 1",
-   "lat": 35.026506,
-   "lon": -85.311687,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9858760",
    "sequence": "2026-12-14098",
    "type": "Disorder Weapon Involve",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-10T16:03:36Z",
    "created": "2026-12-10T15:52:02Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -168,8 +168,8 @@
    "id": "9858750",
    "sequence": "2026-12-14092",
    "type": "Assault PD Only",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-10T15:59:10Z",
    "created": "2026-12-10T15:49:36Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -220,8 +220,8 @@
    "id": "9858738",
    "sequence": "2026-12-14085",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-10T16:03:57Z",
    "created": "2026-12-10T15:44:16Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -238,32 +238,6 @@
    "priority": "PRI 1",
    "lat": 35.062786,
    "lon": -85.072817,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9858736",
-   "sequence": "2026-12-14079",
-   "type": "Private Property Tow",
-   "status": "Queued",
-   "status_at": "2026-12-10T15:42:53Z",
-   "created": "2026-12-10T15:42:53Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "308 LINER LN",
-   "cross": "No Cross Street/NELSON RD",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 0",
-   "lat": 35.019316,
-   "lon": -85.195665,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -293,32 +267,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9858724",
-   "sequence": "2026-12-14076",
-   "type": "Property",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-10T15:39:38Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7301 E BRAINERD RD",
-   "cross": "KENMOOR DR/GUNBARREL RD",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 4",
-   "lat": 35.016541,
-   "lon": -85.165197,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9858723",
@@ -451,32 +399,6 @@
    "notable": false
   },
   {
-   "id": "9858695",
-   "sequence": "2026-12-14057",
-   "type": "Property",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-10T15:23:53Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2475 15TH AVE",
-   "cross": "No Cross Street/WESTSIDE DR",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 4",
-   "lat": 35.012284,
-   "lon": -85.271371,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9858684",
    "sequence": "2026-12-14050",
    "type": "Property",
@@ -558,8 +480,8 @@
    "id": "9858664",
    "sequence": "2026-12-14030",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-10T15:40:20Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-10T16:02:16Z",
    "created": "2026-12-10T15:11:10Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -605,32 +527,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9858647",
-   "sequence": "2026-12-14016",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-10T15:34:30Z",
-   "created": "2026-12-10T15:01:10Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6845 STANDIFER GAP RD",
-   "cross": "HICKORY VALLEY RD/STANDIFER OAKS RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 03 CH A",
-   "priority": "PRI 1",
-   "lat": 35.056066,
-   "lon": -85.156713,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9858646",
@@ -740,8 +636,8 @@
    "id": "9858601",
    "sequence": "2026-12-13982",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-10T15:33:02Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-10T16:01:10Z",
    "created": "2026-12-10T14:36:25Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -758,32 +654,6 @@
    "priority": "PRI 1",
    "lat": 35.086184,
    "lon": -85.059545,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9858591",
-   "sequence": "2026-12-13972",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-10T15:23:21Z",
-   "created": "2026-12-10T14:26:25Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4625 ST ELMO AVE",
-   "cross": "W 46TH ST/W 47TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 10 CH A",
-   "priority": "PRI 1",
-   "lat": 34.997172,
-   "lon": -85.329815,
    "units": 1,
    "stacked": false,
    "notable": false
