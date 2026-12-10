@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-10T02:05:39+00:00",
+ "updated": "2026-12-10T02:10:38+00:00",
  "counts": {
   "year": 388928,
   "upstream_day": 0,
-  "day": 822,
+  "day": 826,
   "day_basis": "bootstrap"
  },
- "raw_rows": 23,
+ "raw_rows": 22,
  "incidents": [
+  {
+   "id": "9857984",
+   "sequence": "2026-12-13509",
+   "type": "Animal Call",
+   "status": "Enroute",
+   "status_at": "2026-12-10T02:05:55Z",
+   "created": "2026-12-10T02:05:55Z",
+   "jurisdiction": "Red Bank PD",
+   "agencies": [
+    "Red Bank PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3117 DAYTON BLVD",
+   "cross": "LANCASTER AVE/W NEWBERRY ST",
+   "city": "RED BANK",
+   "zone": "RED BANK 2",
+   "priority": "PRI 4",
+   "lat": 35.105913,
+   "lon": -85.298216,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9857982",
+   "sequence": "2026-12-13510",
+   "type": "Missing Juv Not 21",
+   "status": "Queued",
+   "status_at": "2026-12-10T02:07:39Z",
+   "created": "2026-12-10T02:03:48Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "617 E 52ND ST",
+   "cross": "TANNER AVE/WILSON RD",
+   "city": "CHATTANOOGA",
+   "zone": "A12",
+   "priority": "PRI 1",
+   "lat": 34.989186,
+   "lon": -85.310677,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9857979",
    "sequence": "2026-12-13506",
    "type": "Disorder Weapon Involve",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-10T02:05:48Z",
    "created": "2026-12-10T02:01:29Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +90,8 @@
    "id": "9857975",
    "sequence": "2026-12-13501",
    "type": "Alarm Distress",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-10T02:06:34Z",
    "created": "2026-12-10T02:00:18Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -142,8 +194,8 @@
    "id": "9857951",
    "sequence": "2026-12-13489",
    "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-10T02:09:53Z",
    "created": "2026-12-10T01:40:20Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -160,32 +212,6 @@
    "priority": "PRI 4",
    "lat": 35.147298,
    "lon": -85.251651,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9857948",
-   "sequence": "2026-12-13486",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-10T01:58:41Z",
-   "created": "2026-12-10T01:39:28Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4881 TAYLOR CIR",
-   "cross": "UNIVERSITY DR/UNIVERSITY DR",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE SOUTH",
-   "priority": "PRI 3",
-   "lat": 35.048249,
-   "lon": -85.051939,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -243,58 +269,6 @@
    "notable": false
   },
   {
-   "id": "9857934",
-   "sequence": "2026-12-13474",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-10T01:29:25Z",
-   "created": "2026-12-10T01:29:25Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2300 WILSON ST",
-   "cross": "DODSON AVE/ARLINGTON AVE",
-   "city": "CHATTANOOGA",
-   "zone": "401",
-   "priority": "PRI 2",
-   "lat": 35.049682,
-   "lon": -85.260739,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9857930",
-   "sequence": "2026-12-13473",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-10T01:44:53Z",
-   "created": "2026-12-10T01:28:02Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2300 WILSON ST",
-   "cross": "DODSON AVE/ARLINGTON AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 14 CH",
-   "priority": "PRI 1",
-   "lat": 35.049682,
-   "lon": -85.260739,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9857924",
    "sequence": "2026-12-13464",
    "type": "Unknown Trouble",
@@ -324,8 +298,8 @@
    "id": "9857917",
    "sequence": "2026-12-13458",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-10T01:39:12Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-10T02:10:12Z",
    "created": "2026-12-10T01:21:03Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
