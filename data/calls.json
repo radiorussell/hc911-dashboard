@@ -1,19 +1,149 @@
 {
- "updated": "2026-12-10T01:20:37+00:00",
+ "updated": "2026-12-10T01:25:37+00:00",
  "counts": {
-  "year": 388887,
+  "year": 388897,
   "upstream_day": 0,
-  "day": 772,
+  "day": 782,
   "day_basis": "bootstrap"
  },
- "raw_rows": 29,
+ "raw_rows": 34,
  "incidents": [
+  {
+   "id": "9857926",
+   "sequence": "2026-12-13466",
+   "type": "Unknown Trouble",
+   "status": "Queued",
+   "status_at": "2026-12-10T01:25:17Z",
+   "created": "2026-12-10T01:24:55Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "801 ELY RD",
+   "cross": "ASHWOOD TER/BRYNEHILL LN",
+   "city": "CHATTANOOGA",
+   "zone": "A3 A",
+   "priority": "PRI 1",
+   "lat": 35.122855,
+   "lon": -85.272241,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9857924",
+   "sequence": "2026-12-13464",
+   "type": "Unknown Trouble",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-10T01:23:50Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "ELY RD / ASHWOOD TER",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "A3 A",
+   "priority": "PRI 1",
+   "lat": 35.122616,
+   "lon": -85.272289,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9857922",
+   "sequence": "2026-12-13461",
+   "type": "Theft",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-10T01:22:27Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2100 HAMILTON PLACE BLVD",
+   "cross": "EXIT 4A ON RAMP SB/BAMS DR",
+   "city": "CHATTANOOGA",
+   "zone": "C7",
+   "priority": "PRI 4",
+   "lat": 35.031788,
+   "lon": -85.155976,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9857920",
+   "sequence": "2026-12-13459",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-10T01:21:43Z",
+   "created": "2026-12-10T01:21:43Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "3339 STONE CREEK DR",
+   "cross": "WELLSTONE DR/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "1702",
+   "priority": "PRI 2",
+   "lat": 35.113859,
+   "lon": -85.317599,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9857917",
+   "sequence": "2026-12-13458",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-10T01:21:03Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "3339 STONE CREEK DR",
+   "cross": "WELLSTONE DR/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 06 CH A",
+   "priority": "PRI 1",
+   "lat": 35.113859,
+   "lon": -85.317599,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9857916",
    "sequence": "2026-12-13456",
    "type": "Auto Theft",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-10T01:23:52Z",
    "created": "2026-12-10T01:18:10Z",
    "jurisdiction": "Red Bank PD",
    "agencies": [
@@ -324,7 +454,7 @@
    "id": "9857884",
    "sequence": "2026-12-13430",
    "type": "Deceptive Practice",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-10T00:59:18Z",
    "created": "2026-12-10T00:57:36Z",
    "jurisdiction": "Chattanooga PD",
@@ -343,7 +473,7 @@
    "lat": 35.113478,
    "lon": -85.284442,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -428,8 +558,8 @@
    "id": "9857867",
    "sequence": "2026-12-13413",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-10T01:07:21Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-10T01:25:23Z",
    "created": "2026-12-10T00:48:57Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
