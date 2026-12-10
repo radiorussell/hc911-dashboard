@@ -1,19 +1,97 @@
 {
- "updated": "2026-12-10T16:15:38+00:00",
+ "updated": "2026-12-10T16:20:42+00:00",
  "counts": {
   "year": 389372,
   "upstream_day": 358,
-  "day": 516,
+  "day": 524,
   "day_basis": "midnight"
  },
- "raw_rows": 34,
+ "raw_rows": 36,
  "incidents": [
+  {
+   "id": "9858829",
+   "sequence": "2026-12-14137",
+   "type": "Backup Other Agency",
+   "status": "Queued",
+   "status_at": "2026-12-10T16:20:31Z",
+   "created": "2026-12-10T16:19:12Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5209 CENTRAL AVE",
+   "cross": "LYNCHBURG ST/BEDFORD AVE",
+   "city": "CHATTANOOGA",
+   "zone": "A12",
+   "priority": "PRI 2",
+   "lat": 34.99111,
+   "lon": -85.318741,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9858831",
+   "sequence": "2026-12-14136",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-10T16:18:55Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2 - 8 EXIT 3A OFF RAMP NB",
+   "cross": "INTERSTATE 75 NB/E BRAINERD RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.01401,
+   "lon": -85.1817,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9858823",
+   "sequence": "2026-12-14133",
+   "type": "Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-10T16:17:27Z",
+   "created": "2026-12-10T16:17:04Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "TUNNEL BLVD / WILCOX BLVD",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "C1",
+   "priority": "PRI 3",
+   "lat": 35.047076,
+   "lon": -85.237294,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9858820",
    "sequence": "2026-12-14129",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-10T16:14:58Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-10T16:14:36Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +116,8 @@
    "id": "9858815",
    "sequence": "2026-12-14126",
    "type": "Vehicle Fire",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-10T16:19:05Z",
    "created": "2026-12-10T16:12:33Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -64,8 +142,8 @@
    "id": "9858813",
    "sequence": "2026-12-14125",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-10T16:12:09Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-10T16:12:09Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -116,8 +194,8 @@
    "id": "9858810",
    "sequence": "2026-12-14123",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-10T16:16:50Z",
    "created": "2026-12-10T16:11:20Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -193,9 +271,9 @@
   {
    "id": "9858798",
    "sequence": "2026-12-14119",
-   "type": "MVC Unknown Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "type": "MVC Injuries",
+   "status": "On Scene",
+   "status_at": "2026-12-10T16:17:58Z",
    "created": "2026-12-10T16:07:27Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -214,7 +292,7 @@
    "lon": -85.1817,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9858793",
@@ -397,32 +475,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9858731",
-   "sequence": "2026-12-14080",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-10T15:49:55Z",
-   "created": "2026-12-10T15:42:33Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6129 SASHA LN",
-   "cross": "RIVER GLADE DR/W LOTTIE LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 1",
-   "priority": "PRI 3",
-   "lat": 35.13128,
-   "lon": -85.159235,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9858718",
@@ -792,7 +844,7 @@
    "id": "9858484",
    "sequence": "2026-12-13889",
    "type": "Theft",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-10T15:36:59Z",
    "created": "2026-12-10T13:13:13Z",
    "jurisdiction": "Chattanooga PD",
@@ -811,7 +863,7 @@
    "lat": 35.037793,
    "lon": -85.232712,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
