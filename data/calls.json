@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-10T06:10:36+00:00",
+ "updated": "2026-12-10T06:15:41+00:00",
  "counts": {
-  "year": 389036,
-  "upstream_day": 23,
-  "day": 40,
+  "year": 389042,
+  "upstream_day": 29,
+  "day": 41,
   "day_basis": "midnight"
  },
- "raw_rows": 15,
+ "raw_rows": 14,
  "incidents": [
+  {
+   "id": "9858163",
+   "sequence": "2026-12-13654",
+   "type": "Unknown 911",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-10T06:13:58Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "9365 CHIRPING RD",
+   "cross": "BOOTH BAY DR/ASHBY GAP WAY",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 4",
+   "priority": "PRI 3",
+   "lat": 35.222023,
+   "lon": -85.17084,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9858161",
    "sequence": "2026-12-13653",
    "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-10T06:09:09Z",
+   "status": "Enroute",
+   "status_at": "2026-12-10T06:13:58Z",
    "created": "2026-12-10T06:07:13Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -23,13 +49,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "2180 HIGHWAY 27 NB",
+   "address": "2240 HIGHWAY 27 NB",
    "cross": "EXIT TSATI TER ON RAMP NB/EXIT DAYTON PIKE OFF RAMP NB",
    "city": "SODDY DAISY",
    "zone": "SODDY DAISY 12",
    "priority": "PRI 2",
-   "lat": 35.289748,
-   "lon": -85.151822,
+   "lat": 35.298613,
+   "lon": -85.150712,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +116,8 @@
    "id": "9858156",
    "sequence": "2026-12-13648",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-10T06:13:29Z",
    "created": "2026-12-10T06:01:11Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -108,32 +134,6 @@
    "priority": "PRI 1",
    "lat": 35.104028,
    "lon": -85.281362,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9858154",
-   "sequence": "2026-12-13646",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": "2026-12-10T06:07:22Z",
-   "created": "2026-12-10T05:59:30Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5870 ED KEN DR",
-   "cross": "GRIFFIN ST/JEN RUE LN",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE EAST",
-   "priority": "PRI 3",
-   "lat": 35.065101,
-   "lon": -85.029321,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -295,37 +295,11 @@
    "notable": false
   },
   {
-   "id": "9858135",
-   "sequence": "2026-12-13628",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-10T05:32:07Z",
-   "created": "2026-12-10T05:32:07Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2700 PARKWOOD AVE",
-   "cross": "DE SALES AVE/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "503",
-   "priority": "PRI 2",
-   "lat": 35.039157,
-   "lon": -85.257754,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9858134",
    "sequence": "2026-12-13627",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-10T05:48:02Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-10T06:14:08Z",
    "created": "2026-12-10T05:31:21Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
