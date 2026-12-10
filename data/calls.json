@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-10T00:50:39+00:00",
+ "updated": "2026-12-10T00:55:38+00:00",
  "counts": {
-  "year": 388860,
+  "year": 388862,
   "upstream_day": 0,
-  "day": 730,
+  "day": 735,
   "day_basis": "bootstrap"
  },
- "raw_rows": 21,
+ "raw_rows": 22,
  "incidents": [
+  {
+   "id": "9857877",
+   "sequence": "2026-12-13419",
+   "type": "Civil Matter",
+   "status": "Queued",
+   "status_at": "2026-12-10T00:53:33Z",
+   "created": "2026-12-10T00:53:25Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3410 AMNICOLA HWY",
+   "cross": "RIVERPORT RD/JUDD RD",
+   "city": "CHATTANOOGA",
+   "zone": "B1 A",
+   "priority": "PRI 4",
+   "lat": 35.081783,
+   "lon": -85.26321,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9857870",
    "sequence": "2026-12-13414",
@@ -90,8 +116,8 @@
    "id": "9857868",
    "sequence": "2026-12-13411",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-10T00:53:48Z",
    "created": "2026-12-10T00:48:57Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -168,7 +194,7 @@
    "id": "9857844",
    "sequence": "2026-12-13400",
    "type": "Harassment",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-10T00:22:14Z",
    "created": "2026-12-10T00:21:58Z",
    "jurisdiction": "Hamilton Co SO",
@@ -187,7 +213,7 @@
    "lat": 35.217588,
    "lon": -85.069311,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -350,8 +376,8 @@
    "id": "9857750",
    "sequence": "2026-12-13318",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-10T00:51:52Z",
    "created": "2026-12-09T23:13:40Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
