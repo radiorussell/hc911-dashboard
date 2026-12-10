@@ -1,20 +1,72 @@
 {
- "updated": "2026-12-10T14:40:38+00:00",
+ "updated": "2026-12-10T14:45:38+00:00",
  "counts": {
-  "year": 389277,
-  "upstream_day": 263,
-  "day": 375,
+  "year": 389283,
+  "upstream_day": 269,
+  "day": 380,
   "day_basis": "midnight"
  },
  "raw_rows": 26,
  "incidents": [
   {
-   "id": "9858607",
-   "sequence": "2026-12-13986",
-   "type": "Unknown 911",
+   "id": "9858618",
+   "sequence": "2026-12-13993",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-10T14:38:49Z",
-   "created": "2026-12-10T14:38:42Z",
+   "status_at": "2026-12-10T14:44:10Z",
+   "created": "2026-12-10T14:44:10Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5128 JACKSON RD",
+   "cross": "SUNEAGLE LN/HEFFERLIN LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 3 HC C",
+   "priority": "PRI 3",
+   "lat": 35.031583,
+   "lon": -85.020286,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9858615",
+   "sequence": "2026-12-13992",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-10T14:43:50Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5128 JACKSON RD",
+   "cross": "SUNEAGLE LN/HEFFERLIN LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 05 HC C",
+   "priority": "PRI 1",
+   "lat": 35.031583,
+   "lon": -85.020286,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9858609",
+   "sequence": "2026-12-13991",
+   "type": "Auto Improperly Parked",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-10T14:42:04Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +75,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "730 E 11TH ST",
-   "cross": "BALDWIN ST/PEEPLES ST",
+   "address": "PINE DR / EBLEN DR",
+   "cross": "",
    "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 3",
-   "lat": 35.040022,
-   "lon": -85.299846,
+   "zone": "C9",
+   "priority": "PRI 4",
+   "lat": 35.064762,
+   "lon": -85.156011,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9858611",
+   "sequence": "2026-12-13989",
+   "type": "Deceptive Practice",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-10T14:41:35Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4062 OBAR DR",
+   "cross": "No Cross Street/ALPINE WAY",
+   "city": "CHATTANOOGA",
+   "zone": "A13 A",
+   "priority": "PRI 4",
+   "lat": 35.023174,
+   "lon": -85.406583,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +116,8 @@
    "id": "9858604",
    "sequence": "2026-12-13988",
    "type": "Missing Endangered",
-   "status": "Queued",
-   "status_at": "2026-12-10T14:40:26Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-10T14:38:21Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +168,8 @@
    "id": "9858599",
    "sequence": "2026-12-13980",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-10T14:41:58Z",
    "created": "2026-12-10T14:31:14Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -165,32 +243,6 @@
    "notable": false
   },
   {
-   "id": "9858581",
-   "sequence": "2026-12-13964",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-10T14:26:57Z",
-   "created": "2026-12-10T14:19:46Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6729 HICKORY BROOK RD",
-   "cross": "HICKORY MEADOW DR/HICKORY CREEK RD",
-   "city": "CHATTANOOGA",
-   "zone": "801 A",
-   "priority": "PRI 1",
-   "lat": 35.052474,
-   "lon": -85.164898,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9858579",
    "sequence": "2026-12-13963",
    "type": "EMS CALL",
@@ -238,32 +290,6 @@
    "priority": "PRI 4",
    "lat": 35.027409,
    "lon": -85.273959,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9858570",
-   "sequence": "2026-12-13955",
-   "type": "Property",
-   "status": "On Scene",
-   "status_at": "2026-12-10T14:31:15Z",
-   "created": "2026-12-10T14:13:21Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "601 MARKET ST",
-   "cross": "W 6TH ST/W 7TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 4",
-   "lat": 35.049431,
-   "lon": -85.310037,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -350,8 +376,8 @@
    "id": "9858551",
    "sequence": "2026-12-13942",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-10T14:32:01Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-10T14:41:04Z",
    "created": "2026-12-10T14:03:09Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -524,32 +550,6 @@
    "priority": "PRI 3",
    "lat": 35.016831,
    "lon": -85.373811,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9858485",
-   "sequence": "2026-12-13890",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-10T14:21:19Z",
-   "created": "2026-12-10T13:14:32Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4515 HIXSON PIKE",
-   "cross": "HAMILL RD/BAGWELL AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.120192,
-   "lon": -85.250654,
    "units": 1,
    "stacked": false,
    "notable": false
