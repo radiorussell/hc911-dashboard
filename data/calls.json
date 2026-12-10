@@ -1,19 +1,149 @@
 {
- "updated": "2026-12-10T01:05:42+00:00",
+ "updated": "2026-12-10T01:10:37+00:00",
  "counts": {
   "year": 388877,
   "upstream_day": 0,
-  "day": 748,
+  "day": 759,
   "day_basis": "bootstrap"
  },
- "raw_rows": 24,
+ "raw_rows": 26,
  "incidents": [
+  {
+   "id": "9857901",
+   "sequence": "2026-12-13443",
+   "type": "Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-10T01:10:13Z",
+   "created": "2026-12-10T01:09:52Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2108 CHESTNUT ST",
+   "cross": "W 21ST ST/W 25TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
+   "priority": "PRI 3",
+   "lat": 35.033514,
+   "lon": -85.315394,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9857897",
+   "sequence": "2026-12-13439",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-10T01:08:04Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4110 MOUNTAIN CREEK RD",
+   "cross": "MORRISON SPRINGS RD/READS LAKE RD",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 1",
+   "lat": 35.129569,
+   "lon": -85.307426,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9857898",
+   "sequence": "2026-12-13440",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-10T01:08:04Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4110 MOUNTAIN CREEK RD",
+   "cross": "MORRISON SPRINGS RD/READS LAKE RD",
+   "city": "CHATTANOOGA",
+   "zone": "1702",
+   "priority": "PRI 1",
+   "lat": 35.129569,
+   "lon": -85.307426,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9857895",
+   "sequence": "2026-12-13438",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-10T01:07:55Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "4110 MOUNTAIN CREEK RD",
+   "cross": "MORRISON SPRINGS RD/READS LAKE RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 06 CH A",
+   "priority": "PRI 1",
+   "lat": 35.129569,
+   "lon": -85.307426,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9857893",
+   "sequence": "2026-12-13435",
+   "type": "Domestic Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-10T01:05:51Z",
+   "created": "2026-12-10T01:05:14Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "731 ELY RD",
+   "cross": "MAYBELLE LN/ASHWOOD TER",
+   "city": "CHATTANOOGA",
+   "zone": "A3 A",
+   "priority": "PRI 2",
+   "lat": 35.123263,
+   "lon": -85.272236,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9857890",
    "sequence": "2026-12-13432",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-10T00:59:34Z",
    "created": "2026-12-10T00:59:27Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -31,15 +161,15 @@
    "lat": 35.067106,
    "lon": -85.31175,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
    "id": "9857887",
    "sequence": "2026-12-13431",
    "type": "Missing Juv Not 21",
-   "status": "Queued",
-   "status_at": "2026-12-10T00:59:34Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-10T00:59:24Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -165,63 +295,11 @@
    "notable": false
   },
   {
-   "id": "9857870",
-   "sequence": "2026-12-13414",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-10T00:49:18Z",
-   "created": "2026-12-10T00:49:18Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6686 BEA LN",
-   "cross": "No Cross Street/HIGHWAY 153",
-   "city": "CHATTANOOGA",
-   "zone": "2203",
-   "priority": "PRI 2",
-   "lat": 35.184516,
-   "lon": -85.246872,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9857869",
-   "sequence": "2026-12-13412",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-10T00:49:16Z",
-   "created": "2026-12-10T00:49:16Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1508 OLD RINGGOLD RD",
-   "cross": "E MAIN ST/E 16TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "502 A",
-   "priority": "PRI 2",
-   "lat": 35.021206,
-   "lon": -85.268032,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9857867",
    "sequence": "2026-12-13413",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-10T00:57:14Z",
+   "status": "Transporting",
+   "status_at": "2026-12-10T01:07:21Z",
    "created": "2026-12-10T00:48:57Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -238,32 +316,6 @@
    "priority": "PRI 1",
    "lat": 35.184516,
    "lon": -85.246872,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9857868",
-   "sequence": "2026-12-13411",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-10T00:53:48Z",
-   "created": "2026-12-10T00:48:57Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1508 OLD RINGGOLD RD",
-   "cross": "E MAIN ST/E 16TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.021206,
-   "lon": -85.268032,
    "units": 1,
    "stacked": false,
    "notable": false
