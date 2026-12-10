@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-10T04:35:37+00:00",
+ "updated": "2026-12-10T04:40:41+00:00",
  "counts": {
   "year": 389001,
   "upstream_day": 0,
-  "day": 917,
+  "day": 918,
   "day_basis": "bootstrap"
  },
- "raw_rows": 10,
+ "raw_rows": 8,
  "incidents": [
+  {
+   "id": "9858106",
+   "sequence": "2026-12-13602",
+   "type": "Theft",
+   "status": "Queued",
+   "status_at": "2026-12-10T04:36:08Z",
+   "created": "2026-12-10T04:36:08Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7400 DOGWOOD DR",
+   "cross": "DOGWOOD ACRES RD/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 4",
+   "priority": "PRI 4",
+   "lat": 35.158805,
+   "lon": -85.079457,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9858104",
    "sequence": "2026-12-13601",
    "type": "Miscellaneous Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-10T04:34:37Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-10T04:34:37Z",
    "jurisdiction": "Red Bank PD",
    "agencies": [
@@ -38,8 +64,8 @@
    "id": "9858101",
    "sequence": "2026-12-13598",
    "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-10T04:29:53Z",
    "created": "2026-12-10T04:29:53Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -57,93 +83,15 @@
    "lat": 35.009182,
    "lon": -85.273796,
    "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9858095",
-   "sequence": "2026-12-13594",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-10T04:30:09Z",
-   "created": "2026-12-10T04:21:06Z",
-   "jurisdiction": "Red Bank FD",
-   "agencies": [
-    "Red Bank FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4522 W RAVENWOOD DR",
-   "cross": "COVE LN/E RAVENWOOD DR",
-   "city": "RED BANK",
-   "zone": "RED BANK FD 2",
-   "priority": "PRI 3",
-   "lat": 35.127431,
-   "lon": -85.273311,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9858091",
-   "sequence": "2026-12-13589",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-10T04:17:19Z",
-   "created": "2026-12-10T04:17:19Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1502 MCDONALD RD",
-   "cross": "RINGGOLD RD/GARNER ST",
-   "city": "EAST RIDGE",
-   "zone": "ERPD EAST",
-   "priority": "PRI 3",
-   "lat": 34.988101,
-   "lon": -85.205348,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9858092",
-   "sequence": "2026-12-13590",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-10T04:17:19Z",
-   "created": "2026-12-10T04:17:19Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1502 MCDONALD RD",
-   "cross": "RINGGOLD RD/GARNER ST",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 2",
-   "priority": "PRI 3",
-   "lat": 34.988101,
-   "lon": -85.205348,
-   "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
    "id": "9858088",
    "sequence": "2026-12-13588",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-10T04:29:17Z",
+   "status": "Transporting",
+   "status_at": "2026-12-10T04:38:35Z",
    "created": "2026-12-10T04:16:31Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
