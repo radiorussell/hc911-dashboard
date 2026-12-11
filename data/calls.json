@@ -1,20 +1,46 @@
 {
- "updated": "2026-12-11T22:20:37+00:00",
+ "updated": "2026-12-11T22:25:37+00:00",
  "counts": {
   "year": 390961,
   "upstream_day": 847,
-  "day": 1136,
+  "day": 1145,
   "day_basis": "midnight"
  },
- "raw_rows": 42,
+ "raw_rows": 37,
  "incidents": [
   {
-   "id": "9861772",
-   "sequence": "2026-12-16220",
-   "type": "Brush Fire",
+   "id": "9861785",
+   "sequence": "2026-12-16229",
+   "type": "Well Being Check",
    "status": "Queued",
-   "status_at": "2026-12-11T22:19:23Z",
-   "created": "2026-12-11T22:19:23Z",
+   "status_at": "2026-12-11T22:25:30Z",
+   "created": "2026-12-11T22:24:29Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8229 MAHAN GAP RD",
+   "cross": "LONG SAVANNAH RD/OOLTEWAH GEORGETOWN RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 4",
+   "priority": "PRI 3",
+   "lat": 35.175234,
+   "lon": -85.027914,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9861783",
+   "sequence": "2026-12-16228",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2026-12-11T22:24:38Z",
+   "created": "2026-12-11T22:23:57Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,42 +49,42 @@
    "agency_types": [
     "Law"
    ],
-   "address": "DOUGLAS ST / MCCALLIE AVE",
-   "cross": "",
+   "address": "1 - 9 EXIT HIGHWAY 153 ON RAMP NB",
+   "cross": "EXIT HIGHWAY 153 OFF RAMP NB/HIGHWAY 27 NB",
    "city": "CHATTANOOGA",
-   "zone": "A8",
-   "priority": "PRI 3",
-   "lat": 35.045939,
-   "lon": -85.301599,
+   "zone": "A1",
+   "priority": "PRI 2",
+   "lat": 35.187907,
+   "lon": -85.244886,
    "units": 1,
    "stacked": false,
-   "notable": true
+   "notable": false
   },
   {
-   "id": "9861768",
-   "sequence": "2026-12-16219",
-   "type": "Brush Fire",
-   "status": "Queued",
-   "status_at": "2026-12-11T22:19:23Z",
-   "created": "2026-12-11T22:18:45Z",
-   "jurisdiction": "Chattanooga FD",
+   "id": "9861773",
+   "sequence": "2026-12-16221",
+   "type": "Backup Other Agency",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-11T22:20:16Z",
+   "jurisdiction": "East Ridge PD",
    "agencies": [
-    "Chattanooga FD"
+    "East Ridge PD"
    ],
-   "agency_type": "Fire",
+   "agency_type": "Law",
    "agency_types": [
-    "Fire"
+    "Law"
    ],
-   "address": "DOUGLAS ST / MCCALLIE AVE",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "101 B",
+   "address": "1509 TOMBRAS AVE",
+   "cross": "RINGGOLD RD/ESTERBROOK DR",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
    "priority": "PRI 2",
-   "lat": 35.045939,
-   "lon": -85.301599,
+   "lat": 34.995786,
+   "lon": -85.242053,
    "units": 1,
    "stacked": false,
-   "notable": true
+   "notable": false
   },
   {
    "id": "9861770",
@@ -90,8 +116,8 @@
    "id": "9861766",
    "sequence": "2026-12-16216",
    "type": "Wires Down",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-11T22:24:19Z",
    "created": "2026-12-11T22:18:02Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -116,8 +142,8 @@
    "id": "9861759",
    "sequence": "2026-12-16213",
    "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-11T22:21:48Z",
    "created": "2026-12-11T22:14:12Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -142,8 +168,8 @@
    "id": "9861757",
    "sequence": "2026-12-16211",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-11T22:21:45Z",
    "created": "2026-12-11T22:09:59Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -194,8 +220,8 @@
    "id": "9861755",
    "sequence": "2026-12-16209",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-11T22:22:26Z",
    "created": "2026-12-11T22:09:51Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -215,32 +241,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9861754",
-   "sequence": "2026-12-16207",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-11T22:16:01Z",
-   "created": "2026-12-11T22:09:27Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3241 CLAUDE RAMSEY PKWY",
-   "cross": "DISCOVERY DR/OLD HICKORY VALLEY RD",
-   "city": "CHATTANOOGA",
-   "zone": "701 A",
-   "priority": "PRI 2",
-   "lat": 35.080797,
-   "lon": -85.15349,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9861752",
@@ -264,32 +264,6 @@
    "priority": "PRI 1",
    "lat": 35.080797,
    "lon": -85.15349,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9861748",
-   "sequence": "2026-12-16200",
-   "type": "Unknown 911",
-   "status": "On Scene",
-   "status_at": "2026-12-11T22:18:55Z",
-   "created": "2026-12-11T22:07:38Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2717 ROSSVILLE BLVD",
-   "cross": "EXIT 180B OFF RAMP EB/E 27TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B7A",
-   "priority": "PRI 3",
-   "lat": 35.016585,
-   "lon": -85.293502,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -373,32 +347,6 @@
    "notable": false
   },
   {
-   "id": "9861743",
-   "sequence": "2026-12-16195",
-   "type": "Civil Matter",
-   "status": "Queued",
-   "status_at": "2026-12-11T22:06:51Z",
-   "created": "2026-12-11T22:06:51Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4060 E FREEDOM CIR",
-   "cross": "MIDDLE RD/MAPLEWOOD TRL",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 2 A",
-   "priority": "PRI 4",
-   "lat": 35.037809,
-   "lon": -85.09798,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9861742",
    "sequence": "2026-12-16194",
    "type": "Check For A Hazard",
@@ -455,7 +403,7 @@
    "sequence": "2026-12-16192",
    "type": "Supplemental Reports",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-11T22:21:59Z",
    "created": "2026-12-11T22:05:04Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -558,8 +506,8 @@
    "id": "9861720",
    "sequence": "2026-12-16179",
    "type": "MVC Delayed",
-   "status": "Stacked",
-   "status_at": "2026-12-11T21:56:12Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-11T21:56:12Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -577,7 +525,7 @@
    "lat": 35.083493,
    "lon": -85.062142,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -602,32 +550,6 @@
    "priority": "PRI 2",
    "lat": 35.190087,
    "lon": -85.242687,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9861696",
-   "sequence": "2026-12-16171",
-   "type": "Unknown 911",
-   "status": "On Scene",
-   "status_at": "2026-12-11T22:16:17Z",
-   "created": "2026-12-11T21:49:52Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8019 SUE DR",
-   "cross": "ACHATA WAY/PALOMINO DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 2 A",
-   "priority": "PRI 3",
-   "lat": 35.059878,
-   "lon": -85.108977,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -763,32 +685,6 @@
    "notable": false
   },
   {
-   "id": "9861654",
-   "sequence": "2026-12-16145",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": "2026-12-11T21:49:53Z",
-   "created": "2026-12-11T21:35:57Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3605 BRAINERD RD",
-   "cross": "S GERMANTOWN RD/ORIOLE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 3",
-   "lat": 35.024821,
-   "lon": -85.245567,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9861638",
    "sequence": "2026-12-16132",
    "type": "Well Being Check",
@@ -916,32 +812,6 @@
    "lon": -85.251394,
    "units": 1,
    "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9861500",
-   "sequence": "2026-12-16041",
-   "type": "Supplemental Reports",
-   "status": "Stacked",
-   "status_at": "2026-12-11T20:25:02Z",
-   "created": "2026-12-11T20:25:02Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "S MOORE RD / S TERRACE",
-   "cross": "",
-   "city": "EAST RIDGE",
-   "zone": "C2",
-   "priority": "PRI 4",
-   "lat": 35.006199,
-   "lon": -85.231903,
-   "units": 1,
-   "stacked": true,
    "notable": false
   },
   {
