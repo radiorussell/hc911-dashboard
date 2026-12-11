@@ -1,35 +1,139 @@
 {
- "updated": "2026-12-11T01:25:36+00:00",
+ "updated": "2026-12-11T01:30:44+00:00",
  "counts": {
-  "year": 389974,
+  "year": 389987,
   "upstream_day": 0,
-  "day": 1293,
+  "day": 1301,
   "day_basis": "midnight"
  },
- "raw_rows": 31,
+ "raw_rows": 32,
  "incidents": [
   {
-   "id": "9859939",
-   "sequence": "2026-12-14906",
-   "type": "Unknown 911",
+   "id": "9859949",
+   "sequence": "2026-12-14914",
+   "type": "Theft",
    "status": "Queued",
-   "status_at": "2026-12-11T01:25:29Z",
-   "created": "2026-12-11T01:25:23Z",
-   "jurisdiction": "Hamilton Co SO",
+   "status_at": "2026-12-11T01:30:31Z",
+   "created": "2026-12-11T01:30:31Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Hamilton Co SO"
+    "Chattanooga PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "5974 SUNSET CANYON DR",
-   "cross": "BLUE CANYON LN/CANYON EDGE LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 3 A",
+   "address": "2132 AMNICOLA HWY",
+   "cross": "CURTAIN POLE RD/CRUTCHFIELD ST",
+   "city": "CHATTANOOGA",
+   "zone": "B2",
+   "priority": "PRI 4",
+   "lat": 35.065485,
+   "lon": -85.272211,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9859946",
+   "sequence": "2026-12-14910",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-11T01:27:19Z",
+   "created": "2026-12-11T01:27:19Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "703 MOCCASIN BEND RD",
+   "cross": "HAMM RD/PINEVILLE RD",
+   "city": "CHATTANOOGA",
+   "zone": "1204 A",
+   "priority": "PRI 2",
+   "lat": 35.059141,
+   "lon": -85.331074,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9859944",
+   "sequence": "2026-12-14908",
+   "type": "Backup Fire Unit",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-11T01:26:58Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3312 DODSON AVE",
+   "cross": "WISDOM ST/ALLIN ST",
+   "city": "CHATTANOOGA",
+   "zone": "B1 A",
+   "priority": "PRI 2",
+   "lat": 35.076051,
+   "lon": -85.247803,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9859943",
+   "sequence": "2026-12-14909",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-11T01:26:45Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "703 MOCCASIN BEND RD",
+   "cross": "HAMM RD/PINEVILLE RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 06 CH A",
+   "priority": "PRI 1",
+   "lat": 35.059141,
+   "lon": -85.331074,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9859938",
+   "sequence": "2026-12-14911",
+   "type": "CON Transport",
+   "status": "Queued",
+   "status_at": "2026-12-11T01:27:48Z",
+   "created": "2026-12-11T01:25:21Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "941 SPRING CREEK RD",
+   "cross": "N MACK SMITH RD/PECK DR",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
    "priority": "PRI 3",
-   "lat": 35.186754,
-   "lon": -85.264751,
+   "lat": 34.998857,
+   "lon": -85.218956,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +142,8 @@
    "id": "9859936",
    "sequence": "2026-12-14904",
    "type": "AFA Residential",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-11T01:28:58Z",
    "created": "2026-12-11T01:24:05Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -64,8 +168,8 @@
    "id": "9859931",
    "sequence": "2026-12-14901",
    "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-11T01:17:00Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-11T01:16:43Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -116,8 +220,8 @@
    "id": "9859929",
    "sequence": "2026-12-14900",
    "type": "Kidnapping",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-11T01:30:42Z",
    "created": "2026-12-11T01:15:27Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -165,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9859926",
-   "sequence": "2026-12-14896",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-11T01:20:09Z",
-   "created": "2026-12-11T01:13:03Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "300 E 8TH ST",
-   "cross": "LINDSAY ST/HOUSTON ST",
-   "city": "CHATTANOOGA",
-   "zone": "101 B",
-   "priority": "PRI 2",
-   "lat": 35.046384,
-   "lon": -85.305923,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9859924",
    "sequence": "2026-12-14895",
    "type": "EMS CALL",
@@ -220,8 +298,8 @@
    "id": "9859921",
    "sequence": "2026-12-14894",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-11T01:29:10Z",
    "created": "2026-12-11T01:11:30Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -290,32 +368,6 @@
    "priority": "PRI 1",
    "lat": 35.040477,
    "lon": -85.299892,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9859911",
-   "sequence": "2026-12-14883",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-11T01:13:01Z",
-   "created": "2026-12-11T01:07:03Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4324 SPRIGGS ST",
-   "cross": "VESTER LN/MCBRIEN RD",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 1",
-   "priority": "PRI 1",
-   "lat": 34.990878,
-   "lon": -85.240051,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -498,32 +550,6 @@
    "priority": "PRI 4",
    "lat": 34.991006,
    "lon": -85.206929,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9859861",
-   "sequence": "2026-12-14843",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-11T00:50:40Z",
-   "created": "2026-12-11T00:19:24Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3210 WILCOX BLVD",
-   "cross": "MARY WALKER PL/MOSS DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.047765,
-   "lon": -85.242383,
    "units": 1,
    "stacked": false,
    "notable": false
