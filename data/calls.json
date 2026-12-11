@@ -1,20 +1,72 @@
 {
- "updated": "2026-12-11T03:10:38+00:00",
+ "updated": "2026-12-11T03:15:39+00:00",
  "counts": {
   "year": 390049,
   "upstream_day": 0,
-  "day": 1377,
+  "day": 1390,
   "day_basis": "midnight"
  },
- "raw_rows": 15,
+ "raw_rows": 20,
  "incidents": [
   {
-   "id": "9860045",
-   "sequence": "2026-12-14990",
-   "type": "Animal Call",
-   "status": "On Scene",
-   "status_at": "2026-12-11T03:07:28Z",
-   "created": "2026-12-11T02:58:23Z",
+   "id": "9860059",
+   "sequence": "2026-12-15002",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-11T03:13:56Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2818 EBLEN DR",
+   "cross": "HICKORY VALLEY RD/PINE DR",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 1",
+   "lat": 35.064152,
+   "lon": -85.155896,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9860060",
+   "sequence": "2026-12-15003",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-11T03:13:56Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2818 EBLEN DR",
+   "cross": "HICKORY VALLEY RD/PINE DR",
+   "city": "CHATTANOOGA",
+   "zone": "801 A",
+   "priority": "PRI 1",
+   "lat": 35.064152,
+   "lon": -85.155896,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9860057",
+   "sequence": "2026-12-14999",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-11T03:13:35Z",
+   "created": "2026-12-11T03:13:35Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
     "Hamilton Co SO"
@@ -23,13 +75,91 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1510 MCCALLIE FERRY RD",
-   "cross": "LILLARD RD/MOUNT ANNIE CHURCH RD",
+   "address": "2732 CORRAL RD",
+   "cross": "ROLLING MEADOWS LN/SIGNAL FOREST DR",
    "city": "HAMILTON COUNTY",
-   "zone": "WEST 6",
-   "priority": "PRI 4",
-   "lat": 35.337137,
-   "lon": -85.08171,
+   "zone": "WEST 2 A",
+   "priority": "PRI 3",
+   "lat": 35.194646,
+   "lon": -85.341616,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9860058",
+   "sequence": "2026-12-15000",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-11T03:13:35Z",
+   "jurisdiction": "Waldens Ridge Emergency Srv",
+   "agencies": [
+    "Waldens Ridge Emergency Srv"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2732 CORRAL RD",
+   "cross": "ROLLING MEADOWS LN/SIGNAL FOREST DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "WALDEN FD HC B",
+   "priority": "PRI 1",
+   "lat": 35.194646,
+   "lon": -85.341616,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9860054",
+   "sequence": "2026-12-15001",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-11T03:13:22Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2818 EBLEN DR",
+   "cross": "HICKORY VALLEY RD/PINE DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 03 CH A",
+   "priority": "PRI 1",
+   "lat": 35.064152,
+   "lon": -85.155896,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9860053",
+   "sequence": "2026-12-14998",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-11T03:12:59Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2732 CORRAL RD",
+   "cross": "ROLLING MEADOWS LN/SIGNAL FOREST DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 08 HC B",
+   "priority": "PRI 1",
+   "lat": 35.194646,
+   "lon": -85.341616,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -168,8 +298,8 @@
    "id": "9860006",
    "sequence": "2026-12-14960",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-11T02:56:52Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-11T03:11:35Z",
    "created": "2026-12-11T02:27:16Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
