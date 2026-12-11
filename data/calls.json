@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-11T02:10:37+00:00",
+ "updated": "2026-12-11T02:15:38+00:00",
  "counts": {
   "year": 390015,
   "upstream_day": 0,
   "day": 1335,
   "day_basis": "midnight"
  },
- "raw_rows": 28,
+ "raw_rows": 22,
  "incidents": [
   {
    "id": "9859987",
    "sequence": "2026-12-14948",
-   "type": "MVC Unknown Injuries",
+   "type": "MVC No Injuries",
    "status": "Enroute",
    "status_at": "2026-12-11T02:10:16Z",
    "created": "2026-12-11T02:09:30Z",
@@ -27,7 +27,7 @@
    "cross": "EXIT 5 ON RAMP SB/EXIT 5 ON RAMP NB",
    "city": "CHATTANOOGA",
    "zone": "C7",
-   "priority": "PRI 1",
+   "priority": "PRI 3",
    "lat": 35.042154,
    "lon": -85.154949,
    "units": 1,
@@ -38,8 +38,8 @@
    "id": "9859984",
    "sequence": "2026-12-14947",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-11T02:14:07Z",
    "created": "2026-12-11T02:05:39Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -64,8 +64,8 @@
    "id": "9859976",
    "sequence": "2026-12-14937",
    "type": "Assault EMS Needed",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-11T02:12:42Z",
    "created": "2026-12-11T01:52:37Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -139,58 +139,6 @@
    "notable": true
   },
   {
-   "id": "9859971",
-   "sequence": "2026-12-14933",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-11T01:50:44Z",
-   "created": "2026-12-11T01:50:44Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4206 NORCROSS RD",
-   "cross": "PLAZA DR/BRYNWOOD DR",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 3",
-   "lat": 35.118895,
-   "lon": -85.259216,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9859969",
-   "sequence": "2026-12-14930",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": "2026-12-11T01:57:36Z",
-   "created": "2026-12-11T01:50:17Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1205 W 50TH ST",
-   "cross": "SUNNYSIDE AVE/TENNESSEE AVE",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 1",
-   "lat": 34.993098,
-   "lon": -85.325225,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9859970",
    "sequence": "2026-12-14931",
    "type": "EMS CALL",
@@ -217,27 +165,27 @@
    "notable": false
   },
   {
-   "id": "9859967",
-   "sequence": "2026-12-14932",
+   "id": "9859969",
+   "sequence": "2026-12-14930",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-11T02:00:02Z",
-   "created": "2026-12-11T01:50:01Z",
-   "jurisdiction": "Hamilton Co EMS",
+   "status": "Enroute",
+   "status_at": "2026-12-11T01:57:36Z",
+   "created": "2026-12-11T01:50:17Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Hamilton Co EMS"
+    "Chattanooga PD"
    ],
-   "agency_type": "EMS",
+   "agency_type": "Law",
    "agency_types": [
-    "EMS"
+    "Law"
    ],
-   "address": "4206 NORCROSS RD",
-   "cross": "PLAZA DR/BRYNWOOD DR",
+   "address": "1205 W 50TH ST",
+   "cross": "SUNNYSIDE AVE/TENNESSEE AVE",
    "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
+   "zone": "A12",
    "priority": "PRI 1",
-   "lat": 35.118895,
-   "lon": -85.259216,
+   "lat": 34.993098,
+   "lon": -85.325225,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -272,8 +220,8 @@
    "id": "9859964",
    "sequence": "2026-12-14926",
    "type": "Harrassing Threats",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-11T01:47:06Z",
    "created": "2026-12-11T01:45:07Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -291,7 +239,7 @@
    "lat": 35.032896,
    "lon": -85.159378,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -399,84 +347,6 @@
    "notable": false
   },
   {
-   "id": "9859924",
-   "sequence": "2026-12-14895",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-11T01:40:19Z",
-   "created": "2026-12-11T01:12:27Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "300 E 8TH ST",
-   "cross": "LINDSAY ST/HOUSTON ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.046384,
-   "lon": -85.305923,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9859919",
-   "sequence": "2026-12-14891",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-11T01:41:38Z",
-   "created": "2026-12-11T01:10:53Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "727 E 11TH ST",
-   "cross": "BALDWIN ST/PEEPLES ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.040477,
-   "lon": -85.299892,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9859909",
-   "sequence": "2026-12-14881",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-11T01:50:38Z",
-   "created": "2026-12-11T01:06:25Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4324 SPRIGGS ST",
-   "cross": "VESTER LN/MCBRIEN RD",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 34.990878,
-   "lon": -85.240051,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9859904",
    "sequence": "2026-12-14876",
    "type": "Property",
@@ -552,32 +422,6 @@
    "lon": -85.236878,
    "units": 1,
    "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9859497",
-   "sequence": "2026-12-14584",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-10T21:24:12Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2806 NEW JERSEY AVE",
-   "cross": "LIGHTFOOT MILL RD/NEW YORK AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B1 A",
-   "priority": "PRI 4",
-   "lat": 35.067391,
-   "lon": -85.236114,
-   "units": 1,
-   "stacked": false,
    "notable": false
   },
   {
