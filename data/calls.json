@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-11T09:30:38+00:00",
+ "updated": "2026-12-11T09:35:38+00:00",
  "counts": {
   "year": 390204,
   "upstream_day": 90,
-  "day": 132,
+  "day": 134,
   "day_basis": "midnight"
  },
- "raw_rows": 19,
+ "raw_rows": 18,
  "incidents": [
+  {
+   "id": "9860340",
+   "sequence": "2026-12-15218",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-11T09:33:20Z",
+   "created": "2026-12-11T09:33:20Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7505 CLYDE RD",
+   "cross": "JOINER RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "2101",
+   "priority": "PRI 3",
+   "lat": 35.015835,
+   "lon": -85.159484,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9860339",
+   "sequence": "2026-12-15217",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-11T09:33:03Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7507 CLYDE RD",
+   "cross": "JOINER RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 2",
+   "lat": 35.01578,
+   "lon": -85.159246,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9860338",
    "sequence": "2026-12-15216",
    "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-11T09:29:38Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-11T09:29:22Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -90,8 +142,8 @@
    "id": "9860334",
    "sequence": "2026-12-15212",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-11T09:32:39Z",
    "created": "2026-12-11T09:21:23Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -142,8 +194,8 @@
    "id": "9860332",
    "sequence": "2026-12-15210",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-11T09:32:10Z",
    "created": "2026-12-11T09:19:24Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -160,58 +212,6 @@
    "priority": "PRI 1",
    "lat": 35.045046,
    "lon": -85.262483,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9860331",
-   "sequence": "2026-12-15209",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-11T09:12:52Z",
-   "created": "2026-12-11T09:12:52Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "825 RUNYAN DR",
-   "cross": "MUNDY ST/N RUNYAN DR",
-   "city": "CHATTANOOGA",
-   "zone": "1701 A",
-   "priority": "PRI 3",
-   "lat": 35.101687,
-   "lon": -85.321286,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9860330",
-   "sequence": "2026-12-15208",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-11T09:12:51Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "825 RUNYAN DR",
-   "cross": "MUNDY ST/N RUNYAN DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 2",
-   "lat": 35.101687,
-   "lon": -85.321286,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -319,32 +319,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9860286",
-   "sequence": "2026-12-15179",
-   "type": "Not Endangered",
-   "status": "On Scene",
-   "status_at": "2026-12-11T08:20:22Z",
-   "created": "2026-12-11T08:10:36Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3609 6TH AVE",
-   "cross": "E 36TH ST/E 37TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B8",
-   "priority": "PRI 2",
-   "lat": 35.000782,
-   "lon": -85.286326,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9859224",
