@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T01:30:44+00:00",
+ "updated": "2026-12-11T01:35:36+00:00",
  "counts": {
   "year": 389987,
   "upstream_day": 0,
-  "day": 1301,
+  "day": 1302,
   "day_basis": "midnight"
  },
- "raw_rows": 32,
+ "raw_rows": 28,
  "incidents": [
   {
    "id": "9859949",
@@ -30,6 +30,32 @@
    "priority": "PRI 4",
    "lat": 35.065485,
    "lon": -85.272211,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9859948",
+   "sequence": "2026-12-14915",
+   "type": "Check For A Hazard",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-11T01:30:29Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5111 - 5499 JOHNSON RD",
+   "cross": "BURTON RD/HIGHWAY 60",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 7",
+   "priority": "PRI 2",
+   "lat": 35.359844,
+   "lon": -84.995366,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -65,7 +91,7 @@
    "sequence": "2026-12-14908",
    "type": "Backup Fire Unit",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-11T01:31:51Z",
    "created": "2026-12-11T01:26:58Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +116,8 @@
    "id": "9859943",
    "sequence": "2026-12-14909",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-11T01:34:11Z",
    "created": "2026-12-11T01:26:45Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -108,32 +134,6 @@
    "priority": "PRI 1",
    "lat": 35.059141,
    "lon": -85.331074,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9859938",
-   "sequence": "2026-12-14911",
-   "type": "CON Transport",
-   "status": "Queued",
-   "status_at": "2026-12-11T01:27:48Z",
-   "created": "2026-12-11T01:25:21Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "941 SPRING CREEK RD",
-   "cross": "N MACK SMITH RD/PECK DR",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
-   "lat": 34.998857,
-   "lon": -85.218956,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -194,8 +194,8 @@
    "id": "9859930",
    "sequence": "2026-12-14899",
    "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-11T01:15:38Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-11T01:15:32Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -272,8 +272,8 @@
    "id": "9859924",
    "sequence": "2026-12-14895",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Transporting",
+   "status_at": "2026-12-11T01:34:25Z",
    "created": "2026-12-11T01:12:27Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -321,37 +321,11 @@
    "notable": false
   },
   {
-   "id": "9859922",
-   "sequence": "2026-12-14892",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-11T01:11:11Z",
-   "created": "2026-12-11T01:11:11Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "727 E 11TH ST",
-   "cross": "BALDWIN ST/PEEPLES ST",
-   "city": "CHATTANOOGA",
-   "zone": "203",
-   "priority": "PRI 2",
-   "lat": 35.040477,
-   "lon": -85.299892,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9859919",
    "sequence": "2026-12-14891",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-11T01:18:51Z",
+   "status": "Transporting",
+   "status_at": "2026-12-11T01:34:56Z",
    "created": "2026-12-11T01:10:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -376,8 +350,8 @@
    "id": "9859909",
    "sequence": "2026-12-14881",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-11T01:12:41Z",
+   "status": "Transporting",
+   "status_at": "2026-12-11T01:33:02Z",
    "created": "2026-12-11T01:06:25Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -480,8 +454,8 @@
    "id": "9859904",
    "sequence": "2026-12-14876",
    "type": "Property",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-11T01:34:14Z",
    "created": "2026-12-11T01:03:09Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -498,58 +472,6 @@
    "priority": "PRI 4",
    "lat": 35.106576,
    "lon": -85.323589,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9859900",
-   "sequence": "2026-12-14872",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-11T01:07:47Z",
-   "created": "2026-12-11T00:56:29Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2152 HAMILL RD",
-   "cross": "SARASOTA DR/CRESCENT CLUB DR",
-   "city": "CHATTANOOGA",
-   "zone": "A2",
-   "priority": "PRI 3",
-   "lat": 35.124294,
-   "lon": -85.233943,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9859897",
-   "sequence": "2026-12-14870",
-   "type": "Civil Matter",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-11T00:47:27Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6511 SLATER RD",
-   "cross": "MACK SMITH RD/RINGGOLD RD",
-   "city": "EAST RIDGE",
-   "zone": "ERPD EAST",
-   "priority": "PRI 4",
-   "lat": 34.991006,
-   "lon": -85.206929,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -602,32 +524,6 @@
    "priority": "PRI 3",
    "lat": 35.03321,
    "lon": -85.298968,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9859771",
-   "sequence": "2026-12-14783",
-   "type": "Sex Offense",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-10T23:25:45Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5911 SNOW HILL RD",
-   "cross": "MOUNTAIN VIEW RD/MITCHELL MILL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 8 A",
-   "priority": "PRI 3",
-   "lat": 35.09006,
-   "lon": -85.066629,
    "units": 1,
    "stacked": false,
    "notable": false
