@@ -1,61 +1,87 @@
 {
- "updated": "2026-12-11T15:30:44+00:00",
+ "updated": "2026-12-11T15:35:44+00:00",
  "counts": {
   "year": 390476,
   "upstream_day": 362,
-  "day": 516,
+  "day": 523,
   "day_basis": "midnight"
  },
- "raw_rows": 45,
+ "raw_rows": 39,
  "incidents": [
   {
-   "id": "9860847",
-   "sequence": "2026-12-15600",
-   "type": "EMS CALL",
+   "id": "9860855",
+   "sequence": "2026-12-15607",
+   "type": "Deceptive Practice",
    "status": "Queued",
-   "status_at": "2026-12-11T15:28:02Z",
-   "created": "2026-12-11T15:28:02Z",
-   "jurisdiction": "Chattanooga FD",
+   "status_at": "2026-12-11T15:32:45Z",
+   "created": "2026-12-11T15:32:45Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Chattanooga FD"
+    "Chattanooga PD"
    ],
-   "agency_type": "Fire",
+   "agency_type": "Law",
    "agency_types": [
-    "Fire"
+    "Law"
    ],
-   "address": "500 W MARTIN LUTHER KING BLVD",
-   "cross": "GATEWAY AVE/BOYNTON DR",
+   "address": "3111 KELLYS FERRY RD",
+   "cross": "ASTER AVE/N MOSS AVE",
    "city": "CHATTANOOGA",
-   "zone": "101 A",
-   "priority": "PRI 2",
-   "lat": 35.047866,
-   "lon": -85.319039,
+   "zone": "",
+   "priority": "PRI 4",
+   "lat": 35.021724,
+   "lon": -85.3677,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9860843",
-   "sequence": "2026-12-15599",
-   "type": "EMS CALL",
+   "id": "9860854",
+   "sequence": "2026-12-15606",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-11T15:32:40Z",
+   "created": "2026-12-11T15:32:18Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7351 COURAGE WAY",
+   "cross": "STANDIFER GAP RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.053756,
+   "lon": -85.143371,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9860853",
+   "sequence": "2026-12-15605",
+   "type": "MVC No Injuries",
    "status": "Enroute",
    "status_at": null,
-   "created": "2026-12-11T15:26:21Z",
-   "jurisdiction": "Hamilton Co EMS",
+   "created": "2026-12-11T15:31:42Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Hamilton Co EMS"
+    "Chattanooga PD"
    ],
-   "agency_type": "EMS",
+   "agency_type": "Law",
    "agency_types": [
-    "EMS"
+    "Law"
    ],
-   "address": "500 W MARTIN LUTHER KING BLVD",
-   "cross": "GATEWAY AVE/BOYNTON DR",
+   "address": "2133 CRESCENT CLUB DR",
+   "cross": "HAMILL RD/EULA CIR",
    "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.047866,
-   "lon": -85.319039,
+   "zone": "A2",
+   "priority": "PRI 3",
+   "lat": 35.122698,
+   "lon": -85.233213,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +90,8 @@
    "id": "9860837",
    "sequence": "2026-12-15595",
    "type": "Theft",
-   "status": "Queued",
-   "status_at": "2026-12-11T15:25:30Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-11T15:25:18Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +142,8 @@
    "id": "9860836",
    "sequence": "2026-12-15590",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-11T15:34:32Z",
    "created": "2026-12-11T15:24:50Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -134,32 +160,6 @@
    "priority": "PRI 1",
    "lat": 35.033424,
    "lon": -85.239932,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9860835",
-   "sequence": "2026-12-15593",
-   "type": "Backup Other Agency",
-   "status": "Queued",
-   "status_at": "2026-12-11T15:25:28Z",
-   "created": "2026-12-11T15:24:05Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "16700 - 16720 INTERSTATE 24 EB",
-   "cross": "INTERSTATE 24 WB/EXIT 169 OFF RAMP EB",
-   "city": "HAMILTON COUNTY",
-   "zone": "A13 B",
-   "priority": "PRI 2",
-   "lat": 34.986767,
-   "lon": -85.469474,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -191,32 +191,6 @@
    "notable": false
   },
   {
-   "id": "9860827",
-   "sequence": "2026-12-15584",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-11T15:28:47Z",
-   "created": "2026-12-11T15:20:44Z",
-   "jurisdiction": "Soddy Daisy FD",
-   "agencies": [
-    "Soddy Daisy FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "620 SEQUOYAH RD",
-   "cross": "SUNSET VALLEY DR/W RIDGE TRAIL RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY FD 1",
-   "priority": "PRI 3",
-   "lat": 35.233387,
-   "lon": -85.177481,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9860826",
    "sequence": "2026-12-15583",
    "type": "EMS CALL",
@@ -246,8 +220,8 @@
    "id": "9860825",
    "sequence": "2026-12-15582",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-11T15:33:03Z",
    "created": "2026-12-11T15:20:01Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -264,84 +238,6 @@
    "priority": "PRI 1",
    "lat": 34.995914,
    "lon": -85.249752,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9860821",
-   "sequence": "2026-12-15578",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": "2026-12-11T15:22:16Z",
-   "created": "2026-12-11T15:18:26Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1460 MACK SMITH RD",
-   "cross": "No Cross Street/SLATER RD",
-   "city": "EAST RIDGE",
-   "zone": "ERPD EAST",
-   "priority": "PRI 3",
-   "lat": 34.990667,
-   "lon": -85.208272,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9860822",
-   "sequence": "2026-12-15579",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-11T15:18:26Z",
-   "created": "2026-12-11T15:18:26Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1460 MACK SMITH RD",
-   "cross": "No Cross Street/SLATER RD",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 2",
-   "priority": "PRI 1",
-   "lat": 34.990667,
-   "lon": -85.208272,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9860819",
-   "sequence": "2026-12-15577",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-11T15:17:43Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1460 MACK SMITH RD",
-   "cross": "No Cross Street/SLATER RD",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 34.990667,
-   "lon": -85.208272,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -581,32 +477,6 @@
    "notable": false
   },
   {
-   "id": "9860762",
-   "sequence": "2026-12-15534",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-11T14:57:11Z",
-   "created": "2026-12-11T14:52:38Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3620 DODDS AVE",
-   "cross": "E 36TH ST/E 37TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B8",
-   "priority": "PRI 1",
-   "lat": 34.99914,
-   "lon": -85.282259,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9860757",
    "sequence": "2026-12-15530",
    "type": "EMS CALL",
@@ -732,32 +602,6 @@
    "priority": "PRI 3",
    "lat": 35.001087,
    "lon": -85.236785,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9860702",
-   "sequence": "2026-12-15494",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-11T15:14:35Z",
-   "created": "2026-12-11T14:35:20Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "500 W MARTIN LUTHER KING BLVD",
-   "cross": "GATEWAY AVE/BOYNTON DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.047866,
-   "lon": -85.319039,
    "units": 1,
    "stacked": false,
    "notable": false
