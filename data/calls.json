@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-11T23:35:38+00:00",
+ "updated": "2026-12-11T23:40:37+00:00",
  "counts": {
-  "year": 391038,
-  "upstream_day": 924,
-  "day": 1249,
+  "year": 391042,
+  "upstream_day": 928,
+  "day": 1254,
   "day_basis": "midnight"
  },
  "raw_rows": 38,
  "incidents": [
   {
-   "id": "9861933",
-   "sequence": "2026-12-16333",
+   "id": "9861940",
+   "sequence": "2026-12-16338",
    "type": "MVC No Injuries",
    "status": "Queued",
-   "status_at": "2026-12-11T23:35:25Z",
-   "created": "2026-12-11T23:35:05Z",
+   "status_at": "2026-12-11T23:39:25Z",
+   "created": "2026-12-11T23:38:58Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,39 +23,91 @@
    "agency_types": [
     "Law"
    ],
-   "address": "5002 - 5015 HIXSON PIKE",
-   "cross": "TRINITY LN/NORTHGATE PARK LN",
+   "address": "NORCROSS RD / HIGHCREST DR",
+   "cross": "",
    "city": "CHATTANOOGA",
-   "zone": "A2",
+   "zone": "A3 A",
    "priority": "PRI 3",
-   "lat": 35.133257,
-   "lon": -85.242408,
+   "lat": 35.137829,
+   "lon": -85.252536,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9861930",
-   "sequence": "2026-12-16331",
-   "type": "Unknown 911",
+   "id": "9861936",
+   "sequence": "2026-12-16336",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-11T23:33:36Z",
-   "created": "2026-12-11T23:33:06Z",
-   "jurisdiction": "Chattanooga PD",
+   "status_at": "2026-12-11T23:38:04Z",
+   "created": "2026-12-11T23:38:04Z",
+   "jurisdiction": "Hamilton Co SO",
    "agencies": [
-    "Chattanooga PD"
+    "Hamilton Co SO"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "2285 WILCOX BLVD",
-   "cross": "BRADT ST/DODSON AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B2",
+   "address": "7416 CHRIS LN",
+   "cross": "MELANIE LN/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 7",
    "priority": "PRI 3",
-   "lat": 35.053263,
-   "lon": -85.260921,
+   "lat": 35.26846,
+   "lon": -85.005335,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9861937",
+   "sequence": "2026-12-16337",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-11T23:38:04Z",
+   "created": "2026-12-11T23:38:04Z",
+   "jurisdiction": "Highway 58 VFD",
+   "agencies": [
+    "Highway 58 VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7416 CHRIS LN",
+   "cross": "MELANIE LN/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 4",
+   "priority": "PRI 3",
+   "lat": 35.26846,
+   "lon": -85.005335,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9861935",
+   "sequence": "2026-12-16335",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-11T23:37:19Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7416 CHRIS LN",
+   "cross": "MELANIE LN/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 01 HC",
+   "priority": "PRI 1",
+   "lat": 35.26846,
+   "lon": -85.005335,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +116,8 @@
    "id": "9861931",
    "sequence": "2026-12-16330",
    "type": "MVC Unknown Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-11T23:37:44Z",
    "created": "2026-12-11T23:32:59Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +142,8 @@
    "id": "9861928",
    "sequence": "2026-12-16328",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-11T23:40:20Z",
    "created": "2026-12-11T23:32:02Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -165,32 +217,6 @@
    "notable": true
   },
   {
-   "id": "9861911",
-   "sequence": "2026-12-16317",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-11T23:31:48Z",
-   "created": "2026-12-11T23:16:47Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "9420 WINDROSE CIR",
-   "cross": "CHESTNUT HILL LN/WATERBURY LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 5-3-CATOOSA B",
-   "priority": "PRI 1",
-   "lat": 35.002826,
-   "lon": -85.100389,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9861910",
    "sequence": "2026-12-16316",
    "type": "EMS CALL",
@@ -210,6 +236,32 @@
    "city": "HAMILTON COUNTY",
    "zone": "EAST 1",
    "priority": "PRI 3",
+   "lat": 35.002826,
+   "lon": -85.100389,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9861911",
+   "sequence": "2026-12-16317",
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2026-12-11T23:31:48Z",
+   "created": "2026-12-11T23:16:47Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "9420 WINDROSE CIR",
+   "cross": "CHESTNUT HILL LN/WATERBURY LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 5-3-CATOOSA B",
+   "priority": "PRI 1",
    "lat": 35.002826,
    "lon": -85.100389,
    "units": 1,
@@ -298,8 +350,8 @@
    "id": "9861903",
    "sequence": "2026-12-16310",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-11T23:12:48Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-11T23:12:37Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -321,63 +373,11 @@
    "notable": false
   },
   {
-   "id": "9861899",
-   "sequence": "2026-12-16306",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-11T23:16:24Z",
-   "created": "2026-12-11T23:10:08Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7018 SHALLOWFORD RD",
-   "cross": "CENTER ST/SHALLOWFORD VILLAGE DR",
-   "city": "CHATTANOOGA",
-   "zone": "802 A",
-   "priority": "PRI 3",
-   "lat": 35.043162,
-   "lon": -85.158457,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9861898",
-   "sequence": "2026-12-16305",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-11T23:10:08Z",
-   "created": "2026-12-11T23:10:08Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7018 SHALLOWFORD RD",
-   "cross": "CENTER ST/SHALLOWFORD VILLAGE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 3",
-   "lat": 35.043162,
-   "lon": -85.158457,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9861896",
    "sequence": "2026-12-16304",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-11T23:20:47Z",
+   "status": "Transporting",
+   "status_at": "2026-12-11T23:37:43Z",
    "created": "2026-12-11T23:09:52Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
