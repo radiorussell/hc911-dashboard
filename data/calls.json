@@ -1,20 +1,98 @@
 {
- "updated": "2026-12-11T16:40:38+00:00",
+ "updated": "2026-12-11T16:45:40+00:00",
  "counts": {
   "year": 390568,
   "upstream_day": 454,
-  "day": 612,
+  "day": 619,
   "day_basis": "midnight"
  },
- "raw_rows": 42,
+ "raw_rows": 40,
  "incidents": [
   {
-   "id": "9860999",
-   "sequence": "2026-12-15696",
-   "type": "Check For A Hazard",
+   "id": "9861007",
+   "sequence": "2026-12-15702",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-11T16:44:31Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2315 WHEELER AVE",
+   "cross": "CRUTCHFIELD ST/LATTA ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 14 CH",
+   "priority": "PRI 1",
+   "lat": 35.064262,
+   "lon": -85.251183,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9861008",
+   "sequence": "2026-12-15703",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-11T16:37:40Z",
-   "created": "2026-12-11T16:37:15Z",
+   "status_at": "2026-12-11T16:44:31Z",
+   "created": "2026-12-11T16:44:31Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2315 WHEELER AVE",
+   "cross": "CRUTCHFIELD ST/LATTA ST",
+   "city": "CHATTANOOGA",
+   "zone": "406",
+   "priority": "PRI 1",
+   "lat": 35.064262,
+   "lon": -85.251183,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9861003",
+   "sequence": "2026-12-15700",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-11T16:42:19Z",
+   "jurisdiction": "Soddy Daisy FD",
+   "agencies": [
+    "Soddy Daisy FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "10631 CARD RD",
+   "cross": "MAPLE ST/DAYTON PIKE",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY FD 1",
+   "priority": "PRI 3",
+   "lat": 35.265089,
+   "lon": -85.170866,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9861002",
+   "sequence": "2026-12-15698",
+   "type": "Police Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-11T16:39:08Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +101,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "E BRAINERD RD / HURRICANE CREEK RD",
-   "cross": "",
+   "address": "1200 W 37TH ST",
+   "cross": "PIROLA ST/CHARGER DR",
    "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 2",
-   "lat": 35.000846,
-   "lon": -85.132545,
+   "zone": "A12",
+   "priority": "PRI 3",
+   "lat": 35.011553,
+   "lon": -85.3226,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -139,37 +217,11 @@
    "notable": false
   },
   {
-   "id": "9860984",
-   "sequence": "2026-12-15685",
-   "type": "Supplemental Reports",
-   "status": "Enroute",
-   "status_at": "2026-12-11T16:27:00Z",
-   "created": "2026-12-11T16:23:16Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9203 N HICKORY VALLEY RD",
-   "cross": "SUNNY SHORE LN/LAKE SHORE TRL",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 5",
-   "priority": "PRI 4",
-   "lat": 35.119018,
-   "lon": -85.151338,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9860971",
    "sequence": "2026-12-15678",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-11T16:27:20Z",
+   "status": "Transporting",
+   "status_at": "2026-12-11T16:42:47Z",
    "created": "2026-12-11T16:17:15Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -503,32 +555,6 @@
    "notable": true
   },
   {
-   "id": "9860862",
-   "sequence": "2026-12-15614",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-11T15:36:36Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3117 PARKER LN",
-   "cross": "No Cross Street/BROWNS FERRY RD",
-   "city": "CHATTANOOGA",
-   "zone": "A13 A",
-   "priority": "PRI 4",
-   "lat": 35.02585,
-   "lon": -85.362942,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9860855",
    "sequence": "2026-12-15607",
    "type": "Deceptive Practice",
@@ -550,32 +576,6 @@
    "priority": "PRI 4",
    "lat": 35.021724,
    "lon": -85.3677,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9860853",
-   "sequence": "2026-12-15605",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-11T15:39:39Z",
-   "created": "2026-12-11T15:31:42Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2133 CRESCENT CLUB DR",
-   "cross": "HAMILL RD/EULA CIR",
-   "city": "CHATTANOOGA",
-   "zone": "A2",
-   "priority": "PRI 3",
-   "lat": 35.122698,
-   "lon": -85.233213,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -685,32 +685,6 @@
    "notable": false
   },
   {
-   "id": "9860757",
-   "sequence": "2026-12-15530",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-11T16:10:50Z",
-   "created": "2026-12-11T14:51:37Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2133 CRESCENT CLUB DR",
-   "cross": "HAMILL RD/EULA CIR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.122698,
-   "lon": -85.233213,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9860753",
    "sequence": "2026-12-15539",
    "type": "Police Assist Citizen",
@@ -732,32 +706,6 @@
    "priority": "PRI 3",
    "lat": 35.055394,
    "lon": -85.279333,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9860713",
-   "sequence": "2026-12-15499",
-   "type": "Harrassing Threats",
-   "status": "On Scene",
-   "status_at": "2026-12-11T14:56:07Z",
-   "created": "2026-12-11T14:37:15Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "720 PYRON LN",
-   "cross": "SHADY DR/MARYLAND DR",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
-   "lat": 35.001087,
-   "lon": -85.236785,
    "units": 1,
    "stacked": false,
    "notable": false
