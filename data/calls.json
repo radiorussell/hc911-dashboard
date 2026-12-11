@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-11T00:40:39+00:00",
+ "updated": "2026-12-11T00:45:38+00:00",
  "counts": {
-  "year": 389948,
+  "year": 389950,
   "upstream_day": 0,
-  "day": 1247,
+  "day": 1253,
   "day_basis": "midnight"
  },
- "raw_rows": 31,
+ "raw_rows": 25,
  "incidents": [
   {
-   "id": "9859887",
-   "sequence": "2026-12-14860",
-   "type": "Assault PD Only",
-   "status": "Enroute",
-   "status_at": "2026-12-11T00:40:18Z",
-   "created": "2026-12-11T00:40:18Z",
+   "id": "9859894",
+   "sequence": "2026-12-14865",
+   "type": "Backup Fire Unit",
+   "status": "Queued",
+   "status_at": "2026-12-11T00:43:14Z",
+   "created": "2026-12-11T00:43:14Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,65 @@
    "agency_types": [
     "Law"
    ],
-   "address": "5716 HIGHWAY 58",
-   "cross": "TYNER LN/CHURCH RD",
+   "address": "480 GREENWAY VIEW DR",
+   "cross": "MARLIN RD/SKURLOCK RD",
    "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 3",
-   "lat": 35.10953,
-   "lon": -85.13925,
+   "zone": "C3 A",
+   "priority": "PRI 2",
+   "lat": 35.010304,
+   "lon": -85.204305,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9859892",
+   "sequence": "2026-12-14866",
+   "type": "Supplemental Reports",
+   "status": "Queued",
+   "status_at": "2026-12-11T00:43:14Z",
+   "created": "2026-12-11T00:43:07Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "865 AUBREY AVE",
+   "cross": "CROSS ST/SYLVAN DR",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
+   "priority": "PRI 4",
+   "lat": 35.037793,
+   "lon": -85.232712,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9859891",
+   "sequence": "2026-12-14864",
+   "type": "Unknown Fire",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-11T00:43:02Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "480 GREENWAY VIEW DR",
+   "cross": "MARLIN RD/SKURLOCK RD",
+   "city": "CHATTANOOGA",
+   "zone": "1303",
+   "priority": "PRI 2",
+   "lat": 35.010304,
+   "lon": -85.204305,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -38,8 +90,8 @@
    "id": "9859885",
    "sequence": "2026-12-14859",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-11T00:44:14Z",
    "created": "2026-12-11T00:39:19Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -139,58 +191,6 @@
    "notable": false
   },
   {
-   "id": "9859870",
-   "sequence": "2026-12-14849",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-11T00:26:06Z",
-   "created": "2026-12-11T00:23:05Z",
-   "jurisdiction": "Red Bank PD",
-   "agencies": [
-    "Red Bank PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4000 DAYTON BLVD",
-   "cross": "TRENTON ST/ASHLAND TER",
-   "city": "RED BANK",
-   "zone": "RED BANK 1",
-   "priority": "PRI 1",
-   "lat": 35.12031,
-   "lon": -85.28869,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9859871",
-   "sequence": "2026-12-14850",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-11T00:27:29Z",
-   "created": "2026-12-11T00:23:05Z",
-   "jurisdiction": "Red Bank FD",
-   "agencies": [
-    "Red Bank FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4000 DAYTON BLVD",
-   "cross": "TRENTON ST/ASHLAND TER",
-   "city": "RED BANK",
-   "zone": "RED BANK FD 2",
-   "priority": "PRI 1",
-   "lat": 35.12031,
-   "lon": -85.28869,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9859869",
    "sequence": "2026-12-14848",
    "type": "EMS CALL",
@@ -217,63 +217,11 @@
    "notable": false
   },
   {
-   "id": "9859864",
-   "sequence": "2026-12-14844",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-11T00:19:56Z",
-   "created": "2026-12-11T00:19:56Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3210 WILCOX BLVD",
-   "cross": "MARY WALKER PL/MOSS DR",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 3",
-   "lat": 35.047765,
-   "lon": -85.242383,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9859865",
-   "sequence": "2026-12-14845",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-11T00:19:56Z",
-   "created": "2026-12-11T00:19:56Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3210 WILCOX BLVD",
-   "cross": "MARY WALKER PL/MOSS DR",
-   "city": "CHATTANOOGA",
-   "zone": "1501",
-   "priority": "PRI 2",
-   "lat": 35.047765,
-   "lon": -85.242383,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9859861",
    "sequence": "2026-12-14843",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Transporting",
+   "status_at": "2026-12-11T00:40:54Z",
    "created": "2026-12-11T00:19:24Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -316,84 +264,6 @@
    "priority": "PRI 3",
    "lat": 35.160679,
    "lon": -85.200682,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9859858",
-   "sequence": "2026-12-14840",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-11T00:28:39Z",
-   "created": "2026-12-11T00:12:44Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7710 E BRAINERD RD",
-   "cross": "RESERVE WAY/JENKINS RD",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 3",
-   "lat": 35.0072,
-   "lon": -85.15725,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9859835",
-   "sequence": "2026-12-14824",
-   "type": "MVC Delayed",
-   "status": "On Scene",
-   "status_at": "2026-12-11T00:18:50Z",
-   "created": "2026-12-10T23:59:04Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5637 BRAINERD RD",
-   "cross": "EASTGATE LOOP/BELAIRE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 4",
-   "lat": 35.011387,
-   "lon": -85.216372,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9859826",
-   "sequence": "2026-12-14818",
-   "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-10T23:52:35Z",
-   "created": "2026-12-10T23:49:44Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1001 MCHANN DR",
-   "cross": "INDIAN TRL/WIMBERLY LN",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 3",
-   "lat": 35.002295,
-   "lon": -85.254292,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -555,37 +425,11 @@
    "notable": false
   },
   {
-   "id": "9859733",
-   "sequence": "2026-12-14755",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-11T00:11:48Z",
-   "created": "2026-12-10T23:05:03Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7020 E BRAINERD RD",
-   "cross": "PHILS DR/N CONCORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 3",
-   "lat": 35.017551,
-   "lon": -85.173294,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9859592",
    "sequence": "2026-12-14649",
    "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-10T21:55:28Z",
    "created": "2026-12-10T21:55:28Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -603,7 +447,7 @@
    "lat": 35.033668,
    "lon": -85.232554,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
