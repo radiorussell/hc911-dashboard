@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-11T09:50:38+00:00",
+ "updated": "2026-12-11T09:55:37+00:00",
  "counts": {
   "year": 390213,
   "upstream_day": 99,
-  "day": 139,
+  "day": 141,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 17,
  "incidents": [
+  {
+   "id": "9860347",
+   "sequence": "2026-12-15225",
+   "type": "Civil Matter",
+   "status": "Queued",
+   "status_at": "2026-12-11T09:52:23Z",
+   "created": "2026-12-11T09:52:23Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3700 CHERRYTON DR",
+   "cross": "N GERMANTOWN RD/SUNNYSIDE DR",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
+   "priority": "PRI 4",
+   "lat": 35.024102,
+   "lon": -85.242984,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9860345",
    "sequence": "2026-12-15223",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-11T09:55:28Z",
    "created": "2026-12-11T09:47:47Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -33,32 +59,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9860343",
-   "sequence": "2026-12-15221",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": "2026-12-11T09:44:55Z",
-   "created": "2026-12-11T09:39:30Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "CENTRAL AVE / E 38TH ST",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 3",
-   "lat": 35.005451,
-   "lon": -85.310634,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9860342",
@@ -89,9 +89,9 @@
   {
    "id": "9860340",
    "sequence": "2026-12-15218",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-11T09:33:20Z",
+   "type": "Fire Assist EMS",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-11T09:33:20Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -110,7 +110,7 @@
    "lon": -85.159246,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9860339",
@@ -139,37 +139,11 @@
    "notable": false
   },
   {
-   "id": "9860338",
-   "sequence": "2026-12-15216",
-   "type": "Police Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-11T09:42:17Z",
-   "created": "2026-12-11T09:29:22Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "10911 PLAINVIEW DR",
-   "cross": "ELLIOTT ST/ELLIOTT ST",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 12",
-   "priority": "PRI 3",
-   "lat": 35.270845,
-   "lon": -85.162844,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9860334",
    "sequence": "2026-12-15212",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-11T09:48:41Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-11T09:53:43Z",
    "created": "2026-12-11T09:21:23Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -246,8 +220,8 @@
    "id": "9860325",
    "sequence": "2026-12-15203",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-11T09:40:02Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-11T09:53:48Z",
    "created": "2026-12-11T09:02:34Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
