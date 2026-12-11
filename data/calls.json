@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-11T16:10:38+00:00",
+ "updated": "2026-12-11T16:15:38+00:00",
  "counts": {
   "year": 390532,
   "upstream_day": 418,
-  "day": 585,
+  "day": 587,
   "day_basis": "midnight"
  },
- "raw_rows": 55,
+ "raw_rows": 50,
  "incidents": [
   {
-   "id": "9860960",
-   "sequence": "2026-12-15669",
+   "id": "9860957",
+   "sequence": "2026-12-15671",
    "type": "Disorder",
    "status": "Queued",
-   "status_at": "2026-12-11T16:10:24Z",
-   "created": "2026-12-11T16:10:11Z",
+   "status_at": "2026-12-11T16:11:20Z",
+   "created": "2026-12-11T16:09:33Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "407 CHESTNUT ST",
-   "cross": "W 4TH ST/W 5TH ST",
+   "address": "1635 GUNBARREL RD",
+   "cross": "ZIEGLER RD/CRANE RD",
    "city": "CHATTANOOGA",
-   "zone": "A7",
+   "zone": "C8",
    "priority": "PRI 3",
-   "lat": 35.051245,
-   "lon": -85.312336,
+   "lat": 35.020817,
+   "lon": -85.161133,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +90,8 @@
    "id": "9860948",
    "sequence": "2026-12-15660",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-11T16:14:50Z",
    "created": "2026-12-11T16:06:48Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -142,8 +142,8 @@
    "id": "9860947",
    "sequence": "2026-12-15662",
    "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-11T16:12:15Z",
    "created": "2026-12-11T16:06:34Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -168,8 +168,8 @@
    "id": "9860946",
    "sequence": "2026-12-15659",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-11T16:15:08Z",
    "created": "2026-12-11T16:06:24Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -243,32 +243,6 @@
    "notable": true
   },
   {
-   "id": "9860934",
-   "sequence": "2026-12-15651",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-11T16:02:28Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "17540 INTERSTATE 24 EB",
-   "cross": "EXIT 175 ON RAMP EB/EXIT 178A OFF RAMP EB",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 10 CH A",
-   "priority": "PRI 1",
-   "lat": 35.028238,
-   "lon": -85.360303,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9860931",
    "sequence": "2026-12-15653",
    "type": "Fire Assist Citizen",
@@ -325,7 +299,7 @@
    "sequence": "2026-12-15650",
    "type": "MVC Delayed",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-11T16:13:05Z",
    "created": "2026-12-11T16:01:36Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -555,58 +529,6 @@
    "notable": false
   },
   {
-   "id": "9860909",
-   "sequence": "2026-12-15635",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-11T15:54:47Z",
-   "created": "2026-12-11T15:54:47Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4600 HIGHLAND AVE",
-   "cross": "W 46TH ST/W 47TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 3",
-   "lat": 34.999897,
-   "lon": -85.317476,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9860910",
-   "sequence": "2026-12-15636",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-11T15:59:14Z",
-   "created": "2026-12-11T15:54:47Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4600 HIGHLAND AVE",
-   "cross": "W 46TH ST/W 47TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "1402",
-   "priority": "PRI 3",
-   "lat": 34.999897,
-   "lon": -85.317476,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9860907",
    "sequence": "2026-12-15634",
    "type": "EMS CALL",
@@ -689,7 +611,7 @@
    "sequence": "2026-12-15615",
    "type": "Well Being Check",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-11T16:13:50Z",
    "created": "2026-12-11T15:39:46Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -841,58 +763,6 @@
    "notable": false
   },
   {
-   "id": "9860810",
-   "sequence": "2026-12-15568",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-11T15:24:41Z",
-   "created": "2026-12-11T15:12:26Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5301 SPALDING DR",
-   "cross": "TIMBERVIEW TRL/No Cross Street",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE EAST",
-   "priority": "PRI 3",
-   "lat": 35.059402,
-   "lon": -85.057161,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9860811",
-   "sequence": "2026-12-15569",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-11T15:27:48Z",
-   "created": "2026-12-11T15:12:26Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5301 SPALDING DR",
-   "cross": "TIMBERVIEW TRL/No Cross Street",
-   "city": "COLLEGEDALE",
-   "zone": "TRI-COMM FD 1-4 CO B",
-   "priority": "PRI 2",
-   "lat": 35.059402,
-   "lon": -85.057161,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9860807",
    "sequence": "2026-12-15567",
    "type": "EMS CALL",
@@ -1001,7 +871,7 @@
    "sequence": "2026-12-15530",
    "type": "EMS CALL",
    "status": "At Hospital",
-   "status_at": "2026-12-11T16:09:32Z",
+   "status_at": "2026-12-11T16:10:50Z",
    "created": "2026-12-11T14:51:37Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -1101,32 +971,6 @@
    "notable": true
   },
   {
-   "id": "9860689",
-   "sequence": "2026-12-15483",
-   "type": "Street Status",
-   "status": "Queued",
-   "status_at": "2026-12-11T14:31:23Z",
-   "created": "2026-12-11T14:31:23Z",
-   "jurisdiction": "Red Bank PD",
-   "agencies": [
-    "Red Bank PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "BERKLEY DR / SIMPSON AVE",
-   "cross": "",
-   "city": "RED BANK",
-   "zone": "RED BANK 2",
-   "priority": "PRI 0",
-   "lat": 35.10419,
-   "lon": -85.303725,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9860690",
    "sequence": "2026-12-15484",
    "type": "Street Status",
@@ -1146,6 +990,32 @@
    "city": "RED BANK",
    "zone": "RED BANK FD 1",
    "priority": "PRI 3",
+   "lat": 35.10419,
+   "lon": -85.303725,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9860689",
+   "sequence": "2026-12-15483",
+   "type": "Street Status",
+   "status": "Queued",
+   "status_at": "2026-12-11T14:31:23Z",
+   "created": "2026-12-11T14:31:23Z",
+   "jurisdiction": "Red Bank PD",
+   "agencies": [
+    "Red Bank PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "BERKLEY DR / SIMPSON AVE",
+   "cross": "",
+   "city": "RED BANK",
+   "zone": "RED BANK 2",
+   "priority": "PRI 0",
    "lat": 35.10419,
    "lon": -85.303725,
    "units": 1,
