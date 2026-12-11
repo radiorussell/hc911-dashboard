@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-11T21:35:36+00:00",
+ "updated": "2026-12-11T21:40:39+00:00",
  "counts": {
-  "year": 390894,
-  "upstream_day": 780,
-  "day": 1058,
+  "year": 390907,
+  "upstream_day": 793,
+  "day": 1064,
   "day_basis": "midnight"
  },
- "raw_rows": 39,
+ "raw_rows": 38,
  "incidents": [
+  {
+   "id": "9861658",
+   "sequence": "2026-12-16148",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-11T21:38:55Z",
+   "created": "2026-12-11T21:38:55Z",
+   "jurisdiction": "Red Bank FD",
+   "agencies": [
+    "Red Bank FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1998 DAYTON BLVD",
+   "cross": "MERRIMAN AVE/E MIDVALE AVE",
+   "city": "RED BANK",
+   "zone": "RED BANK FD 1",
+   "priority": "PRI 1",
+   "lat": 35.08868,
+   "lon": -85.312429,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9861657",
+   "sequence": "2026-12-16147",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-11T21:38:54Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1998 DAYTON BLVD",
+   "cross": "MERRIMAN AVE/E MIDVALE AVE",
+   "city": "RED BANK",
+   "zone": "MEDIC 06 RB C",
+   "priority": "PRI 1",
+   "lat": 35.08868,
+   "lon": -85.312429,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9861656",
+   "sequence": "2026-12-16146",
+   "type": "Noise Complaint",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-11T21:37:11Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "702 CENTRAL AVE",
+   "cross": "MCCALLIE AVE/E 8TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A8",
+   "priority": "PRI 3",
+   "lat": 35.041458,
+   "lon": -85.290524,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9861654",
+   "sequence": "2026-12-16145",
+   "type": "Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-11T21:37:01Z",
+   "created": "2026-12-11T21:35:57Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3605 BRAINERD RD",
+   "cross": "S GERMANTOWN RD/ORIOLE DR",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
+   "priority": "PRI 3",
+   "lat": 35.024821,
+   "lon": -85.245567,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9861651",
    "sequence": "2026-12-16142",
@@ -30,32 +134,6 @@
    "priority": "PRI 4",
    "lat": 35.015392,
    "lon": -85.369754,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9861644",
-   "sequence": "2026-12-16136",
-   "type": "AFA Apartment",
-   "status": "On Scene",
-   "status_at": "2026-12-11T21:32:07Z",
-   "created": "2026-12-11T21:26:05Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "959 BOYNTON DR",
-   "cross": "W MARTIN LUTHER KING BLVD/GATEWAY AVE",
-   "city": "CHATTANOOGA",
-   "zone": "101 A",
-   "priority": "PRI 1",
-   "lat": 35.046528,
-   "lon": -85.320609,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -142,8 +220,8 @@
    "id": "9861627",
    "sequence": "2026-12-16124",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-11T21:28:46Z",
+   "status": "Transporting",
+   "status_at": "2026-12-11T21:40:21Z",
    "created": "2026-12-11T21:19:10Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -324,8 +402,8 @@
    "id": "9861607",
    "sequence": "2026-12-16113",
    "type": "MVC No Injuries",
-   "status": "Stacked",
-   "status_at": "2026-12-11T21:13:16Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-11T21:11:46Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -343,7 +421,7 @@
    "lat": 35.017383,
    "lon": -85.174009,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -399,32 +477,6 @@
    "notable": false
   },
   {
-   "id": "9861599",
-   "sequence": "2026-12-16104",
-   "type": "Supplemental Reports",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-11T21:07:38Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "134 N MARKET ST",
-   "cross": "CHEROKEE BLVD/E KENT ST",
-   "city": "CHATTANOOGA",
-   "zone": "A4 A",
-   "priority": "PRI 4",
-   "lat": 35.063722,
-   "lon": -85.308356,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9861581",
    "sequence": "2026-12-16116",
    "type": "Property",
@@ -446,32 +498,6 @@
    "priority": "PRI 4",
    "lat": 35.141507,
    "lon": -85.184815,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9861587",
-   "sequence": "2026-12-16099",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-11T21:03:48Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "GUNBARREL RD / E BRAINERD RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 3",
-   "lat": 35.015208,
-   "lon": -85.163695,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -524,32 +550,6 @@
    "priority": "PRI 2",
    "lat": 35.0137,
    "lon": -85.32818,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9861579",
-   "sequence": "2026-12-16093",
-   "type": "Harassment",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-11T21:01:49Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1509 E 49TH ST",
-   "cross": "WALTHALL ST/CALHOUN AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B9",
-   "priority": "PRI 4",
-   "lat": 34.986902,
-   "lon": -85.292081,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -888,32 +888,6 @@
    "priority": "PRI 4",
    "lat": 35.005754,
    "lon": -85.307766,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9860947",
-   "sequence": "2026-12-15662",
-   "type": "Domestic Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-11T16:12:15Z",
-   "created": "2026-12-11T16:06:34Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2315 WHEELER AVE",
-   "cross": "CRUTCHFIELD ST/LATTA ST",
-   "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 2",
-   "lat": 35.064262,
-   "lon": -85.251183,
    "units": 1,
    "stacked": false,
    "notable": false
