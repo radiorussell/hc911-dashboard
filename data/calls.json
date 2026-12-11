@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-11T16:50:39+00:00",
+ "updated": "2026-12-11T16:55:45+00:00",
  "counts": {
   "year": 390574,
   "upstream_day": 460,
-  "day": 623,
+  "day": 635,
   "day_basis": "midnight"
  },
- "raw_rows": 39,
+ "raw_rows": 40,
  "incidents": [
+  {
+   "id": "9861030",
+   "sequence": "2026-12-15719",
+   "type": "Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-11T16:55:42Z",
+   "created": "2026-12-11T16:55:34Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8604 N HICKORY VALLEY RD",
+   "cross": "HIGHWAY 58/WACONDA LN",
+   "city": "CHATTANOOGA",
+   "zone": "C5",
+   "priority": "PRI 3",
+   "lat": 35.105388,
+   "lon": -85.160443,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9861025",
+   "sequence": "2026-12-15714",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-11T16:51:32Z",
+   "created": "2026-12-11T16:51:32Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "BAILEY AVE / BUCKLEY ST",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "502 A",
+   "priority": "PRI 2",
+   "lat": 35.030198,
+   "lon": -85.267427,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9861024",
+   "sequence": "2026-12-15713",
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2026-12-11T16:54:04Z",
+   "created": "2026-12-11T16:51:16Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "BAILEY AVE / BUCKLEY ST",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.030198,
+   "lon": -85.267427,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9861021",
+   "sequence": "2026-12-15712",
+   "type": "Intoxicated Person",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-11T16:51:03Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "100 W BELL AVE",
+   "cross": "SPEARS AVE/SNOW ST",
+   "city": "CHATTANOOGA",
+   "zone": "A4 A",
+   "priority": "PRI 2",
+   "lat": 35.068233,
+   "lon": -85.310298,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9861018",
    "sequence": "2026-12-15707",
@@ -186,32 +290,6 @@
    "priority": "PRI 4",
    "lat": 35.105603,
    "lon": -85.052184,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9860985",
-   "sequence": "2026-12-15687",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-11T16:36:46Z",
-   "created": "2026-12-11T16:24:43Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1118 CHIPPEWAH DR",
-   "cross": "No Cross Street/WAKULLA DR",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 35.002589,
-   "lon": -85.265863,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -428,8 +506,8 @@
    "id": "9860930",
    "sequence": "2026-12-15650",
    "type": "MVC Delayed",
-   "status": "Enroute",
-   "status_at": "2026-12-11T16:13:05Z",
+   "status": "Stacked",
+   "status_at": "2026-12-11T16:01:36Z",
    "created": "2026-12-11T16:01:36Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -447,7 +525,7 @@
    "lat": 35.00723,
    "lon": -85.226909,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -472,32 +550,6 @@
    "priority": "PRI 1",
    "lat": 35.040022,
    "lon": -85.299846,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9860907",
-   "sequence": "2026-12-15634",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-11T16:29:42Z",
-   "created": "2026-12-11T15:54:33Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4600 HIGHLAND AVE",
-   "cross": "W 46TH ST/W 47TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 10 CH A",
-   "priority": "PRI 1",
-   "lat": 34.999897,
-   "lon": -85.317476,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -636,8 +688,8 @@
    "id": "9860807",
    "sequence": "2026-12-15567",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-11T16:16:48Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-11T16:52:48Z",
    "created": "2026-12-11T15:12:16Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -737,32 +789,6 @@
    "notable": true
   },
   {
-   "id": "9860690",
-   "sequence": "2026-12-15484",
-   "type": "Street Status",
-   "status": "Queued",
-   "status_at": "2026-12-11T14:31:23Z",
-   "created": "2026-12-11T14:31:23Z",
-   "jurisdiction": "Red Bank FD",
-   "agencies": [
-    "Red Bank FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "BERKLEY DR / SIMPSON AVE",
-   "cross": "",
-   "city": "RED BANK",
-   "zone": "RED BANK FD 1",
-   "priority": "PRI 3",
-   "lat": 35.10419,
-   "lon": -85.303725,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9860689",
    "sequence": "2026-12-15483",
    "type": "Street Status",
@@ -782,6 +808,32 @@
    "city": "RED BANK",
    "zone": "RED BANK 2",
    "priority": "PRI 0",
+   "lat": 35.10419,
+   "lon": -85.303725,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9860690",
+   "sequence": "2026-12-15484",
+   "type": "Street Status",
+   "status": "Queued",
+   "status_at": "2026-12-11T14:31:23Z",
+   "created": "2026-12-11T14:31:23Z",
+   "jurisdiction": "Red Bank FD",
+   "agencies": [
+    "Red Bank FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "BERKLEY DR / SIMPSON AVE",
+   "cross": "",
+   "city": "RED BANK",
+   "zone": "RED BANK FD 1",
+   "priority": "PRI 3",
    "lat": 35.10419,
    "lon": -85.303725,
    "units": 1,
@@ -839,32 +891,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9860640",
-   "sequence": "2026-12-15444",
-   "type": "Shots Fired",
-   "status": "Queued",
-   "status_at": "2026-12-11T14:06:53Z",
-   "created": "2026-12-11T14:06:38Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5007 14TH AVE",
-   "cross": "E 50TH ST/E 51ST ST",
-   "city": "CHATTANOOGA",
-   "zone": "B9",
-   "priority": "PRI 1",
-   "lat": 34.985051,
-   "lon": -85.284817,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9860633",
