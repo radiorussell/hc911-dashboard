@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-11T19:00:39+00:00",
+ "updated": "2026-12-11T19:05:38+00:00",
  "counts": {
   "year": 390712,
   "upstream_day": 598,
-  "day": 806,
+  "day": 811,
   "day_basis": "midnight"
  },
- "raw_rows": 53,
+ "raw_rows": 50,
  "incidents": [
   {
-   "id": "9861276",
-   "sequence": "2026-12-15889",
-   "type": "EMS CALL",
+   "id": "9861286",
+   "sequence": "2026-12-15895",
+   "type": "Auto Broken Down Road",
    "status": "Queued",
-   "status_at": "2026-12-11T18:59:13Z",
-   "created": "2026-12-11T18:59:13Z",
+   "status_at": "2026-12-11T19:03:24Z",
+   "created": "2026-12-11T19:02:59Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,65 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1507 HICKORY VALLEY RD",
-   "cross": "NAKWISA DR/SANATAN LN",
+   "address": "7300 SHALLOWFORD RD",
+   "cross": "NAPIER DR/LIFESTYLE WAY",
    "city": "CHATTANOOGA",
-   "zone": "C4",
+   "zone": "C7",
+   "priority": "PRI 2",
+   "lat": 35.041303,
+   "lon": -85.153824,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9861280",
+   "sequence": "2026-12-15894",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": "2026-12-11T19:03:29Z",
+   "created": "2026-12-11T19:01:35Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2906 MARKET ST",
+   "cross": "W 28TH ST/SHIPP AVE",
+   "city": "CHATTANOOGA",
+   "zone": "A11",
    "priority": "PRI 3",
-   "lat": 35.023952,
-   "lon": -85.181002,
+   "lat": 35.01989,
+   "lon": -85.311196,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9861279",
+   "sequence": "2026-12-15893",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-11T19:02:14Z",
+   "created": "2026-12-11T19:01:05Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "NORCROSS RD / ELY RD",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "A3 A",
+   "priority": "PRI 3",
+   "lat": 35.121188,
+   "lon": -85.258133,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +90,8 @@
    "id": "9861274",
    "sequence": "2026-12-15890",
    "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-11T18:59:15Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-11T18:58:51Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -168,8 +220,8 @@
    "id": "9861259",
    "sequence": "2026-12-15874",
    "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2026-12-11T18:51:29Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-11T18:51:29Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -189,32 +241,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9861258",
-   "sequence": "2026-12-15873",
-   "type": "Vehicle Fire",
-   "status": "Enroute",
-   "status_at": "2026-12-11T18:54:14Z",
-   "created": "2026-12-11T18:51:24Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1703 HIGHWAY 27 SB",
-   "cross": "EXIT HARRISON LN ON RAMP SB/EXIT HARRISON LN OFF RAMP SB",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 13",
-   "priority": "PRI 2",
-   "lat": 35.233698,
-   "lon": -85.197479,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9861256",
@@ -246,8 +272,8 @@
    "id": "9861255",
    "sequence": "2026-12-15875",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-11T19:02:00Z",
    "created": "2026-12-11T18:50:58Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -264,32 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.021878,
    "lon": -85.243221,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9861253",
-   "sequence": "2026-12-15870",
-   "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-11T18:50:03Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4180 S CREEK RD",
-   "cross": "N CREEK RD/AMNICOLA HWY",
-   "city": "CHATTANOOGA",
-   "zone": "B1 A",
-   "priority": "PRI 3",
-   "lat": 35.092272,
-   "lon": -85.24045,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -581,32 +581,6 @@
    "notable": false
   },
   {
-   "id": "9861230",
-   "sequence": "2026-12-15850",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-11T18:43:14Z",
-   "created": "2026-12-11T18:43:14Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "959 GATEWAY AVE",
-   "cross": "W MARTIN LUTHER KING BLVD/BOYNTON DR",
-   "city": "CHATTANOOGA",
-   "zone": "101 A",
-   "priority": "PRI 2",
-   "lat": 35.046567,
-   "lon": -85.319531,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9861227",
    "sequence": "2026-12-15848",
    "type": "Miscellaneous Complaint",
@@ -628,32 +602,6 @@
    "priority": "PRI 4",
    "lat": 35.015765,
    "lon": -85.25073,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9861226",
-   "sequence": "2026-12-15849",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-11T18:54:45Z",
-   "created": "2026-12-11T18:41:07Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "959 GATEWAY AVE",
-   "cross": "W MARTIN LUTHER KING BLVD/BOYNTON DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.046567,
-   "lon": -85.319531,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -792,8 +740,8 @@
    "id": "9861184",
    "sequence": "2026-12-15821",
    "type": "Interpreter Call",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-11T19:01:35Z",
    "created": "2026-12-11T18:24:28Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -865,32 +813,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9861155",
-   "sequence": "2026-12-15801",
-   "type": "Deceptive Practice",
-   "status": "On Scene",
-   "status_at": "2026-12-11T18:51:33Z",
-   "created": "2026-12-11T18:10:31Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7604 STANDIFER GAP RD",
-   "cross": "WALKER RD/APPLEBROOK LN",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 4",
-   "lat": 35.050176,
-   "lon": -85.134612,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9861146",
@@ -1077,7 +999,7 @@
   {
    "id": "9860958",
    "sequence": "2026-12-15665",
-   "type": "Theft From a Vehicle",
+   "type": "Property",
    "status": "Queued",
    "status_at": "2026-12-11T16:09:25Z",
    "created": "2026-12-11T16:09:25Z",
