@@ -1,46 +1,46 @@
 {
- "updated": "2026-12-11T07:25:37+00:00",
+ "updated": "2026-12-11T07:30:38+00:00",
  "counts": {
-  "year": 390164,
-  "upstream_day": 50,
-  "day": 80,
+  "year": 390169,
+  "upstream_day": 55,
+  "day": 83,
   "day_basis": "midnight"
  },
- "raw_rows": 17,
+ "raw_rows": 19,
  "incidents": [
   {
-   "id": "9860269",
-   "sequence": "2026-12-15164",
-   "type": "Well Being Check",
+   "id": "9860271",
+   "sequence": "2026-12-15166",
+   "type": "EMS CALL",
    "status": "Enroute",
    "status_at": null,
-   "created": "2026-12-11T07:23:06Z",
-   "jurisdiction": "East Ridge PD",
+   "created": "2026-12-11T07:26:59Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "East Ridge PD"
+    "Chattanooga PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "3641 PHELPS ST",
-   "cross": "MARY ANNA DR/FREDERICK DR",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 3",
-   "lat": 34.993798,
-   "lon": -85.265552,
+   "address": "5455 N TERRACE",
+   "cross": "MCBRIEN RD/MILLER DR",
+   "city": "CHATTANOOGA",
+   "zone": "C3 A",
+   "priority": "PRI 1",
+   "lat": 35.005772,
+   "lon": -85.222513,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9860265",
-   "sequence": "2026-12-15162",
+   "id": "9860272",
+   "sequence": "2026-12-15167",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-11T07:20:10Z",
-   "created": "2026-12-11T07:20:10Z",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-11T07:26:59Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
     "Chattanooga FD"
@@ -49,13 +49,39 @@
    "agency_types": [
     "Fire"
    ],
-   "address": "804 N HOLTZCLAW AVE",
-   "cross": "CITICO AVE/WILSON ST",
+   "address": "5455 N TERRACE",
+   "cross": "MCBRIEN RD/MILLER DR",
    "city": "CHATTANOOGA",
-   "zone": "401",
+   "zone": "1302 A",
    "priority": "PRI 2",
-   "lat": 35.049199,
-   "lon": -85.275837,
+   "lat": 35.005772,
+   "lon": -85.222513,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9860270",
+   "sequence": "2026-12-15165",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-11T07:26:27Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5300 - 5398 LYNNLAND TER",
+   "cross": "MCBRIEN RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 11 CH",
+   "priority": "PRI 1",
+   "lat": 35.006449,
+   "lon": -85.22299,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -80,6 +106,32 @@
    "city": "CHATTANOOGA",
    "zone": "MEDIC 14 CH",
    "priority": "PRI 1",
+   "lat": 35.049199,
+   "lon": -85.275837,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9860265",
+   "sequence": "2026-12-15162",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-11T07:20:10Z",
+   "created": "2026-12-11T07:20:10Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "804 N HOLTZCLAW AVE",
+   "cross": "CITICO AVE/WILSON ST",
+   "city": "CHATTANOOGA",
+   "zone": "401",
+   "priority": "PRI 2",
    "lat": 35.049199,
    "lon": -85.275837,
    "units": 1,
@@ -194,8 +246,8 @@
    "id": "9860243",
    "sequence": "2026-12-15146",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-11T07:23:40Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-11T07:26:41Z",
    "created": "2026-12-11T06:44:41Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
