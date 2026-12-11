@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-11T02:40:36+00:00",
+ "updated": "2026-12-11T02:45:42+00:00",
  "counts": {
-  "year": 390031,
-  "upstream_day": 0,
-  "day": 1359,
+  "year": null,
+  "upstream_day": null,
+  "day": 1364,
   "day_basis": "midnight"
  },
- "raw_rows": 21,
+ "raw_rows": 18,
  "incidents": [
   {
-   "id": "9860023",
-   "sequence": "2026-12-14972",
-   "type": "Repossessed Auto",
+   "id": "9860028",
+   "sequence": "2026-12-14977",
+   "type": "Auto Broken Down",
    "status": "Queued",
-   "status_at": "2026-12-11T02:39:36Z",
-   "created": "2026-12-11T02:39:36Z",
+   "status_at": "2026-12-11T02:44:01Z",
+   "created": "2026-12-11T02:43:28Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "7415 ALLEMANDE WAY",
-   "cross": "STANDIFER GAP RD/No Cross Street",
+   "address": "2220 HAMILTON PLACE BLVD",
+   "cross": "BAMS DR/PINE GROVE DR",
    "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 0",
-   "lat": 35.04906,
-   "lon": -85.14434,
+   "zone": "C7",
+   "priority": "PRI 4",
+   "lat": 35.040052,
+   "lon": -85.15384,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9860027",
+   "sequence": "2026-12-14976",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-11T02:42:46Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3110 4TH AVE",
+   "cross": "E 31ST ST/E 32ND ST",
+   "city": "CHATTANOOGA",
+   "zone": "B8",
+   "priority": "PRI 3",
+   "lat": 35.007208,
+   "lon": -85.285083,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -39,7 +65,7 @@
    "sequence": "2026-12-14970",
    "type": "Well Being Check",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-11T02:43:15Z",
    "created": "2026-12-11T02:34:51Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -113,32 +139,6 @@
    "notable": false
   },
   {
-   "id": "9860013",
-   "sequence": "2026-12-14965",
-   "type": "Wires Down",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-11T02:29:30Z",
-   "jurisdiction": "Soddy Daisy FD",
-   "agencies": [
-    "Soddy Daisy FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "720 OSAGE DR",
-   "cross": "SODDY VIEW LN/UNION FORK RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY FD 2",
-   "priority": "PRI 2",
-   "lat": 35.29633,
-   "lon": -85.137488,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9860012",
    "sequence": "2026-12-14964",
    "type": "Wires Down",
@@ -194,8 +194,8 @@
    "id": "9860006",
    "sequence": "2026-12-14960",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-11T02:40:47Z",
    "created": "2026-12-11T02:27:16Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -241,84 +241,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9859973",
-   "sequence": "2026-12-14936",
-   "type": "Assault EMS Needed",
-   "status": "Enroute",
-   "status_at": "2026-12-11T02:02:18Z",
-   "created": "2026-12-11T01:51:18Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1164 MOUNTAIN CREEK RD",
-   "cross": "SOUTHWOOD DR/VALLEY BRIDGE RD",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 1",
-   "lat": 35.116873,
-   "lon": -85.316447,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9859958",
-   "sequence": "2026-12-14921",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-11T02:10:12Z",
-   "created": "2026-12-11T01:43:47Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2000 E 23RD ST",
-   "cross": "S ORCHARD KNOB AVE/S WILLOW ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.01856,
-   "lon": -85.28253,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9859952",
-   "sequence": "2026-12-14918",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-11T02:01:48Z",
-   "created": "2026-12-11T01:37:56Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2009 BAILEY AVE",
-   "cross": "LEE ROBERSON ST/S WILLOW ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.032826,
-   "lon": -85.273907,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9859904",
