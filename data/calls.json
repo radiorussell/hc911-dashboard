@@ -1,35 +1,113 @@
 {
- "updated": "2026-12-11T12:05:38+00:00",
+ "updated": "2026-12-11T12:10:38+00:00",
  "counts": {
-  "year": 390261,
-  "upstream_day": 147,
-  "day": 221,
+  "year": 390266,
+  "upstream_day": 152,
+  "day": 228,
   "day_basis": "midnight"
  },
- "raw_rows": 21,
+ "raw_rows": 18,
  "incidents": [
   {
-   "id": "9860447",
-   "sequence": "2026-12-15305",
-   "type": "Unknown 911",
+   "id": "9860457",
+   "sequence": "2026-12-15312",
+   "type": "Fire Assist Citizen",
    "status": "Queued",
-   "status_at": "2026-12-11T12:01:32Z",
-   "created": "2026-12-11T12:01:03Z",
-   "jurisdiction": "Chattanooga PD",
+   "status_at": "2026-12-11T12:10:24Z",
+   "created": "2026-12-11T12:10:06Z",
+   "jurisdiction": "Chattanooga FD",
    "agencies": [
-    "Chattanooga PD"
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "6619 HICKORY TRACE CIR",
+   "cross": "HICKORY VALLEY RD/GREENWAY DR",
+   "city": "CHATTANOOGA",
+   "zone": "802 C",
+   "priority": "PRI 3",
+   "lat": 35.0275,
+   "lon": -85.179931,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9860455",
+   "sequence": "2026-12-15310",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-11T12:06:31Z",
+   "created": "2026-12-11T12:06:31Z",
+   "jurisdiction": "Collegedale PD",
+   "agencies": [
+    "Collegedale PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "975 E 3RD ST",
-   "cross": "HAMPTON ST/WIEHL ST",
-   "city": "CHATTANOOGA",
-   "zone": "A8",
+   "address": "9210 APISON PIKE",
+   "cross": "LITTLE DEBBIE PKWY/SWINYAR DR",
+   "city": "COLLEGEDALE",
+   "zone": "COLLEGEDALE WEST",
    "priority": "PRI 3",
-   "lat": 35.048719,
-   "lon": -85.290431,
+   "lat": 35.062053,
+   "lon": -85.073704,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9860456",
+   "sequence": "2026-12-15311",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-11T12:06:31Z",
+   "created": "2026-12-11T12:06:31Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "9210 APISON PIKE",
+   "cross": "LITTLE DEBBIE PKWY/SWINYAR DR",
+   "city": "COLLEGEDALE",
+   "zone": "TRI-COMM FD 1-4 CO B",
+   "priority": "PRI 2",
+   "lat": 35.062053,
+   "lon": -85.073704,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9860454",
+   "sequence": "2026-12-15309",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-11T12:06:31Z",
+   "created": "2026-12-11T12:06:04Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "9210 APISON PIKE",
+   "cross": "LITTLE DEBBIE PKWY/SWINYAR DR",
+   "city": "COLLEGEDALE",
+   "zone": "MEDIC 05 CO B",
+   "priority": "PRI 1",
+   "lat": 35.062053,
+   "lon": -85.073704,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -61,32 +139,6 @@
    "notable": false
   },
   {
-   "id": "9860444",
-   "sequence": "2026-12-15302",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-11T12:00:46Z",
-   "created": "2026-12-11T12:00:46Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "825 RUNYAN DR",
-   "cross": "MUNDY ST/N RUNYAN DR",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 3",
-   "lat": 35.101687,
-   "lon": -85.321286,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9860441",
    "sequence": "2026-12-15301",
    "type": "EMS CALL",
@@ -108,110 +160,6 @@
    "priority": "PRI 1",
    "lat": 35.101687,
    "lon": -85.321286,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9860440",
-   "sequence": "2026-12-15298",
-   "type": "Wires Down",
-   "status": "Queued",
-   "status_at": "2026-12-11T11:54:42Z",
-   "created": "2026-12-11T11:54:42Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "603 BONNIE LASSIE AVE",
-   "cross": "STIMPSON DR/MAPLE LN",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 2",
-   "lat": 35.013592,
-   "lon": -85.253871,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9860438",
-   "sequence": "2026-12-15297",
-   "type": "Wires Down",
-   "status": "On Scene",
-   "status_at": "2026-12-11T12:04:39Z",
-   "created": "2026-12-11T11:54:34Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "603 BONNIE LASSIE AVE",
-   "cross": "STIMPSON DR/MAPLE LN",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 1",
-   "priority": "PRI 2",
-   "lat": 35.013592,
-   "lon": -85.253871,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9860433",
-   "sequence": "2026-12-15293",
-   "type": "Traffic Control",
-   "status": "Enroute",
-   "status_at": "2026-12-11T11:49:59Z",
-   "created": "2026-12-11T11:49:59Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "200 TURNER RD",
-   "cross": "WALDEN ST/No Cross Street",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 4",
-   "lat": 35.262808,
-   "lon": -85.171632,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9860431",
-   "sequence": "2026-12-15291",
-   "type": "Traffic Control",
-   "status": "Enroute",
-   "status_at": "2026-12-11T11:49:08Z",
-   "created": "2026-12-11T11:49:08Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "618 SEQUOYAH RD",
-   "cross": "SUNSET VALLEY DR/W RIDGE TRAIL RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 4",
-   "lat": 35.234563,
-   "lon": -85.17947,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -446,32 +394,6 @@
    "priority": "PRI 1",
    "lat": 35.085542,
    "lon": -85.306308,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9859224",
-   "sequence": "2026-12-14410",
-   "type": "Property",
-   "status": "Queued",
-   "status_at": "2026-12-10T19:17:16Z",
-   "created": "2026-12-10T19:17:08Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "300 MOCCASIN BEND RD",
-   "cross": "No Cross Street/HAMM RD",
-   "city": "CHATTANOOGA",
-   "zone": "",
-   "priority": "PRI 4",
-   "lat": 35.042617,
-   "lon": -85.333707,
    "units": 1,
    "stacked": false,
    "notable": false
