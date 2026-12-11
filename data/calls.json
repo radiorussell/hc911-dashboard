@@ -1,20 +1,98 @@
 {
- "updated": "2026-12-11T21:15:36+00:00",
+ "updated": "2026-12-11T21:20:38+00:00",
  "counts": {
-  "year": null,
-  "upstream_day": null,
-  "day": 1032,
+  "year": 390882,
+  "upstream_day": 768,
+  "day": 1041,
   "day_basis": "midnight"
  },
- "raw_rows": 41,
+ "raw_rows": 43,
  "incidents": [
   {
-   "id": "9861615",
-   "sequence": "2026-12-16115",
-   "type": "Backup Fire Unit",
+   "id": "9861627",
+   "sequence": "2026-12-16124",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-11T21:19:10Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7855 BAY MARINA CIR",
+   "cross": "CAMPGROUND DR/CAMPGROUND DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 01 HC",
+   "priority": "PRI 1",
+   "lat": 35.16841,
+   "lon": -85.121475,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9861628",
+   "sequence": "2026-12-16125",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-11T21:14:15Z",
-   "created": "2026-12-11T21:14:15Z",
+   "status_at": "2026-12-11T21:19:10Z",
+   "created": "2026-12-11T21:19:10Z",
+   "jurisdiction": "Highway 58 VFD",
+   "agencies": [
+    "Highway 58 VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7855 BAY MARINA CIR",
+   "cross": "CAMPGROUND DR/CAMPGROUND DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 2",
+   "priority": "PRI 2",
+   "lat": 35.16841,
+   "lon": -85.121475,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9861625",
+   "sequence": "2026-12-16122",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": "2026-12-11T21:18:57Z",
+   "created": "2026-12-11T21:18:57Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7855 BAY MARINA CIR",
+   "cross": "CAMPGROUND DR/CAMPGROUND DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 5",
+   "priority": "PRI 3",
+   "lat": 35.16841,
+   "lon": -85.121475,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9861623",
+   "sequence": "2026-12-16121",
+   "type": "Property",
+   "status": "Queued",
+   "status_at": "2026-12-11T21:16:59Z",
+   "created": "2026-12-11T21:16:59Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,16 +101,94 @@
    "agency_types": [
     "Law"
    ],
-   "address": "3209 DODSON AVE",
-   "cross": "ELMENDORF ST/SEARLE ST",
+   "address": "7477 COMMONS BLVD",
+   "cross": "OGLETREE AVE/No Cross Street",
    "city": "CHATTANOOGA",
-   "zone": "B1 A",
-   "priority": "PRI 2",
-   "lat": 35.07484,
-   "lon": -85.249022,
+   "zone": "C7",
+   "priority": "PRI 4",
+   "lat": 35.033141,
+   "lon": -85.145593,
    "units": 1,
    "stacked": false,
-   "notable": true
+   "notable": false
+  },
+  {
+   "id": "9861619",
+   "sequence": "2026-12-16120",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-11T21:16:14Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "SHALLOWFORD RD / MAE DELL RD",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "C6",
+   "priority": "PRI 3",
+   "lat": 35.048477,
+   "lon": -85.172355,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9861618",
+   "sequence": "2026-12-16123",
+   "type": "Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-11T21:19:00Z",
+   "created": "2026-12-11T21:15:54Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1900 - 2099 CUMMINGS HWY",
+   "cross": "OLD WAUHATCHIE PIKE/S SCENIC HWY",
+   "city": "CHATTANOOGA",
+   "zone": "A12",
+   "priority": "PRI 3",
+   "lat": 35.013721,
+   "lon": -85.328281,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9861617",
+   "sequence": "2026-12-16118",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-11T21:16:18Z",
+   "created": "2026-12-11T21:15:42Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "17820 - 17869 INTERSTATE 24 WB",
+   "cross": "EXIT INTERSTATE 24 W OFF RAMP SB/EXIT 178 S ON RAMP WB",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
+   "priority": "PRI 3",
+   "lat": 35.029895,
+   "lon": -85.322203,
+   "units": 1,
+   "stacked": false,
+   "notable": false
   },
   {
    "id": "9861614",
@@ -194,8 +350,8 @@
    "id": "9861601",
    "sequence": "2026-12-16105",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-11T21:19:44Z",
    "created": "2026-12-11T21:08:28Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -290,32 +446,6 @@
    "priority": "PRI 3",
    "lat": 35.015208,
    "lon": -85.163695,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9861589",
-   "sequence": "2026-12-16097",
-   "type": "Wires Down",
-   "status": "Queued",
-   "status_at": "2026-12-11T21:03:39Z",
-   "created": "2026-12-11T21:03:39Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3555 - 3599 BROAD ST",
-   "cross": "ST ELMO AVE/OLD WAUHATCHIE PIKE",
-   "city": "CHATTANOOGA",
-   "zone": "A11",
-   "priority": "PRI 2",
-   "lat": 35.013974,
-   "lon": -85.327162,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -428,8 +558,8 @@
    "id": "9861574",
    "sequence": "2026-12-16089",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-11T21:12:00Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-11T21:16:16Z",
    "created": "2026-12-11T20:59:39Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -446,58 +576,6 @@
    "priority": "PRI 1",
    "lat": 35.040477,
    "lon": -85.299892,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9861566",
-   "sequence": "2026-12-16084",
-   "type": "Theft",
-   "status": "On Scene",
-   "status_at": "2026-12-11T21:04:01Z",
-   "created": "2026-12-11T20:54:00Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9835 DAYTON PIKE",
-   "cross": "HOOD CIR/WESTBROOK AVE",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 4",
-   "lat": 35.246844,
-   "lon": -85.187857,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9861554",
-   "sequence": "2026-12-16077",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-11T21:08:13Z",
-   "created": "2026-12-11T20:50:37Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3100 BRAINERD RD",
-   "cross": "MCCALLIE AVE/S SEMINOLE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 3",
-   "lat": 35.027705,
-   "lon": -85.255515,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -529,37 +607,11 @@
    "notable": false
   },
   {
-   "id": "9861552",
-   "sequence": "2026-12-16072",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-11T20:53:44Z",
-   "created": "2026-12-11T20:49:12Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1000 BASS PRO DR",
-   "cross": "No Cross Street/CAMP JORDAN PKWY",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 2",
-   "priority": "PRI 1",
-   "lat": 34.992761,
-   "lon": -85.202293,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9861549",
    "sequence": "2026-12-16070",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-11T20:57:58Z",
+   "status": "Transporting",
+   "status_at": "2026-12-11T21:17:24Z",
    "created": "2026-12-11T20:48:51Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
