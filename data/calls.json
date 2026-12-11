@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-11T20:05:39+00:00",
+ "updated": "2026-12-11T20:10:37+00:00",
  "counts": {
-  "year": 390798,
-  "upstream_day": 684,
-  "day": 930,
+  "year": 390814,
+  "upstream_day": 700,
+  "day": 935,
   "day_basis": "midnight"
  },
- "raw_rows": 54,
+ "raw_rows": 51,
  "incidents": [
+  {
+   "id": "9861450",
+   "sequence": "2026-12-16019",
+   "type": "Well Being Check",
+   "status": "Enroute",
+   "status_at": "2026-12-11T20:08:04Z",
+   "created": "2026-12-11T20:08:04Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "10425 ARNAT DR",
+   "cross": "BONNELIA CIR/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 8",
+   "priority": "PRI 3",
+   "lat": 35.28148,
+   "lon": -85.218323,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9861446",
+   "sequence": "2026-12-16017",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-11T20:05:34Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1312 LAREDO AVE",
+   "cross": "COLEMAN CIR/FREDERICK DR",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 1",
+   "priority": "PRI 3",
+   "lat": 34.992872,
+   "lon": -85.262036,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9861441",
    "sequence": "2026-12-16014",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-11T20:04:17Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-11T20:04:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +90,8 @@
    "id": "9861435",
    "sequence": "2026-12-16013",
    "type": "Harrassing Threats",
-   "status": "Queued",
-   "status_at": "2026-12-11T20:03:59Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-11T20:03:29Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -64,8 +116,8 @@
    "id": "9861440",
    "sequence": "2026-12-16011",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-11T20:03:25Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-11T20:03:25Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -90,8 +142,8 @@
    "id": "9861437",
    "sequence": "2026-12-16010",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-11T20:10:06Z",
    "created": "2026-12-11T20:03:19Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -111,58 +163,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9861432",
-   "sequence": "2026-12-16006",
-   "type": "AFA Hotel/Motel",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-11T20:00:48Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "117 E 7TH ST",
-   "cross": "CHERRY ST/WALNUT ST",
-   "city": "CHATTANOOGA",
-   "zone": "101 B",
-   "priority": "PRI 1",
-   "lat": 35.048404,
-   "lon": -85.3083,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9861426",
-   "sequence": "2026-12-16001",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-11T20:03:17Z",
-   "created": "2026-12-11T19:59:59Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "LEE HWY / RELOCATION WAY",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "TRI-COMM FD 23-4 CH",
-   "priority": "PRI 1",
-   "lat": 35.083939,
-   "lon": -85.061855,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9861425",
@@ -191,30 +191,30 @@
    "notable": true
   },
   {
-   "id": "9861423",
-   "sequence": "2026-12-15997",
-   "type": "Private Property Tow",
-   "status": "Queued",
-   "status_at": "2026-12-11T19:59:34Z",
-   "created": "2026-12-11T19:59:34Z",
-   "jurisdiction": "Chattanooga PD",
+   "id": "9861426",
+   "sequence": "2026-12-16001",
+   "type": "MVC Injuries",
+   "status": "On Scene",
+   "status_at": "2026-12-11T20:03:17Z",
+   "created": "2026-12-11T19:59:59Z",
+   "jurisdiction": "Tri-Community FD",
    "agencies": [
-    "Chattanooga PD"
+    "Tri-Community FD"
    ],
-   "agency_type": "Law",
+   "agency_type": "Fire",
    "agency_types": [
-    "Law"
+    "Fire"
    ],
-   "address": "6035 INTERNATIONAL DR",
-   "cross": "No Cross Street/TEST DR",
+   "address": "LEE HWY / RELOCATION WAY",
+   "cross": "",
    "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 0",
-   "lat": 35.060279,
-   "lon": -85.192241,
+   "zone": "TRI-COMM FD 23-4 CH",
+   "priority": "PRI 1",
+   "lat": 35.083939,
+   "lon": -85.061855,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9861419",
@@ -444,32 +444,6 @@
    "city": "CHATTANOOGA",
    "zone": "B6A",
    "priority": "PRI 3",
-   "lat": 35.01803,
-   "lon": -85.271929,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9861394",
-   "sequence": "2026-12-15981",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-11T19:54:58Z",
-   "created": "2026-12-11T19:52:21Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2605 E 19TH ST",
-   "cross": "DODDS AVE/12TH AVE",
-   "city": "CHATTANOOGA",
-   "zone": "502 A",
-   "priority": "PRI 2",
    "lat": 35.01803,
    "lon": -85.271929,
    "units": 1,
@@ -737,37 +711,11 @@
    "notable": false
   },
   {
-   "id": "9861355",
-   "sequence": "2026-12-15949",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": "2026-12-11T19:37:59Z",
-   "created": "2026-12-11T19:36:05Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4910 SWINYAR DR",
-   "cross": "FOUR CORNERS PL/MESSINGER LN",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 3",
-   "lat": 35.060281,
-   "lon": -85.070921,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9861354",
    "sequence": "2026-12-15950",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-11T19:46:20Z",
+   "status": "Transporting",
+   "status_at": "2026-12-11T20:07:03Z",
    "created": "2026-12-11T19:35:56Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -870,8 +818,8 @@
    "id": "9861342",
    "sequence": "2026-12-15939",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-11T19:42:33Z",
+   "status": "Transporting",
+   "status_at": "2026-12-11T20:06:52Z",
    "created": "2026-12-11T19:30:50Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -1208,8 +1156,8 @@
    "id": "9861223",
    "sequence": "2026-12-15846",
    "type": "Harassment",
-   "status": "Queued",
-   "status_at": "2026-12-11T19:52:03Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-11T18:37:55Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -1278,32 +1226,6 @@
    "priority": "PRI 2",
    "lat": 35.064262,
    "lon": -85.251183,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9860914",
-   "sequence": "2026-12-15643",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-11T15:57:13Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "CENTRAL AVE / E 42ND ST",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 4",
-   "lat": 35.00214,
-   "lon": -85.312434,
    "units": 1,
    "stacked": false,
    "notable": false
