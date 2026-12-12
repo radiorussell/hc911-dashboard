@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-12T02:45:36+00:00",
+ "updated": "2026-12-12T02:50:36+00:00",
  "counts": {
-  "year": 391202,
+  "year": 391205,
   "upstream_day": 0,
-  "day": 1465,
+  "day": 1474,
   "day_basis": "midnight"
  },
- "raw_rows": 24,
+ "raw_rows": 23,
  "incidents": [
+  {
+   "id": "9862237",
+   "sequence": "2026-12-16558",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-12T02:50:31Z",
+   "created": "2026-12-12T02:48:49Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1221 E MAIN ST",
+   "cross": "GULF ST/S HOLTZCLAW AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B5",
+   "priority": "PRI 3",
+   "lat": 35.029601,
+   "lon": -85.289035,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9862234",
+   "sequence": "2026-12-16554",
+   "type": "Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-12T02:47:05Z",
+   "created": "2026-12-12T02:45:50Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2506 BAILEY AVE",
+   "cross": "BUCKLEY ST/BURKETT MILLER DR",
+   "city": "CHATTANOOGA",
+   "zone": "B5",
+   "priority": "PRI 3",
+   "lat": 35.029758,
+   "lon": -85.266926,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9862230",
    "sequence": "2026-12-16549",
@@ -38,7 +90,7 @@
    "id": "9862221",
    "sequence": "2026-12-16539",
    "type": "Theft",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-12T02:29:08Z",
    "created": "2026-12-12T02:29:08Z",
    "jurisdiction": "Chattanooga PD",
@@ -57,7 +109,7 @@
    "lat": 35.016845,
    "lon": -85.27586,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -157,32 +209,6 @@
    "cross": "S HIGHLAND PARK AVE/S HOLLY ST",
    "city": "CHATTANOOGA",
    "zone": "B5",
-   "priority": "PRI 1",
-   "lat": 35.031643,
-   "lon": -85.282589,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9862208",
-   "sequence": "2026-12-16529",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-12T02:34:31Z",
-   "created": "2026-12-12T02:25:31Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1512 ANDERSON AVE",
-   "cross": "S HIGHLAND PARK AVE/S HOLLY ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
    "priority": "PRI 1",
    "lat": 35.031643,
    "lon": -85.282589,
@@ -477,32 +503,6 @@
    "notable": false
   },
   {
-   "id": "9862105",
-   "sequence": "2026-12-16455",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-12T02:03:59Z",
-   "created": "2026-12-12T01:27:52Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1502 MCDONALD RD",
-   "cross": "RINGGOLD RD/GARNER ST",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 34.988101,
-   "lon": -85.205348,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9862091",
    "sequence": "2026-12-16447",
    "type": "EMS CALL",
@@ -524,32 +524,6 @@
    "priority": "PRI 1",
    "lat": 35.161442,
    "lon": -85.248935,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9862050",
-   "sequence": "2026-12-16416",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-12T01:54:52Z",
-   "created": "2026-12-12T00:48:33Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6124 AMBER BROOK DR",
-   "cross": "CASSANDRA SMITH RD/JACQ CT",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.146449,
-   "lon": -85.204057,
    "units": 1,
    "stacked": false,
    "notable": false
