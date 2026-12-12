@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-12T14:35:37+00:00",
+ "updated": "2026-12-12T14:40:39+00:00",
  "counts": {
-  "year": 391611,
-  "upstream_day": 293,
-  "day": 436,
+  "year": 391625,
+  "upstream_day": 307,
+  "day": 441,
   "day_basis": "midnight"
  },
  "raw_rows": 19,
  "incidents": [
+  {
+   "id": "9863025",
+   "sequence": "2026-12-17142",
+   "type": "Theft",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-12T14:35:31Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "501 SIGNAL MOUNTAIN RD",
+   "cross": "RAIDER LN/MUNDY ST",
+   "city": "CHATTANOOGA",
+   "zone": "A5",
+   "priority": "PRI 4",
+   "lat": 35.094368,
+   "lon": -85.331318,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9863024",
    "sequence": "2026-12-17141",
@@ -38,8 +64,8 @@
    "id": "9863022",
    "sequence": "2026-12-17140",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-12T14:35:23Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-12T14:34:32Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -56,6 +82,32 @@
    "priority": "PRI 1",
    "lat": 35.038687,
    "lon": -85.18292,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9863020",
+   "sequence": "2026-12-17146",
+   "type": "Miscellaneous Complaint",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-12T14:33:51Z",
+   "jurisdiction": "Red Bank PD",
+   "agencies": [
+    "Red Bank PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "20 MASON DR",
+   "cross": "COKER CIR/No Cross Street",
+   "city": "RED BANK",
+   "zone": "RED BANK 2",
+   "priority": "PRI 4",
+   "lat": 35.079328,
+   "lon": -85.316921,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +142,8 @@
    "id": "9863009",
    "sequence": "2026-12-17128",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-12T14:35:42Z",
    "created": "2026-12-12T14:23:45Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -106,34 +158,8 @@
    "city": "CHATTANOOGA",
    "zone": "C9",
    "priority": "PRI 3",
-   "lat": 35.038905,
-   "lon": -85.138958,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9863006",
-   "sequence": "2026-12-17126",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-12T14:23:30Z",
-   "created": "2026-12-12T14:23:23Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1825 GUNBARREL RD",
-   "cross": "CRANE RD/IGOU GAP RD",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 3",
-   "lat": 35.025872,
-   "lon": -85.158463,
+   "lat": 35.039694,
+   "lon": -85.138488,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -295,32 +321,6 @@
    "notable": false
   },
   {
-   "id": "9862975",
-   "sequence": "2026-12-17096",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-12T14:03:50Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9419 HARRISON BAY RD",
-   "cross": "PEARSON RD/CASEVIEW DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 6",
-   "priority": "PRI 4",
-   "lat": 35.208383,
-   "lon": -85.078632,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9862956",
    "sequence": "2026-12-17082",
    "type": "EMS CALL",
@@ -350,8 +350,8 @@
    "id": "9862942",
    "sequence": "2026-12-17067",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-12T14:18:29Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-12T14:40:15Z",
    "created": "2026-12-12T13:49:55Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
