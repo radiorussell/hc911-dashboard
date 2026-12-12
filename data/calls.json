@@ -1,13 +1,143 @@
 {
- "updated": "2026-12-12T04:00:36+00:00",
+ "updated": "2026-12-12T04:05:36+00:00",
  "counts": {
-  "year": 391253,
+  "year": 391265,
   "upstream_day": 0,
-  "day": 1550,
+  "day": 1557,
   "day_basis": "midnight"
  },
- "raw_rows": 23,
+ "raw_rows": 27,
  "incidents": [
+  {
+   "id": "9862354",
+   "sequence": "2026-12-16640",
+   "type": "Backup Fire Unit",
+   "status": "Queued",
+   "status_at": "2026-12-12T04:06:05Z",
+   "created": "2026-12-12T04:06:05Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4856 HIGHWAY 58",
+   "cross": "GOLD WING WAY/JERSEY PIKE",
+   "city": "CHATTANOOGA",
+   "zone": "C5",
+   "priority": "PRI 2",
+   "lat": 35.092288,
+   "lon": -85.180534,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9862353",
+   "sequence": "2026-12-16641",
+   "type": "Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-12T04:06:07Z",
+   "created": "2026-12-12T04:05:21Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6708 RINGGOLD RD",
+   "cross": "CAMP JORDAN PKWY/FRAWLEY RD",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
+   "priority": "PRI 3",
+   "lat": 34.989554,
+   "lon": -85.198923,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9862351",
+   "sequence": "2026-12-16639",
+   "type": "Dumpster Fire",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-12T04:05:07Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4856 HIGHWAY 58",
+   "cross": "GOLD WING WAY/JERSEY PIKE",
+   "city": "CHATTANOOGA",
+   "zone": "602",
+   "priority": "PRI 3",
+   "lat": 35.092288,
+   "lon": -85.180534,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9862352",
+   "sequence": "2026-12-16638",
+   "type": "Police Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-12T04:05:00Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "648 W 14TH STREET CT",
+   "cross": "POPLAR ST/CYPRESS STREET CT",
+   "city": "CHATTANOOGA",
+   "zone": "A6",
+   "priority": "PRI 3",
+   "lat": 35.041187,
+   "lon": -85.318005,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9862350",
+   "sequence": "2026-12-16636",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-12T04:04:30Z",
+   "created": "2026-12-12T04:04:07Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2106 E 24TH STREET PL",
+   "cross": "S ORCHARD KNOB AVE/4TH AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B7A",
+   "priority": "PRI 3",
+   "lat": 35.015507,
+   "lon": -85.282014,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9862344",
    "sequence": "2026-12-16634",
@@ -63,9 +193,9 @@
   {
    "id": "9862340",
    "sequence": "2026-12-16630",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-12T03:57:43Z",
+   "type": "Backup EMS Unit",
+   "status": "On Scene",
+   "status_at": "2026-12-12T04:06:59Z",
    "created": "2026-12-12T03:57:43Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -79,7 +209,7 @@
    "cross": "BALDWIN ST/PEEPLES ST",
    "city": "CHATTANOOGA",
    "zone": "A9",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 35.040477,
    "lon": -85.299892,
    "units": 1,
@@ -116,8 +246,8 @@
    "id": "9862337",
    "sequence": "2026-12-16628",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-12T04:05:09Z",
    "created": "2026-12-12T03:56:33Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -160,32 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.066908,
    "lon": -85.245043,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9862334",
-   "sequence": "2026-12-16625",
-   "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-12T03:54:10Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4338 RINGGOLD RD",
-   "cross": "S MOORE RD/CHOATE RD",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
-   "lat": 34.994562,
-   "lon": -85.237599,
    "units": 1,
    "stacked": false,
    "notable": false
