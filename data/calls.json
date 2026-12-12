@@ -1,13 +1,169 @@
 {
- "updated": "2026-12-12T19:10:36+00:00",
+ "updated": "2026-12-12T19:15:37+00:00",
  "counts": {
   "year": 391935,
   "upstream_day": 617,
-  "day": 889,
+  "day": 897,
   "day_basis": "midnight"
  },
- "raw_rows": 28,
+ "raw_rows": 35,
  "incidents": [
+  {
+   "id": "9863611",
+   "sequence": "2026-12-17602",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-12T19:12:49Z",
+   "created": "2026-12-12T19:12:28Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7504 OLD LEE HWY",
+   "cross": "EXIT 7B ON RAMP NB/STONEHENGE DR",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.062227,
+   "lon": -85.125807,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9863608",
+   "sequence": "2026-12-17600",
+   "type": "CON Transport",
+   "status": "Queued",
+   "status_at": "2026-12-12T19:11:34Z",
+   "created": "2026-12-12T19:11:28Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "413 SPRING ST",
+   "cross": "HARPER ST/DAVENPORT ST",
+   "city": "CHATTANOOGA",
+   "zone": "A4 A",
+   "priority": "PRI 3",
+   "lat": 35.067898,
+   "lon": -85.314482,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9863609",
+   "sequence": "2026-12-17599",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-12T19:11:18Z",
+   "created": "2026-12-12T19:11:18Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2003 BENNETT AVE",
+   "cross": "S BEECH ST/S WILLOW ST",
+   "city": "CHATTANOOGA",
+   "zone": "504",
+   "priority": "PRI 2",
+   "lat": 35.028872,
+   "lon": -85.276878,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9863606",
+   "sequence": "2026-12-17596",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-12T19:10:59Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "4015 12TH AVE",
+   "cross": "E 40TH ST/E 41ST ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 34.995389,
+   "lon": -85.283233,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9863607",
+   "sequence": "2026-12-17597",
+   "type": "MVC Injuries",
+   "status": "On Scene",
+   "status_at": "2026-12-12T19:15:01Z",
+   "created": "2026-12-12T19:10:59Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4015 12TH AVE",
+   "cross": "E 40TH ST/E 41ST ST",
+   "city": "CHATTANOOGA",
+   "zone": "901",
+   "priority": "PRI 1",
+   "lat": 34.995389,
+   "lon": -85.283233,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9863605",
+   "sequence": "2026-12-17598",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-12T19:10:36Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2003 BENNETT AVE",
+   "cross": "S BEECH ST/S WILLOW ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.028872,
+   "lon": -85.276878,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9863600",
    "sequence": "2026-12-17594",
@@ -63,7 +219,7 @@
   {
    "id": "9863596",
    "sequence": "2026-12-17589",
-   "type": "MVC No Injuries",
+   "type": "MVC Injuries",
    "status": "Enroute",
    "status_at": "2026-12-12T19:09:46Z",
    "created": "2026-12-12T19:07:40Z",
@@ -79,19 +235,19 @@
    "cross": "E 40TH ST/E 41ST ST",
    "city": "CHATTANOOGA",
    "zone": "B9",
-   "priority": "PRI 3",
+   "priority": "PRI 1",
    "lat": 34.995389,
    "lon": -85.283233,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9863589",
    "sequence": "2026-12-17586",
    "type": "Unknown Trouble",
-   "status": "Queued",
-   "status_at": "2026-12-12T19:06:51Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-12T19:06:02Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -117,7 +273,7 @@
    "sequence": "2026-12-17585",
    "type": "Domestic Disorder",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-12T19:12:52Z",
    "created": "2026-12-12T19:04:20Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -475,6 +631,32 @@
    "units": 1,
    "stacked": false,
    "notable": true
+  },
+  {
+   "id": "9863491",
+   "sequence": "2026-12-17512",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-12T19:11:52Z",
+   "created": "2026-12-12T18:21:50Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2101 - 2129 HAMILTON PLACE BLVD",
+   "cross": "EXIT 4A ON RAMP SB/BAMS DR",
+   "city": "CHATTANOOGA",
+   "zone": "C7",
+   "priority": "PRI 3",
+   "lat": 35.03599,
+   "lon": -85.16172,
+   "units": 1,
+   "stacked": false,
+   "notable": false
   },
   {
    "id": "9863464",
