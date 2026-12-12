@@ -1,13 +1,143 @@
 {
- "updated": "2026-12-12T09:45:37+00:00",
+ "updated": "2026-12-12T09:50:38+00:00",
  "counts": {
   "year": 391457,
   "upstream_day": 139,
-  "day": 205,
+  "day": 210,
   "day_basis": "midnight"
  },
- "raw_rows": 11,
+ "raw_rows": 14,
  "incidents": [
+  {
+   "id": "9862719",
+   "sequence": "2026-12-16915",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-12T09:49:36Z",
+   "created": "2026-12-12T09:49:30Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3416 ROSSVILLE BLVD",
+   "cross": "E 34TH ST/E 35TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "B7A",
+   "priority": "PRI 3",
+   "lat": 35.004666,
+   "lon": -85.29233,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9862718",
+   "sequence": "2026-12-16914",
+   "type": "Domestic Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-12T09:47:46Z",
+   "jurisdiction": "Red Bank PD",
+   "agencies": [
+    "Red Bank PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "127 GOODSON AVE",
+   "cross": "HEDGEWOOD DR/No Cross Street",
+   "city": "RED BANK",
+   "zone": "RED BANK 2",
+   "priority": "PRI 2",
+   "lat": 35.089488,
+   "lon": -85.314794,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9862717",
+   "sequence": "2026-12-16913",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-12T09:45:41Z",
+   "created": "2026-12-12T09:45:41Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1 E 11TH ST",
+   "cross": "GEORGIA AVE/COLUMBIA ST",
+   "city": "CHATTANOOGA",
+   "zone": "101 B",
+   "priority": "PRI 2",
+   "lat": 35.043857,
+   "lon": -85.308883,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9862716",
+   "sequence": "2026-12-16912",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-12T09:45:40Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1 E 11TH ST",
+   "cross": "GEORGIA AVE/COLUMBIA ST",
+   "city": "CHATTANOOGA",
+   "zone": "A9",
+   "priority": "PRI 3",
+   "lat": 35.043857,
+   "lon": -85.308883,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9862715",
+   "sequence": "2026-12-16911",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-12T09:45:11Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1 E 11TH ST",
+   "cross": "GEORGIA AVE/COLUMBIA ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.043857,
+   "lon": -85.308883,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9862710",
    "sequence": "2026-12-16909",
@@ -35,37 +165,11 @@
    "notable": false
   },
   {
-   "id": "9862711",
-   "sequence": "2026-12-16910",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-12T09:38:22Z",
-   "jurisdiction": "Dallas Bay VFD",
-   "agencies": [
-    "Dallas Bay VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "8218 MIDDLE VALLEY RD",
-   "cross": "WALNUT RD/FAIR OAKS RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "DALLAS BAY FD 2",
-   "priority": "PRI 1",
-   "lat": 35.203461,
-   "lon": -85.180651,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9862708",
    "sequence": "2026-12-16908",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-12T09:47:21Z",
    "created": "2026-12-12T09:37:59Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -163,32 +267,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9862663",
-   "sequence": "2026-12-16874",
-   "type": "Intoxicated Person",
-   "status": "On Scene",
-   "status_at": "2026-12-12T08:51:31Z",
-   "created": "2026-12-12T08:44:01Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3505 2ND AVE",
-   "cross": "E 35TH ST/E 36TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B7A",
-   "priority": "PRI 2",
-   "lat": 35.003822,
-   "lon": -85.28997,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9862646",
