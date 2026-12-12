@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-12T02:40:43+00:00",
+ "updated": "2026-12-12T02:45:36+00:00",
  "counts": {
   "year": 391202,
   "upstream_day": 0,
-  "day": 1455,
+  "day": 1465,
   "day_basis": "midnight"
  },
- "raw_rows": 27,
+ "raw_rows": 24,
  "incidents": [
+  {
+   "id": "9862230",
+   "sequence": "2026-12-16549",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-12T02:45:21Z",
+   "created": "2026-12-12T02:44:45Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "18150 - 18249 INTERSTATE 24 WB",
+   "cross": "EXIT 181A ON RAMP WB/EXIT 183 ON RAMP WB",
+   "city": "CHATTANOOGA",
+   "zone": "B6A",
+   "priority": "PRI 3",
+   "lat": 35.014556,
+   "lon": -85.272971,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9862221",
    "sequence": "2026-12-16539",
    "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Queued",
+   "status_at": "2026-12-12T02:29:08Z",
    "created": "2026-12-12T02:29:08Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -30,32 +56,6 @@
    "priority": "PRI 4",
    "lat": 35.016845,
    "lon": -85.27586,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9862217",
-   "sequence": "2026-12-16534",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": "2026-12-12T02:36:39Z",
-   "created": "2026-12-12T02:28:00Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9210 APISON PIKE",
-   "cross": "LITTLE DEBBIE PKWY/SWINYAR DR",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 3",
-   "lat": 35.062053,
-   "lon": -85.073704,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -295,37 +295,11 @@
    "notable": false
   },
   {
-   "id": "9862191",
-   "sequence": "2026-12-16516",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-12T02:25:43Z",
-   "created": "2026-12-12T02:16:22Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5987 HUNTER RD",
-   "cross": "LEBRON STERCHI DR/BENWOOD DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 8 A",
-   "priority": "PRI 3",
-   "lat": 35.121013,
-   "lon": -85.094544,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9862185",
    "sequence": "2026-12-16510",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-12T02:32:42Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-12T02:42:00Z",
    "created": "2026-12-12T02:15:02Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -472,58 +446,6 @@
    "priority": "PRI 3",
    "lat": 35.009528,
    "lon": -85.218556,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9862144",
-   "sequence": "2026-12-16484",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-12T02:14:12Z",
-   "created": "2026-12-12T01:53:12Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2315 DAISY ST",
-   "cross": "O REAR ST/WHEELER AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 14 CH",
-   "priority": "PRI 1",
-   "lat": 35.065734,
-   "lon": -85.250657,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9862117",
-   "sequence": "2026-12-16471",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-12T01:34:31Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2 - 8 EXIT 178 OFF RAMP WB",
-   "cross": "INTERSTATE 24 WB/EXIT 179 N OFF RAMP WB",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 3",
-   "lat": 35.027894,
-   "lon": -85.306747,
    "units": 1,
    "stacked": false,
    "notable": false
