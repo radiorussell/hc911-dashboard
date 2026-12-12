@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-12T03:10:37+00:00",
+ "updated": "2026-12-12T03:15:36+00:00",
  "counts": {
   "year": 391222,
   "upstream_day": 0,
-  "day": 1495,
+  "day": 1504,
   "day_basis": "midnight"
  },
- "raw_rows": 23,
+ "raw_rows": 22,
  "incidents": [
+  {
+   "id": "9862285",
+   "sequence": "2026-12-16588",
+   "type": "Fire Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-12T03:14:18Z",
+   "created": "2026-12-12T03:14:18Z",
+   "jurisdiction": "Signal Mountain PD",
+   "agencies": [
+    "Signal Mountain PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "437 ALEXIAN WAY",
+   "cross": "OHIO AVE/SIGNAL POINT RD",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN 1",
+   "priority": "PRI 3",
+   "lat": 35.123898,
+   "lon": -85.364769,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9862280",
+   "sequence": "2026-12-16587",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-12T03:12:12Z",
+   "jurisdiction": "Signal Mountain FD",
+   "agencies": [
+    "Signal Mountain FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "437 ALEXIAN WAY",
+   "cross": "OHIO AVE/SIGNAL POINT RD",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN FD 1",
+   "priority": "PRI 3",
+   "lat": 35.123898,
+   "lon": -85.364769,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9862273",
    "sequence": "2026-12-16579",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-12T03:12:53Z",
    "created": "2026-12-12T03:08:37Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -38,8 +90,8 @@
    "id": "9862264",
    "sequence": "2026-12-16575",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-12T03:15:24Z",
    "created": "2026-12-12T03:03:09Z",
    "jurisdiction": "Soddy Daisy FD",
    "agencies": [
@@ -64,8 +116,8 @@
    "id": "9862262",
    "sequence": "2026-12-16574",
    "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-12T03:12:22Z",
    "created": "2026-12-12T03:02:22Z",
    "jurisdiction": "Red Bank PD",
    "agencies": [
@@ -113,37 +165,11 @@
    "notable": false
   },
   {
-   "id": "9862258",
-   "sequence": "2026-12-16570",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-12T03:00:32Z",
-   "created": "2026-12-12T03:00:32Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9300 MESSINGER LN",
-   "cross": "No Cross Street/SWINYAR DR",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 3",
-   "lat": 35.060752,
-   "lon": -85.072797,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9862256",
    "sequence": "2026-12-16569",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-12T03:12:00Z",
    "created": "2026-12-12T02:59:51Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -186,32 +212,6 @@
    "priority": "PRI 2",
    "lat": 35.036421,
    "lon": -85.239561,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9862252",
-   "sequence": "2026-12-16565",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": "2026-12-12T02:58:14Z",
-   "created": "2026-12-12T02:54:03Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3326 RINGGOLD RD",
-   "cross": "OLD RINGGOLD RD/BLACKHAWK TRL",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 4",
-   "lat": 35.007151,
-   "lon": -85.263077,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -428,8 +428,8 @@
    "id": "9862192",
    "sequence": "2026-12-16514",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-12T02:54:55Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-12T03:15:12Z",
    "created": "2026-12-12T02:16:56Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -472,32 +472,6 @@
    "priority": "PRI 1",
    "lat": 35.18275,
    "lon": -85.067163,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9862151",
-   "sequence": "2026-12-16490",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-12T02:33:39Z",
-   "created": "2026-12-12T01:57:48Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5518 BRAINERD RD",
-   "cross": "SPRING CREEK RD/EASTGATE LOOP",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.009528,
-   "lon": -85.218556,
    "units": 1,
    "stacked": false,
    "notable": false
