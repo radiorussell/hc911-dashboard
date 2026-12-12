@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-12T09:10:38+00:00",
+ "updated": "2026-12-12T09:15:37+00:00",
  "counts": {
   "year": 391446,
   "upstream_day": 128,
-  "day": 191,
+  "day": 192,
   "day_basis": "midnight"
  },
  "raw_rows": 23,
  "incidents": [
   {
-   "id": "9862689",
-   "sequence": "2026-12-16895",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-12T09:09:16Z",
-   "created": "2026-12-12T09:09:16Z",
+   "id": "9862691",
+   "sequence": "2026-12-16897",
+   "type": "Backup EMS Unit",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-12T09:11:19Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -27,7 +27,7 @@
    "cross": "GEORGIA AVE/COLUMBIA ST",
    "city": "CHATTANOOGA",
    "zone": "A9",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 35.043857,
    "lon": -85.308883,
    "units": 1,
@@ -116,8 +116,8 @@
    "id": "9862685",
    "sequence": "2026-12-16892",
    "type": "Burglary",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-12T09:14:51Z",
    "created": "2026-12-12T09:04:28Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -246,8 +246,8 @@
    "id": "9862673",
    "sequence": "2026-12-16880",
    "type": "Assault EMS Needed",
-   "status": "On Scene",
-   "status_at": "2026-12-12T09:01:35Z",
+   "status": "Transporting",
+   "status_at": "2026-12-12T09:14:43Z",
    "created": "2026-12-12T08:48:40Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -293,6 +293,32 @@
    "units": 1,
    "stacked": false,
    "notable": true
+  },
+  {
+   "id": "9862669",
+   "sequence": "2026-12-16879",
+   "type": "Disorder",
+   "status": "On Scene",
+   "status_at": "2026-12-12T08:50:55Z",
+   "created": "2026-12-12T08:47:58Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1920 CHESTNUT ST",
+   "cross": "W 19TH ST/W 20TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
+   "priority": "PRI 3",
+   "lat": 35.034346,
+   "lon": -85.315143,
+   "units": 1,
+   "stacked": false,
+   "notable": false
   },
   {
    "id": "9862667",
@@ -376,8 +402,8 @@
    "id": "9862662",
    "sequence": "2026-12-16872",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-12T09:04:14Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-12T09:12:57Z",
    "created": "2026-12-12T08:43:33Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -446,32 +472,6 @@
    "priority": "PRI 3",
    "lat": 35.238336,
    "lon": -85.033656,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9862620",
-   "sequence": "2026-12-16845",
-   "type": "Backup Other Agency",
-   "status": "On Scene",
-   "status_at": "2026-12-12T08:13:43Z",
-   "created": "2026-12-12T08:07:30Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2201 - 2299 MARKET ST",
-   "cross": "EXIT 179 S OFF RAMP WB/EXIT 178A OFF RAMP EB",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 2",
-   "lat": 35.029105,
-   "lon": -85.309636,
    "units": 1,
    "stacked": false,
    "notable": false
