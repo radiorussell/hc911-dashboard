@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-12T08:45:36+00:00",
+ "updated": "2026-12-12T08:50:36+00:00",
  "counts": {
-  "year": 391426,
-  "upstream_day": 108,
-  "day": 172,
+  "year": 391427,
+  "upstream_day": 109,
+  "day": 176,
   "day_basis": "midnight"
  },
  "raw_rows": 21,
  "incidents": [
+  {
+   "id": "9862673",
+   "sequence": "2026-12-16880",
+   "type": "Assault EMS Needed",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-12T08:48:40Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "109 E BROW RD",
+   "cross": "S SCENIC HWY/E SUNSET RD",
+   "city": "LOOKOUT MOUNTAIN",
+   "zone": "MEDIC 10 LM U",
+   "priority": "PRI 1",
+   "lat": 34.994342,
+   "lon": -85.343652,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9862674",
+   "sequence": "2026-12-16881",
+   "type": "Assault EMS Needed",
+   "status": "Queued",
+   "status_at": "2026-12-12T08:48:40Z",
+   "created": "2026-12-12T08:48:40Z",
+   "jurisdiction": "Lookout Mountain FD",
+   "agencies": [
+    "Lookout Mountain FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "109 E BROW RD",
+   "cross": "S SCENIC HWY/E SUNSET RD",
+   "city": "LOOKOUT MOUNTAIN",
+   "zone": "LOOKOUT MOUNTAIN FD",
+   "priority": "PRI 1",
+   "lat": 34.994342,
+   "lon": -85.343652,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9862669",
+   "sequence": "2026-12-16879",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-12T08:47:58Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1920 CHESTNUT ST",
+   "cross": "W 19TH ST/W 20TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
+   "priority": "PRI 3",
+   "lat": 35.034346,
+   "lon": -85.315143,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9862668",
+   "sequence": "2026-12-16878",
+   "type": "Backup EMS Unit",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-12T08:47:03Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3014 ROSSVILLE BLVD",
+   "cross": "E 30TH ST/E 31ST ST",
+   "city": "CHATTANOOGA",
+   "zone": "B7A",
+   "priority": "PRI 2",
+   "lat": 35.009141,
+   "lon": -85.293225,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9862667",
    "sequence": "2026-12-16877",
@@ -38,8 +142,8 @@
    "id": "9862665",
    "sequence": "2026-12-16876",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-12T08:45:02Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-12T08:44:34Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -168,8 +272,8 @@
    "id": "9862658",
    "sequence": "2026-12-16869",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-12T08:48:42Z",
    "created": "2026-12-12T08:39:14Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -269,32 +373,6 @@
    "notable": false
   },
   {
-   "id": "9862641",
-   "sequence": "2026-12-16863",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-12T08:23:06Z",
-   "created": "2026-12-12T08:23:06Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7127 LEE HWY",
-   "cross": "ST STEPHENS PL/ROBIN DR",
-   "city": "CHATTANOOGA",
-   "zone": "801 A",
-   "priority": "PRI 2",
-   "lat": 35.049087,
-   "lon": -85.156569,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9862640",
    "sequence": "2026-12-16861",
    "type": "MVC Delayed",
@@ -321,32 +399,6 @@
    "notable": false
   },
   {
-   "id": "9862639",
-   "sequence": "2026-12-16862",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-12T08:36:47Z",
-   "created": "2026-12-12T08:22:18Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7127 LEE HWY",
-   "cross": "ST STEPHENS PL/ROBIN DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.049087,
-   "lon": -85.156569,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9862620",
    "sequence": "2026-12-16845",
    "type": "Backup Other Agency",
@@ -368,58 +420,6 @@
    "priority": "PRI 2",
    "lat": 35.029105,
    "lon": -85.309636,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9862617",
-   "sequence": "2026-12-16842",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-12T08:28:20Z",
-   "created": "2026-12-12T08:02:39Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2208 FAIRLEIGH ST",
-   "cross": "DODSON AVE/TAYLOR ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 14 CH",
-   "priority": "PRI 1",
-   "lat": 35.068113,
-   "lon": -85.25143,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9862614",
-   "sequence": "2026-12-16839",
-   "type": "Domestic Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-12T08:02:43Z",
-   "created": "2026-12-12T07:58:39Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1101 ARLINGTON AVE",
-   "cross": "WINDSOR ST/WILSON ST",
-   "city": "CHATTANOOGA",
-   "zone": "B3",
-   "priority": "PRI 2",
-   "lat": 35.047495,
-   "lon": -85.261427,
    "units": 1,
    "stacked": false,
    "notable": false
