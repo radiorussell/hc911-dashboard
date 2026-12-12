@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-12T20:25:37+00:00",
+ "updated": "2026-12-12T20:30:37+00:00",
  "counts": {
-  "year": 392022,
-  "upstream_day": 704,
-  "day": 1017,
+  "year": 392037,
+  "upstream_day": 719,
+  "day": 1019,
   "day_basis": "midnight"
  },
- "raw_rows": 57,
+ "raw_rows": 53,
  "incidents": [
+  {
+   "id": "9863794",
+   "sequence": "2026-12-17724",
+   "type": "Harassment",
+   "status": "Queued",
+   "status_at": "2026-12-12T20:30:00Z",
+   "created": "2026-12-12T20:29:36Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "809 GADD RD",
+   "cross": "TESSIE LN/DEANNE LN",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 4",
+   "lat": 35.141075,
+   "lon": -85.254461,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9863789",
    "sequence": "2026-12-17722",
@@ -273,7 +299,7 @@
    "sequence": "2026-12-17704",
    "type": "Alarm Distress",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-12T20:29:08Z",
    "created": "2026-12-12T20:14:00Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -290,32 +316,6 @@
    "priority": "PRI 2",
    "lat": 35.017594,
    "lon": -85.271523,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9863760",
-   "sequence": "2026-12-17703",
-   "type": "Animal Call",
-   "status": "Queued",
-   "status_at": "2026-12-12T20:14:06Z",
-   "created": "2026-12-12T20:13:03Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5301 CENTRAL AVE",
-   "cross": "HALSEY ST/LEE AVE",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 4",
-   "lat": 34.989016,
-   "lon": -85.319882,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -376,8 +376,8 @@
    "id": "9863755",
    "sequence": "2026-12-17698",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-12T20:29:47Z",
    "created": "2026-12-12T20:12:06Z",
    "jurisdiction": "Highway 58 VFD",
    "agencies": [
@@ -532,8 +532,8 @@
    "id": "9863734",
    "sequence": "2026-12-17683",
    "type": "Disorder Weapon Involve",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-12T20:27:17Z",
    "created": "2026-12-12T19:59:54Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -792,8 +792,8 @@
    "id": "9863719",
    "sequence": "2026-12-17672",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-12T20:27:17Z",
    "created": "2026-12-12T19:54:58Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -841,63 +841,11 @@
    "notable": false
   },
   {
-   "id": "9863707",
-   "sequence": "2026-12-17661",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-12T19:58:35Z",
-   "created": "2026-12-12T19:50:20Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "16060 POOLE RD",
-   "cross": "TUB LN/DELTA LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 7",
-   "priority": "PRI 3",
-   "lat": 35.390043,
-   "lon": -85.072047,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9863708",
-   "sequence": "2026-12-17662",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-12T20:03:01Z",
-   "created": "2026-12-12T19:50:20Z",
-   "jurisdiction": "Sale Creek VFD",
-   "agencies": [
-    "Sale Creek VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "16060 POOLE RD",
-   "cross": "TUB LN/DELTA LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "SALE CREEK FD",
-   "priority": "PRI 1",
-   "lat": 35.390043,
-   "lon": -85.072047,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9863705",
    "sequence": "2026-12-17660",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-12T20:21:38Z",
+   "status": "Transporting",
+   "status_at": "2026-12-12T20:27:19Z",
    "created": "2026-12-12T19:49:56Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -1000,8 +948,8 @@
    "id": "9863675",
    "sequence": "2026-12-17647",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-12T19:40:04Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-12T19:39:06Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -1026,8 +974,8 @@
    "id": "9863664",
    "sequence": "2026-12-17637",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-12T20:00:03Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-12T20:28:50Z",
    "created": "2026-12-12T19:34:56Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -1052,8 +1000,8 @@
    "id": "9863659",
    "sequence": "2026-12-17634",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-12T20:15:16Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-12T20:27:56Z",
    "created": "2026-12-12T19:33:43Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -1122,32 +1070,6 @@
    "priority": "PRI 1",
    "lat": 35.126353,
    "lon": -85.247176,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9863627",
-   "sequence": "2026-12-17613",
-   "type": "Civil Matter",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-12T19:17:23Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1607 E 50TH ST",
-   "cross": "CALHOUN AVE/COVINGTON ST",
-   "city": "CHATTANOOGA",
-   "zone": "B9",
-   "priority": "PRI 4",
-   "lat": 34.986072,
-   "lon": -85.290636,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -1229,32 +1151,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9863587",
-   "sequence": "2026-12-17585",
-   "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": "2026-12-12T19:12:52Z",
-   "created": "2026-12-12T19:04:20Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "704 MOORE ST",
-   "cross": "MIDLAND PIKE/WILSONIA AVE",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 2",
-   "lat": 35.029638,
-   "lon": -85.229044,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9863563",
