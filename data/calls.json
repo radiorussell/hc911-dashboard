@@ -1,35 +1,113 @@
 {
- "updated": "2026-12-12T04:55:41+00:00",
+ "updated": "2026-12-12T05:00:37+00:00",
  "counts": {
-  "year": 391300,
+  "year": 391309,
   "upstream_day": 0,
-  "day": 1615,
+  "day": 0,
   "day_basis": "midnight"
  },
  "raw_rows": 21,
  "incidents": [
   {
-   "id": "9862427",
-   "sequence": "2026-12-16699",
-   "type": "AFA Residential",
+   "id": "9862433",
+   "sequence": "2026-12-16705",
+   "type": "Noise Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-12T05:00:07Z",
+   "created": "2026-12-12T04:59:17Z",
+   "jurisdiction": "Red Bank PD",
+   "agencies": [
+    "Red Bank PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "145 IVY ROW LN",
+   "cross": "DAYTON BLVD/No Cross Street",
+   "city": "RED BANK",
+   "zone": "RED BANK 1",
+   "priority": "PRI 3",
+   "lat": 35.123916,
+   "lon": -85.288466,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9862432",
+   "sequence": "2026-12-16704",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-12T04:58:13Z",
+   "created": "2026-12-12T04:58:13Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "10118 FIELDING RD",
+   "cross": "MOULTON LN/OLIN LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 8 A",
+   "priority": "PRI 3",
+   "lat": 35.10722,
+   "lon": -85.100556,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9862431",
+   "sequence": "2026-12-16703",
+   "type": "EMS CALL",
    "status": "Enroute",
    "status_at": null,
-   "created": "2026-12-12T04:53:57Z",
-   "jurisdiction": "Chattanooga FD",
+   "created": "2026-12-12T04:57:57Z",
+   "jurisdiction": "Highway 58 VFD",
    "agencies": [
-    "Chattanooga FD"
+    "Highway 58 VFD"
    ],
    "agency_type": "Fire",
    "agency_types": [
     "Fire"
    ],
-   "address": "3607 CRESTLINE PL",
-   "cross": "No Cross Street/BRIDGEVIEW DR",
-   "city": "CHATTANOOGA",
-   "zone": "1602 A",
+   "address": "10118 FIELDING RD",
+   "cross": "MOULTON LN/OLIN LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 1",
+   "priority": "PRI 2",
+   "lat": 35.10722,
+   "lon": -85.100556,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9862430",
+   "sequence": "2026-12-16702",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-12T04:57:05Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "10118 FIELDING RD",
+   "cross": "MOULTON LN/OLIN LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 15 HC",
    "priority": "PRI 1",
-   "lat": 35.10619,
-   "lon": -85.267317,
+   "lat": 35.10722,
+   "lon": -85.100556,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -101,13 +179,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "12108 - 13098 HIGHWAY 111 SB",
+   "address": "12200 HIGHWAY 111 SB",
    "cross": "EXIT BACK VALLEY RD OFF RAMP SB/EXIT JONES GAP RD ON RAMP SB",
    "city": "HAMILTON COUNTY",
    "zone": "WEST 8",
    "priority": "PRI 1",
-   "lat": 35.315607,
-   "lon": -85.16173,
+   "lat": 35.314415,
+   "lon": -85.162083,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -217,32 +295,6 @@
    "notable": false
   },
   {
-   "id": "9862399",
-   "sequence": "2026-12-16675",
-   "type": "Backup Other Agency",
-   "status": "Enroute",
-   "status_at": "2026-12-12T04:48:28Z",
-   "created": "2026-12-12T04:38:01Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7310 STANDIFER GAP RD",
-   "cross": "LEE HWY/COURAGE WAY",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 2",
-   "lat": 35.051313,
-   "lon": -85.147882,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9862390",
    "sequence": "2026-12-16671",
    "type": "Animal Call",
@@ -269,37 +321,11 @@
    "notable": false
   },
   {
-   "id": "9862383",
-   "sequence": "2026-12-16663",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-12T04:27:08Z",
-   "created": "2026-12-12T04:27:08Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4604 SHAWHAN RD",
-   "cross": "N MOORE RD/DON ROB LN",
-   "city": "CHATTANOOGA",
-   "zone": "1506",
-   "priority": "PRI 2",
-   "lat": 35.037265,
-   "lon": -85.218986,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9862379",
    "sequence": "2026-12-16662",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-12T04:34:13Z",
+   "status": "Transporting",
+   "status_at": "2026-12-12T04:56:02Z",
    "created": "2026-12-12T04:25:35Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -446,32 +472,6 @@
    "priority": "PRI 4",
    "lat": 35.00997,
    "lon": -85.293858,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9862242",
-   "sequence": "2026-12-16559",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-12T03:49:08Z",
-   "created": "2026-12-12T02:50:12Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "8249 STANDIFER GAP RD",
-   "cross": "CLIPPER DR/BANKS RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 05 HC C",
-   "priority": "PRI 1",
-   "lat": 35.03636,
-   "lon": -85.107885,
    "units": 1,
    "stacked": false,
    "notable": false
