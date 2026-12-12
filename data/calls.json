@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-12T03:05:37+00:00",
+ "updated": "2026-12-12T03:10:37+00:00",
  "counts": {
-  "year": 391213,
+  "year": 391222,
   "upstream_day": 0,
-  "day": 1491,
+  "day": 1495,
   "day_basis": "midnight"
  },
  "raw_rows": 23,
  "incidents": [
   {
+   "id": "9862273",
+   "sequence": "2026-12-16579",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-12T03:08:37Z",
+   "jurisdiction": "Collegedale PD",
+   "agencies": [
+    "Collegedale PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5921 MAIN ST",
+   "cross": "ELEMENTARY WAY/LEE HWY",
+   "city": "COLLEGEDALE",
+   "zone": "COLLEGEDALE WEST",
+   "priority": "PRI 3",
+   "lat": 35.081788,
+   "lon": -85.059355,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9862264",
    "sequence": "2026-12-16575",
    "type": "Fire Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-12T03:03:47Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-12T03:03:09Z",
    "jurisdiction": "Soddy Daisy FD",
    "agencies": [
@@ -56,32 +82,6 @@
    "priority": "PRI 3",
    "lat": 35.137352,
    "lon": -85.278965,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9862257",
-   "sequence": "2026-12-16572",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-12T03:00:44Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3536 BRAINERD RD",
-   "cross": "VISTA DR/S GERMANTOWN RD",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 3",
-   "lat": 35.023903,
-   "lon": -85.247478,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -168,8 +168,8 @@
    "id": "9862253",
    "sequence": "2026-12-16566",
    "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-12T03:07:33Z",
    "created": "2026-12-12T02:56:05Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -324,7 +324,7 @@
    "id": "9862221",
    "sequence": "2026-12-16539",
    "type": "Theft",
-   "status": "Stacked",
+   "status": "Queued",
    "status_at": "2026-12-12T02:29:08Z",
    "created": "2026-12-12T02:29:08Z",
    "jurisdiction": "Chattanooga PD",
@@ -343,7 +343,7 @@
    "lat": 35.016845,
    "lon": -85.27586,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
