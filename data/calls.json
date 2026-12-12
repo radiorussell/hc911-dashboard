@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-12T00:10:43+00:00",
+ "updated": "2026-12-12T00:15:36+00:00",
  "counts": {
   "year": 391076,
   "upstream_day": 0,
-  "day": 1290,
+  "day": 1296,
   "day_basis": "midnight"
  },
- "raw_rows": 34,
+ "raw_rows": 32,
  "incidents": [
   {
-   "id": "9861994",
-   "sequence": "2026-12-16374",
-   "type": "Unknown 911",
+   "id": "9862002",
+   "sequence": "2026-12-16380",
+   "type": "Disorder",
    "status": "Queued",
-   "status_at": "2026-12-12T00:09:31Z",
-   "created": "2026-12-12T00:09:20Z",
+   "status_at": "2026-12-12T00:14:22Z",
+   "created": "2026-12-12T00:14:12Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,117 @@
    "agency_types": [
     "Law"
    ],
-   "address": "5811 LEE HWY",
-   "cross": "HONEST ST/CHICKAMAUGA RD",
+   "address": "1401 MARKET ST",
+   "cross": "W 14TH ST/CHOO CHOO AVE",
    "city": "CHATTANOOGA",
-   "zone": "C4",
+   "zone": "A9",
    "priority": "PRI 3",
-   "lat": 35.021323,
-   "lon": -85.200734,
+   "lat": 35.038306,
+   "lon": -85.307836,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9862001",
+   "sequence": "2026-12-16379",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-12T00:13:51Z",
+   "created": "2026-12-12T00:13:51Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2410 - 2448 4TH AVE",
+   "cross": "E 24TH STREET PL/E 25TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "902",
+   "priority": "PRI 1",
+   "lat": 35.0153,
+   "lon": -85.28109,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9862000",
+   "sequence": "2026-12-16378",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-12T00:13:50Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2410 - 2448 4TH AVE",
+   "cross": "E 24TH STREET PL/E 25TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.0153,
+   "lon": -85.28109,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9861998",
+   "sequence": "2026-12-16377",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-12T00:13:12Z",
+   "created": "2026-12-12T00:13:07Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2410 - 2448 4TH AVE",
+   "cross": "E 24TH STREET PL/E 25TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "B8",
+   "priority": "PRI 3",
+   "lat": 35.0153,
+   "lon": -85.28109,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9861999",
+   "sequence": "2026-12-16375",
+   "type": "Property",
+   "status": "Queued",
+   "status_at": "2026-12-12T00:12:44Z",
+   "created": "2026-12-12T00:12:29Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1600 READ AVE",
+   "cross": "ROSSVILLE AVE/E 17TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
+   "priority": "PRI 4",
+   "lat": 35.034816,
+   "lon": -85.305116,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -142,8 +246,8 @@
    "id": "9861968",
    "sequence": "2026-12-16367",
    "type": "Missing Juv Not 21",
-   "status": "Queued",
-   "status_at": "2026-12-11T23:59:17Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-11T23:52:38Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -191,63 +295,11 @@
    "notable": false
   },
   {
-   "id": "9861965",
-   "sequence": "2026-12-16355",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-12T00:00:05Z",
-   "created": "2026-12-11T23:51:08Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "E 48TH ST / WILSON RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 1",
-   "lat": 34.993304,
-   "lon": -85.307532,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9861966",
-   "sequence": "2026-12-16356",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-11T23:58:34Z",
-   "created": "2026-12-11T23:51:08Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "E 48TH ST / WILSON RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "903",
-   "priority": "PRI 1",
-   "lat": 34.993304,
-   "lon": -85.307532,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9861962",
    "sequence": "2026-12-16354",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-11T23:59:01Z",
+   "status": "Transporting",
+   "status_at": "2026-12-12T00:11:24Z",
    "created": "2026-12-11T23:50:32Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -347,37 +399,11 @@
    "notable": false
   },
   {
-   "id": "9861948",
-   "sequence": "2026-12-16343",
-   "type": "Alarm Distress",
-   "status": "On Scene",
-   "status_at": "2026-12-12T00:06:58Z",
-   "created": "2026-12-11T23:44:43Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5314 HUNTER VILLAGE DR",
-   "cross": "TROUBADOUR WAY/CROSSBOW CT",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 8 A",
-   "priority": "PRI 2",
-   "lat": 35.087074,
-   "lon": -85.090208,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9861940",
    "sequence": "2026-12-16338",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-12T00:12:36Z",
    "created": "2026-12-11T23:38:58Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -428,8 +454,8 @@
    "id": "9861927",
    "sequence": "2026-12-16327",
    "type": "Civil Matter",
-   "status": "Queued",
-   "status_at": "2026-12-11T23:31:21Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-11T23:30:44Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -480,8 +506,8 @@
    "id": "9861904",
    "sequence": "2026-12-16312",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-11T23:14:11Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-11T23:13:55Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -633,37 +659,11 @@
    "notable": false
   },
   {
-   "id": "9861830",
-   "sequence": "2026-12-16252",
-   "type": "Shoplifter",
-   "status": "Enroute",
-   "status_at": "2026-12-11T22:37:39Z",
-   "created": "2026-12-11T22:37:39Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "501 SIGNAL MOUNTAIN RD",
-   "cross": "RAIDER LN/MUNDY ST",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 4",
-   "lat": 35.094368,
-   "lon": -85.331318,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9861824",
    "sequence": "2026-12-16251",
    "type": "Civil Matter",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-12T00:15:13Z",
    "created": "2026-12-11T22:34:34Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -706,58 +706,6 @@
    "priority": "PRI 3",
    "lat": 35.100298,
    "lon": -85.159294,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9861759",
-   "sequence": "2026-12-16213",
-   "type": "Domestic Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-11T22:21:48Z",
-   "created": "2026-12-11T22:14:12Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2821 5TH AVE",
-   "cross": "E 28TH ST/E 31ST ST",
-   "city": "CHATTANOOGA",
-   "zone": "B8",
-   "priority": "PRI 2",
-   "lat": 35.009654,
-   "lon": -85.283302,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9861757",
-   "sequence": "2026-12-16211",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-11T22:21:45Z",
-   "created": "2026-12-11T22:09:59Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "501 SIGNAL MOUNTAIN RD",
-   "cross": "RAIDER LN/MUNDY ST",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 3",
-   "lat": 35.094368,
-   "lon": -85.331318,
    "units": 1,
    "stacked": false,
    "notable": false
