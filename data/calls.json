@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-12T22:30:38+00:00",
+ "updated": "2026-12-12T22:35:38+00:00",
  "counts": {
   "year": 392149,
   "upstream_day": 831,
-  "day": 1155,
+  "day": 1163,
   "day_basis": "midnight"
  },
- "raw_rows": 37,
+ "raw_rows": 35,
  "incidents": [
+  {
+   "id": "9863996",
+   "sequence": "2026-12-17868",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-12T22:31:38Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "691 FULLER GLEN CIR",
+   "cross": "FULLER RD/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 5-3 HC",
+   "priority": "PRI 1",
+   "lat": 34.996619,
+   "lon": -85.124067,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9863995",
+   "sequence": "2026-12-17867",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-12T22:31:38Z",
+   "created": "2026-12-12T22:31:38Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "691 FULLER GLEN CIR",
+   "cross": "FULLER RD/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 1",
+   "priority": "PRI 3",
+   "lat": 34.996619,
+   "lon": -85.124067,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9863994",
+   "sequence": "2026-12-17866",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-12T22:31:06Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "691 FULLER GLEN CIR",
+   "cross": "FULLER RD/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 07 HC B",
+   "priority": "PRI 1",
+   "lat": 34.996619,
+   "lon": -85.124067,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9863992",
+   "sequence": "2026-12-17865",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-12T22:31:09Z",
+   "created": "2026-12-12T22:30:28Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1410 - 1499 N MOORE RD",
+   "cross": "LESLIE LN/SHAWHAN RD",
+   "city": "CHATTANOOGA",
+   "zone": "C3 A",
+   "priority": "PRI 3",
+   "lat": 35.036891,
+   "lon": -85.219997,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9863988",
    "sequence": "2026-12-17860",
@@ -35,12 +139,12 @@
    "notable": false
   },
   {
-   "id": "9863982",
-   "sequence": "2026-12-17857",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-12T22:22:22Z",
-   "created": "2026-12-12T22:22:22Z",
+   "id": "9863980",
+   "sequence": "2026-12-17855",
+   "type": "MVC Injuries",
+   "status": "On Scene",
+   "status_at": "2026-12-12T22:26:39Z",
+   "created": "2026-12-12T22:21:45Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
     "Chattanooga FD"
@@ -49,16 +153,16 @@
    "agency_types": [
     "Fire"
    ],
-   "address": "1800 E 26TH ST",
-   "cross": "S HAWTHORNE ST/S ORCHARD KNOB AVE",
+   "address": "SHAWHAN RD / N MOORE RD",
+   "cross": "",
    "city": "CHATTANOOGA",
-   "zone": "902",
-   "priority": "PRI 3",
-   "lat": 35.01567,
-   "lon": -85.28732,
+   "zone": "1506",
+   "priority": "PRI 1",
+   "lat": 35.037687,
+   "lon": -85.219567,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9863979",
@@ -79,32 +183,6 @@
    "cross": "",
    "city": "CHATTANOOGA",
    "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.037687,
-   "lon": -85.219567,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9863980",
-   "sequence": "2026-12-17855",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-12T22:26:39Z",
-   "created": "2026-12-12T22:21:45Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "SHAWHAN RD / N MOORE RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "1506",
    "priority": "PRI 1",
    "lat": 35.037687,
    "lon": -85.219567,
@@ -137,32 +215,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9863977",
-   "sequence": "2026-12-17856",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-12T22:21:34Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1800 E 26TH ST",
-   "cross": "S HAWTHORNE ST/S ORCHARD KNOB AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 2",
-   "lat": 35.01567,
-   "lon": -85.28732,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9863972",
@@ -246,8 +298,8 @@
    "id": "9863969",
    "sequence": "2026-12-17849",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-12T22:33:52Z",
    "created": "2026-12-12T22:19:20Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -399,32 +451,6 @@
    "notable": false
   },
   {
-   "id": "9863951",
-   "sequence": "2026-12-17840",
-   "type": "Auto Broken Down",
-   "status": "Enroute",
-   "status_at": "2026-12-12T22:10:10Z",
-   "created": "2026-12-12T22:10:10Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4850 HIGHWAY 58",
-   "cross": "OAKWOOD DR/GOLD WING WAY",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 4",
-   "lat": 35.091467,
-   "lon": -85.181294,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9863947",
    "sequence": "2026-12-17836",
    "type": "EMS CALL",
@@ -443,32 +469,6 @@
    "cross": "KILMER ST/GLENWOOD DR",
    "city": "CHATTANOOGA",
    "zone": "B4",
-   "priority": "PRI 1",
-   "lat": 35.033454,
-   "lon": -85.264744,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9863948",
-   "sequence": "2026-12-17837",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-12T22:14:54Z",
-   "created": "2026-12-12T22:09:54Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2501 OAK ST",
-   "cross": "KILMER ST/GLENWOOD DR",
-   "city": "CHATTANOOGA",
-   "zone": "503",
    "priority": "PRI 1",
    "lat": 35.033454,
    "lon": -85.264744,
@@ -711,32 +711,6 @@
    "notable": false
   },
   {
-   "id": "9863828",
-   "sequence": "2026-12-17748",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-12T21:52:29Z",
-   "created": "2026-12-12T20:52:28Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5326 ROSE ST",
-   "cross": "MCBRIEN RD/PRIGMORE RD",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 34.988602,
-   "lon": -85.237672,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9863748",
    "sequence": "2026-12-17693",
    "type": "EMS CALL",
@@ -758,32 +732,6 @@
    "priority": "PRI 1",
    "lat": 35.016987,
    "lon": -85.162166,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9863734",
-   "sequence": "2026-12-17683",
-   "type": "Disorder Weapon Involve",
-   "status": "On Scene",
-   "status_at": "2026-12-12T20:27:17Z",
-   "created": "2026-12-12T19:59:54Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "HIXSON PIKE / HAYWOOD AVE",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 1",
-   "lat": 35.091402,
-   "lon": -85.286514,
    "units": 1,
    "stacked": false,
    "notable": false
