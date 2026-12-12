@@ -1,19 +1,149 @@
 {
- "updated": "2026-12-12T05:30:42+00:00",
+ "updated": "2026-12-12T05:35:37+00:00",
  "counts": {
   "year": 391331,
   "upstream_day": 13,
-  "day": 26,
+  "day": 36,
   "day_basis": "midnight"
  },
- "raw_rows": 28,
+ "raw_rows": 32,
  "incidents": [
+  {
+   "id": "9862478",
+   "sequence": "2026-12-16739",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-12T05:34:19Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "945 ASHLAND TER",
+   "cross": "FOREST HIGHLAND DR/HIGHLAND RD",
+   "city": "CHATTANOOGA",
+   "zone": "1602 A",
+   "priority": "PRI 1",
+   "lat": 35.117062,
+   "lon": -85.264135,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9862477",
+   "sequence": "2026-12-16738",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-12T05:34:19Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "900 - 998 ASHLAND TER",
+   "cross": "FOREST HIGHLAND DR/HIGHLAND RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 04 CH A",
+   "priority": "PRI 1",
+   "lat": 35.116447,
+   "lon": -85.263392,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9862475",
+   "sequence": "2026-12-16737",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-12T05:34:03Z",
+   "created": "2026-12-12T05:34:03Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6808 MARTHA AVE",
+   "cross": "EADS ST/MICHELLE DR",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
+   "priority": "PRI 3",
+   "lat": 35.002404,
+   "lon": -85.189067,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9862472",
+   "sequence": "2026-12-16741",
+   "type": "Miscellaneous Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-12T05:34:54Z",
+   "created": "2026-12-12T05:32:08Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7010 MCCUTCHEON RD",
+   "cross": "CENTER ST/SHALLOWFORD VILLAGE DR",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 4",
+   "lat": 35.046416,
+   "lon": -85.15728,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9862471",
+   "sequence": "2026-12-16735",
+   "type": "Shots Fired",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-12T05:31:34Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6520 SAM SMITH RD",
+   "cross": "BIRCHWOOD PIKE/PIERCE RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 7",
+   "priority": "PRI 1",
+   "lat": 35.330757,
+   "lon": -84.984674,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9862467",
    "sequence": "2026-12-16731",
    "type": "Backup Other Agency",
-   "status": "Queued",
-   "status_at": "2026-12-12T05:30:28Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-12T05:30:18Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -54,8 +184,8 @@
    "city": "CHATTANOOGA",
    "zone": "301",
    "priority": "PRI 3",
-   "lat": 35.03892,
-   "lon": -85.360138,
+   "lat": 35.038946,
+   "lon": -85.360053,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -63,9 +193,9 @@
   {
    "id": "9862464",
    "sequence": "2026-12-16729",
-   "type": "MVC Unknown Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "type": "MVC Injuries",
+   "status": "On Scene",
+   "status_at": "2026-12-12T05:33:41Z",
    "created": "2026-12-12T05:29:34Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -84,7 +214,7 @@
    "lon": -85.263392,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9862462",
@@ -451,32 +581,6 @@
    "notable": false
   },
   {
-   "id": "9862402",
-   "sequence": "2026-12-16679",
-   "type": "Backup Fire Unit",
-   "status": "On Scene",
-   "status_at": "2026-12-12T04:46:56Z",
-   "created": "2026-12-12T04:40:14Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1208 KING ST",
-   "cross": "E 11TH ST/MARKET ST",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 2",
-   "lat": 35.040222,
-   "lon": -85.306332,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9862400",
    "sequence": "2026-12-16677",
    "type": "Well Being Check",
@@ -662,8 +766,8 @@
    "id": "9862234",
    "sequence": "2026-12-16554",
    "type": "Property",
-   "status": "On Scene",
-   "status_at": "2026-12-12T04:35:46Z",
+   "status": "Stacked",
+   "status_at": "2026-12-12T02:47:05Z",
    "created": "2026-12-12T02:45:50Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -681,7 +785,7 @@
    "lat": 35.029758,
    "lon": -85.266926,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
