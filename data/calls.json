@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-12T19:35:36+00:00",
+ "updated": "2026-12-12T19:40:40+00:00",
  "counts": {
-  "year": 391957,
-  "upstream_day": 639,
-  "day": 934,
+  "year": 391967,
+  "upstream_day": 649,
+  "day": 942,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 38,
  "incidents": [
+  {
+   "id": "9863675",
+   "sequence": "2026-12-17647",
+   "type": "MVC No Response",
+   "status": "Queued",
+   "status_at": "2026-12-12T19:40:04Z",
+   "created": "2026-12-12T19:39:06Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3639 HIXSON PIKE",
+   "cross": "INTERMONT RD/MANCHESTER DR",
+   "city": "CHATTANOOGA",
+   "zone": "A3 A",
+   "priority": "PRI 0",
+   "lat": 35.107792,
+   "lon": -85.272502,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9863670",
+   "sequence": "2026-12-17641",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-12T19:36:05Z",
+   "created": "2026-12-12T19:36:05Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "S HOLTZCLAW AVE / E 14TH ST",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "B5",
+   "priority": "PRI 3",
+   "lat": 35.029794,
+   "lon": -85.28769,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9863671",
+   "sequence": "2026-12-17642",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-12T19:36:05Z",
+   "created": "2026-12-12T19:36:05Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "S HOLTZCLAW AVE / E 14TH ST",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "504",
+   "priority": "PRI 2",
+   "lat": 35.029794,
+   "lon": -85.28769,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9863666",
    "sequence": "2026-12-17638",
@@ -64,8 +142,8 @@
    "id": "9863664",
    "sequence": "2026-12-17637",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-12T19:35:27Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-12T19:34:56Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -108,6 +186,32 @@
    "priority": "PRI 2",
    "lat": 34.988101,
    "lon": -85.205348,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9863663",
+   "sequence": "2026-12-17640",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-12T19:34:45Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "S HOLTZCLAW AVE / E 14TH ST",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.029794,
+   "lon": -85.28769,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -220,8 +324,8 @@
    "id": "9863653",
    "sequence": "2026-12-17630",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-12T19:38:30Z",
    "created": "2026-12-12T19:30:21Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -246,8 +350,8 @@
    "id": "9863652",
    "sequence": "2026-12-17633",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-12T19:32:34Z",
    "created": "2026-12-12T19:30:16Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -265,7 +369,7 @@
    "lat": 35.08164,
    "lon": -85.07314,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -321,37 +425,11 @@
    "notable": false
   },
   {
-   "id": "9863630",
-   "sequence": "2026-12-17608",
-   "type": "AFA Commercial",
-   "status": "On Scene",
-   "status_at": "2026-12-12T19:23:36Z",
-   "created": "2026-12-12T19:18:24Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5501 OLD HIXSON PIKE",
-   "cross": "LONGVIEW DR/HIXSON HOME PL",
-   "city": "CHATTANOOGA",
-   "zone": "1102",
-   "priority": "PRI 1",
-   "lat": 35.151576,
-   "lon": -85.224751,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9863627",
    "sequence": "2026-12-17613",
    "type": "Civil Matter",
-   "status": "Queued",
-   "status_at": "2026-12-12T19:21:04Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-12T19:17:23Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -454,8 +532,8 @@
    "id": "9863605",
    "sequence": "2026-12-17598",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-12T19:20:57Z",
+   "status": "Transporting",
+   "status_at": "2026-12-12T19:38:35Z",
    "created": "2026-12-12T19:10:36Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -628,32 +706,6 @@
    "priority": "PRI 3",
    "lat": 35.114806,
    "lon": -85.261685,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9863530",
-   "sequence": "2026-12-17544",
-   "type": "Police Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-12T19:18:42Z",
-   "created": "2026-12-12T18:38:30Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4829 COLLEGE DR E",
-   "cross": "TIMBERLAND TER/PIERSON DR",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE SOUTH",
-   "priority": "PRI 3",
-   "lat": 35.044675,
-   "lon": -85.0504,
    "units": 1,
    "stacked": false,
    "notable": false
