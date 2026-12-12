@@ -1,20 +1,72 @@
 {
- "updated": "2026-12-12T23:30:37+00:00",
+ "updated": "2026-12-12T23:35:36+00:00",
  "counts": {
   "year": 392199,
   "upstream_day": 881,
-  "day": 1225,
+  "day": 1232,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 33,
  "incidents": [
   {
-   "id": "9864073",
-   "sequence": "2026-12-17929",
-   "type": "EMS CALL",
+   "id": "9864081",
+   "sequence": "2026-12-17937",
+   "type": "Miscellaneous Complaint",
    "status": "Queued",
-   "status_at": "2026-12-12T23:29:01Z",
-   "created": "2026-12-12T23:29:01Z",
+   "status_at": "2026-12-12T23:35:05Z",
+   "created": "2026-12-12T23:33:42Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6642 RINGGOLD RD",
+   "cross": "I-75 NB @ EXIT 1A RAMP/CAMP JORDAN PKWY",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
+   "priority": "PRI 4",
+   "lat": 34.988215,
+   "lon": -85.201172,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9864079",
+   "sequence": "2026-12-17934",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-12T23:33:02Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1180 HIGHWAY 27 SB",
+   "cross": "EXIT MOUNTAIN CREEK RD OFF RAMP SB/EXIT DAYTON PIKE ON RAMP SB",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 3 A",
+   "priority": "PRI 3",
+   "lat": 35.181647,
+   "lon": -85.262974,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9864076",
+   "sequence": "2026-12-17932",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-12T23:31:52Z",
+   "created": "2026-12-12T23:31:48Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,65 +75,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "7151 - 7199 SHALLOWFORD RD",
-   "cross": "EXIT 5 ON RAMP SB/EXIT 5 ON RAMP NB",
+   "address": "1351 BROAD ST",
+   "cross": "W 13TH ST/W MAIN ST",
    "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 1",
-   "lat": 35.042845,
-   "lon": -85.156899,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9864074",
-   "sequence": "2026-12-17930",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-12T23:29:01Z",
-   "created": "2026-12-12T23:29:01Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7151 - 7199 SHALLOWFORD RD",
-   "cross": "EXIT 5 ON RAMP SB/EXIT 5 ON RAMP NB",
-   "city": "CHATTANOOGA",
-   "zone": "805",
-   "priority": "PRI 1",
-   "lat": 35.042845,
-   "lon": -85.156899,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9864072",
-   "sequence": "2026-12-17928",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-12T23:28:26Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7151 - 7199 SHALLOWFORD RD",
-   "cross": "EXIT 5 ON RAMP SB/EXIT 5 ON RAMP NB",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.042845,
-   "lon": -85.156899,
+   "zone": "A9",
+   "priority": "PRI 3",
+   "lat": 35.03889,
+   "lon": -85.31085,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -116,8 +116,8 @@
    "id": "9864070",
    "sequence": "2026-12-17924",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-12T23:31:25Z",
    "created": "2026-12-12T23:27:04Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -153,49 +153,23 @@
    "agency_types": [
     "EMS"
    ],
-   "address": "1 - 9 EXIT 5 ON RAMP SB",
-   "cross": "EXIT 5 OFF RAMP SB/INTERSTATE 75 SB",
+   "address": "7100 SHALLOWFORD RD",
+   "cross": "OVERNITE DR/EXIT 5 ON RAMP SB",
    "city": "CHATTANOOGA",
    "zone": "MEDIC 07 CH A",
    "priority": "PRI 1",
-   "lat": 35.04274,
-   "lon": -85.15699,
+   "lat": 35.04299,
+   "lon": -85.15729,
    "units": 1,
    "stacked": false,
    "notable": true
   },
   {
-   "id": "9864066",
-   "sequence": "2026-12-17925",
-   "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-12T23:27:09Z",
-   "created": "2026-12-12T23:27:02Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7150 - 7199 SHALLOWFORD RD",
-   "cross": "EXIT 5 ON RAMP SB/EXIT 5 ON RAMP NB",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 3",
-   "lat": 35.042862,
-   "lon": -85.156945,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9864067",
    "sequence": "2026-12-17922",
    "type": "MVC Injuries",
-   "status": "Stacked",
-   "status_at": "2026-12-12T23:27:04Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-12T23:26:54Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -205,65 +179,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1 - 9 EXIT 5 ON RAMP SB",
-   "cross": "EXIT 5 OFF RAMP SB/INTERSTATE 75 SB",
+   "address": "7100 SHALLOWFORD RD",
+   "cross": "OVERNITE DR/EXIT 5 ON RAMP SB",
    "city": "CHATTANOOGA",
    "zone": "C6",
    "priority": "PRI 1",
-   "lat": 35.04274,
-   "lon": -85.15699,
-   "units": 1,
-   "stacked": true,
-   "notable": true
-  },
-  {
-   "id": "9864063",
-   "sequence": "2026-12-17918",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-12T23:24:15Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "11750 DAYTON PIKE",
-   "cross": "DEPOT ST/OSAGE DR",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 12",
-   "priority": "PRI 3",
-   "lat": 35.295118,
-   "lon": -85.150367,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9864060",
-   "sequence": "2026-12-17916",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-12T23:30:15Z",
-   "created": "2026-12-12T23:22:40Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4523 TOMBEN LN",
-   "cross": "No Cross Street/HEISKELL DR",
-   "city": "CHATTANOOGA",
-   "zone": "601 A",
-   "priority": "PRI 3",
-   "lat": 35.081957,
-   "lon": -85.182798,
+   "lat": 35.04299,
+   "lon": -85.15729,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -428,8 +350,8 @@
    "id": "9864040",
    "sequence": "2026-12-17900",
    "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-12T23:19:42Z",
+   "status": "Stacked",
+   "status_at": "2026-12-12T23:08:29Z",
    "created": "2026-12-12T23:08:24Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -447,7 +369,7 @@
    "lat": 35.084553,
    "lon": -85.063558,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -506,8 +428,8 @@
    "id": "9864025",
    "sequence": "2026-12-17891",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-12T23:08:46Z",
+   "status": "Transporting",
+   "status_at": "2026-12-12T23:30:56Z",
    "created": "2026-12-12T22:58:55Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -558,8 +480,8 @@
    "id": "9864019",
    "sequence": "2026-12-17885",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-12T23:22:56Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-12T23:33:08Z",
    "created": "2026-12-12T22:52:02Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
