@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T15:40:38+00:00",
+ "updated": "2026-12-12T15:45:40+00:00",
  "counts": {
   "year": 391684,
   "upstream_day": 366,
-  "day": 536,
+  "day": 539,
   "day_basis": "midnight"
  },
  "raw_rows": 12,
@@ -12,8 +12,8 @@
    "id": "9863144",
    "sequence": "2026-12-17241",
    "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-12T15:39:58Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-12T15:39:54Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -30,6 +30,32 @@
    "priority": "PRI 3",
    "lat": 35.025872,
    "lon": -85.158463,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9863135",
+   "sequence": "2026-12-17244",
+   "type": "Auto Broken Down",
+   "status": "Queued",
+   "status_at": "2026-12-12T15:42:07Z",
+   "created": "2026-12-12T15:38:00Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1330 - 1560 INTERSTATE 75 SB",
+   "cross": "EXIT 11 OFF RAMP SB/INTERSTATE 75 NB",
+   "city": "HAMILTON COUNTY",
+   "zone": "C9",
+   "priority": "PRI 4",
+   "lat": 35.105442,
+   "lon": -85.051764,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +90,8 @@
    "id": "9863107",
    "sequence": "2026-12-17214",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-12T15:38:49Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-12T15:42:42Z",
    "created": "2026-12-12T15:19:23Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -113,32 +139,6 @@
    "notable": false
   },
   {
-   "id": "9863089",
-   "sequence": "2026-12-17202",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-12T15:12:42Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "500 INTERSTATE 75 NB",
-   "cross": "EXIT INTERSTATE 75 OFF RAMP NB/EXIT 5 OFF RAMP NB",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 3",
-   "lat": 35.03575,
-   "lon": -85.16302,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9863022",
    "sequence": "2026-12-17140",
    "type": "EMS CALL",
@@ -168,8 +168,8 @@
    "id": "9863009",
    "sequence": "2026-12-17128",
    "type": "Well Being Check",
-   "status": "Stacked",
-   "status_at": "2026-12-12T14:24:56Z",
+   "status": "On Scene",
+   "status_at": "2026-12-12T14:35:42Z",
    "created": "2026-12-12T14:23:45Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -187,7 +187,7 @@
    "lat": 35.039694,
    "lon": -85.138488,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
