@@ -1,17 +1,69 @@
 {
- "updated": "2026-12-12T19:40:40+00:00",
+ "updated": "2026-12-12T19:45:36+00:00",
  "counts": {
   "year": 391967,
   "upstream_day": 649,
-  "day": 942,
+  "day": 945,
   "day_basis": "midnight"
  },
  "raw_rows": 38,
  "incidents": [
   {
+   "id": "9863680",
+   "sequence": "2026-12-17650",
+   "type": "Aggressive Animal",
+   "status": "Queued",
+   "status_at": "2026-12-12T19:43:58Z",
+   "created": "2026-12-12T19:43:10Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7041 MAPLEWOOD LN",
+   "cross": "ALFORD HILL DR/OLD WAUHATCHIE PIKE",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 1 H",
+   "priority": "PRI 2",
+   "lat": 35.020415,
+   "lon": -85.353434,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9863681",
+   "sequence": "2026-12-17649",
+   "type": "Shoplifter",
+   "status": "Queued",
+   "status_at": "2026-12-12T19:43:34Z",
+   "created": "2026-12-12T19:42:42Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5764 HIGHWAY 153",
+   "cross": "CARMACK RD/GWYN RD",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 4",
+   "lat": 35.152975,
+   "lon": -85.24562,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9863675",
    "sequence": "2026-12-17647",
-   "type": "MVC No Response",
+   "type": "MVC No Injuries",
    "status": "Queued",
    "status_at": "2026-12-12T19:40:04Z",
    "created": "2026-12-12T19:39:06Z",
@@ -27,7 +79,7 @@
    "cross": "INTERMONT RD/MANCHESTER DR",
    "city": "CHATTANOOGA",
    "zone": "A3 A",
-   "priority": "PRI 0",
+   "priority": "PRI 3",
    "lat": 35.107792,
    "lon": -85.272502,
    "units": 1,
@@ -38,8 +90,8 @@
    "id": "9863670",
    "sequence": "2026-12-17641",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-12T19:36:05Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-12T19:36:05Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -142,8 +194,8 @@
    "id": "9863664",
    "sequence": "2026-12-17637",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-12T19:44:21Z",
    "created": "2026-12-12T19:34:56Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -212,32 +264,6 @@
    "priority": "PRI 1",
    "lat": 35.029794,
    "lon": -85.28769,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9863660",
-   "sequence": "2026-12-17636",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-12T19:35:20Z",
-   "created": "2026-12-12T19:33:57Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "100 MOCCASIN BEND RD",
-   "cross": "No Cross Street/HAMM RD",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 3",
-   "lat": 35.025706,
-   "lon": -85.335431,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -455,7 +481,7 @@
    "sequence": "2026-12-17602",
    "type": "Police Assist Citizen",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-12T19:43:20Z",
    "created": "2026-12-12T19:12:28Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -506,8 +532,8 @@
    "id": "9863606",
    "sequence": "2026-12-17596",
    "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-12T19:22:51Z",
+   "status": "Transporting",
+   "status_at": "2026-12-12T19:41:54Z",
    "created": "2026-12-12T19:10:59Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -636,8 +662,8 @@
    "id": "9863542",
    "sequence": "2026-12-17556",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-12T19:18:40Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-12T19:43:27Z",
    "created": "2026-12-12T18:45:13Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -813,32 +839,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9863437",
-   "sequence": "2026-12-17469",
-   "type": "Missing Juv Not 21",
-   "status": "Enroute",
-   "status_at": "2026-12-12T18:08:20Z",
-   "created": "2026-12-12T17:55:25Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9122 INTEGRA HILLS LN",
-   "cross": "No Cross Street/KELLOGG CREEK TRL",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 1",
-   "lat": 35.069318,
-   "lon": -85.074354,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9863400",
