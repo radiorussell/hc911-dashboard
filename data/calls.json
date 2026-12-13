@@ -1,35 +1,87 @@
 {
- "updated": "2026-12-13T07:30:37+00:00",
+ "updated": "2026-12-13T07:35:36+00:00",
  "counts": {
   "year": 392528,
   "upstream_day": 73,
-  "day": 110,
+  "day": 114,
   "day_basis": "midnight"
  },
- "raw_rows": 20,
+ "raw_rows": 18,
  "incidents": [
   {
-   "id": "9864715",
-   "sequence": "2026-12-18381",
-   "type": "Backup Other Agency",
+   "id": "9864720",
+   "sequence": "2026-12-18385",
+   "type": "Well Being Check",
    "status": "Enroute",
    "status_at": null,
-   "created": "2026-12-13T07:29:12Z",
-   "jurisdiction": "Chattanooga PD",
+   "created": "2026-12-13T07:32:01Z",
+   "jurisdiction": "Hamilton Co SO",
    "agencies": [
-    "Chattanooga PD"
+    "Hamilton Co SO"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "1912 E 32ND ST",
-   "cross": "S ORCHARD KNOB AVE/2ND AVE",
+   "address": "8326 STANDIFER GAP RD",
+   "cross": "HOPE VALLEY TRL/MAPLEWOOD DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 1",
+   "priority": "PRI 3",
+   "lat": 35.03252,
+   "lon": -85.106204,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9864718",
+   "sequence": "2026-12-18383",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-13T07:31:27Z",
+   "created": "2026-12-13T07:31:27Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2207 TETON TRL",
+   "cross": "No Cross Street/SHALLOWFORD RD",
    "city": "CHATTANOOGA",
-   "zone": "B7A",
-   "priority": "PRI 2",
-   "lat": 35.00727,
-   "lon": -85.289022,
+   "zone": "801 A",
+   "priority": "PRI 1",
+   "lat": 35.049261,
+   "lon": -85.177149,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9864717",
+   "sequence": "2026-12-18382",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-13T07:31:27Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2207 TETON TRL",
+   "cross": "No Cross Street/SHALLOWFORD RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.049261,
+   "lon": -85.177149,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -116,8 +168,8 @@
    "id": "9864704",
    "sequence": "2026-12-18374",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-13T07:30:43Z",
    "created": "2026-12-13T07:22:31Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -165,32 +217,6 @@
    "notable": false
   },
   {
-   "id": "9864700",
-   "sequence": "2026-12-18369",
-   "type": "Carbon Monoxide Alarm",
-   "status": "On Scene",
-   "status_at": "2026-12-13T07:23:24Z",
-   "created": "2026-12-13T07:15:50Z",
-   "jurisdiction": "Red Bank FD",
-   "agencies": [
-    "Red Bank FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "102 GADD RD",
-   "cross": "DAYTON BLVD/CHERYL LN",
-   "city": "RED BANK",
-   "zone": "RED BANK FD 2",
-   "priority": "PRI 1",
-   "lat": 35.14593,
-   "lon": -85.273193,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9864699",
    "sequence": "2026-12-18370",
    "type": "Well Being Check",
@@ -215,32 +241,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9864698",
-   "sequence": "2026-12-18368",
-   "type": "Shots Fired",
-   "status": "On Scene",
-   "status_at": "2026-12-13T07:17:54Z",
-   "created": "2026-12-13T07:11:50Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "SIGNAL MOUNTAIN RD / MOUNTAIN CREEK RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 1",
-   "lat": 35.098362,
-   "lon": -85.327969,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9864692",
@@ -290,58 +290,6 @@
    "priority": "PRI 3",
    "lat": 34.99885,
    "lon": -85.218952,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9864670",
-   "sequence": "2026-12-18347",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-13T07:06:56Z",
-   "created": "2026-12-13T06:28:54Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1409 ARMOUR ST",
-   "cross": "No Cross Street/OAKDALE AVE",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 34.998427,
-   "lon": -85.23746,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9864659",
-   "sequence": "2026-12-18338",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-13T06:47:04Z",
-   "created": "2026-12-13T06:15:48Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2811 S HAWTHORNE ST",
-   "cross": "E 28TH ST/BROWN ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.012519,
-   "lon": -85.288853,
    "units": 1,
    "stacked": false,
    "notable": false
