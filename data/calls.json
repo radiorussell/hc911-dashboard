@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-13T23:10:37+00:00",
+ "updated": "2026-12-13T23:15:38+00:00",
  "counts": {
   "year": 393151,
   "upstream_day": 694,
-  "day": 934,
+  "day": 938,
   "day_basis": "midnight"
  },
- "raw_rows": 21,
+ "raw_rows": 20,
  "incidents": [
+  {
+   "id": "9865914",
+   "sequence": "2026-12-19209",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-13T23:15:27Z",
+   "created": "2026-12-13T23:14:49Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "809 HAMILTON AVE",
+   "cross": "PEAK ST/MARYLAND ST",
+   "city": "CHATTANOOGA",
+   "zone": "A4 A",
+   "priority": "PRI 3",
+   "lat": 35.07267,
+   "lon": -85.30808,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9865913",
+   "sequence": "2026-12-19208",
+   "type": "Supplemental Reports",
+   "status": "Queued",
+   "status_at": "2026-12-13T23:14:22Z",
+   "created": "2026-12-13T23:14:22Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1829 CLIFT ELDRIDGE RD",
+   "cross": "HIXSON PIKE/CLIFT ELDRIDGE LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 6",
+   "priority": "PRI 4",
+   "lat": 35.265745,
+   "lon": -85.116665,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9865907",
    "sequence": "2026-12-19205",
@@ -35,37 +87,11 @@
    "notable": false
   },
   {
-   "id": "9865908",
-   "sequence": "2026-12-19204",
-   "type": "Auto Broken Down",
-   "status": "Enroute",
-   "status_at": "2026-12-13T23:09:21Z",
-   "created": "2026-12-13T23:09:21Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8000 HIGHWAY 58",
-   "cross": "HARRISON BAY RD/BAY CREST LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 5",
-   "priority": "PRI 4",
-   "lat": 35.155557,
-   "lon": -85.103628,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9865904",
    "sequence": "2026-12-19203",
    "type": "Miscellaneous Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-13T23:08:05Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-13T23:08:05Z",
    "jurisdiction": "Signal Mountain PD",
    "agencies": [
@@ -82,32 +108,6 @@
    "priority": "PRI 4",
    "lat": 35.128671,
    "lon": -85.344552,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9865903",
-   "sequence": "2026-12-19201",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-13T23:07:57Z",
-   "created": "2026-12-13T23:07:57Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2020 GUNBARREL RD",
-   "cross": "GOODWIN RD/LANDRESS DR",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 3",
-   "lat": 35.030081,
-   "lon": -85.153146,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -134,6 +134,32 @@
    "priority": "PRI 2",
    "lat": 35.210813,
    "lon": -85.205847,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9865893",
+   "sequence": "2026-12-19198",
+   "type": "Well Being Check",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-13T23:06:14Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1829 CLIFT ELDRIDGE RD",
+   "cross": "HIXSON PIKE/CLIFT ELDRIDGE LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 6",
+   "priority": "PRI 3",
+   "lat": 35.265745,
+   "lon": -85.116665,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -168,8 +194,8 @@
    "id": "9865894",
    "sequence": "2026-12-19196",
    "type": "Missing Juv Not 21",
-   "status": "Queued",
-   "status_at": "2026-12-13T23:04:36Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-13T23:04:08Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -189,32 +215,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9865892",
-   "sequence": "2026-12-19193",
-   "type": "Alarm Distress",
-   "status": "On Scene",
-   "status_at": "2026-12-13T23:06:32Z",
-   "created": "2026-12-13T23:03:22Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4150 MONROE ST",
-   "cross": "E RIDGE AVE/No Cross Street",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 2",
-   "lat": 34.996384,
-   "lon": -85.244758,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9865891",
@@ -295,37 +295,11 @@
    "notable": false
   },
   {
-   "id": "9865876",
-   "sequence": "2026-12-19181",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-13T22:54:59Z",
-   "created": "2026-12-13T22:54:59Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5310 CLEMONS RD",
-   "cross": "MCBRIEN RD/No Cross Street",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 1",
-   "priority": "PRI 2",
-   "lat": 34.992245,
-   "lon": -85.235222,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9865875",
    "sequence": "2026-12-19180",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-13T23:07:50Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-13T23:14:25Z",
    "created": "2026-12-13T22:54:35Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -402,8 +376,8 @@
    "id": "9865830",
    "sequence": "2026-12-19154",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-13T22:59:40Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-13T23:12:56Z",
    "created": "2026-12-13T22:33:09Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
