@@ -1,13 +1,169 @@
 {
- "updated": "2026-12-13T19:10:49+00:00",
+ "updated": "2026-12-13T19:15:44+00:00",
  "counts": {
   "year": 392929,
   "upstream_day": 472,
-  "day": 645,
+  "day": 653,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 23,
  "incidents": [
+  {
+   "id": "9865509",
+   "sequence": "2026-12-18924",
+   "type": "Fire Out With (SIA)",
+   "status": "Enroute",
+   "status_at": "2026-12-13T19:14:05Z",
+   "created": "2026-12-13T19:14:05Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4910 SWINYAR DR",
+   "cross": "FOUR CORNERS PL/MESSINGER LN",
+   "city": "COLLEGEDALE",
+   "zone": "TRI-COMM FD 1-4 CO B",
+   "priority": "PRI 3",
+   "lat": 35.060281,
+   "lon": -85.070921,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9865508",
+   "sequence": "2026-12-18923",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-13T19:13:49Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "751 RUNYAN DR",
+   "cross": "MUNDY ST/N RUNYAN DR",
+   "city": "CHATTANOOGA",
+   "zone": "1701 A",
+   "priority": "PRI 2",
+   "lat": 35.100128,
+   "lon": -85.323101,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9865507",
+   "sequence": "2026-12-18922",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-13T19:13:49Z",
+   "created": "2026-12-13T19:13:49Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "751 RUNYAN DR",
+   "cross": "MUNDY ST/N RUNYAN DR",
+   "city": "CHATTANOOGA",
+   "zone": "A5",
+   "priority": "PRI 3",
+   "lat": 35.100128,
+   "lon": -85.323101,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9865506",
+   "sequence": "2026-12-18921",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-13T19:13:27Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "751 RUNYAN DR",
+   "cross": "MUNDY ST/N RUNYAN DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 06 CH A",
+   "priority": "PRI 1",
+   "lat": 35.100128,
+   "lon": -85.323101,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9865504",
+   "sequence": "2026-12-18919",
+   "type": "MVC Injuries",
+   "status": "On Scene",
+   "status_at": "2026-12-13T19:12:51Z",
+   "created": "2026-12-13T19:10:56Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "RINGGOLD RD / MCDONALD RD",
+   "cross": "",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 2",
+   "priority": "PRI 1",
+   "lat": 34.989509,
+   "lon": -85.206797,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9865503",
+   "sequence": "2026-12-18918",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-13T19:10:56Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "RINGGOLD RD / MCDONALD RD",
+   "cross": "",
+   "city": "EAST RIDGE",
+   "zone": "MEDIC 16 ER",
+   "priority": "PRI 1",
+   "lat": 34.989509,
+   "lon": -85.206797,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9865501",
    "sequence": "2026-12-18916",
@@ -63,7 +219,7 @@
   {
    "id": "9865494",
    "sequence": "2026-12-18911",
-   "type": "MVC Unknown Injuries",
+   "type": "MVC Injuries",
    "status": "Enroute",
    "status_at": "2026-12-13T19:08:53Z",
    "created": "2026-12-13T19:08:53Z",
@@ -84,14 +240,14 @@
    "lon": -85.206797,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9865492",
    "sequence": "2026-12-18912",
    "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-13T19:08:54Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-13T19:08:31Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -134,32 +290,6 @@
    "priority": "PRI 1",
    "lat": 34.989899,
    "lon": -85.20833,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9865490",
-   "sequence": "2026-12-18909",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-13T19:07:30Z",
-   "created": "2026-12-13T19:06:44Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8920 STANDIFER GAP RD",
-   "cross": "SHENANDOAH DR/STANDIFER HILLS DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 1",
-   "priority": "PRI 3",
-   "lat": 35.021542,
-   "lon": -85.098626,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -376,8 +506,8 @@
    "id": "9865400",
    "sequence": "2026-12-18855",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-13T18:46:08Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-13T19:12:36Z",
    "created": "2026-12-13T18:12:14Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
