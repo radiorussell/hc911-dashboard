@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-13T02:00:36+00:00",
+ "updated": "2026-12-13T02:05:37+00:00",
  "counts": {
   "year": 392321,
   "upstream_day": 0,
-  "day": 1374,
+  "day": 1389,
   "day_basis": "midnight"
  },
- "raw_rows": 21,
+ "raw_rows": 19,
  "incidents": [
+  {
+   "id": "9864321",
+   "sequence": "2026-12-18094",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-13T02:05:12Z",
+   "created": "2026-12-13T02:05:12Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1535 FARMHOUSE TRL",
+   "cross": "COBBLER CT/HONEYCOMB LN",
+   "city": "CHATTANOOGA",
+   "zone": "2101",
+   "priority": "PRI 3",
+   "lat": 35.009511,
+   "lon": -85.145957,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9864320",
+   "sequence": "2026-12-18093",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-13T02:05:12Z",
+   "created": "2026-12-13T02:04:30Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1535 FARMHOUSE TRL",
+   "cross": "COBBLER CT/HONEYCOMB LN",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 2",
+   "lat": 35.009511,
+   "lon": -85.145957,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9864300",
    "sequence": "2026-12-18079",
    "type": "Unknown Trouble",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-13T02:01:14Z",
    "created": "2026-12-13T01:55:06Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -30,32 +82,6 @@
    "priority": "PRI 1",
    "lat": 35.024883,
    "lon": -85.178406,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9864272",
-   "sequence": "2026-12-18060",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-13T01:54:11Z",
-   "created": "2026-12-13T01:33:52Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3636 RINGGOLD RD",
-   "cross": "S GERMANTOWN RD/BALES AVE",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 3",
-   "lat": 35.001504,
-   "lon": -85.260055,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -82,32 +108,6 @@
    "priority": "PRI 3",
    "lat": 35.087706,
    "lon": -85.071057,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9864252",
-   "sequence": "2026-12-18047",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-13T01:25:36Z",
-   "created": "2026-12-13T01:25:36Z",
-   "jurisdiction": "Soddy Daisy FD",
-   "agencies": [
-    "Soddy Daisy FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "701 SEQUOYAH RD",
-   "cross": "SUNSET VALLEY DR/W RIDGE TRAIL RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY FD 1",
-   "priority": "PRI 1",
-   "lat": 35.233251,
-   "lon": -85.174425,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -142,8 +142,8 @@
    "id": "9864249",
    "sequence": "2026-12-18045",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-13T01:34:17Z",
+   "status": "Transporting",
+   "status_at": "2026-12-13T02:04:41Z",
    "created": "2026-12-13T01:24:59Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -191,63 +191,11 @@
    "notable": false
   },
   {
-   "id": "9864245",
-   "sequence": "2026-12-18042",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-13T01:23:49Z",
-   "created": "2026-12-13T01:23:49Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "205 BROAD ST",
-   "cross": "W AQUARIUM WAY/W 3RD ST",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 3",
-   "lat": 35.054227,
-   "lon": -85.311035,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9864246",
-   "sequence": "2026-12-18043",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-13T01:23:49Z",
-   "created": "2026-12-13T01:23:49Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "205 BROAD ST",
-   "cross": "W AQUARIUM WAY/W 3RD ST",
-   "city": "CHATTANOOGA",
-   "zone": "101 B",
-   "priority": "PRI 2",
-   "lat": 35.054227,
-   "lon": -85.311035,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9864243",
    "sequence": "2026-12-18041",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-13T01:34:30Z",
+   "status": "Transporting",
+   "status_at": "2026-12-13T02:01:44Z",
    "created": "2026-12-13T01:22:51Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
