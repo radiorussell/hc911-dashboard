@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-13T02:55:37+00:00",
+ "updated": "2026-12-13T03:00:38+00:00",
  "counts": {
-  "year": 392360,
+  "year": 392364,
   "upstream_day": 0,
-  "day": 1445,
+  "day": 1450,
   "day_basis": "midnight"
  },
- "raw_rows": 21,
+ "raw_rows": 20,
  "incidents": [
+  {
+   "id": "9864403",
+   "sequence": "2026-12-18155",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-13T02:59:29Z",
+   "created": "2026-12-13T02:58:46Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "17 W BELL AVE",
+   "cross": "N MARKET ST/SPEARS AVE",
+   "city": "CHATTANOOGA",
+   "zone": "A4 A",
+   "priority": "PRI 3",
+   "lat": 35.068709,
+   "lon": -85.309334,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9864401",
+   "sequence": "2026-12-18152",
+   "type": "Theft",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-13T02:57:57Z",
+   "jurisdiction": "Red Bank PD",
+   "agencies": [
+    "Red Bank PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "101 JOYCE AVE",
+   "cross": "DAYTON BLVD/THELMA ST",
+   "city": "RED BANK",
+   "zone": "RED BANK 1",
+   "priority": "PRI 4",
+   "lat": 35.131018,
+   "lon": -85.282127,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9864397",
    "sequence": "2026-12-18150",
@@ -30,32 +82,6 @@
    "priority": "PRI 2",
    "lat": 35.015481,
    "lon": -85.26247,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9864395",
-   "sequence": "2026-12-18149",
-   "type": "Noise Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-13T02:52:25Z",
-   "created": "2026-12-13T02:50:44Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "E 32ND ST / CLIO AVE",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "B7A",
-   "priority": "PRI 3",
-   "lat": 35.007741,
-   "lon": -85.292192,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -194,8 +220,8 @@
    "id": "9864356",
    "sequence": "2026-12-18119",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-13T02:42:20Z",
+   "status": "Transporting",
+   "status_at": "2026-12-13T02:58:49Z",
    "created": "2026-12-13T02:25:35Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -220,8 +246,8 @@
    "id": "9864355",
    "sequence": "2026-12-18117",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-13T02:45:32Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-13T02:56:16Z",
    "created": "2026-12-13T02:24:23Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -269,37 +295,11 @@
    "notable": false
   },
   {
-   "id": "9864350",
-   "sequence": "2026-12-18113",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-13T02:21:36Z",
-   "created": "2026-12-13T02:21:36Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "100 - 198 RIVERSIDE DR",
-   "cross": "N MARKET ST/E AQUARIUM WAY",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 3",
-   "lat": 35.056218,
-   "lon": -85.307687,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9864343",
    "sequence": "2026-12-18112",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Transporting",
+   "status_at": "2026-12-13T02:56:47Z",
    "created": "2026-12-13T02:20:40Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -368,32 +368,6 @@
    "priority": "PRI 3",
    "lat": 35.046753,
    "lon": -85.286955,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9864325",
-   "sequence": "2026-12-18097",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-13T02:08:26Z",
-   "created": "2026-12-13T02:08:26Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "9420 E BRAINERD RD",
-   "cross": "ROLLING RIDGE DR/RAINTREE LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 5-3 HC",
-   "priority": "PRI 2",
-   "lat": 35.000132,
-   "lon": -85.111043,
    "units": 1,
    "stacked": false,
    "notable": false
