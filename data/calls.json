@@ -1,35 +1,87 @@
 {
- "updated": "2026-12-13T03:15:38+00:00",
+ "updated": "2026-12-13T03:20:42+00:00",
  "counts": {
-  "year": 392368,
+  "year": 392379,
   "upstream_day": 0,
-  "day": 1467,
+  "day": 1473,
   "day_basis": "midnight"
  },
- "raw_rows": 28,
+ "raw_rows": 26,
  "incidents": [
   {
-   "id": "9864428",
-   "sequence": "2026-12-18171",
-   "type": "Unknown 911",
+   "id": "9864435",
+   "sequence": "2026-12-18177",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-13T03:14:49Z",
-   "created": "2026-12-13T03:14:46Z",
-   "jurisdiction": "Chattanooga PD",
+   "status_at": "2026-12-13T03:18:59Z",
+   "created": "2026-12-13T03:18:59Z",
+   "jurisdiction": "East Ridge PD",
    "agencies": [
-    "Chattanooga PD"
+    "East Ridge PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "208 MAPLEWOOD AVE",
-   "cross": "OLD MISSION RD/PINELAWN AVE",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
+   "address": "4808 MARYLAND DR",
+   "cross": "PYRON LN/ASTOR LN",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
    "priority": "PRI 3",
-   "lat": 35.013124,
-   "lon": -85.213848,
+   "lat": 35.000286,
+   "lon": -85.236865,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9864436",
+   "sequence": "2026-12-18178",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-13T03:18:59Z",
+   "created": "2026-12-13T03:18:59Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4808 MARYLAND DR",
+   "cross": "PYRON LN/ASTOR LN",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 1",
+   "priority": "PRI 1",
+   "lat": 35.000286,
+   "lon": -85.236865,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9864434",
+   "sequence": "2026-12-18176",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-13T03:18:20Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "4808 MARYLAND DR",
+   "cross": "PYRON LN/ASTOR LN",
+   "city": "EAST RIDGE",
+   "zone": "MEDIC 16 ER",
+   "priority": "PRI 1",
+   "lat": 35.000286,
+   "lon": -85.236865,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +90,8 @@
    "id": "9864427",
    "sequence": "2026-12-18172",
    "type": "Fire Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-13T03:14:57Z",
+   "status": "On Scene",
+   "status_at": "2026-12-13T03:20:02Z",
    "created": "2026-12-13T03:14:06Z",
    "jurisdiction": "East Ridge FD",
    "agencies": [
@@ -61,37 +113,11 @@
    "notable": true
   },
   {
-   "id": "9864426",
-   "sequence": "2026-12-18170",
-   "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-13T03:14:00Z",
-   "created": "2026-12-13T03:13:47Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5579 HIGHWAY 153",
-   "cross": "O HENRY DR/WINDING LN",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 3",
-   "lat": 35.146073,
-   "lon": -85.252215,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9864421",
    "sequence": "2026-12-18169",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-13T03:12:09Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-13T03:11:43Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -195,7 +221,7 @@
    "sequence": "2026-12-18166",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-13T03:16:26Z",
    "created": "2026-12-13T03:05:07Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -246,8 +272,8 @@
    "id": "9864408",
    "sequence": "2026-12-18161",
    "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-13T03:04:34Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-13T03:02:48Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -264,32 +290,6 @@
    "priority": "PRI 3",
    "lat": 35.081426,
    "lon": -85.263454,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9864410",
-   "sequence": "2026-12-18160",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-13T03:02:24Z",
-   "created": "2026-12-13T03:02:24Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6519 RINGGOLD RD",
-   "cross": "MACK SMITH RD/MCDONALD RD",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 2",
-   "priority": "PRI 2",
-   "lat": 34.990478,
-   "lon": -85.206593,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -316,32 +316,6 @@
    "priority": "PRI 3",
    "lat": 35.038274,
    "lon": -85.307012,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9864407",
-   "sequence": "2026-12-18159",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-13T03:09:18Z",
-   "created": "2026-12-13T03:01:24Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6519 RINGGOLD RD",
-   "cross": "MACK SMITH RD/MCDONALD RD",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 34.990478,
-   "lon": -85.206593,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -403,7 +377,7 @@
    "sequence": "2026-12-18152",
    "type": "Theft",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-13T03:17:00Z",
    "created": "2026-12-13T02:57:57Z",
    "jurisdiction": "Red Bank PD",
    "agencies": [
@@ -500,32 +474,6 @@
    "lon": -85.290797,
    "units": 1,
    "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9864352",
-   "sequence": "2026-12-18115",
-   "type": "Deceptive Practice",
-   "status": "Stacked",
-   "status_at": "2026-12-13T02:23:34Z",
-   "created": "2026-12-13T02:22:40Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1118 MOSS DR",
-   "cross": "MOSS ST/HOYT ST",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 4",
-   "lat": 35.04333,
-   "lon": -85.242612,
-   "units": 1,
-   "stacked": true,
    "notable": false
   },
   {
