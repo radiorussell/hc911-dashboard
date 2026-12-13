@@ -1,18 +1,148 @@
 {
- "updated": "2026-12-13T01:15:40+00:00",
+ "updated": "2026-12-13T01:20:37+00:00",
  "counts": {
-  "year": 392281,
+  "year": 392287,
   "upstream_day": 0,
-  "day": 1327,
+  "day": 1333,
   "day_basis": "midnight"
  },
- "raw_rows": 20,
+ "raw_rows": 24,
  "incidents": [
+  {
+   "id": "9864239",
+   "sequence": "2026-12-18038",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-13T01:20:34Z",
+   "created": "2026-12-13T01:20:14Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3469 BRAINERD RD",
+   "cross": "ROSEMONT DR/BELLFLOWER CIR",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
+   "priority": "PRI 3",
+   "lat": 35.02606,
+   "lon": -85.24944,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9864237",
+   "sequence": "2026-12-18036",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": "2026-12-13T01:19:54Z",
+   "created": "2026-12-13T01:19:02Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7328 SHALLOWFORD RD",
+   "cross": "LIFESTYLE WAY/GUNBARREL RD",
+   "city": "CHATTANOOGA",
+   "zone": "C7",
+   "priority": "PRI 1",
+   "lat": 35.040341,
+   "lon": -85.151384,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9864238",
+   "sequence": "2026-12-18037",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-13T01:19:02Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7328 SHALLOWFORD RD",
+   "cross": "LIFESTYLE WAY/GUNBARREL RD",
+   "city": "CHATTANOOGA",
+   "zone": "802 B",
+   "priority": "PRI 1",
+   "lat": 35.040341,
+   "lon": -85.151384,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9864235",
+   "sequence": "2026-12-18035",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-13T01:18:45Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7328 SHALLOWFORD RD",
+   "cross": "LIFESTYLE WAY/GUNBARREL RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.040341,
+   "lon": -85.151384,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9864234",
+   "sequence": "2026-12-18034",
+   "type": "Unknown 911",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-13T01:16:51Z",
+   "jurisdiction": "Signal Mountain PD",
+   "agencies": [
+    "Signal Mountain PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "402 N PALISADES DR",
+   "cross": "ARROW DR/E BROW RD",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN 2 A",
+   "priority": "PRI 3",
+   "lat": 35.122523,
+   "lon": -85.329686,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9864232",
    "sequence": "2026-12-18032",
-   "type": "MVC Unknown Injuries",
-   "status": "Queued",
+   "type": "MVC No Injuries",
+   "status": "Stacked",
    "status_at": "2026-12-13T01:14:45Z",
    "created": "2026-12-13T01:14:40Z",
    "jurisdiction": "Chattanooga PD",
@@ -27,11 +157,11 @@
    "cross": "",
    "city": "CHATTANOOGA",
    "zone": "C8",
-   "priority": "PRI 1",
+   "priority": "PRI 3",
    "lat": 35.012301,
    "lon": -85.150645,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -160,32 +290,6 @@
    "priority": "PRI 3",
    "lat": 35.138778,
    "lon": -85.247194,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9864155",
-   "sequence": "2026-12-17988",
-   "type": "AFA Commercial",
-   "status": "On Scene",
-   "status_at": "2026-12-13T00:35:04Z",
-   "created": "2026-12-13T00:29:27Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1612 GUNBARREL RD",
-   "cross": "APPLEGATE LN/ZIEGLER RD",
-   "city": "CHATTANOOGA",
-   "zone": "2101",
-   "priority": "PRI 1",
-   "lat": 35.018893,
-   "lon": -85.160642,
    "units": 1,
    "stacked": false,
    "notable": false
