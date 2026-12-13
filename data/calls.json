@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-13T21:45:37+00:00",
+ "updated": "2026-12-13T21:50:37+00:00",
  "counts": {
-  "year": 393072,
-  "upstream_day": 615,
-  "day": 829,
+  "year": 393085,
+  "upstream_day": 628,
+  "day": 834,
   "day_basis": "midnight"
  },
- "raw_rows": 32,
+ "raw_rows": 24,
  "incidents": [
+  {
+   "id": "9865760",
+   "sequence": "2026-12-19105",
+   "type": "Intoxicated Person",
+   "status": "Queued",
+   "status_at": "2026-12-13T21:46:51Z",
+   "created": "2026-12-13T21:46:51Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "950 SPRING CREEK RD",
+   "cross": "N MACK SMITH RD/PECK DR",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
+   "priority": "PRI 2",
+   "lat": 34.998221,
+   "lon": -85.217317,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9865751",
    "sequence": "2026-12-19100",
@@ -90,8 +116,8 @@
    "id": "9865742",
    "sequence": "2026-12-19094",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-13T21:50:30Z",
    "created": "2026-12-13T21:38:03Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -116,8 +142,8 @@
    "id": "9865738",
    "sequence": "2026-12-19096",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-13T21:48:51Z",
    "created": "2026-12-13T21:37:47Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -142,8 +168,8 @@
    "id": "9865739",
    "sequence": "2026-12-19091",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-13T21:48:25Z",
    "created": "2026-12-13T21:37:37Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -194,8 +220,8 @@
    "id": "9865737",
    "sequence": "2026-12-19090",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-13T21:47:02Z",
    "created": "2026-12-13T21:37:23Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -212,32 +238,6 @@
    "priority": "PRI 1",
    "lat": 35.013556,
    "lon": -85.195872,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9865735",
-   "sequence": "2026-12-19088",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-13T21:44:39Z",
-   "created": "2026-12-13T21:35:51Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "12627 HIGHWAY 58",
-   "cross": "MAGGIE LN/HIGHWAY 60",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 4",
-   "priority": "PRI 1",
-   "lat": 35.295163,
-   "lon": -84.966451,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -269,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9865733",
-   "sequence": "2026-12-19085",
-   "type": "Backup Fire Unit",
-   "status": "On Scene",
-   "status_at": "2026-12-13T21:40:55Z",
-   "created": "2026-12-13T21:35:39Z",
-   "jurisdiction": "Signal Mountain PD",
-   "agencies": [
-    "Signal Mountain PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "820 - 898 SKYLINE PARK DR",
-   "cross": "CHALET CIR/MURRELL RD",
-   "city": "SIGNAL MOUNTAIN",
-   "zone": "SIGNAL MOUNTAIN 1",
-   "priority": "PRI 2",
-   "lat": 35.149681,
-   "lon": -85.326038,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9865732",
    "sequence": "2026-12-19086",
    "type": "EMS CALL",
@@ -321,37 +295,11 @@
    "notable": false
   },
   {
-   "id": "9865730",
-   "sequence": "2026-12-19084",
-   "type": "Smoke Investigation",
-   "status": "On Scene",
-   "status_at": "2026-12-13T21:41:44Z",
-   "created": "2026-12-13T21:34:49Z",
-   "jurisdiction": "Signal Mountain FD",
-   "agencies": [
-    "Signal Mountain FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "820 - 898 SKYLINE PARK DR",
-   "cross": "CHALET CIR/MURRELL RD",
-   "city": "SIGNAL MOUNTAIN",
-   "zone": "SIGNAL MOUNTAIN FD 1",
-   "priority": "PRI 1",
-   "lat": 35.149681,
-   "lon": -85.326038,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9865723",
    "sequence": "2026-12-19080",
    "type": "Harassment",
-   "status": "Queued",
-   "status_at": "2026-12-13T21:30:34Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-13T21:30:07Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -368,58 +316,6 @@
    "priority": "PRI 4",
    "lat": 35.014251,
    "lon": -85.220261,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9865720",
-   "sequence": "2026-12-19075",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-13T21:25:29Z",
-   "created": "2026-12-13T21:25:29Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2401 UNION AVE",
-   "cross": "S WATKINS ST/BUCKLEY ST",
-   "city": "CHATTANOOGA",
-   "zone": "502 A",
-   "priority": "PRI 2",
-   "lat": 35.02997,
-   "lon": -85.268825,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9865716",
-   "sequence": "2026-12-19074",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-13T21:36:18Z",
-   "created": "2026-12-13T21:24:53Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2401 UNION AVE",
-   "cross": "S WATKINS ST/BUCKLEY ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.02997,
-   "lon": -85.268825,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -529,58 +425,6 @@
    "notable": false
   },
   {
-   "id": "9865696",
-   "sequence": "2026-12-19061",
-   "type": "Assault PD Only",
-   "status": "On Scene",
-   "status_at": "2026-12-13T21:14:17Z",
-   "created": "2026-12-13T21:01:12Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5799 BRAINERD RD",
-   "cross": "DEBRA RD/GREENWAY VIEW DR",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 3",
-   "lat": 35.013818,
-   "lon": -85.211747,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9865690",
-   "sequence": "2026-12-19054",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-13T21:08:52Z",
-   "created": "2026-12-13T20:58:42Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5588 LITTLE DEBBIE PKWY",
-   "cross": "JAC CATE RD/OLD LEE HWY",
-   "city": "COLLEGEDALE",
-   "zone": "MEDIC 05 CO B",
-   "priority": "PRI 1",
-   "lat": 35.08082,
-   "lon": -85.06329,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9865677",
    "sequence": "2026-12-19046",
    "type": "EMS CALL",
@@ -607,32 +451,6 @@
    "notable": false
   },
   {
-   "id": "9865674",
-   "sequence": "2026-12-19044",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-13T21:11:10Z",
-   "created": "2026-12-13T20:45:25Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5207 WOODLAND VIEW CIR",
-   "cross": "JEFFERY LN/ANGELA DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 34.989242,
-   "lon": -85.304798,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9865667",
    "sequence": "2026-12-19040",
    "type": "Auto Improperly Parked",
@@ -654,32 +472,6 @@
    "priority": "PRI 4",
    "lat": 35.055278,
    "lon": -85.307623,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9865666",
-   "sequence": "2026-12-19038",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": "2026-12-13T20:50:52Z",
-   "created": "2026-12-13T20:42:09Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3103 DODSON AVE",
-   "cross": "WILDER ST/ELMENDORF ST",
-   "city": "CHATTANOOGA",
-   "zone": "B1 A",
-   "priority": "PRI 4",
-   "lat": 35.073527,
-   "lon": -85.249988,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -714,8 +506,8 @@
    "id": "9865661",
    "sequence": "2026-12-19033",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-13T20:40:53Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-13T20:39:35Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
