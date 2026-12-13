@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-13T06:00:41+00:00",
+ "updated": "2026-12-13T06:05:36+00:00",
  "counts": {
   "year": 392477,
   "upstream_day": 22,
-  "day": 54,
+  "day": 56,
   "day_basis": "midnight"
  },
- "raw_rows": 21,
+ "raw_rows": 20,
  "incidents": [
+  {
+   "id": "9864648",
+   "sequence": "2026-12-18327",
+   "type": "Unknown Trouble",
+   "status": "Queued",
+   "status_at": "2026-12-13T06:05:09Z",
+   "created": "2026-12-13T06:04:58Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3908 JUNIPER ST",
+   "cross": "No Cross Street/CAMELLIA DR",
+   "city": "CHATTANOOGA",
+   "zone": "C1",
+   "priority": "PRI 1",
+   "lat": 35.061108,
+   "lon": -85.212777,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9864645",
    "sequence": "2026-12-18325",
@@ -64,8 +90,8 @@
    "id": "9864639",
    "sequence": "2026-12-18321",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-13T06:01:16Z",
    "created": "2026-12-13T05:56:41Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -194,8 +220,8 @@
    "id": "9864627",
    "sequence": "2026-12-18312",
    "type": "Unknown Trouble",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-13T06:04:01Z",
    "created": "2026-12-13T05:49:28Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -212,32 +238,6 @@
    "priority": "PRI 1",
    "lat": 35.06551,
    "lon": -85.29165,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9864629",
-   "sequence": "2026-12-18310",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-13T05:49:12Z",
-   "created": "2026-12-13T05:49:12Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4586 FORSYTHIA WAY",
-   "cross": "ILENE CT/SWINYAR DR",
-   "city": "COLLEGEDALE",
-   "zone": "TRI-COMM FD 1-4 CO B",
-   "priority": "PRI 1",
-   "lat": 35.054907,
-   "lon": -85.072878,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -262,6 +262,32 @@
    "city": "COLLEGEDALE",
    "zone": "COLLEGEDALE WEST",
    "priority": "PRI 3",
+   "lat": 35.054907,
+   "lon": -85.072878,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9864629",
+   "sequence": "2026-12-18310",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-13T05:49:12Z",
+   "created": "2026-12-13T05:49:12Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4586 FORSYTHIA WAY",
+   "cross": "ILENE CT/SWINYAR DR",
+   "city": "COLLEGEDALE",
+   "zone": "TRI-COMM FD 1-4 CO B",
+   "priority": "PRI 1",
    "lat": 35.054907,
    "lon": -85.072878,
    "units": 1,
@@ -373,32 +399,6 @@
    "notable": true
   },
   {
-   "id": "9864604",
-   "sequence": "2026-12-18289",
-   "type": "Assault PD Only",
-   "status": "On Scene",
-   "status_at": "2026-12-13T05:25:21Z",
-   "created": "2026-12-13T05:20:29Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5814 BRAINERD RD",
-   "cross": "DEBRA RD/GREENWAY VIEW DR",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 3",
-   "lat": 35.012078,
-   "lon": -85.212659,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9864602",
    "sequence": "2026-12-18286",
    "type": "Disorder",
@@ -420,32 +420,6 @@
    "priority": "PRI 3",
    "lat": 35.041772,
    "lon": -85.316367,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9864600",
-   "sequence": "2026-12-18285",
-   "type": "Burglary Attempt",
-   "status": "On Scene",
-   "status_at": "2026-12-13T05:34:49Z",
-   "created": "2026-12-13T05:18:32Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8934 LEE HWY",
-   "cross": "HUNTER RD/EXIT 11 E ON RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 4",
-   "lat": 35.086757,
-   "lon": -85.071081,
    "units": 1,
    "stacked": false,
    "notable": false
