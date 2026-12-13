@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-13T20:20:36+00:00",
+ "updated": "2026-12-13T20:25:40+00:00",
  "counts": {
   "year": 393005,
   "upstream_day": 548,
   "day": 742,
   "day_basis": "midnight"
  },
- "raw_rows": 45,
+ "raw_rows": 38,
  "incidents": [
   {
    "id": "9865631",
@@ -142,7 +142,7 @@
    "id": "9865623",
    "sequence": "2026-12-19007",
    "type": "Backup Other Agency",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-13T20:14:11Z",
    "created": "2026-12-13T20:13:58Z",
    "jurisdiction": "Chattanooga PD",
@@ -161,7 +161,7 @@
    "lat": 34.990037,
    "lon": -85.291648,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -194,8 +194,8 @@
    "id": "9865622",
    "sequence": "2026-12-19006",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-13T20:24:11Z",
    "created": "2026-12-13T20:13:18Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -247,7 +247,7 @@
    "sequence": "2026-12-19001",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-13T20:23:42Z",
    "created": "2026-12-13T20:10:51Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -264,32 +264,6 @@
    "priority": "PRI 3",
    "lat": 35.146073,
    "lon": -85.252215,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9865609",
-   "sequence": "2026-12-18996",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-13T20:10:16Z",
-   "created": "2026-12-13T20:10:16Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "E 3RD ST / N ORCHARD KNOB AVE",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 2",
-   "lat": 35.040873,
-   "lon": -85.271986,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -351,7 +325,7 @@
    "sequence": "2026-12-18991",
    "type": "Assault Delayed",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-13T20:24:51Z",
    "created": "2026-12-13T20:03:57Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -451,32 +425,6 @@
    "notable": false
   },
   {
-   "id": "9865591",
-   "sequence": "2026-12-18982",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-13T20:09:26Z",
-   "created": "2026-12-13T20:03:07Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "8645 E BRAINERD RD",
-   "cross": "MORRIS LN/HURRICANE CREEK RD",
-   "city": "CHATTANOOGA",
-   "zone": "2101",
-   "priority": "PRI 1",
-   "lat": 35.002675,
-   "lon": -85.133408,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9865589",
    "sequence": "2026-12-18980",
    "type": "EMS CALL",
@@ -498,32 +446,6 @@
    "priority": "PRI 1",
    "lat": 35.002675,
    "lon": -85.133408,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9865580",
-   "sequence": "2026-12-18975",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-13T20:01:32Z",
-   "created": "2026-12-13T19:54:02Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1606 KAMIN RD",
-   "cross": "BABE LN/ARBOR LANDING DR",
-   "city": "CHATTANOOGA",
-   "zone": "1102",
-   "priority": "PRI 1",
-   "lat": 35.158063,
-   "lon": -85.220786,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -602,32 +524,6 @@
    "priority": "PRI 1",
    "lat": 34.992388,
    "lon": -85.235323,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9865568",
-   "sequence": "2026-12-18966",
-   "type": "Civil Matter",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-13T19:47:30Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3987 HARBOR HILLS RD",
-   "cross": "No Cross Street/WEBB RD",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 4",
-   "lat": 35.09295,
-   "lon": -85.188965,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -714,8 +610,8 @@
    "id": "9865553",
    "sequence": "2026-12-18959",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-13T19:39:50Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-13T19:39:37Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -893,32 +789,6 @@
    "notable": false
   },
   {
-   "id": "9865531",
-   "sequence": "2026-12-18942",
-   "type": "Shooting/Person Shot",
-   "status": "At Hospital",
-   "status_at": "2026-12-13T19:55:44Z",
-   "created": "2026-12-13T19:26:13Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2772 4TH AVE",
-   "cross": "E 27TH ST/E 28TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.011684,
-   "lon": -85.282676,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9865529",
    "sequence": "2026-12-18941",
    "type": "Shooting/Person Shot",
@@ -997,32 +867,6 @@
    "notable": false
   },
   {
-   "id": "9865514",
-   "sequence": "2026-12-18929",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-13T19:21:56Z",
-   "created": "2026-12-13T19:18:36Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "APISON PIKE / OOLTEWAH RINGGOLD RD",
-   "cross": "",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 3",
-   "lat": 35.059599,
-   "lon": -85.066696,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9865510",
    "sequence": "2026-12-18925",
    "type": "EMS CALL",
@@ -1096,32 +940,6 @@
    "priority": "PRI 1",
    "lat": 35.100128,
    "lon": -85.323101,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9865448",
-   "sequence": "2026-12-18883",
-   "type": "Harassment",
-   "status": "On Scene",
-   "status_at": "2026-12-13T19:55:35Z",
-   "created": "2026-12-13T18:48:09Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7710 E BRAINERD RD",
-   "cross": "RESERVE WAY/JENKINS RD",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 4",
-   "lat": 35.007948,
-   "lon": -85.15775,
    "units": 1,
    "stacked": false,
    "notable": false
