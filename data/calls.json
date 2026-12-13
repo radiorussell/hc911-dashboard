@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-13T15:50:39+00:00",
+ "updated": "2026-12-13T15:55:37+00:00",
  "counts": {
   "year": 392770,
   "upstream_day": 314,
-  "day": 430,
+  "day": 433,
   "day_basis": "midnight"
  },
- "raw_rows": 23,
+ "raw_rows": 20,
  "incidents": [
+  {
+   "id": "9865171",
+   "sequence": "2026-12-18704",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-13T15:51:08Z",
+   "created": "2026-12-13T15:51:08Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2700 PARKWOOD AVE",
+   "cross": "DE SALES AVE/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "503",
+   "priority": "PRI 2",
+   "lat": 35.039157,
+   "lon": -85.257754,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9865168",
+   "sequence": "2026-12-18703",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-13T15:50:30Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2700 PARKWOOD AVE",
+   "cross": "DE SALES AVE/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 14 CH",
+   "priority": "PRI 1",
+   "lat": 35.039157,
+   "lon": -85.257754,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9865167",
    "sequence": "2026-12-18701",
@@ -39,7 +91,7 @@
    "sequence": "2026-12-18695",
    "type": "Theft",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-13T15:50:48Z",
    "created": "2026-12-13T15:40:33Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -110,32 +162,6 @@
    "lon": -85.19937,
    "units": 1,
    "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9865142",
-   "sequence": "2026-12-18692",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-13T15:39:11Z",
-   "created": "2026-12-13T15:38:02Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1604 E 37TH ST",
-   "cross": "CALHOUN AVE/ROSSVILLE BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "B9",
-   "priority": "PRI 3",
-   "lat": 35.000924,
-   "lon": -85.292953,
-   "units": 1,
-   "stacked": false,
    "notable": false
   },
   {
@@ -217,32 +243,6 @@
    "notable": false
   },
   {
-   "id": "9865132",
-   "sequence": "2026-12-18684",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-13T15:32:25Z",
-   "created": "2026-12-13T15:32:25Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "8205 IGOU GAP RD",
-   "cross": "AVAKIAN DR/OAKVALE DR",
-   "city": "CHATTANOOGA",
-   "zone": "2101",
-   "priority": "PRI 3",
-   "lat": 35.01954,
-   "lon": -85.136518,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9865130",
    "sequence": "2026-12-18685",
    "type": "EMS CALL",
@@ -269,37 +269,11 @@
    "notable": false
   },
   {
-   "id": "9865129",
-   "sequence": "2026-12-18682",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-13T15:30:55Z",
-   "created": "2026-12-13T15:30:55Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4868 HIXSON PIKE",
-   "cross": "GREENDALE WAY/HWY 153 SB @ HIXSON PK NB - ON RAMP",
-   "city": "CHATTANOOGA",
-   "zone": "1903",
-   "priority": "PRI 2",
-   "lat": 35.128904,
-   "lon": -85.245897,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9865128",
    "sequence": "2026-12-18681",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-13T15:36:10Z",
+   "status": "Transporting",
+   "status_at": "2026-12-13T15:50:45Z",
    "created": "2026-12-13T15:30:43Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -316,32 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.128904,
    "lon": -85.245897,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9865118",
-   "sequence": "2026-12-18673",
-   "type": "Auto Theft",
-   "status": "Enroute",
-   "status_at": "2026-12-13T15:34:16Z",
-   "created": "2026-12-13T15:21:44Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3536 DODSON AVE",
-   "cross": "SIMS ST/TAYLOR ST",
-   "city": "CHATTANOOGA",
-   "zone": "B1 A",
-   "priority": "PRI 4",
-   "lat": 35.079055,
-   "lon": -85.244921,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -368,32 +316,6 @@
    "priority": "PRI 1",
    "lat": 35.021295,
    "lon": -85.174428,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9865069",
-   "sequence": "2026-12-18646",
-   "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": "2026-12-13T15:23:23Z",
-   "created": "2026-12-13T14:53:34Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "500 W MARTIN LUTHER KING BLVD",
-   "cross": "GATEWAY AVE/BOYNTON DR",
-   "city": "CHATTANOOGA",
-   "zone": "A6",
-   "priority": "PRI 3",
-   "lat": 35.047866,
-   "lon": -85.319039,
    "units": 1,
    "stacked": false,
    "notable": false
