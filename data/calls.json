@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-13T01:25:41+00:00",
+ "updated": "2026-12-13T01:30:36+00:00",
  "counts": {
-  "year": 392287,
+  "year": 392291,
   "upstream_day": 0,
-  "day": 1342,
+  "day": 1346,
   "day_basis": "midnight"
  },
- "raw_rows": 29,
+ "raw_rows": 31,
  "incidents": [
+  {
+   "id": "9864259",
+   "sequence": "2026-12-18051",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-13T01:27:16Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "LEE HWY / MOUNTAIN VIEW RD",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "EAST 8 A",
+   "priority": "PRI 3",
+   "lat": 35.087706,
+   "lon": -85.071057,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9864252",
    "sequence": "2026-12-18047",
@@ -61,11 +87,63 @@
    "notable": false
   },
   {
+   "id": "9864250",
+   "sequence": "2026-12-18048",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-13T01:25:42Z",
+   "created": "2026-12-13T01:25:33Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "480 GREENWAY VIEW DR",
+   "cross": "MARLIN RD/SKURLOCK RD",
+   "city": "CHATTANOOGA",
+   "zone": "C3 A",
+   "priority": "PRI 3",
+   "lat": 35.00926,
+   "lon": -85.204017,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9864247",
+   "sequence": "2026-12-18049",
+   "type": "Police Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-13T01:25:27Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "BELVOIR AVE / FOUNTAIN AVE",
+   "cross": "",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 3",
+   "lat": 35.004551,
+   "lon": -85.244603,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9864249",
    "sequence": "2026-12-18045",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-13T01:25:36Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-13T01:24:59Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -90,8 +168,8 @@
    "id": "9864248",
    "sequence": "2026-12-18044",
    "type": "MVC Unknown Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-13T01:25:06Z",
+   "status": "On Scene",
+   "status_at": "2026-12-13T01:28:47Z",
    "created": "2026-12-13T01:24:44Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -108,32 +186,6 @@
    "priority": "PRI 1",
    "lat": 35.021469,
    "lon": -85.298496,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9864246",
-   "sequence": "2026-12-18043",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-13T01:23:49Z",
-   "created": "2026-12-13T01:23:49Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "205 BROAD ST",
-   "cross": "W AQUARIUM WAY/W 3RD ST",
-   "city": "CHATTANOOGA",
-   "zone": "101 B",
-   "priority": "PRI 2",
-   "lat": 35.054227,
-   "lon": -85.311035,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -158,6 +210,32 @@
    "city": "CHATTANOOGA",
    "zone": "A7",
    "priority": "PRI 3",
+   "lat": 35.054227,
+   "lon": -85.311035,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9864246",
+   "sequence": "2026-12-18043",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-13T01:23:49Z",
+   "created": "2026-12-13T01:23:49Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "205 BROAD ST",
+   "cross": "W AQUARIUM WAY/W 3RD ST",
+   "city": "CHATTANOOGA",
+   "zone": "101 B",
+   "priority": "PRI 2",
    "lat": 35.054227,
    "lon": -85.311035,
    "units": 1,
@@ -195,7 +273,7 @@
    "sequence": "2026-12-18040",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-13T01:28:59Z",
    "created": "2026-12-13T01:20:14Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -272,8 +350,8 @@
    "id": "9864235",
    "sequence": "2026-12-18035",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-13T01:26:24Z",
    "created": "2026-12-13T01:18:45Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -394,32 +472,6 @@
    "priority": "PRI 3",
    "lat": 35.083886,
    "lon": -85.197621,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9864208",
-   "sequence": "2026-12-18019",
-   "type": "Disorder Weapon Involve",
-   "status": "On Scene",
-   "status_at": "2026-12-13T01:04:42Z",
-   "created": "2026-12-13T00:57:09Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1800 OAK ST",
-   "cross": "N HAWTHORNE ST/N ORCHARD KNOB AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 1",
-   "lat": 35.036988,
-   "lon": -85.275584,
    "units": 1,
    "stacked": false,
    "notable": false
