@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-13T00:40:38+00:00",
+ "updated": "2026-12-13T00:45:39+00:00",
  "counts": {
   "year": 392259,
   "upstream_day": 0,
-  "day": 1291,
+  "day": 1296,
   "day_basis": "midnight"
  },
  "raw_rows": 26,
  "incidents": [
   {
-   "id": "9864171",
-   "sequence": "2026-12-17996",
-   "type": "Unknown 911",
+   "id": "9864181",
+   "sequence": "2026-12-18001",
+   "type": "Open Door or Window",
    "status": "Queued",
-   "status_at": "2026-12-13T00:40:33Z",
-   "created": "2026-12-13T00:40:12Z",
+   "status_at": "2026-12-13T00:45:10Z",
+   "created": "2026-12-13T00:44:22Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "9203 LEE HWY",
-   "cross": "ARTESIAN CIR/REAGAN LN",
+   "address": "916 W 37TH ST",
+   "cross": "WEST AVE/CARL WHITE PL",
    "city": "CHATTANOOGA",
-   "zone": "C9",
+   "zone": "A12",
+   "priority": "PRI 1",
+   "lat": 35.00997,
+   "lon": -85.318994,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9864178",
+   "sequence": "2026-12-17999",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-13T00:43:52Z",
+   "created": "2026-12-13T00:43:43Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "600 - 649 W 14TH STREET CT",
+   "cross": "POPLAR ST/CYPRESS STREET CT",
+   "city": "CHATTANOOGA",
+   "zone": "A6",
    "priority": "PRI 3",
-   "lat": 35.086158,
-   "lon": -85.062192,
+   "lat": 35.040904,
+   "lon": -85.316888,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +90,8 @@
    "id": "9864161",
    "sequence": "2026-12-17992",
    "type": "Harrassing Threats",
-   "status": "Queued",
-   "status_at": "2026-12-13T00:35:39Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-13T00:34:59Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -134,32 +160,6 @@
    "priority": "PRI 1",
    "lat": 35.018893,
    "lon": -85.160642,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9864152",
-   "sequence": "2026-12-17984",
-   "type": "AFA Commercial",
-   "status": "On Scene",
-   "status_at": "2026-12-13T00:23:51Z",
-   "created": "2026-12-13T00:20:04Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6933 LEE HWY",
-   "cross": "ROBINSON DR/PARK DR",
-   "city": "CHATTANOOGA",
-   "zone": "801 A",
-   "priority": "PRI 1",
-   "lat": 35.044,
-   "lon": -85.166683,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -247,7 +247,7 @@
    "sequence": "2026-12-17979",
    "type": "Unknown 911",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-13T00:45:33Z",
    "created": "2026-12-13T00:17:04Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -350,8 +350,8 @@
    "id": "9864122",
    "sequence": "2026-12-17962",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-13T00:29:13Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-13T00:40:58Z",
    "created": "2026-12-13T00:00:40Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
