@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-13T02:50:38+00:00",
+ "updated": "2026-12-13T02:55:37+00:00",
  "counts": {
   "year": 392360,
   "upstream_day": 0,
-  "day": 1442,
+  "day": 1445,
   "day_basis": "midnight"
  },
- "raw_rows": 24,
+ "raw_rows": 21,
  "incidents": [
+  {
+   "id": "9864397",
+   "sequence": "2026-12-18150",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2026-12-13T02:53:12Z",
+   "created": "2026-12-13T02:53:02Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "BROCKHAVEN RD / S SEMINOLE DR",
+   "cross": "",
+   "city": "EAST RIDGE",
+   "zone": "ERPD WEST",
+   "priority": "PRI 2",
+   "lat": 35.015481,
+   "lon": -85.26247,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9864395",
+   "sequence": "2026-12-18149",
+   "type": "Noise Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-13T02:52:25Z",
+   "created": "2026-12-13T02:50:44Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "E 32ND ST / CLIO AVE",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "B7A",
+   "priority": "PRI 3",
+   "lat": 35.007741,
+   "lon": -85.292192,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9864394",
    "sequence": "2026-12-18147",
@@ -38,8 +90,8 @@
    "id": "9864393",
    "sequence": "2026-12-18146",
    "type": "Missing Juv Not 21",
-   "status": "Queued",
-   "status_at": "2026-12-13T02:48:02Z",
+   "status": "On Scene",
+   "status_at": "2026-12-13T02:55:00Z",
    "created": "2026-12-13T02:47:53Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -64,8 +116,8 @@
    "id": "9864389",
    "sequence": "2026-12-18142",
    "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-13T02:54:24Z",
    "created": "2026-12-13T02:42:22Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -85,58 +137,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9864378",
-   "sequence": "2026-12-18132",
-   "type": "Fire Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-13T02:36:37Z",
-   "created": "2026-12-13T02:36:37Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5724 EDGMON RD",
-   "cross": "PENNEYWOOD LN/MISTY VALLEY DR",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE EAST",
-   "priority": "PRI 3",
-   "lat": 35.068359,
-   "lon": -85.03723,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9864376",
-   "sequence": "2026-12-18131",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-13T02:45:06Z",
-   "created": "2026-12-13T02:36:28Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5724 EDGMON RD",
-   "cross": "PENNEYWOOD LN/MISTY VALLEY DR",
-   "city": "COLLEGEDALE",
-   "zone": "TRI-COMM FD 1-4 CO B",
-   "priority": "PRI 3",
-   "lat": 35.068359,
-   "lon": -85.03723,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9864364",
@@ -373,32 +373,6 @@
    "notable": false
   },
   {
-   "id": "9864331",
-   "sequence": "2026-12-18104",
-   "type": "Theft From a Vehicle",
-   "status": "Enroute",
-   "status_at": "2026-12-13T02:45:47Z",
-   "created": "2026-12-13T02:14:19Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "900 E MAIN ST",
-   "cross": "CENTRAL AVE/FAGAN ST",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 4",
-   "lat": 35.03159,
-   "lon": -85.296067,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9864325",
    "sequence": "2026-12-18097",
    "type": "EMS CALL",
@@ -420,58 +394,6 @@
    "priority": "PRI 2",
    "lat": 35.000132,
    "lon": -85.111043,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9864322",
-   "sequence": "2026-12-18096",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-13T02:31:35Z",
-   "created": "2026-12-13T02:07:22Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "9420 E BRAINERD RD",
-   "cross": "ROLLING RIDGE DR/RAINTREE LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 07 HC B",
-   "priority": "PRI 1",
-   "lat": 35.000132,
-   "lon": -85.111043,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9864243",
-   "sequence": "2026-12-18041",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-13T02:09:28Z",
-   "created": "2026-12-13T01:22:51Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "205 BROAD ST",
-   "cross": "W AQUARIUM WAY/W 3RD ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.054227,
-   "lon": -85.311035,
    "units": 1,
    "stacked": false,
    "notable": false
