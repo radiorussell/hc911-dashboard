@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-13T03:20:42+00:00",
+ "updated": "2026-12-13T03:25:37+00:00",
  "counts": {
   "year": 392379,
   "upstream_day": 0,
-  "day": 1473,
+  "day": 1477,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 24,
  "incidents": [
+  {
+   "id": "9864442",
+   "sequence": "2026-12-18182",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-13T03:24:16Z",
+   "created": "2026-12-13T03:24:11Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4801 RANGER LN",
+   "cross": "WINNIESPAN RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "C5",
+   "priority": "PRI 3",
+   "lat": 35.085464,
+   "lon": -85.170293,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9864435",
    "sequence": "2026-12-18177",
@@ -64,8 +90,8 @@
    "id": "9864434",
    "sequence": "2026-12-18176",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-13T03:23:23Z",
    "created": "2026-12-13T03:18:20Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -87,37 +113,11 @@
    "notable": false
   },
   {
-   "id": "9864427",
-   "sequence": "2026-12-18172",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-13T03:20:02Z",
-   "created": "2026-12-13T03:14:06Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4114 LAZARD ST",
-   "cross": "No Cross Street/SCHMIDT RD",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 1",
-   "priority": "PRI 3",
-   "lat": 34.992314,
-   "lon": -85.246366,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9864421",
    "sequence": "2026-12-18169",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-13T03:22:35Z",
    "created": "2026-12-13T03:11:43Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -246,8 +246,8 @@
    "id": "9864415",
    "sequence": "2026-12-18162",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-13T03:24:46Z",
    "created": "2026-12-13T03:05:00Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -298,8 +298,8 @@
    "id": "9864409",
    "sequence": "2026-12-18158",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-13T03:02:20Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-13T03:01:49Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -316,32 +316,6 @@
    "priority": "PRI 3",
    "lat": 35.038274,
    "lon": -85.307012,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9864406",
-   "sequence": "2026-12-18156",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": "2026-12-13T03:08:45Z",
-   "created": "2026-12-13T03:00:47Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1603 OCOEE ST",
-   "cross": "SHOLAR AVE/N HICKORY ST",
-   "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 3",
-   "lat": 35.058616,
-   "lon": -85.266571,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -394,32 +368,6 @@
    "priority": "PRI 4",
    "lat": 35.131018,
    "lon": -85.282127,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9864394",
-   "sequence": "2026-12-18147",
-   "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-13T02:50:33Z",
-   "created": "2026-12-13T02:49:42Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3404 AMNICOLA HWY",
-   "cross": "RIVERPORT RD/JUDD RD",
-   "city": "CHATTANOOGA",
-   "zone": "B1 A",
-   "priority": "PRI 3",
-   "lat": 35.081426,
-   "lon": -85.263454,
    "units": 1,
    "stacked": false,
    "notable": false
