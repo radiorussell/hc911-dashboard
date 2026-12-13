@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-13T22:25:38+00:00",
+ "updated": "2026-12-13T22:30:36+00:00",
  "counts": {
-  "year": 393111,
-  "upstream_day": 654,
-  "day": 876,
+  "year": 393127,
+  "upstream_day": 670,
+  "day": 880,
   "day_basis": "midnight"
  },
- "raw_rows": 31,
+ "raw_rows": 27,
  "incidents": [
+  {
+   "id": "9865824",
+   "sequence": "2026-12-19151",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-13T22:28:43Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2959 CLIFTON TER",
+   "cross": "CLIFTON TERRACE ALY/E 30TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "904",
+   "priority": "PRI 3",
+   "lat": 35.009737,
+   "lon": -85.298917,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9865820",
+   "sequence": "2026-12-19150",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-13T22:26:53Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7710 E BRAINERD RD",
+   "cross": "RESERVE WAY/JENKINS RD",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 3",
+   "lat": 35.008704,
+   "lon": -85.156033,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9865816",
    "sequence": "2026-12-19147",
    "type": "Elevator Emergency",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-13T22:26:37Z",
    "created": "2026-12-13T22:20:08Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -39,7 +91,7 @@
    "sequence": "2026-12-19146",
    "type": "Disorder Weapon Involve",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-13T22:28:01Z",
    "created": "2026-12-13T22:19:36Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -82,110 +134,6 @@
    "priority": "PRI 4",
    "lat": 35.010456,
    "lon": -85.32141,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9865809",
-   "sequence": "2026-12-19143",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-13T22:22:00Z",
-   "created": "2026-12-13T22:15:50Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "600 - 898 LOVELADY RD",
-   "cross": "BRICKHILL LN/LOVELL RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 3",
-   "lat": 35.2535,
-   "lon": -85.16524,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9865810",
-   "sequence": "2026-12-19141",
-   "type": "Backup EMS Unit",
-   "status": "On Scene",
-   "status_at": "2026-12-13T22:24:32Z",
-   "created": "2026-12-13T22:15:31Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3101 E 30TH ST",
-   "cross": "14TH AVE/15TH AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B8",
-   "priority": "PRI 2",
-   "lat": 35.006248,
-   "lon": -85.27506,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9865811",
-   "sequence": "2026-12-19142",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-13T22:15:31Z",
-   "created": "2026-12-13T22:15:31Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3101 E 30TH ST",
-   "cross": "14TH AVE/15TH AVE",
-   "city": "CHATTANOOGA",
-   "zone": "901",
-   "priority": "PRI 1",
-   "lat": 35.006248,
-   "lon": -85.27506,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9865807",
-   "sequence": "2026-12-19140",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-13T22:24:47Z",
-   "created": "2026-12-13T22:15:08Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3101 E 30TH ST",
-   "cross": "14TH AVE/15TH AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.006248,
-   "lon": -85.27506,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -246,8 +194,8 @@
    "id": "9865805",
    "sequence": "2026-12-19137",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-13T22:27:50Z",
    "created": "2026-12-13T22:11:55Z",
    "jurisdiction": "Highway 58 VFD",
    "agencies": [
@@ -272,8 +220,8 @@
    "id": "9865804",
    "sequence": "2026-12-19136",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-13T22:26:49Z",
    "created": "2026-12-13T22:11:55Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -373,32 +321,6 @@
    "notable": false
   },
   {
-   "id": "9865799",
-   "sequence": "2026-12-19130",
-   "type": "Odor Investigate",
-   "status": "Queued",
-   "status_at": "2026-12-13T22:10:06Z",
-   "created": "2026-12-13T22:10:06Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "12196 JAIDEN CT",
-   "cross": "STONEGATE WAY/No Cross Street",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 12",
-   "priority": "PRI 3",
-   "lat": 35.306592,
-   "lon": -85.142026,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9865798",
    "sequence": "2026-12-19132",
    "type": "EMS CALL",
@@ -420,32 +342,6 @@
    "priority": "PRI 1",
    "lat": 35.166503,
    "lon": -85.090207,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9865797",
-   "sequence": "2026-12-19129",
-   "type": "Odor Investigation",
-   "status": "On Scene",
-   "status_at": "2026-12-13T22:18:55Z",
-   "created": "2026-12-13T22:09:36Z",
-   "jurisdiction": "Soddy Daisy FD",
-   "agencies": [
-    "Soddy Daisy FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "12196 JAIDEN CT",
-   "cross": "STONEGATE WAY/No Cross Street",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY FD 2",
-   "priority": "PRI 2",
-   "lat": 35.306592,
-   "lon": -85.142026,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -480,8 +376,8 @@
    "id": "9865776",
    "sequence": "2026-12-19115",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-13T22:05:34Z",
+   "status": "Transporting",
+   "status_at": "2026-12-13T22:26:48Z",
    "created": "2026-12-13T21:58:41Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -662,8 +558,8 @@
    "id": "9865698",
    "sequence": "2026-12-19063",
    "type": "Well Being Check",
-   "status": "Stacked",
-   "status_at": "2026-12-13T21:03:26Z",
+   "status": "On Scene",
+   "status_at": "2026-12-13T21:28:27Z",
    "created": "2026-12-13T21:03:05Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -681,7 +577,7 @@
    "lat": 35.03059,
    "lon": -85.240149,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
