@@ -1,35 +1,87 @@
 {
- "updated": "2026-12-13T18:20:37+00:00",
+ "updated": "2026-12-13T18:25:40+00:00",
  "counts": {
   "year": 392892,
   "upstream_day": 435,
-  "day": 588,
+  "day": 597,
   "day_basis": "midnight"
  },
- "raw_rows": 22,
+ "raw_rows": 23,
  "incidents": [
   {
-   "id": "9865407",
-   "sequence": "2026-12-18859",
-   "type": "Check For A Hazard",
+   "id": "9865419",
+   "sequence": "2026-12-18868",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-13T18:17:12Z",
-   "created": "2026-12-13T18:17:12Z",
-   "jurisdiction": "Chattanooga PD",
+   "status_at": "2026-12-13T18:24:28Z",
+   "created": "2026-12-13T18:24:28Z",
+   "jurisdiction": "Highway 58 VFD",
    "agencies": [
-    "Chattanooga PD"
+    "Highway 58 VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "9510 BIRCHWOOD PIKE",
+   "cross": "HYDRUS DR/MAUDE LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 2",
+   "priority": "PRI 2",
+   "lat": 35.202748,
+   "lon": -85.065999,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9865418",
+   "sequence": "2026-12-18867",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-13T18:24:28Z",
+   "created": "2026-12-13T18:24:28Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "N ORCHARD KNOB AVE / E 3RD ST",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 2",
-   "lat": 35.040873,
-   "lon": -85.271986,
+   "address": "9510 BIRCHWOOD PIKE",
+   "cross": "HYDRUS DR/MAUDE LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 6",
+   "priority": "PRI 3",
+   "lat": 35.202748,
+   "lon": -85.065999,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9865417",
+   "sequence": "2026-12-18866",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-13T18:23:54Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "9510 BIRCHWOOD PIKE",
+   "cross": "HYDRUS DR/MAUDE LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 01 HC",
+   "priority": "PRI 1",
+   "lat": 35.202748,
+   "lon": -85.065999,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +90,8 @@
    "id": "9865403",
    "sequence": "2026-12-18858",
    "type": "Backup EMS Unit",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-13T18:21:17Z",
    "created": "2026-12-13T18:14:20Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -165,37 +217,11 @@
    "notable": false
   },
   {
-   "id": "9865393",
-   "sequence": "2026-12-18850",
-   "type": "Police Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-13T18:11:40Z",
-   "created": "2026-12-13T18:05:57Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4910 SWINYAR DR",
-   "cross": "FOUR CORNERS PL/MESSINGER LN",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 3",
-   "lat": 35.060281,
-   "lon": -85.070921,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9865390",
    "sequence": "2026-12-18848",
    "type": "Assault PD Only",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Queued",
+   "status_at": "2026-12-13T18:06:00Z",
    "created": "2026-12-13T18:05:04Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -246,8 +272,8 @@
    "id": "9865381",
    "sequence": "2026-12-18839",
    "type": "Assault EMS Needed",
-   "status": "Transporting",
-   "status_at": "2026-12-13T18:08:01Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-13T18:25:16Z",
    "created": "2026-12-13T17:57:54Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
