@@ -1,20 +1,72 @@
 {
- "updated": "2026-12-13T08:20:38+00:00",
+ "updated": "2026-12-13T08:25:40+00:00",
  "counts": {
   "year": 392561,
   "upstream_day": 105,
-  "day": 151,
+  "day": 155,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 19,
  "incidents": [
   {
-   "id": "9864771",
-   "sequence": "2026-12-18422",
-   "type": "Noise Complaint",
+   "id": "9864775",
+   "sequence": "2026-12-18426",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-13T08:19:00Z",
-   "created": "2026-12-13T08:19:00Z",
+   "status_at": "2026-12-13T08:23:50Z",
+   "created": "2026-12-13T08:23:50Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "6653 PALMS CT",
+   "cross": "GREENWAY DR/N CONCORD RD",
+   "city": "CHATTANOOGA",
+   "zone": "2101",
+   "priority": "PRI 3",
+   "lat": 35.022397,
+   "lon": -85.173573,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9864774",
+   "sequence": "2026-12-18425",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-13T08:23:50Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "6653 PALMS CT",
+   "cross": "GREENWAY DR/N CONCORD RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 2",
+   "lat": 35.022397,
+   "lon": -85.173573,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9864773",
+   "sequence": "2026-12-18424",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2026-12-13T08:23:27Z",
+   "created": "2026-12-13T08:22:58Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +75,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "3004 DODSON AVE",
-   "cross": "STUART ST/WILDER ST",
+   "address": "180 INTERSTATE 75 SB",
+   "cross": "EXIT 2 OFF RAMP SB/EXIT 3 ON RAMP SB",
    "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 3",
-   "lat": 35.071903,
-   "lon": -85.250304,
+   "zone": "C4",
+   "priority": "PRI 2",
+   "lat": 35.008018,
+   "lon": -85.201109,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +116,8 @@
    "id": "9864769",
    "sequence": "2026-12-18420",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-13T08:23:39Z",
    "created": "2026-12-13T08:16:54Z",
    "jurisdiction": "Dallas Bay VFD",
    "agencies": [
@@ -90,8 +142,8 @@
    "id": "9864765",
    "sequence": "2026-12-18418",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-13T08:23:32Z",
    "created": "2026-12-13T08:16:08Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -215,32 +267,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9864744",
-   "sequence": "2026-12-18407",
-   "type": "Noise Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-13T08:01:35Z",
-   "created": "2026-12-13T08:01:14Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2003 E 14TH ST",
-   "cross": "S BEECH ST/S WILLOW ST",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 3",
-   "lat": 35.026561,
-   "lon": -85.278098,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9864741",
