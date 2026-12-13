@@ -1,19 +1,97 @@
 {
- "updated": "2026-12-13T16:20:37+00:00",
+ "updated": "2026-12-13T16:25:37+00:00",
  "counts": {
   "year": 392789,
   "upstream_day": 332,
-  "day": 466,
+  "day": 475,
   "day_basis": "midnight"
  },
- "raw_rows": 25,
+ "raw_rows": 24,
  "incidents": [
+  {
+   "id": "9865249",
+   "sequence": "2026-12-18746",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-13T16:25:24Z",
+   "created": "2026-12-13T16:25:24Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7438 HAMILTON RUN DR",
+   "cross": "GUNBARREL RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "802 B",
+   "priority": "PRI 2",
+   "lat": 35.043182,
+   "lon": -85.146055,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9865246",
+   "sequence": "2026-12-18745",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-13T16:25:24Z",
+   "created": "2026-12-13T16:24:39Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7438 HAMILTON RUN DR",
+   "cross": "GUNBARREL RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.043182,
+   "lon": -85.146055,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9865245",
+   "sequence": "2026-12-18744",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-13T16:23:45Z",
+   "created": "2026-12-13T16:23:40Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "503 N MARKET ST",
+   "cross": "BUSH ST/W BELL AVE",
+   "city": "CHATTANOOGA",
+   "zone": "A4 A",
+   "priority": "PRI 3",
+   "lat": 35.067156,
+   "lon": -85.309295,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9865231",
    "sequence": "2026-12-18737",
    "type": "Carbon Monoxide Alarm",
-   "status": "Queued",
-   "status_at": "2026-12-13T16:20:14Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-13T16:19:48Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -30,6 +108,32 @@
    "priority": "PRI 1",
    "lat": 35.04195,
    "lon": -85.235838,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9865232",
+   "sequence": "2026-12-18738",
+   "type": "Well Being Check",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-13T16:19:48Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "523 NOTRE DAME AVE",
+   "cross": "S TERRACE/MADONNA AVE",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 3",
+   "lat": 35.004959,
+   "lon": -85.235836,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +194,8 @@
    "id": "9865222",
    "sequence": "2026-12-18736",
    "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-13T16:16:44Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-13T16:15:36Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -108,32 +212,6 @@
    "priority": "PRI 3",
    "lat": 35.039516,
    "lon": -85.297135,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9865218",
-   "sequence": "2026-12-18731",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-13T16:14:34Z",
-   "created": "2026-12-13T16:13:07Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "725 GENTRY RD",
-   "cross": "STORMY HOLLOW DR/LEMON TREE LN",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 2",
-   "lat": 34.989099,
-   "lon": -85.142668,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -269,84 +347,6 @@
    "notable": false
   },
   {
-   "id": "9865181",
-   "sequence": "2026-12-18713",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-13T16:00:33Z",
-   "created": "2026-12-13T16:00:33Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7236 BONNY OAKS DR",
-   "cross": "KIRKMAN RD/SILVERDALE RD",
-   "city": "CHATTANOOGA",
-   "zone": "701 A",
-   "priority": "PRI 2",
-   "lat": 35.061317,
-   "lon": -85.138953,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9865178",
-   "sequence": "2026-12-18711",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-13T16:05:04Z",
-   "created": "2026-12-13T16:00:18Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7236 BONNY OAKS DR",
-   "cross": "KIRKMAN RD/SILVERDALE RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 03 CH A",
-   "priority": "PRI 1",
-   "lat": 35.061317,
-   "lon": -85.138953,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9865177",
-   "sequence": "2026-12-18710",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-13T16:08:25Z",
-   "created": "2026-12-13T15:59:53Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3536 COTTONWOOD LN",
-   "cross": "PARKWAY DR/TUPELO CT",
-   "city": "CHATTANOOGA",
-   "zone": "1506",
-   "priority": "PRI 3",
-   "lat": 35.051288,
-   "lon": -85.233157,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9865171",
    "sequence": "2026-12-18704",
    "type": "EMS CALL",
@@ -472,32 +472,6 @@
    "priority": "PRI 1",
    "lat": 35.021295,
    "lon": -85.174428,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9865059",
-   "sequence": "2026-12-18637",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-13T15:23:21Z",
-   "created": "2026-12-13T14:46:46Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "600 N HOLLY ST",
-   "cross": "CLEVELAND AVE/CITICO AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 14 CH",
-   "priority": "PRI 1",
-   "lat": 35.045001,
-   "lon": -85.275845,
    "units": 1,
    "stacked": false,
    "notable": false
