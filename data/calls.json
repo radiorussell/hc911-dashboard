@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-13T15:10:37+00:00",
+ "updated": "2026-12-13T15:15:37+00:00",
  "counts": {
   "year": 392742,
   "upstream_day": 286,
-  "day": 397,
+  "day": 399,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 22,
  "incidents": [
+  {
+   "id": "9865110",
+   "sequence": "2026-12-18670",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-13T15:14:46Z",
+   "created": "2026-12-13T15:14:46Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "6698 PALMS CT",
+   "cross": "GREENWAY DR/N CONCORD RD",
+   "city": "CHATTANOOGA",
+   "zone": "2101",
+   "priority": "PRI 2",
+   "lat": 35.021295,
+   "lon": -85.174428,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9865107",
+   "sequence": "2026-12-18669",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-13T15:13:59Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "6698 PALMS CT",
+   "cross": "GREENWAY DR/N CONCORD RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.021295,
+   "lon": -85.174428,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9865102",
    "sequence": "2026-12-18668",
    "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-13T15:10:04Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-13T15:09:20Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -35,63 +87,11 @@
    "notable": false
   },
   {
-   "id": "9865106",
-   "sequence": "2026-12-18667",
-   "type": "Alarm Distress",
-   "status": "Queued",
-   "status_at": "2026-12-13T15:10:01Z",
-   "created": "2026-12-13T15:09:17Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5987 BRAINERD RD",
-   "cross": "JUBILEE DR/LEE HWY",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 2",
-   "lat": 35.017587,
-   "lon": -85.205507,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9865100",
-   "sequence": "2026-12-18663",
-   "type": "Animal Call",
-   "status": "Queued",
-   "status_at": "2026-12-13T15:07:56Z",
-   "created": "2026-12-13T15:07:56Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9472 DAISY DALLAS RD",
-   "cross": "POPLAR ST/HIXSON ST",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 4",
-   "lat": 35.234782,
-   "lon": -85.190825,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9865098",
    "sequence": "2026-12-18662",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-13T15:13:18Z",
    "created": "2026-12-13T15:07:11Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -113,63 +113,11 @@
    "notable": false
   },
   {
-   "id": "9865094",
-   "sequence": "2026-12-18658",
-   "type": "Not Endangered",
-   "status": "Queued",
-   "status_at": "2026-12-13T15:03:26Z",
-   "created": "2026-12-13T15:02:57Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6027 PEBBLEBROOK LN",
-   "cross": "No Cross Street/STONEMILL DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 3 B",
-   "priority": "PRI 2",
-   "lat": 35.068684,
-   "lon": -85.005181,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9865093",
-   "sequence": "2026-12-18656",
-   "type": "Alarm Distress",
-   "status": "On Scene",
-   "status_at": "2026-12-13T15:08:51Z",
-   "created": "2026-12-13T15:02:27Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5347 ASHER VILLAGE DR",
-   "cross": "ASHVIEW CIR/No Cross Street",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE EAST",
-   "priority": "PRI 2",
-   "lat": 35.055536,
-   "lon": -85.042434,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9865075",
    "sequence": "2026-12-18650",
    "type": "Auto Broken Down Road",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-13T15:11:29Z",
    "created": "2026-12-13T14:56:31Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -217,63 +165,11 @@
    "notable": false
   },
   {
-   "id": "9865067",
-   "sequence": "2026-12-18643",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-13T14:50:02Z",
-   "created": "2026-12-13T14:50:02Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "8422 OOLTEWAH HARRISON RD",
-   "cross": "HUNTER VILLAGE DR/TWIN OAKS DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 4 HC F",
-   "priority": "PRI 1",
-   "lat": 35.089034,
-   "lon": -85.086386,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9865066",
-   "sequence": "2026-12-18642",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-13T14:50:02Z",
-   "created": "2026-12-13T14:50:02Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8422 OOLTEWAH HARRISON RD",
-   "cross": "HUNTER VILLAGE DR/TWIN OAKS DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 8 A",
-   "priority": "PRI 3",
-   "lat": 35.089034,
-   "lon": -85.086386,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9865065",
    "sequence": "2026-12-18641",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-13T15:00:42Z",
+   "status": "Transporting",
+   "status_at": "2026-12-13T15:12:13Z",
    "created": "2026-12-13T14:49:44Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -290,32 +186,6 @@
    "priority": "PRI 1",
    "lat": 35.089034,
    "lon": -85.086386,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9865062",
-   "sequence": "2026-12-18638",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-13T14:47:04Z",
-   "created": "2026-12-13T14:47:04Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "600 N HOLLY ST",
-   "cross": "CLEVELAND AVE/CITICO AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 3",
-   "lat": 35.045001,
-   "lon": -85.275845,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -340,6 +210,32 @@
    "city": "CHATTANOOGA",
    "zone": "503",
    "priority": "PRI 1",
+   "lat": 35.045001,
+   "lon": -85.275845,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9865062",
+   "sequence": "2026-12-18638",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-13T14:47:04Z",
+   "created": "2026-12-13T14:47:04Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "600 N HOLLY ST",
+   "cross": "CLEVELAND AVE/CITICO AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B4",
+   "priority": "PRI 3",
    "lat": 35.045001,
    "lon": -85.275845,
    "units": 1,
@@ -454,8 +350,8 @@
    "id": "9865035",
    "sequence": "2026-12-18624",
    "type": "MVC Delayed",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Queued",
+   "status_at": "2026-12-13T14:29:52Z",
    "created": "2026-12-13T14:29:19Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -480,8 +376,8 @@
    "id": "9865029",
    "sequence": "2026-12-18618",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-13T14:55:48Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-13T15:11:41Z",
    "created": "2026-12-13T14:26:52Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
