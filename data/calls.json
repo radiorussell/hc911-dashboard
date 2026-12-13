@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-13T03:30:42+00:00",
+ "updated": "2026-12-13T03:35:37+00:00",
  "counts": {
   "year": 392383,
   "upstream_day": 0,
-  "day": 1489,
+  "day": 1499,
   "day_basis": "midnight"
  },
- "raw_rows": 29,
+ "raw_rows": 28,
  "incidents": [
+  {
+   "id": "9864470",
+   "sequence": "2026-12-18204",
+   "type": "MVC Unknown Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-13T03:34:18Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "JOHN ROSS RD / CLOSE RD",
+   "cross": "",
+   "city": "EAST RIDGE",
+   "zone": "ERPD WEST",
+   "priority": "PRI 1",
+   "lat": 34.988733,
+   "lon": -85.268568,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9864463",
+   "sequence": "2026-12-18197",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-13T03:30:59Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "HICKORY VALLEY RD / LEE HWY",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.040589,
+   "lon": -85.169316,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9864460",
    "sequence": "2026-12-18194",
@@ -63,7 +115,7 @@
   {
    "id": "9864456",
    "sequence": "2026-12-18191",
-   "type": "MVC No Injuries",
+   "type": "MVC Injuries",
    "status": "Enroute",
    "status_at": "2026-12-13T03:29:02Z",
    "created": "2026-12-13T03:29:02Z",
@@ -79,19 +131,19 @@
    "cross": "",
    "city": "CHATTANOOGA",
    "zone": "C6",
-   "priority": "PRI 3",
+   "priority": "PRI 1",
    "lat": 35.040589,
    "lon": -85.169316,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9864451",
    "sequence": "2026-12-18187",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-13T03:28:30Z",
+   "type": "Backup EMS Unit",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-13T03:28:30Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -105,7 +157,7 @@
    "cross": "KENMOOR DR/GUNBARREL RD",
    "city": "CHATTANOOGA",
    "zone": "C8",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 35.016745,
    "lon": -85.165195,
    "units": 1,
@@ -134,32 +186,6 @@
    "priority": "PRI 1",
    "lat": 35.016745,
    "lon": -85.165195,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9864448",
-   "sequence": "2026-12-18190",
-   "type": "MVC Unknown Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-13T03:29:01Z",
-   "created": "2026-12-13T03:28:12Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6800 - 6898 LEE HWY",
-   "cross": "HICKORY VALLEY RD/CONNER LN",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 1",
-   "lat": 35.040628,
-   "lon": -85.169252,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -195,7 +221,7 @@
    "sequence": "2026-12-18184",
    "type": "Unknown Trouble",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-13T03:34:40Z",
    "created": "2026-12-13T03:25:45Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -321,32 +347,6 @@
    "notable": false
   },
   {
-   "id": "9864420",
-   "sequence": "2026-12-18167",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-13T03:09:48Z",
-   "created": "2026-12-13T03:09:30Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1720 S SCENIC HWY",
-   "cross": "LOWER CRAVENS TER/OLD WAUHATCHIE PIKE",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 3",
-   "lat": 35.019033,
-   "lon": -85.339344,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9864417",
    "sequence": "2026-12-18163",
    "type": "EMS CALL",
@@ -425,37 +425,11 @@
    "notable": false
   },
   {
-   "id": "9864408",
-   "sequence": "2026-12-18161",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-13T03:02:48Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3404 AMNICOLA HWY",
-   "cross": "RIVERPORT RD/JUDD RD",
-   "city": "CHATTANOOGA",
-   "zone": "B1 A",
-   "priority": "PRI 3",
-   "lat": 35.081426,
-   "lon": -85.263454,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9864409",
    "sequence": "2026-12-18158",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-13T03:30:51Z",
    "created": "2026-12-13T03:01:49Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
