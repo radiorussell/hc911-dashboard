@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-14T23:35:38+00:00",
+ "updated": "2026-12-14T23:40:37+00:00",
  "counts": {
-  "year": 394285,
-  "upstream_day": 891,
-  "day": 1182,
+  "year": 394299,
+  "upstream_day": 905,
+  "day": 1186,
   "day_basis": "midnight"
  },
- "raw_rows": 33,
+ "raw_rows": 31,
  "incidents": [
+  {
+   "id": "9868025",
+   "sequence": "2026-12-20686",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-14T23:39:23Z",
+   "created": "2026-12-14T23:38:56Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4100 FAGAN ST",
+   "cross": "E 41ST ST/E 42ND ST",
+   "city": "CHATTANOOGA",
+   "zone": "A12",
+   "priority": "PRI 3",
+   "lat": 35.002157,
+   "lon": -85.309227,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9868020",
    "sequence": "2026-12-20682",
@@ -64,8 +90,8 @@
    "id": "9868011",
    "sequence": "2026-12-20676",
    "type": "Non Threatening w/weapon",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T23:38:24Z",
    "created": "2026-12-14T23:28:27Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -194,8 +220,8 @@
    "id": "9867995",
    "sequence": "2026-12-20665",
    "type": "Check For A Hazard",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T23:37:52Z",
    "created": "2026-12-14T23:24:29Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -212,32 +238,6 @@
    "priority": "PRI 2",
    "lat": 35.113696,
    "lon": -85.251743,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9867990",
-   "sequence": "2026-12-20661",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-14T23:20:16Z",
-   "jurisdiction": "Dallas Bay VFD",
-   "agencies": [
-    "Dallas Bay VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6232 DRY CANYON LN",
-   "cross": "DEEP CANYON RD/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "DALLAS BAY FD 3",
-   "priority": "PRI 2",
-   "lat": 35.185266,
-   "lon": -85.260203,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -283,13 +283,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "5955 BRAINERD RD",
-   "cross": "GREENWAY VIEW DR/JUBILEE DR",
+   "address": "5529 BRAINERD RD",
+   "cross": "SPRING CREEK RD/EASTGATE LOOP",
    "city": "CHATTANOOGA",
-   "zone": "C4",
+   "zone": "C3 A",
    "priority": "PRI 4",
-   "lat": 35.01711,
-   "lon": -85.207471,
+   "lat": 35.010735,
+   "lon": -85.218195,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -636,8 +636,8 @@
    "id": "9867889",
    "sequence": "2026-12-20588",
    "type": "Missing Juv Not 21",
-   "status": "On Scene",
-   "status_at": "2026-12-14T22:24:15Z",
+   "status": "Stacked",
+   "status_at": "2026-12-14T22:16:51Z",
    "created": "2026-12-14T22:16:22Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -655,7 +655,7 @@
    "lat": 35.030608,
    "lon": -85.173739,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": true
   },
   {
@@ -709,58 +709,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9867868",
-   "sequence": "2026-12-20571",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-14T22:58:09Z",
-   "created": "2026-12-14T22:02:49Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "825 RUNYAN DR",
-   "cross": "MUNDY ST/N RUNYAN DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.101687,
-   "lon": -85.321286,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9867836",
-   "sequence": "2026-12-20546",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-14T21:58:14Z",
-   "created": "2026-12-14T21:53:21Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "304 - 401 BROWNS FERRY RD",
-   "cross": "PATTEN CHAPEL RD/ADKINS RD",
-   "city": "CHATTANOOGA",
-   "zone": "A13 A",
-   "priority": "PRI 1",
-   "lat": 35.029179,
-   "lon": -85.362871,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9867705",
