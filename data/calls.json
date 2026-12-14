@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-14T00:25:44+00:00",
+ "updated": "2026-12-14T00:30:37+00:00",
  "counts": {
-  "year": 393225,
+  "year": 393229,
   "upstream_day": 0,
-  "day": 1017,
+  "day": 1022,
   "day_basis": "midnight"
  },
- "raw_rows": 21,
+ "raw_rows": 20,
  "incidents": [
+  {
+   "id": "9866026",
+   "sequence": "2026-12-19293",
+   "type": "CON Transport",
+   "status": "Queued",
+   "status_at": "2026-12-14T00:29:48Z",
+   "created": "2026-12-14T00:29:26Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "413 SPRING ST",
+   "cross": "HARPER ST/DAVENPORT ST",
+   "city": "CHATTANOOGA",
+   "zone": "A4 A",
+   "priority": "PRI 3",
+   "lat": 35.067898,
+   "lon": -85.314482,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9866024",
+   "sequence": "2026-12-19290",
+   "type": "Auto Improperly Parked",
+   "status": "Queued",
+   "status_at": "2026-12-14T00:26:35Z",
+   "created": "2026-12-14T00:26:35Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1116 WESTWOOD AVE",
+   "cross": "ENGLEWOOD AVE/HIGHLAND DR",
+   "city": "CHATTANOOGA",
+   "zone": "A4 A",
+   "priority": "PRI 4",
+   "lat": 35.074852,
+   "lon": -85.2925,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9866022",
    "sequence": "2026-12-19288",
@@ -38,8 +90,8 @@
    "id": "9866020",
    "sequence": "2026-12-19287",
    "type": "Disorder Weapon Involve",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T00:27:23Z",
    "created": "2026-12-14T00:22:45Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +142,8 @@
    "id": "9866012",
    "sequence": "2026-12-19284",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T00:28:37Z",
    "created": "2026-12-14T00:17:08Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -116,8 +168,8 @@
    "id": "9866004",
    "sequence": "2026-12-19281",
    "type": "Harassment",
-   "status": "Queued",
-   "status_at": "2026-12-14T00:13:00Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-14T00:11:57Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -134,32 +186,6 @@
    "priority": "PRI 4",
    "lat": 35.033474,
    "lon": -85.243255,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9866000",
-   "sequence": "2026-12-19277",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-14T00:19:01Z",
-   "created": "2026-12-14T00:05:11Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9008 FULLER RD",
-   "cross": "FULLER GLEN CIR/UNICORN TRL",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 1",
-   "priority": "PRI 3",
-   "lat": 34.995579,
-   "lon": -85.122642,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -191,35 +217,9 @@
    "notable": true
   },
   {
-   "id": "9865992",
-   "sequence": "2026-12-19276",
-   "type": "Check For A Hazard",
-   "status": "Enroute",
-   "status_at": "2026-12-14T00:07:51Z",
-   "created": "2026-12-14T00:04:01Z",
-   "jurisdiction": "Red Bank PD",
-   "agencies": [
-    "Red Bank PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2 - 8 EXIT SIGNAL MOUNTAIN RD OFF RAMP SB",
-   "cross": "HIGHWAY 27 SB/SIGNAL MOUNTAIN RD",
-   "city": "RED BANK",
-   "zone": "RED BANK 2",
-   "priority": "PRI 2",
-   "lat": 35.087132,
-   "lon": -85.324587,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9865997",
    "sequence": "2026-12-19275",
-   "type": "Disorder",
+   "type": "Harassment",
    "status": "On Scene",
    "status_at": "2026-12-14T00:15:06Z",
    "created": "2026-12-14T00:03:55Z",
@@ -235,7 +235,7 @@
    "cross": "WALKER RD/JUSTICE WAY",
    "city": "CHATTANOOGA",
    "zone": "C9",
-   "priority": "PRI 3",
+   "priority": "PRI 4",
    "lat": 35.04998,
    "lon": -85.13386,
    "units": 1,
@@ -293,32 +293,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9865988",
-   "sequence": "2026-12-19265",
-   "type": "Narcotics Violation",
-   "status": "Queued",
-   "status_at": "2026-12-14T00:01:04Z",
-   "created": "2026-12-14T00:00:45Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5730 LEE HWY",
-   "cross": "BRAINERD RD/AIKEN RD",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 3",
-   "lat": 35.019169,
-   "lon": -85.202312,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9865978",
