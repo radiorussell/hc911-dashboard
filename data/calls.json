@@ -1,35 +1,61 @@
 {
- "updated": "2026-12-14T11:05:37+00:00",
+ "updated": "2026-12-14T11:10:37+00:00",
  "counts": {
-  "year": 393517,
-  "upstream_day": 123,
-  "day": 176,
+  "year": 393519,
+  "upstream_day": 125,
+  "day": 180,
   "day_basis": "midnight"
  },
- "raw_rows": 16,
+ "raw_rows": 14,
  "incidents": [
   {
-   "id": "9866582",
-   "sequence": "2026-12-19675",
+   "id": "9866588",
+   "sequence": "2026-12-19680",
    "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-14T11:00:29Z",
-   "created": "2026-12-14T11:00:29Z",
-   "jurisdiction": "Chattanooga PD",
+   "status_at": "2026-12-14T11:09:16Z",
+   "created": "2026-12-14T11:09:16Z",
+   "jurisdiction": "Chattanooga FD",
    "agencies": [
-    "Chattanooga PD"
+    "Chattanooga FD"
    ],
-   "agency_type": "Law",
+   "agency_type": "Fire",
    "agency_types": [
-    "Law"
+    "Fire"
    ],
-   "address": "7230 LEE HWY",
-   "cross": "ROBIN DR/STANDIFER GAP RD",
+   "address": "727 E 11TH ST",
+   "cross": "BALDWIN ST/PEEPLES ST",
    "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.051373,
-   "lon": -85.150741,
+   "zone": "203",
+   "priority": "PRI 2",
+   "lat": 35.040477,
+   "lon": -85.299892,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9866586",
+   "sequence": "2026-12-19679",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-14T11:08:22Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "727 E 11TH ST",
+   "cross": "BALDWIN ST/PEEPLES ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.040477,
+   "lon": -85.299892,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -54,6 +80,32 @@
    "city": "CHATTANOOGA",
    "zone": "802 A",
    "priority": "PRI 1",
+   "lat": 35.051373,
+   "lon": -85.150741,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9866582",
+   "sequence": "2026-12-19675",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-14T11:00:29Z",
+   "created": "2026-12-14T11:00:29Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7230 LEE HWY",
+   "cross": "ROBIN DR/STANDIFER GAP RD",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
    "lat": 35.051373,
    "lon": -85.150741,
    "units": 1,
@@ -90,8 +142,8 @@
    "id": "9866576",
    "sequence": "2026-12-19673",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T11:06:29Z",
    "created": "2026-12-14T10:56:20Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -113,63 +165,11 @@
    "notable": false
   },
   {
-   "id": "9866571",
-   "sequence": "2026-12-19668",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-14T10:40:08Z",
-   "created": "2026-12-14T10:40:08Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2505 MARKET ST",
-   "cross": "W 25TH ST/W 26TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 3",
-   "lat": 35.026082,
-   "lon": -85.311793,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9866572",
-   "sequence": "2026-12-19669",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-14T10:46:04Z",
-   "created": "2026-12-14T10:40:08Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2505 MARKET ST",
-   "cross": "W 25TH ST/W 26TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "201 B",
-   "priority": "PRI 1",
-   "lat": 35.026082,
-   "lon": -85.311793,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9866570",
    "sequence": "2026-12-19667",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-14T10:52:06Z",
+   "status": "Transporting",
+   "status_at": "2026-12-14T11:09:01Z",
    "created": "2026-12-14T10:39:37Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -186,32 +186,6 @@
    "priority": "PRI 1",
    "lat": 35.026082,
    "lon": -85.311793,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9866565",
-   "sequence": "2026-12-19663",
-   "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": "2026-12-14T10:59:49Z",
-   "created": "2026-12-14T10:33:20Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7211 GARFIELD RD",
-   "cross": "MILLHOUSE LN/HUNTER RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 8 A",
-   "priority": "PRI 3",
-   "lat": 35.12062,
-   "lon": -85.111352,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -246,8 +220,8 @@
    "id": "9866542",
    "sequence": "2026-12-19653",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-14T10:53:33Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-14T11:07:03Z",
    "created": "2026-12-14T10:25:30Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -342,32 +316,6 @@
    "priority": "PRI 4",
    "lat": 35.093767,
    "lon": -85.187064,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9866435",
-   "sequence": "2026-12-19573",
-   "type": "Property",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-14T07:27:44Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6401 LEE HWY",
-   "cross": "CUSTOMER DELIGHT DR/DUPRE RD",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 4",
-   "lat": 35.035325,
-   "lon": -85.182596,
    "units": 1,
    "stacked": false,
    "notable": false
