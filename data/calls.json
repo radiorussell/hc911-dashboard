@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-14T10:30:37+00:00",
+ "updated": "2026-12-14T10:35:45+00:00",
  "counts": {
   "year": 393498,
   "upstream_day": 104,
-  "day": 158,
+  "day": 163,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 17,
  "incidents": [
+  {
+   "id": "9866565",
+   "sequence": "2026-12-19663",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-14T10:33:28Z",
+   "created": "2026-12-14T10:33:20Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7211 GARFIELD RD",
+   "cross": "MILLHOUSE LN/HUNTER RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 8 A",
+   "priority": "PRI 3",
+   "lat": 35.12062,
+   "lon": -85.111352,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9866561",
+   "sequence": "2026-12-19661",
+   "type": "Unknown 911",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-14T10:32:10Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "81 SHALLOWFORD RD",
+   "cross": "OBEY ST/MISSION CREST LN",
+   "city": "CHATTANOOGA",
+   "zone": "B4",
+   "priority": "PRI 3",
+   "lat": 35.034974,
+   "lon": -85.256343,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9866549",
    "sequence": "2026-12-19656",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T10:32:48Z",
    "created": "2026-12-14T10:27:16Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -37,7 +89,7 @@
   {
    "id": "9866551",
    "sequence": "2026-12-19658",
-   "type": "Check For A Hazard",
+   "type": "Wires Down",
    "status": "Queued",
    "status_at": "2026-12-14T10:29:35Z",
    "created": "2026-12-14T10:27:04Z",
@@ -153,13 +205,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "MONTLAKE RD / BOXWOOD LN",
-   "cross": "",
+   "address": "300 MONTLAKE RD",
+   "cross": "MONTLAKE CIR/TERRACE FALLS DR",
    "city": "SODDY DAISY",
    "zone": "SODDY DAISY 13",
    "priority": "PRI 2",
-   "lat": 35.227391,
-   "lon": -85.225861,
+   "lat": 35.23131,
+   "lon": -85.229686,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -243,58 +295,6 @@
    "notable": false
   },
   {
-   "id": "9866533",
-   "sequence": "2026-12-19644",
-   "type": "Assault EMS Needed",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-14T10:15:36Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "743 GRAYSVILLE RD",
-   "cross": "WEXFORD LN/OAK DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 34.990628,
-   "lon": -85.148117,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9866534",
-   "sequence": "2026-12-19645",
-   "type": "Assault EMS Needed",
-   "status": "Queued",
-   "status_at": "2026-12-14T10:15:36Z",
-   "created": "2026-12-14T10:15:36Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "743 GRAYSVILLE RD",
-   "cross": "WEXFORD LN/OAK DR",
-   "city": "CHATTANOOGA",
-   "zone": "2101",
-   "priority": "PRI 1",
-   "lat": 34.990628,
-   "lon": -85.148117,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9866531",
    "sequence": "2026-12-19643",
    "type": "Assault EMS Needed",
@@ -319,32 +319,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9866527",
-   "sequence": "2026-12-19642",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-14T10:10:13Z",
-   "created": "2026-12-14T10:01:58Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4910 ANGELA DR",
-   "cross": "E 49TH ST/WOODLAND VIEW CIR",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 3",
-   "lat": 34.990344,
-   "lon": -85.304667,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9866523",
