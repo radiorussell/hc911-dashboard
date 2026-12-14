@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-14T12:55:37+00:00",
+ "updated": "2026-12-14T13:00:39+00:00",
  "counts": {
-  "year": 393579,
-  "upstream_day": 185,
-  "day": 267,
+  "year": 393583,
+  "upstream_day": 189,
+  "day": 269,
   "day_basis": "midnight"
  },
- "raw_rows": 31,
+ "raw_rows": 25,
  "incidents": [
+  {
+   "id": "9866749",
+   "sequence": "2026-12-19769",
+   "type": "Harassment",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-14T12:55:15Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "119 HOLLYBERRY LN",
+   "cross": "N TUXEDO AVE/CHERRYTON DR",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
+   "priority": "PRI 4",
+   "lat": 35.020146,
+   "lon": -85.238079,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9866746",
    "sequence": "2026-12-19764",
@@ -64,8 +90,8 @@
    "id": "9866743",
    "sequence": "2026-12-19763",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T12:57:02Z",
    "created": "2026-12-14T12:50:13Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -113,37 +139,11 @@
    "notable": true
   },
   {
-   "id": "9866742",
-   "sequence": "2026-12-19761",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-14T12:49:11Z",
-   "created": "2026-12-14T12:48:31Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "N CONCORD RD / E BRAINERD RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 2",
-   "lat": 35.017878,
-   "lon": -85.173776,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9866741",
    "sequence": "2026-12-19760",
    "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T12:58:45Z",
    "created": "2026-12-14T12:47:12Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -191,84 +191,6 @@
    "notable": false
   },
   {
-   "id": "9866727",
-   "sequence": "2026-12-19755",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-14T12:38:22Z",
-   "created": "2026-12-14T12:38:22Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "825 RUNYAN DR",
-   "cross": "MUNDY ST/N RUNYAN DR",
-   "city": "CHATTANOOGA",
-   "zone": "1701 A",
-   "priority": "PRI 3",
-   "lat": 35.101687,
-   "lon": -85.321286,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9866726",
-   "sequence": "2026-12-19754",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-14T12:48:43Z",
-   "created": "2026-12-14T12:38:22Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "825 RUNYAN DR",
-   "cross": "MUNDY ST/N RUNYAN DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 2",
-   "lat": 35.101687,
-   "lon": -85.321286,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9866721",
-   "sequence": "2026-12-19750",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-14T12:35:46Z",
-   "created": "2026-12-14T12:35:46Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "839 BELVOIR HILLS DR",
-   "cross": "FOUNTAIN AVE/INDIAN TRL",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 3",
-   "lat": 35.003351,
-   "lon": -85.248962,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9866722",
    "sequence": "2026-12-19751",
    "type": "EMS CALL",
@@ -298,8 +220,8 @@
    "id": "9866720",
    "sequence": "2026-12-19749",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-14T12:45:12Z",
+   "status": "Transporting",
+   "status_at": "2026-12-14T12:59:25Z",
    "created": "2026-12-14T12:35:04Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -376,8 +298,8 @@
    "id": "9866709",
    "sequence": "2026-12-19741",
    "type": "Missing Juv Not 21",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T12:58:17Z",
    "created": "2026-12-14T12:27:53Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -503,32 +425,6 @@
    "notable": false
   },
   {
-   "id": "9866679",
-   "sequence": "2026-12-19728",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-14T12:22:05Z",
-   "created": "2026-12-14T12:22:05Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1807 MOUNTAIN BAY DR",
-   "cross": "ROCK BLUFF RD/LAKE MEADOWS DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 4",
-   "priority": "PRI 3",
-   "lat": 35.15811,
-   "lon": -85.177425,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9866678",
    "sequence": "2026-12-19727",
    "type": "EMS CALL",
@@ -558,8 +454,8 @@
    "id": "9866646",
    "sequence": "2026-12-19721",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-14T12:39:41Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-14T12:58:24Z",
    "created": "2026-12-14T12:15:04Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -602,58 +498,6 @@
    "priority": "PRI 1",
    "lat": 35.066527,
    "lon": -85.314928,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9866642",
-   "sequence": "2026-12-19716",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-14T12:37:39Z",
-   "created": "2026-12-14T12:06:41Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "300 INTERSTATE 75 NB",
-   "cross": "EXIT 185B OFF RAMP EB/EXIT 3A OFF RAMP NB",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 3",
-   "lat": 35.012476,
-   "lon": -85.184617,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9866628",
-   "sequence": "2026-12-19707",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-14T12:20:35Z",
-   "created": "2026-12-14T11:55:19Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "OOLTEWAH RINGGOLD RD / E BRAINERD RD",
-   "cross": "",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 1",
-   "priority": "PRI 3",
-   "lat": 34.999824,
-   "lon": -85.094751,
    "units": 1,
    "stacked": false,
    "notable": false
