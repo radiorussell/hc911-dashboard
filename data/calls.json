@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-14T12:50:37+00:00",
+ "updated": "2026-12-14T12:55:37+00:00",
  "counts": {
   "year": 393579,
   "upstream_day": 185,
-  "day": 262,
+  "day": 267,
   "day_basis": "midnight"
  },
- "raw_rows": 33,
+ "raw_rows": 31,
  "incidents": [
+  {
+   "id": "9866746",
+   "sequence": "2026-12-19764",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-14T12:51:06Z",
+   "created": "2026-12-14T12:51:06Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2062 HAMILL RD",
+   "cross": "HIGHWAY 153/OLD GODSEY LN",
+   "city": "CHATTANOOGA",
+   "zone": "1901",
+   "priority": "PRI 2",
+   "lat": 35.123209,
+   "lon": -85.237467,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9866745",
+   "sequence": "2026-12-19767",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-14T12:51:56Z",
+   "created": "2026-12-14T12:50:52Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "901 MOUNTAIN CREEK RD",
+   "cross": "RUSSELL AVE/GLENDALE DR",
+   "city": "CHATTANOOGA",
+   "zone": "A5",
+   "priority": "PRI 3",
+   "lat": 35.103359,
+   "lon": -85.327947,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9866743",
+   "sequence": "2026-12-19763",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-14T12:50:13Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2062 HAMILL RD",
+   "cross": "HIGHWAY 153/OLD GODSEY LN",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 04 CH A",
+   "priority": "PRI 1",
+   "lat": 35.123209,
+   "lon": -85.237467,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9866744",
    "sequence": "2026-12-19762",
@@ -160,32 +238,6 @@
    "priority": "PRI 2",
    "lat": 35.101687,
    "lon": -85.321286,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9866723",
-   "sequence": "2026-12-19752",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": "2026-12-14T12:36:10Z",
-   "created": "2026-12-14T12:36:10Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "405 MARKET ST",
-   "cross": "W 4TH ST/W 5TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 3",
-   "lat": 35.051934,
-   "lon": -85.309941,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -402,8 +454,8 @@
    "id": "9866701",
    "sequence": "2026-12-19735",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T12:51:38Z",
    "created": "2026-12-14T12:26:57Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -425,63 +477,11 @@
    "notable": false
   },
   {
-   "id": "9866699",
-   "sequence": "2026-12-19733",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-14T12:26:15Z",
-   "created": "2026-12-14T12:26:15Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2850 SILVERDALE RD",
-   "cross": "LEE HWY/WALKER RD",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.059426,
-   "lon": -85.139093,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9866700",
-   "sequence": "2026-12-19734",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-14T12:35:34Z",
-   "created": "2026-12-14T12:26:15Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2850 SILVERDALE RD",
-   "cross": "LEE HWY/WALKER RD",
-   "city": "CHATTANOOGA",
-   "zone": "701 A",
-   "priority": "PRI 1",
-   "lat": 35.059426,
-   "lon": -85.139093,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9866697",
    "sequence": "2026-12-19732",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-14T12:37:26Z",
+   "status": "Transporting",
+   "status_at": "2026-12-14T12:50:48Z",
    "created": "2026-12-14T12:26:08Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -529,37 +529,11 @@
    "notable": false
   },
   {
-   "id": "9866680",
-   "sequence": "2026-12-19729",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-14T12:41:42Z",
-   "created": "2026-12-14T12:22:05Z",
-   "jurisdiction": "Dallas Bay VFD",
-   "agencies": [
-    "Dallas Bay VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1807 MOUNTAIN BAY DR",
-   "cross": "ROCK BLUFF RD/LAKE MEADOWS DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "DALLAS BAY FD 1",
-   "priority": "PRI 2",
-   "lat": 35.15811,
-   "lon": -85.177425,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9866678",
    "sequence": "2026-12-19727",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-14T12:36:35Z",
+   "status": "Transporting",
+   "status_at": "2026-12-14T12:54:32Z",
    "created": "2026-12-14T12:21:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -602,32 +576,6 @@
    "priority": "PRI 1",
    "lat": 35.003735,
    "lon": -85.392425,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9866644",
-   "sequence": "2026-12-19719",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-14T12:29:53Z",
-   "created": "2026-12-14T12:11:38Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9175 DAYFLOWER DR",
-   "cross": "BALSAMWOOD LN/LINEN CREST WAY",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 2 A",
-   "priority": "PRI 3",
-   "lat": 35.049275,
-   "lon": -85.080261,
    "units": 1,
    "stacked": false,
    "notable": false
