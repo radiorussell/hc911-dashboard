@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-14T19:35:37+00:00",
+ "updated": "2026-12-14T19:40:39+00:00",
  "counts": {
-  "year": 394020,
-  "upstream_day": 626,
-  "day": 851,
+  "year": 394037,
+  "upstream_day": 643,
+  "day": 856,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 34,
  "incidents": [
+  {
+   "id": "9867535",
+   "sequence": "2026-12-20356",
+   "type": "Supplemental Reports",
+   "status": "Queued",
+   "status_at": "2026-12-14T19:38:15Z",
+   "created": "2026-12-14T19:38:07Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "865 AUBREY AVE",
+   "cross": "CROSS ST/SYLVAN DR",
+   "city": "CHATTANOOGA",
+   "zone": "",
+   "priority": "PRI 4",
+   "lat": 35.037793,
+   "lon": -85.232712,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9867523",
    "sequence": "2026-12-20351",
@@ -52,36 +78,10 @@
    "address": "6111 HERITAGE PARK DR",
    "cross": "FOUNDERS WAY/ADAMSON CIR",
    "city": "CHATTANOOGA",
-   "zone": "C6",
+   "zone": "",
    "priority": "PRI 4",
    "lat": 35.072968,
    "lon": -85.186446,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9867520",
-   "sequence": "2026-12-20344",
-   "type": "Odor Investigate",
-   "status": "Queued",
-   "status_at": "2026-12-14T19:29:25Z",
-   "created": "2026-12-14T19:29:25Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4330 RINGGOLD RD",
-   "cross": "ARMOUR ST/S MOORE RD",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
-   "lat": 34.995672,
-   "lon": -85.238845,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -220,8 +220,8 @@
    "id": "9867509",
    "sequence": "2026-12-20336",
    "type": "Backup EMS Unit",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T19:37:38Z",
    "created": "2026-12-14T19:22:48Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -246,8 +246,8 @@
    "id": "9867505",
    "sequence": "2026-12-20332",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T19:36:52Z",
    "created": "2026-12-14T19:22:26Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -373,58 +373,6 @@
    "notable": false
   },
   {
-   "id": "9867492",
-   "sequence": "2026-12-20321",
-   "type": "Traffic Control",
-   "status": "Enroute",
-   "status_at": "2026-12-14T19:16:41Z",
-   "created": "2026-12-14T19:16:41Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "15000 DAYTON PIKE",
-   "cross": "GOTHARD ST/WIDOW ST",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 7",
-   "priority": "PRI 4",
-   "lat": 35.38056,
-   "lon": -85.109595,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9867486",
-   "sequence": "2026-12-20316",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-14T19:28:14Z",
-   "created": "2026-12-14T19:15:35Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "8125 SAVANNAH HILLS DR",
-   "cross": "KITTRELL LN/SNOWDROP WAY",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 15 HC",
-   "priority": "PRI 1",
-   "lat": 35.155772,
-   "lon": -85.066955,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9867483",
    "sequence": "2026-12-20313",
    "type": "Property",
@@ -479,7 +427,7 @@
   {
    "id": "9867474",
    "sequence": "2026-12-20308",
-   "type": "MVC No Injuries",
+   "type": "Miscellaneous Complaint",
    "status": "On Scene",
    "status_at": "2026-12-14T19:33:23Z",
    "created": "2026-12-14T19:10:49Z",
@@ -495,7 +443,7 @@
    "cross": "",
    "city": "CHATTANOOGA",
    "zone": "C8",
-   "priority": "PRI 3",
+   "priority": "PRI 4",
    "lat": 35.028559,
    "lon": -85.162074,
    "units": 1,
