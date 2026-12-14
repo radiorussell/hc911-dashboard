@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-14T23:05:37+00:00",
+ "updated": "2026-12-14T23:10:43+00:00",
  "counts": {
-  "year": 394255,
-  "upstream_day": 861,
-  "day": 1141,
+  "year": 394260,
+  "upstream_day": 866,
+  "day": 1145,
   "day_basis": "midnight"
  },
- "raw_rows": 34,
+ "raw_rows": 32,
  "incidents": [
+  {
+   "id": "9867963",
+   "sequence": "2026-12-20645",
+   "type": "Deceptive Practice",
+   "status": "Queued",
+   "status_at": "2026-12-14T23:07:20Z",
+   "created": "2026-12-14T23:07:20Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1300 RESERVE WAY",
+   "cross": "No Cross Street/MEADOW STREAM LOOP",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 4",
+   "lat": 35.007481,
+   "lon": -85.160003,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9867959",
    "sequence": "2026-12-20641",
    "type": "AFA Residential",
-   "status": "Queued",
-   "status_at": "2026-12-14T23:05:28Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-14T23:05:28Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -56,6 +82,32 @@
    "priority": "PRI 3",
    "lat": 35.065125,
    "lon": -85.062635,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9867956",
+   "sequence": "2026-12-20642",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-14T23:05:40Z",
+   "created": "2026-12-14T23:03:07Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8100 LAKEWINDS DR",
+   "cross": "No Cross Street/PINEBROOK DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 5",
+   "priority": "PRI 3",
+   "lat": 35.166503,
+   "lon": -85.090207,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -116,8 +168,8 @@
    "id": "9867947",
    "sequence": "2026-12-20627",
    "type": "Property",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T23:08:54Z",
    "created": "2026-12-14T22:57:49Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -139,37 +191,11 @@
    "notable": false
   },
   {
-   "id": "9867946",
-   "sequence": "2026-12-20628",
-   "type": "Unknown Fire",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-14T22:57:08Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "9023 CHAFFIN LN",
-   "cross": "WINTER GARDEN DR/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 5 F",
-   "priority": "PRI 2",
-   "lat": 35.027272,
-   "lon": -85.090298,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9867944",
    "sequence": "2026-12-20626",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T23:10:02Z",
    "created": "2026-12-14T22:55:38Z",
    "jurisdiction": "Soddy Daisy FD",
    "agencies": [
@@ -232,7 +258,7 @@
     "Fire"
    ],
    "address": "6404 OLD WASHINGTON HWY",
-   "cross": "",
+   "cross": "COTTONPORT RD/BRADY MILLER LN",
    "city": "",
    "zone": "",
    "priority": "PRI 1",
@@ -262,32 +288,6 @@
    "city": "WALDEN",
    "zone": "WEST 2 WALDEN",
    "priority": "PRI 3",
-   "lat": 35.161544,
-   "lon": -85.322675,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9867932",
-   "sequence": "2026-12-20618",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-14T22:55:09Z",
-   "created": "2026-12-14T22:45:46Z",
-   "jurisdiction": "Waldens Ridge Emergency Srv",
-   "agencies": [
-    "Waldens Ridge Emergency Srv"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3009 LAUREL COVE LN",
-   "cross": "LAUREL SPRINGS WAY/No Cross Street",
-   "city": "WALDEN",
-   "zone": "WALDEN FD WA A",
-   "priority": "PRI 1",
    "lat": 35.161544,
    "lon": -85.322675,
    "units": 1,
@@ -429,7 +429,7 @@
    "sequence": "2026-12-20591",
    "type": "Disorder",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-14T23:05:57Z",
    "created": "2026-12-14T22:19:33Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -454,8 +454,8 @@
    "id": "9867889",
    "sequence": "2026-12-20588",
    "type": "Missing Juv Not 21",
-   "status": "Stacked",
-   "status_at": "2026-12-14T22:16:51Z",
+   "status": "On Scene",
+   "status_at": "2026-12-14T22:24:15Z",
    "created": "2026-12-14T22:16:22Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -473,34 +473,8 @@
    "lat": 35.030608,
    "lon": -85.173739,
    "units": 1,
-   "stacked": true,
-   "notable": true
-  },
-  {
-   "id": "9867887",
-   "sequence": "2026-12-20586",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-14T22:15:02Z",
-   "created": "2026-12-14T22:15:02Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7719 SHALLOWFORD RD",
-   "cross": "BASKETTE WAY/PETERSON DR",
-   "city": "CHATTANOOGA",
-   "zone": "802 B",
-   "priority": "PRI 2",
-   "lat": 35.036989,
-   "lon": -85.136656,
-   "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9867888",
@@ -532,8 +506,8 @@
    "id": "9867886",
    "sequence": "2026-12-20585",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Transporting",
+   "status_at": "2026-12-14T23:07:59Z",
    "created": "2026-12-14T22:14:29Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -685,32 +659,6 @@
    "notable": true
   },
   {
-   "id": "9867831",
-   "sequence": "2026-12-20542",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-14T22:30:30Z",
-   "created": "2026-12-14T21:48:52Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1109 MOSS DR",
-   "cross": "MOSS ST/HOYT ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.042483,
-   "lon": -85.243678,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9867785",
    "sequence": "2026-12-20510",
    "type": "Noise Complaint",
@@ -803,13 +751,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "2020 GUNBARREL RD",
-   "cross": "GOODWIN RD/LANDRESS DR",
+   "address": "1328 VANESSA DR",
+   "cross": "JOACK LN/ALETHEA DR",
    "city": "CHATTANOOGA",
-   "zone": "C7",
+   "zone": "A3 A",
    "priority": "PRI 4",
-   "lat": 35.030081,
-   "lon": -85.153146,
+   "lat": 35.135529,
+   "lon": -85.258578,
    "units": 1,
    "stacked": false,
    "notable": false
