@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-14T12:35:38+00:00",
+ "updated": "2026-12-14T12:40:38+00:00",
  "counts": {
-  "year": 393554,
-  "upstream_day": 160,
-  "day": 248,
+  "year": 393566,
+  "upstream_day": 172,
+  "day": 258,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 35,
  "incidents": [
   {
-   "id": "9866719",
-   "sequence": "2026-12-19748",
-   "type": "MVC Unknown Injuries",
+   "id": "9866735",
+   "sequence": "2026-12-19758",
+   "type": "Check For A Hazard",
    "status": "Queued",
-   "status_at": "2026-12-14T12:34:48Z",
-   "created": "2026-12-14T12:34:32Z",
+   "status_at": "2026-12-14T12:40:29Z",
+   "created": "2026-12-14T12:40:18Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,169 @@
    "agency_types": [
     "Law"
    ],
-   "address": "5560 - 5598 HIGHWAY 153",
-   "cross": "O HENRY DR/WINDING LN",
+   "address": "450 HIGHWAY 153 NB",
+   "cross": "EXIT HIGHWAY 58 N OFF RAMP NB/EXIT HIGHWAY 58 S OFF RAMP NB",
    "city": "CHATTANOOGA",
-   "zone": "A1",
+   "zone": "C5",
+   "priority": "PRI 2",
+   "lat": 35.081068,
+   "lon": -85.204957,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9866727",
+   "sequence": "2026-12-19755",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-14T12:38:22Z",
+   "created": "2026-12-14T12:38:22Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "825 RUNYAN DR",
+   "cross": "MUNDY ST/N RUNYAN DR",
+   "city": "CHATTANOOGA",
+   "zone": "1701 A",
+   "priority": "PRI 3",
+   "lat": 35.101687,
+   "lon": -85.321286,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9866726",
+   "sequence": "2026-12-19754",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-14T12:38:22Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "825 RUNYAN DR",
+   "cross": "MUNDY ST/N RUNYAN DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 06 CH A",
+   "priority": "PRI 2",
+   "lat": 35.101687,
+   "lon": -85.321286,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9866723",
+   "sequence": "2026-12-19752",
+   "type": "Police Assist Citizen",
+   "status": "Enroute",
+   "status_at": "2026-12-14T12:36:10Z",
+   "created": "2026-12-14T12:36:10Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "405 MARKET ST",
+   "cross": "W 4TH ST/W 5TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A7",
+   "priority": "PRI 3",
+   "lat": 35.051934,
+   "lon": -85.309941,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9866721",
+   "sequence": "2026-12-19750",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-14T12:35:46Z",
+   "created": "2026-12-14T12:35:46Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "839 BELVOIR HILLS DR",
+   "cross": "FOUNTAIN AVE/INDIAN TRL",
+   "city": "EAST RIDGE",
+   "zone": "ERPD WEST",
+   "priority": "PRI 3",
+   "lat": 35.003351,
+   "lon": -85.248962,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9866722",
+   "sequence": "2026-12-19751",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-14T12:35:46Z",
+   "created": "2026-12-14T12:35:46Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "839 BELVOIR HILLS DR",
+   "cross": "FOUNTAIN AVE/INDIAN TRL",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 1",
+   "priority": "PRI 2",
+   "lat": 35.003351,
+   "lon": -85.248962,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9866720",
+   "sequence": "2026-12-19749",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-14T12:35:04Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "839 BELVOIR HILLS DR",
+   "cross": "FOUNTAIN AVE/INDIAN TRL",
+   "city": "EAST RIDGE",
+   "zone": "MEDIC 16 ER",
    "priority": "PRI 1",
-   "lat": 35.14869,
-   "lon": -85.24919,
+   "lat": 35.003351,
+   "lon": -85.248962,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -37,7 +193,7 @@
   {
    "id": "9866718",
    "sequence": "2026-12-19747",
-   "type": "MVC Unknown Injuries",
+   "type": "MVC No Injuries",
    "status": "Enroute",
    "status_at": null,
    "created": "2026-12-14T12:33:45Z",
@@ -53,7 +209,7 @@
    "cross": "",
    "city": "CHATTANOOGA",
    "zone": "A1",
-   "priority": "PRI 1",
+   "priority": "PRI 3",
    "lat": 35.148888,
    "lon": -85.249192,
    "units": 1,
@@ -87,32 +243,6 @@
    "notable": false
   },
   {
-   "id": "9866715",
-   "sequence": "2026-12-19744",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-14T12:30:13Z",
-   "created": "2026-12-14T12:30:13Z",
-   "jurisdiction": "Soddy Daisy FD",
-   "agencies": [
-    "Soddy Daisy FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "9218 DAYTON PIKE",
-   "cross": "HATLIN DR/MEADOWVIEW LN",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY FD 3",
-   "priority": "PRI 2",
-   "lat": 35.231049,
-   "lon": -85.201558,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9866714",
    "sequence": "2026-12-19743",
    "type": "EMS CALL",
@@ -132,32 +262,6 @@
    "city": "SODDY DAISY",
    "zone": "SODDY DAISY 13",
    "priority": "PRI 3",
-   "lat": 35.231049,
-   "lon": -85.201558,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9866711",
-   "sequence": "2026-12-19742",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-14T12:28:44Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "9218 DAYTON PIKE",
-   "cross": "HATLIN DR/MEADOWVIEW LN",
-   "city": "SODDY DAISY",
-   "zone": "MEDIC 12 SD F",
-   "priority": "PRI 1",
    "lat": 35.231049,
    "lon": -85.201558,
    "units": 1,
@@ -191,32 +295,6 @@
    "notable": false
   },
   {
-   "id": "9866708",
-   "sequence": "2026-12-19739",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-14T12:33:26Z",
-   "created": "2026-12-14T12:27:59Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "101 - 137 HARRISON LN",
-   "cross": "DAYTON PIKE/RECO DR",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 13",
-   "priority": "PRI 3",
-   "lat": 35.236834,
-   "lon": -85.198822,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9866709",
    "sequence": "2026-12-19741",
    "type": "Missing Juv Not 21",
@@ -241,32 +319,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9866706",
-   "sequence": "2026-12-19736",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-14T12:27:21Z",
-   "created": "2026-12-14T12:27:21Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5501 OLD HIXSON PIKE",
-   "cross": "LONGVIEW DR/HIXSON HOME PL",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 3",
-   "lat": 35.151576,
-   "lon": -85.224751,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9866707",
@@ -299,7 +351,7 @@
    "sequence": "2026-12-19738",
    "type": "Disorder",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-14T12:39:33Z",
    "created": "2026-12-14T12:27:15Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -402,8 +454,8 @@
    "id": "9866697",
    "sequence": "2026-12-19732",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T12:37:26Z",
    "created": "2026-12-14T12:26:08Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -480,8 +532,8 @@
    "id": "9866678",
    "sequence": "2026-12-19727",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T12:36:35Z",
    "created": "2026-12-14T12:21:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -506,8 +558,8 @@
    "id": "9866676",
    "sequence": "2026-12-19725",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T12:37:42Z",
    "created": "2026-12-14T12:20:47Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -555,37 +607,11 @@
    "notable": false
   },
   {
-   "id": "9866649",
-   "sequence": "2026-12-19723",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-14T12:15:50Z",
-   "created": "2026-12-14T12:15:50Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "600 BIRMINGHAM HWY",
-   "cross": "CUMMINGS RD/BUSINESS PARK DR",
-   "city": "CHATTANOOGA",
-   "zone": "2002",
-   "priority": "PRI 1",
-   "lat": 35.003735,
-   "lon": -85.392425,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9866646",
    "sequence": "2026-12-19721",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-14T12:28:33Z",
+   "status": "Transporting",
+   "status_at": "2026-12-14T12:39:41Z",
    "created": "2026-12-14T12:15:04Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -636,8 +662,8 @@
    "id": "9866643",
    "sequence": "2026-12-19717",
    "type": "MVC Unknown Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T12:40:36Z",
    "created": "2026-12-14T12:07:39Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -662,8 +688,8 @@
    "id": "9866642",
    "sequence": "2026-12-19716",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T12:37:39Z",
    "created": "2026-12-14T12:06:41Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -732,58 +758,6 @@
    "priority": "PRI 3",
    "lat": 34.999824,
    "lon": -85.094751,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9866626",
-   "sequence": "2026-12-19708",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-14T12:20:49Z",
-   "created": "2026-12-14T11:53:00Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1 BROAD ST",
-   "cross": "W AQUARIUM WAY/W 3RD ST",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 3",
-   "lat": 35.055843,
-   "lon": -85.311021,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9866617",
-   "sequence": "2026-12-19698",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-14T11:50:25Z",
-   "created": "2026-12-14T11:48:24Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "N HOLTZCLAW AVE / E 3RD ST",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 3",
-   "lat": 35.043787,
-   "lon": -85.279893,
    "units": 1,
    "stacked": false,
    "notable": false
