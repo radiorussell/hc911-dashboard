@@ -1,35 +1,139 @@
 {
- "updated": "2026-12-14T15:00:44+00:00",
+ "updated": "2026-12-14T15:05:37+00:00",
  "counts": {
   "year": 393687,
   "upstream_day": 293,
-  "day": 405,
+  "day": 412,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 29,
  "incidents": [
   {
-   "id": "9866934",
-   "sequence": "2026-12-19905",
-   "type": "Unknown 911",
+   "id": "9866943",
+   "sequence": "2026-12-19912",
+   "type": "Property",
    "status": "Queued",
-   "status_at": "2026-12-14T14:59:51Z",
-   "created": "2026-12-14T14:59:47Z",
-   "jurisdiction": "Soddy Daisy PD",
+   "status_at": "2026-12-14T15:04:56Z",
+   "created": "2026-12-14T15:04:43Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Soddy Daisy PD"
+    "Chattanooga PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "8372 DAYTON PIKE",
-   "cross": "HEMLOCK ST/PINE ST",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 13",
+   "address": "6001 TICONDEROGA CIR",
+   "cross": "No Cross Street/EARL LN",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 4",
+   "lat": 35.153143,
+   "lon": -85.23732,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9866941",
+   "sequence": "2026-12-19910",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-14T15:04:12Z",
+   "created": "2026-12-14T15:04:12Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3810 BRAINERD RD",
+   "cross": "ORIOLE DR/TALLEY RD",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
    "priority": "PRI 3",
-   "lat": 35.217779,
-   "lon": -85.226017,
+   "lat": 35.021878,
+   "lon": -85.243221,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9866942",
+   "sequence": "2026-12-19911",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-14T15:04:12Z",
+   "created": "2026-12-14T15:04:12Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "3810 BRAINERD RD",
+   "cross": "ORIOLE DR/TALLEY RD",
+   "city": "CHATTANOOGA",
+   "zone": "1304 A",
+   "priority": "PRI 2",
+   "lat": 35.021878,
+   "lon": -85.243221,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9866939",
+   "sequence": "2026-12-19909",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-14T15:03:34Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "3810 BRAINERD RD",
+   "cross": "ORIOLE DR/TALLEY RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 11 CH",
+   "priority": "PRI 1",
+   "lat": 35.021878,
+   "lon": -85.243221,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9866938",
+   "sequence": "2026-12-19908",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-14T15:04:02Z",
+   "created": "2026-12-14T15:03:20Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2501 MARKET ST",
+   "cross": "W 25TH ST/W 26TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
+   "priority": "PRI 3",
+   "lat": 35.026506,
+   "lon": -85.311687,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +142,8 @@
    "id": "9866931",
    "sequence": "2026-12-19902",
    "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-14T14:59:09Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-14T14:58:09Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -64,7 +168,7 @@
    "id": "9866929",
    "sequence": "2026-12-19899",
    "type": "Burglary",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-14T14:55:20Z",
    "created": "2026-12-14T14:55:06Z",
    "jurisdiction": "Chattanooga PD",
@@ -83,7 +187,7 @@
    "lat": 35.021668,
    "lon": -85.289409,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -116,8 +220,8 @@
    "id": "9866924",
    "sequence": "2026-12-19894",
    "type": "AFA Commercial",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T15:03:58Z",
    "created": "2026-12-14T14:51:30Z",
    "jurisdiction": "Highway 58 VFD",
    "agencies": [
@@ -272,8 +376,8 @@
    "id": "9866901",
    "sequence": "2026-12-19880",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T15:04:10Z",
    "created": "2026-12-14T14:34:45Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -295,37 +399,11 @@
    "notable": false
   },
   {
-   "id": "9866900",
-   "sequence": "2026-12-19878",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-14T14:34:20Z",
-   "created": "2026-12-14T14:34:20Z",
-   "jurisdiction": "Soddy Daisy FD",
-   "agencies": [
-    "Soddy Daisy FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "148 BEAN ST",
-   "cross": "DAYTON PIKE/CHURCH ST",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY FD 1",
-   "priority": "PRI 1",
-   "lat": 35.242756,
-   "lon": -85.18895,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9866897",
    "sequence": "2026-12-19879",
    "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2026-12-14T14:34:26Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-14T14:34:10Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -350,8 +428,8 @@
    "id": "9866896",
    "sequence": "2026-12-19876",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-14T14:43:37Z",
+   "status": "Transporting",
+   "status_at": "2026-12-14T15:02:02Z",
    "created": "2026-12-14T14:34:05Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -532,8 +610,8 @@
    "id": "9866831",
    "sequence": "2026-12-19831",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-14T14:42:41Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-14T15:02:44Z",
    "created": "2026-12-14T13:56:39Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
