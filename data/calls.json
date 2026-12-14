@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-14T04:30:39+00:00",
+ "updated": "2026-12-14T04:35:37+00:00",
  "counts": {
   "year": 393371,
   "upstream_day": 0,
   "day": 1212,
   "day_basis": "midnight"
  },
- "raw_rows": 14,
+ "raw_rows": 15,
  "incidents": [
   {
    "id": "9866298",
@@ -64,8 +64,8 @@
    "id": "9866295",
    "sequence": "2026-12-19480",
    "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-14T04:25:20Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-14T04:25:03Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -191,11 +191,37 @@
    "notable": false
   },
   {
+   "id": "9866276",
+   "sequence": "2026-12-19465",
+   "type": "Backup EMS Unit",
+   "status": "On Scene",
+   "status_at": "2026-12-14T04:07:58Z",
+   "created": "2026-12-14T04:04:27Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "344 FRAWLEY RD",
+   "cross": "MICHELLE DR/CAMP JORDAN RD",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
+   "priority": "PRI 2",
+   "lat": 34.998657,
+   "lon": -85.186372,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9866274",
    "sequence": "2026-12-19464",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-14T04:25:07Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-14T04:34:45Z",
    "created": "2026-12-14T04:03:26Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
