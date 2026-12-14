@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-14T06:55:36+00:00",
+ "updated": "2026-12-14T07:00:38+00:00",
  "counts": {
-  "year": 393431,
-  "upstream_day": 37,
-  "day": 61,
+  "year": 393432,
+  "upstream_day": 38,
+  "day": 63,
   "day_basis": "midnight"
  },
- "raw_rows": 17,
+ "raw_rows": 18,
  "incidents": [
+  {
+   "id": "9866420",
+   "sequence": "2026-12-19562",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-14T06:59:10Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "10380 MAGNOLIA FARM DR",
+   "cross": "WEATHERVANE LOOP/HAYSTACK LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 05 HC C",
+   "priority": "PRI 1",
+   "lat": 34.995891,
+   "lon": -85.063908,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9866421",
+   "sequence": "2026-12-19563",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-14T06:59:10Z",
+   "created": "2026-12-14T06:59:10Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "10380 MAGNOLIA FARM DR",
+   "cross": "WEATHERVANE LOOP/HAYSTACK LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 1",
+   "priority": "PRI 3",
+   "lat": 34.995891,
+   "lon": -85.063908,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9866418",
    "sequence": "2026-12-19560",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-14T06:55:33Z",
+   "type": "Backup EMS Unit",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-14T06:55:33Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -27,7 +79,7 @@
    "cross": "EXECUTIVE DR/MEADOW DR",
    "city": "CHATTANOOGA",
    "zone": "A2",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 35.127452,
    "lon": -85.237341,
    "units": 1,
@@ -38,8 +90,8 @@
    "id": "9866419",
    "sequence": "2026-12-19561",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-14T06:55:33Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-14T06:55:33Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -64,8 +116,8 @@
    "id": "9866417",
    "sequence": "2026-12-19559",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-14T06:55:33Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-14T06:55:25Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -90,8 +142,8 @@
    "id": "9866416",
    "sequence": "2026-12-19558",
    "type": "Auto Broken Down",
-   "status": "Queued",
-   "status_at": "2026-12-14T06:54:44Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-14T06:54:33Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -116,8 +168,8 @@
    "id": "9866406",
    "sequence": "2026-12-19554",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T06:56:18Z",
    "created": "2026-12-14T06:38:37Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -319,32 +371,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9866331",
-   "sequence": "2026-12-19504",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-14T06:38:21Z",
-   "created": "2026-12-14T05:00:33Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1243 DURHAM DR",
-   "cross": "N CONCORD RD/RADMOOR DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.011647,
-   "lon": -85.177411,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9866315",
