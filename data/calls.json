@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-14T21:45:44+00:00",
+ "updated": "2026-12-14T21:50:43+00:00",
  "counts": {
-  "year": 394176,
-  "upstream_day": 782,
-  "day": 1040,
+  "year": 394188,
+  "upstream_day": 794,
+  "day": 1043,
   "day_basis": "midnight"
  },
- "raw_rows": 55,
+ "raw_rows": 50,
  "incidents": [
+  {
+   "id": "9867833",
+   "sequence": "2026-12-20543",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-14T21:48:58Z",
+   "created": "2026-12-14T21:48:58Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1109 MOSS DR",
+   "cross": "MOSS ST/HOYT ST",
+   "city": "CHATTANOOGA",
+   "zone": "1501",
+   "priority": "PRI 2",
+   "lat": 35.042483,
+   "lon": -85.243678,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9867831",
+   "sequence": "2026-12-20542",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-14T21:48:52Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1109 MOSS DR",
+   "cross": "MOSS ST/HOYT ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 11 CH",
+   "priority": "PRI 1",
+   "lat": 35.042483,
+   "lon": -85.243678,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9867827",
    "sequence": "2026-12-20540",
@@ -27,32 +79,6 @@
    "cross": "MASON DR/MERRIMAN AVE",
    "city": "RED BANK",
    "zone": "RED BANK FD 1",
-   "priority": "PRI 1",
-   "lat": 35.085431,
-   "lon": -85.312275,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9867825",
-   "sequence": "2026-12-20539",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-14T21:42:57Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1828 ASHMORE AVE",
-   "cross": "MASON DR/MERRIMAN AVE",
-   "city": "RED BANK",
-   "zone": "MEDIC 06 RB C",
    "priority": "PRI 1",
    "lat": 35.085431,
    "lon": -85.312275,
@@ -91,7 +117,7 @@
    "sequence": "2026-12-20535",
    "type": "Backup EMS Unit",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-14T21:48:33Z",
    "created": "2026-12-14T21:42:11Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -101,8 +127,8 @@
    "agency_types": [
     "Law"
    ],
-   "address": "5300 - 5399 ROOSEVELT RD",
-   "cross": "MCBRIEN RD/No Cross Street",
+   "address": "MCBRIEN RD / ROOSEVELT RD",
+   "cross": "",
    "city": "EAST RIDGE",
    "zone": "ERPD CENTRAL",
    "priority": "PRI 2",
@@ -191,32 +217,6 @@
    "notable": false
   },
   {
-   "id": "9867820",
-   "sequence": "2026-12-20533",
-   "type": "MVC Unknown Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-14T21:41:41Z",
-   "created": "2026-12-14T21:41:12Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4518 HIGHWAY 58",
-   "cross": "INNWOOD LN/OAKHILL RD",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 1",
-   "lat": 35.083672,
-   "lon": -85.197098,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9867818",
    "sequence": "2026-12-20531",
    "type": "MVC No Injuries",
@@ -243,36 +243,10 @@
    "notable": false
   },
   {
-   "id": "9867816",
-   "sequence": "2026-12-20530",
-   "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2026-12-14T21:39:04Z",
-   "created": "2026-12-14T21:37:59Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "SPRING CREEK RD / MILLER DR",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 4",
-   "lat": 35.005845,
-   "lon": -85.219205,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9867815",
    "sequence": "2026-12-20528",
    "type": "MVC No Injuries",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-14T21:37:33Z",
    "created": "2026-12-14T21:37:10Z",
    "jurisdiction": "Chattanooga PD",
@@ -291,7 +265,7 @@
    "lat": 35.083886,
    "lon": -85.197621,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -376,8 +350,8 @@
    "id": "9867795",
    "sequence": "2026-12-20519",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T21:46:47Z",
    "created": "2026-12-14T21:32:28Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -420,32 +394,6 @@
    "priority": "PRI 2",
    "lat": 35.15531,
    "lon": -85.064511,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9867789",
-   "sequence": "2026-12-20513",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-14T21:28:20Z",
-   "created": "2026-12-14T21:28:20Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1148 MOUNTAIN CREEK RD",
-   "cross": "WELLSTONE DR/SOUTHWOOD DR",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 3",
-   "lat": 35.115468,
-   "lon": -85.31894,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -607,32 +555,6 @@
    "notable": false
   },
   {
-   "id": "9867772",
-   "sequence": "2026-12-20515",
-   "type": "Check For A Hazard",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-14T21:18:19Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9500 DAISY DALLAS RD",
-   "cross": "HIXSON ST/KINGSBORO ST",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 2",
-   "lat": 35.235673,
-   "lon": -85.190418,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9867771",
    "sequence": "2026-12-20499",
    "type": "EMS CALL",
@@ -763,32 +685,6 @@
    "notable": false
   },
   {
-   "id": "9867752",
-   "sequence": "2026-12-20489",
-   "type": "Assault EMS Needed",
-   "status": "Enroute",
-   "status_at": "2026-12-14T21:29:26Z",
-   "created": "2026-12-14T21:12:05Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2100 HAMILTON PLACE BLVD",
-   "cross": "I-75 SB @ HAMILTON PLACE BLVD - ON RAMP/BAMS DR",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 1",
-   "lat": 35.034528,
-   "lon": -85.158706,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9867753",
    "sequence": "2026-12-20486",
    "type": "EMS CALL",
@@ -896,8 +792,8 @@
    "id": "9867728",
    "sequence": "2026-12-20471",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-14T21:03:48Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-14T21:02:54Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -974,8 +870,8 @@
    "id": "9867708",
    "sequence": "2026-12-20456",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-14T21:21:47Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-14T21:48:35Z",
    "created": "2026-12-14T20:51:21Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -1257,32 +1153,6 @@
    "notable": false
   },
   {
-   "id": "9867467",
-   "sequence": "2026-12-20298",
-   "type": "Theft From a Vehicle",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-14T19:07:56Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1795 UNION AVE",
-   "cross": "S HICKORY ST/S HAWTHORNE ST",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 4",
-   "lat": 35.033133,
-   "lon": -85.277942,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9867386",
    "sequence": "2026-12-20243",
    "type": "Well Being Check",
@@ -1390,8 +1260,8 @@
    "id": "9867260",
    "sequence": "2026-12-20146",
    "type": "Theft",
-   "status": "Queued",
-   "status_at": "2026-12-14T17:24:14Z",
+   "status": "On Scene",
+   "status_at": "2026-12-14T19:57:46Z",
    "created": "2026-12-14T17:22:56Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
