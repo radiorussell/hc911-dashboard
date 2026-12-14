@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-14T03:10:37+00:00",
+ "updated": "2026-12-14T03:15:36+00:00",
  "counts": {
   "year": 393319,
   "upstream_day": 0,
-  "day": 1148,
+  "day": 1151,
   "day_basis": "midnight"
  },
- "raw_rows": 23,
+ "raw_rows": 24,
  "incidents": [
+  {
+   "id": "9866215",
+   "sequence": "2026-12-19422",
+   "type": "Noise Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-14T03:13:28Z",
+   "created": "2026-12-14T03:13:28Z",
+   "jurisdiction": "Red Bank PD",
+   "agencies": [
+    "Red Bank PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "145 IVY ROW LN",
+   "cross": "DAYTON BLVD/No Cross Street",
+   "city": "RED BANK",
+   "zone": "RED BANK 1",
+   "priority": "PRI 3",
+   "lat": 35.123436,
+   "lon": -85.287313,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9866213",
+   "sequence": "2026-12-19420",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-14T03:11:02Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1832 HICKORY VALLEY RD",
+   "cross": "HICKORY MANOR CIR/CHISWICK DR",
+   "city": "CHATTANOOGA",
+   "zone": "C6",
+   "priority": "PRI 3",
+   "lat": 35.031167,
+   "lon": -85.173428,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9866212",
    "sequence": "2026-12-19419",
@@ -30,32 +82,6 @@
    "priority": "PRI 3",
    "lat": 35.158803,
    "lon": -85.255319,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9866211",
-   "sequence": "2026-12-19418",
-   "type": "Domestic Disorder",
-   "status": "Queued",
-   "status_at": "2026-12-14T03:08:49Z",
-   "created": "2026-12-14T03:07:41Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6811 BAYOU CT",
-   "cross": "No Cross Street/JACKSON SQUARE DR",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 2",
-   "lat": 35.166269,
-   "lon": -85.193668,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +116,8 @@
    "id": "9866206",
    "sequence": "2026-12-19416",
    "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-14T03:06:43Z",
    "created": "2026-12-14T03:06:37Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -109,7 +135,7 @@
    "lat": 35.12062,
    "lon": -85.111352,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -142,8 +168,8 @@
    "id": "9866197",
    "sequence": "2026-12-19413",
    "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-14T03:05:50Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-14T03:05:45Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -220,8 +246,8 @@
    "id": "9866196",
    "sequence": "2026-12-19410",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T03:12:40Z",
    "created": "2026-12-14T03:04:55Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -246,8 +272,8 @@
    "id": "9866194",
    "sequence": "2026-12-19409",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T03:13:23Z",
    "created": "2026-12-14T03:04:34Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -454,8 +480,8 @@
    "id": "9866162",
    "sequence": "2026-12-19387",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-14T02:51:17Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-14T03:10:42Z",
    "created": "2026-12-14T02:30:51Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
