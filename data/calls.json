@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-14T02:00:44+00:00",
+ "updated": "2026-12-14T02:05:37+00:00",
  "counts": {
   "year": 393284,
   "upstream_day": 0,
   "day": 1094,
   "day_basis": "midnight"
  },
- "raw_rows": 21,
+ "raw_rows": 17,
  "incidents": [
   {
    "id": "9866128",
    "sequence": "2026-12-19365",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-14T02:00:00Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-14T01:59:12Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -49,13 +49,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "570 - 708 HIGHWAY 153 NB",
-   "cross": "EXIT AMNICOLA HWY W ON RAMP NB/EXIT LAKE RESORT DR OFF RAMP NB",
+   "address": "5500 - 5698 LAKE RESORT DR",
+   "cross": "EXIT LAKE RESORT DR OFF RAMP NB/LAKE RESORT TER",
    "city": "CHATTANOOGA",
-   "zone": "C5",
+   "zone": "A2",
    "priority": "PRI 2",
-   "lat": 35.109412,
-   "lon": -85.229237,
+   "lat": 35.109784,
+   "lon": -85.22823,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +64,8 @@
    "id": "9866125",
    "sequence": "2026-12-19363",
    "type": "Disorder",
-   "status": "Queued",
-   "status_at": "2026-12-14T01:57:56Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-14T01:57:44Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -243,58 +243,6 @@
    "notable": false
   },
   {
-   "id": "9866103",
-   "sequence": "2026-12-19346",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-14T01:45:18Z",
-   "created": "2026-12-14T01:35:37Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6121 LEE HWY",
-   "cross": "VAN NESS RD/VANCE RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.029911,
-   "lon": -85.187659,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9866100",
-   "sequence": "2026-12-19344",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-14T01:36:56Z",
-   "created": "2026-12-14T01:32:19Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1006 CENTRAL DR",
-   "cross": "FAITH HILLS LN/WALNUT RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 12 HC C",
-   "priority": "PRI 1",
-   "lat": 35.205137,
-   "lon": -85.180862,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9866088",
    "sequence": "2026-12-19337",
    "type": "EMS CALL",
@@ -316,32 +264,6 @@
    "priority": "PRI 1",
    "lat": 35.082654,
    "lon": -85.233813,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9866062",
-   "sequence": "2026-12-19319",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-14T01:36:02Z",
-   "created": "2026-12-14T00:57:32Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "834 TALLEY RD",
-   "cross": "BLANCHARD ST/WOODMORE TER",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.034207,
-   "lon": -85.229033,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -454,8 +376,8 @@
    "id": "9866022",
    "sequence": "2026-12-19288",
    "type": "Supplemental Reports",
-   "status": "Stacked",
-   "status_at": "2026-12-14T00:22:56Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-14T00:22:47Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -472,32 +394,6 @@
    "priority": "PRI 4",
    "lat": 35.049087,
    "lon": -85.156569,
-   "units": 1,
-   "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9866012",
-   "sequence": "2026-12-19284",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-14T00:58:03Z",
-   "created": "2026-12-14T00:17:08Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "825 RUNYAN DR",
-   "cross": "MUNDY ST/N RUNYAN DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.101687,
-   "lon": -85.321286,
    "units": 1,
    "stacked": false,
    "notable": false
