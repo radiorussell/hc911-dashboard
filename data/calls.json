@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-14T16:20:39+00:00",
+ "updated": "2026-12-14T16:25:06+00:00",
  "counts": {
   "year": 393774,
   "upstream_day": 380,
-  "day": 524,
+  "day": 528,
   "day_basis": "midnight"
  },
- "raw_rows": 42,
+ "raw_rows": 41,
  "incidents": [
+  {
+   "id": "9867102",
+   "sequence": "2026-12-20028",
+   "type": "Missing Juv Not 21",
+   "status": "Queued",
+   "status_at": "2026-12-14T16:24:55Z",
+   "created": "2026-12-14T16:24:47Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1012 EXECUTIVE DR",
+   "cross": "NORTHGATE MALL DR/NORTHPOINT BLVD",
+   "city": "CHATTANOOGA",
+   "zone": "A2",
+   "priority": "PRI 1",
+   "lat": 35.130266,
+   "lon": -85.235295,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9867096",
    "sequence": "2026-12-20024",
@@ -142,8 +168,8 @@
    "id": "9867089",
    "sequence": "2026-12-20016",
    "type": "MVC Entrapment",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T16:22:57Z",
    "created": "2026-12-14T16:10:58Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -272,8 +298,8 @@
    "id": "9867082",
    "sequence": "2026-12-20012",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T16:23:57Z",
    "created": "2026-12-14T16:09:32Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -347,32 +373,6 @@
    "notable": false
   },
   {
-   "id": "9867076",
-   "sequence": "2026-12-20008",
-   "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-14T16:02:27Z",
-   "created": "2026-12-14T16:01:22Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6220 SHALLOWFORD RD",
-   "cross": "STANDIFER GAP RD/EDGMON FOREST LN",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 3",
-   "lat": 35.048861,
-   "lon": -85.178994,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9867074",
    "sequence": "2026-12-20006",
    "type": "Police Assist Citizen",
@@ -428,8 +428,8 @@
    "id": "9867067",
    "sequence": "2026-12-20002",
    "type": "Auto Broken Down",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T16:24:04Z",
    "created": "2026-12-14T15:56:10Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -506,8 +506,8 @@
    "id": "9867045",
    "sequence": "2026-12-19991",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-14T16:05:27Z",
+   "status": "Transporting",
+   "status_at": "2026-12-14T16:23:21Z",
    "created": "2026-12-14T15:46:19Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -818,8 +818,8 @@
    "id": "9866986",
    "sequence": "2026-12-19941",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-14T16:00:53Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-14T16:22:24Z",
    "created": "2026-12-14T15:24:40Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -867,37 +867,11 @@
    "notable": false
   },
   {
-   "id": "9866965",
-   "sequence": "2026-12-19927",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-14T15:57:27Z",
-   "created": "2026-12-14T15:18:21Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "205 MINOR ST",
-   "cross": "CHEROKEE BLVD/W MANNING ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.064703,
-   "lon": -85.311234,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9866953",
    "sequence": "2026-12-19917",
    "type": "Well Being Check",
-   "status": "Stacked",
-   "status_at": "2026-12-14T15:08:06Z",
+   "status": "Enroute",
+   "status_at": "2026-12-14T15:52:21Z",
    "created": "2026-12-14T15:07:31Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -915,7 +889,7 @@
    "lat": 35.025291,
    "lon": -85.176782,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
