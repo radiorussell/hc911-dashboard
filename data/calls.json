@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-14T02:20:40+00:00",
+ "updated": "2026-12-14T02:25:36+00:00",
  "counts": {
   "year": 393292,
   "upstream_day": 0,
-  "day": 1106,
+  "day": 1114,
   "day_basis": "midnight"
  },
- "raw_rows": 17,
+ "raw_rows": 20,
  "incidents": [
+  {
+   "id": "9866159",
+   "sequence": "2026-12-19384",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-14T02:24:53Z",
+   "created": "2026-12-14T02:24:53Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1803 S GREENWOOD AVE",
+   "cross": "E 18TH ST/E 19TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "B6A",
+   "priority": "PRI 3",
+   "lat": 35.025274,
+   "lon": -85.289164,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9866160",
+   "sequence": "2026-12-19385",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-14T02:24:53Z",
+   "created": "2026-12-14T02:24:53Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1803 S GREENWOOD AVE",
+   "cross": "E 18TH ST/E 19TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "504",
+   "priority": "PRI 1",
+   "lat": 35.025274,
+   "lon": -85.289164,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9866158",
+   "sequence": "2026-12-19383",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-14T02:24:35Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1803 S GREENWOOD AVE",
+   "cross": "E 18TH ST/E 19TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.025274,
+   "lon": -85.289164,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9866155",
+   "sequence": "2026-12-19380",
+   "type": "MAT Incident",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-14T02:22:34Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2132 AMNICOLA HWY",
+   "cross": "CURTAIN POLE RD/CRUTCHFIELD ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 14 CH",
+   "priority": "PRI 2",
+   "lat": 35.065478,
+   "lon": -85.272207,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9866152",
    "sequence": "2026-12-19377",
@@ -37,7 +141,7 @@
   {
    "id": "9866151",
    "sequence": "2026-12-19376",
-   "type": "Gas Leak",
+   "type": "HazMat Incident",
    "status": "Queued",
    "status_at": "2026-12-14T02:20:12Z",
    "created": "2026-12-14T02:19:21Z",
@@ -53,12 +157,12 @@
    "cross": "CURTAIN POLE RD/CRUTCHFIELD ST",
    "city": "CHATTANOOGA",
    "zone": "1002",
-   "priority": "PRI 2",
+   "priority": "PRI 1",
    "lat": 35.065478,
    "lon": -85.272207,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9866150",
@@ -116,8 +220,8 @@
    "id": "9866146",
    "sequence": "2026-12-19372",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-14T02:24:11Z",
    "created": "2026-12-14T02:15:54Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -134,32 +238,6 @@
    "priority": "PRI 1",
    "lat": 35.151079,
    "lon": -85.240728,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9866139",
-   "sequence": "2026-12-19369",
-   "type": "Intoxicated Person",
-   "status": "On Scene",
-   "status_at": "2026-12-14T02:19:25Z",
-   "created": "2026-12-14T02:08:33Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4355 HIGHWAY 58",
-   "cross": "MURRAY HILLS DR/SHELBORNE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 2",
-   "lat": 35.084696,
-   "lon": -85.203333,
    "units": 1,
    "stacked": false,
    "notable": false
