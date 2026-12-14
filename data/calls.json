@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-14T10:15:41+00:00",
+ "updated": "2026-12-14T10:20:38+00:00",
  "counts": {
-  "year": 393492,
-  "upstream_day": 98,
-  "day": 145,
+  "year": 393494,
+  "upstream_day": 100,
+  "day": 148,
   "day_basis": "midnight"
  },
  "raw_rows": 12,
  "incidents": [
   {
+   "id": "9866537",
+   "sequence": "2026-12-19648",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-14T10:19:49Z",
+   "created": "2026-12-14T10:19:49Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1803 E 26TH ST",
+   "cross": "S HAWTHORNE ST/S ORCHARD KNOB AVE",
+   "city": "CHATTANOOGA",
+   "zone": "902",
+   "priority": "PRI 2",
+   "lat": 35.01594,
+   "lon": -85.286969,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9866536",
+   "sequence": "2026-12-19647",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-14T10:18:57Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1803 E 26TH ST",
+   "cross": "S HAWTHORNE ST/S ORCHARD KNOB AVE",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.01594,
+   "lon": -85.286969,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9866533",
    "sequence": "2026-12-19644",
    "type": "Assault EMS Needed",
-   "status": "Queued",
-   "status_at": "2026-12-14T10:15:36Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-14T10:15:36Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -64,8 +116,8 @@
    "id": "9866531",
    "sequence": "2026-12-19643",
    "type": "Assault EMS Needed",
-   "status": "Queued",
-   "status_at": "2026-12-14T10:15:20Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-14T10:13:58Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +168,8 @@
    "id": "9866523",
    "sequence": "2026-12-19638",
    "type": "Abandoned Auto",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-14T09:54:18Z",
    "created": "2026-12-14T09:54:18Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -135,33 +187,7 @@
    "lat": 35.093767,
    "lon": -85.187064,
    "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9866514",
-   "sequence": "2026-12-19634",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-14T10:05:48Z",
-   "created": "2026-12-14T09:49:27Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "360 INTERSTATE 75 NB",
-   "cross": "EXIT 3B OFF RAMP NB/EXIT 4 OFF RAMP NB",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 3",
-   "lat": 35.018984,
-   "lon": -85.177499,
-   "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -186,32 +212,6 @@
    "priority": "PRI 3",
    "lat": 35.050831,
    "lon": -85.133053,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9866505",
-   "sequence": "2026-12-19627",
-   "type": "Missing Juv Not 21",
-   "status": "On Scene",
-   "status_at": "2026-12-14T09:43:21Z",
-   "created": "2026-12-14T09:35:11Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1826 HICKORY VALLEY RD",
-   "cross": "HICKORY MANOR CIR/CHISWICK DR",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 1",
-   "lat": 35.030608,
-   "lon": -85.173739,
    "units": 1,
    "stacked": false,
    "notable": true
