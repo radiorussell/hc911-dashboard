@@ -1,18 +1,148 @@
 {
- "updated": "2026-12-15T17:30:38+00:00",
+ "updated": "2026-12-15T17:35:38+00:00",
  "counts": {
   "year": 395065,
   "upstream_day": 520,
-  "day": 686,
+  "day": 692,
   "day_basis": "midnight"
  },
- "raw_rows": 27,
+ "raw_rows": 31,
  "incidents": [
+  {
+   "id": "9869346",
+   "sequence": "2026-12-21677",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-15T17:32:30Z",
+   "created": "2026-12-15T17:32:30Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1428 O NEAL RD",
+   "cross": "NORCROSS RD/WILLIAMS RD",
+   "city": "CHATTANOOGA",
+   "zone": "A3 A",
+   "priority": "PRI 3",
+   "lat": 35.124722,
+   "lon": -85.253256,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9869347",
+   "sequence": "2026-12-21678",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-15T17:32:30Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1428 O NEAL RD",
+   "cross": "NORCROSS RD/WILLIAMS RD",
+   "city": "CHATTANOOGA",
+   "zone": "1903",
+   "priority": "PRI 3",
+   "lat": 35.124722,
+   "lon": -85.253256,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9869344",
+   "sequence": "2026-12-21676",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-15T17:32:04Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1428 O NEAL RD",
+   "cross": "NORCROSS RD/WILLIAMS RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 04 CH A",
+   "priority": "PRI 1",
+   "lat": 35.124722,
+   "lon": -85.253256,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9869343",
+   "sequence": "2026-12-21675",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-15T17:31:04Z",
+   "created": "2026-12-15T17:31:04Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "950 SISKIN DR",
+   "cross": "E 4TH ST/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "204",
+   "priority": "PRI 2",
+   "lat": 35.050662,
+   "lon": -85.291613,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9869340",
+   "sequence": "2026-12-21674",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-15T17:30:14Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "950 SISKIN DR",
+   "cross": "E 4TH ST/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 14 CH",
+   "priority": "PRI 1",
+   "lat": 35.050662,
+   "lon": -85.291613,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9869338",
    "sequence": "2026-12-21672",
    "type": "Well Being Check",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-15T17:28:43Z",
    "created": "2026-12-15T17:27:59Z",
    "jurisdiction": "Chattanooga PD",
@@ -31,33 +161,7 @@
    "lat": 35.024151,
    "lon": -85.246464,
    "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9869333",
-   "sequence": "2026-12-21670",
-   "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-15T17:24:58Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "W MARTIN LUTHER KING BLVD / BROAD ST",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 3",
-   "lat": 35.045734,
-   "lon": -85.310455,
-   "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -246,8 +350,8 @@
    "id": "9869293",
    "sequence": "2026-12-21645",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-15T17:21:40Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-15T17:31:02Z",
    "created": "2026-12-15T17:05:47Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -272,8 +376,8 @@
    "id": "9869287",
    "sequence": "2026-12-21639",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-15T17:18:32Z",
+   "status": "Transporting",
+   "status_at": "2026-12-15T17:32:08Z",
    "created": "2026-12-15T17:03:12Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -454,8 +558,8 @@
    "id": "9869242",
    "sequence": "2026-12-21612",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-15T17:16:56Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-15T17:33:46Z",
    "created": "2026-12-15T16:41:23Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
