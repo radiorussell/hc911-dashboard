@@ -1,20 +1,72 @@
 {
- "updated": "2026-12-15T11:55:36+00:00",
+ "updated": "2026-12-15T12:00:39+00:00",
  "counts": {
-  "year": 394705,
-  "upstream_day": 160,
-  "day": 230,
+  "year": 394711,
+  "upstream_day": 166,
+  "day": 234,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 17,
  "incidents": [
   {
-   "id": "9868729",
-   "sequence": "2026-12-21215",
-   "type": "EMS CALL",
+   "id": "9868737",
+   "sequence": "2026-12-21219",
+   "type": "Traffic Control",
+   "status": "Enroute",
+   "status_at": "2026-12-15T12:00:11Z",
+   "created": "2026-12-15T12:00:11Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8459 SPRINGFIELD RD",
+   "cross": "SUMMERS DR/No Cross Street",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 13",
+   "priority": "PRI 4",
+   "lat": 35.224025,
+   "lon": -85.226725,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9868736",
+   "sequence": "2026-12-21220",
+   "type": "AFA Commercial",
    "status": "Queued",
-   "status_at": "2026-12-15T11:54:24Z",
-   "created": "2026-12-15T11:54:24Z",
+   "status_at": "2026-12-15T12:00:14Z",
+   "created": "2026-12-15T11:59:31Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1815 E MAIN ST",
+   "cross": "LYNNBROOK AVE/S ORCHARD KNOB AVE",
+   "city": "CHATTANOOGA",
+   "zone": "504",
+   "priority": "PRI 1",
+   "lat": 35.026689,
+   "lon": -85.2805,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9868734",
+   "sequence": "2026-12-21217",
+   "type": "Gas Leak",
+   "status": "Queued",
+   "status_at": "2026-12-15T11:58:40Z",
+   "created": "2026-12-15T11:58:40Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -27,7 +79,7 @@
    "cross": "KILMER ST/GLENWOOD DR",
    "city": "CHATTANOOGA",
    "zone": "B4",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 35.035727,
    "lon": -85.263528,
    "units": 1,
@@ -37,9 +89,9 @@
   {
    "id": "9868730",
    "sequence": "2026-12-21216",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-15T11:54:24Z",
+   "type": "Gas Leak",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-15T11:54:24Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -53,7 +105,7 @@
    "cross": "KILMER ST/GLENWOOD DR",
    "city": "CHATTANOOGA",
    "zone": "503",
-   "priority": "PRI 1",
+   "priority": "PRI 2",
    "lat": 35.035727,
    "lon": -85.263528,
    "units": 1,
@@ -108,32 +160,6 @@
    "priority": "PRI 3",
    "lat": 35.094368,
    "lon": -85.331318,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9868725",
-   "sequence": "2026-12-21212",
-   "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-15T11:51:12Z",
-   "created": "2026-12-15T11:50:42Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2015 OOLTEWAH RINGGOLD RD",
-   "cross": "FROST CREEK DR/LESLIE SANDIDGE DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 1",
-   "priority": "PRI 3",
-   "lat": 35.005729,
-   "lon": -85.096785,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -220,8 +246,8 @@
    "id": "9868704",
    "sequence": "2026-12-21194",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-15T11:49:29Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-15T11:55:50Z",
    "created": "2026-12-15T11:34:11Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -295,32 +321,6 @@
    "notable": true
   },
   {
-   "id": "9868693",
-   "sequence": "2026-12-21182",
-   "type": "Auto Broken Down",
-   "status": "On Scene",
-   "status_at": "2026-12-15T11:25:16Z",
-   "created": "2026-12-15T11:18:50Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "13300 - 15099 HIGHWAY 111 NB",
-   "cross": "EXIT JONES GAP RD ON RAMP NB/HIGHWAY 111 SB",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 8",
-   "priority": "PRI 4",
-   "lat": 35.342804,
-   "lon": -85.190448,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9868686",
    "sequence": "2026-12-21176",
    "type": "EMS CALL",
@@ -373,37 +373,11 @@
    "notable": false
   },
   {
-   "id": "9868668",
-   "sequence": "2026-12-21164",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-15T11:02:59Z",
-   "created": "2026-12-15T10:55:43Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "E MAIN ST / DODDS AVE",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 3",
-   "lat": 35.022189,
-   "lon": -85.269488,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9868653",
    "sequence": "2026-12-21150",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-15T11:21:07Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-15T12:00:09Z",
    "created": "2026-12-15T10:35:22Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
