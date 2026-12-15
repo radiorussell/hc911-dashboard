@@ -1,20 +1,72 @@
 {
- "updated": "2026-12-15T02:50:37+00:00",
+ "updated": "2026-12-15T02:55:36+00:00",
  "counts": {
   "year": 394474,
   "upstream_day": 0,
-  "day": 1393,
+  "day": 1401,
   "day_basis": "midnight"
  },
- "raw_rows": 34,
+ "raw_rows": 39,
  "incidents": [
   {
-   "id": "9868315",
-   "sequence": "2026-12-20890",
-   "type": "MVC Injuries",
+   "id": "9868333",
+   "sequence": "2026-12-20900",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-15T02:54:21Z",
+   "created": "2026-12-15T02:54:21Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "907 NATURE TRL",
+   "cross": "PARADISE TRL/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 6",
+   "priority": "PRI 3",
+   "lat": 35.332004,
+   "lon": -85.109197,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9868334",
+   "sequence": "2026-12-20901",
+   "type": "EMS CALL",
    "status": "Enroute",
    "status_at": null,
-   "created": "2026-12-15T02:44:39Z",
+   "created": "2026-12-15T02:54:21Z",
+   "jurisdiction": "Sale Creek VFD",
+   "agencies": [
+    "Sale Creek VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "907 NATURE TRL",
+   "cross": "PARADISE TRL/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "SALE CREEK FD",
+   "priority": "PRI 2",
+   "lat": 35.332004,
+   "lon": -85.109197,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9868331",
+   "sequence": "2026-12-20899",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-15T02:53:06Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
     "Hamilton Co EMS"
@@ -23,23 +75,101 @@
    "agency_types": [
     "EMS"
    ],
-   "address": "501 - 539 INTERSTATE 75 SB",
-   "cross": "EXIT 4A ON RAMP SB/EXIT 5 ON RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
+   "address": "907 NATURE TRL",
+   "cross": "PARADISE TRL/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 02 HC A",
    "priority": "PRI 1",
-   "lat": 35.03778,
-   "lon": -85.16119,
+   "lat": 35.332004,
+   "lon": -85.109197,
    "units": 1,
    "stacked": false,
-   "notable": true
+   "notable": false
+  },
+  {
+   "id": "9868328",
+   "sequence": "2026-12-20897",
+   "type": "Auto Broken Down",
+   "status": "Queued",
+   "status_at": "2026-12-15T02:52:25Z",
+   "created": "2026-12-15T02:52:25Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "627 CAMP JORDAN PKWY",
+   "cross": "CAMP JORDAN RD/BASS PRO DR",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
+   "priority": "PRI 4",
+   "lat": 34.992072,
+   "lon": -85.201854,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9868326",
+   "sequence": "2026-12-20896",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-15T02:51:23Z",
+   "created": "2026-12-15T02:51:23Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "804 N HOLTZCLAW AVE",
+   "cross": "CITICO AVE/WILSON ST",
+   "city": "CHATTANOOGA",
+   "zone": "401",
+   "priority": "PRI 2",
+   "lat": 35.049199,
+   "lon": -85.275837,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9868324",
+   "sequence": "2026-12-20895",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-15T02:48:40Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "804 N HOLTZCLAW AVE",
+   "cross": "CITICO AVE/WILSON ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 14 CH",
+   "priority": "PRI 1",
+   "lat": 35.049199,
+   "lon": -85.275837,
+   "units": 1,
+   "stacked": false,
+   "notable": false
   },
   {
    "id": "9868318",
    "sequence": "2026-12-20893",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-15T02:51:27Z",
    "created": "2026-12-15T02:44:39Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -49,13 +179,13 @@
    "agency_types": [
     "Fire"
    ],
-   "address": "501 - 539 INTERSTATE 75 SB",
-   "cross": "EXIT 4A ON RAMP SB/EXIT 5 ON RAMP SB",
+   "address": "540 INTERSTATE 75 SB",
+   "cross": "EXIT 5 ON RAMP SB/EXIT 5 OFF RAMP SB",
    "city": "CHATTANOOGA",
    "zone": "805",
    "priority": "PRI 1",
-   "lat": 35.03778,
-   "lon": -85.16119,
+   "lat": 35.039459,
+   "lon": -85.159354,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -168,8 +298,8 @@
    "id": "9868296",
    "sequence": "2026-12-20879",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-15T02:50:57Z",
    "created": "2026-12-15T02:35:33Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -714,8 +844,8 @@
    "id": "9868108",
    "sequence": "2026-12-20738",
    "type": "Deceptive Practice",
-   "status": "On Scene",
-   "status_at": "2026-12-15T02:10:20Z",
+   "status": "Queued",
+   "status_at": "2026-12-15T00:06:02Z",
    "created": "2026-12-15T00:06:02Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
