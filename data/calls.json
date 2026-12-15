@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-15T17:35:38+00:00",
+ "updated": "2026-12-15T17:40:38+00:00",
  "counts": {
-  "year": 395065,
-  "upstream_day": 520,
-  "day": 692,
+  "year": 395068,
+  "upstream_day": 523,
+  "day": 697,
   "day_basis": "midnight"
  },
  "raw_rows": 31,
  "incidents": [
+  {
+   "id": "9869354",
+   "sequence": "2026-12-21683",
+   "type": "MVC Unknown Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-15T17:37:30Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3590 - 3661 BRAINERD RD",
+   "cross": "S GERMANTOWN RD/ORIOLE DR",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
+   "priority": "PRI 1",
+   "lat": 35.024151,
+   "lon": -85.246464,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9869350",
+   "sequence": "2026-12-21682",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2026-12-15T17:36:39Z",
+   "created": "2026-12-15T17:36:04Z",
+   "jurisdiction": "Red Bank PD",
+   "agencies": [
+    "Red Bank PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3357 HAYWOOD AVE",
+   "cross": "SOCIAL CIR/EASTON AVE",
+   "city": "RED BANK",
+   "zone": "RED BANK 1",
+   "priority": "PRI 2",
+   "lat": 35.107533,
+   "lon": -85.287263,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9869349",
+   "sequence": "2026-12-21681",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2026-12-15T17:36:31Z",
+   "created": "2026-12-15T17:35:29Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6772 SANDSWITCH RD",
+   "cross": "CANDYTUFT LN/BOY SCOUT RD",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 2",
+   "lat": 35.173706,
+   "lon": -85.232968,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9869346",
    "sequence": "2026-12-21677",
@@ -38,8 +116,8 @@
    "id": "9869347",
    "sequence": "2026-12-21678",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-15T17:39:31Z",
    "created": "2026-12-15T17:32:30Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -168,8 +246,8 @@
    "id": "9869332",
    "sequence": "2026-12-21668",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-15T17:23:08Z",
    "created": "2026-12-15T17:23:01Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -187,15 +265,15 @@
    "lat": 35.023658,
    "lon": -85.246035,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
    "id": "9869327",
    "sequence": "2026-12-21666",
    "type": "Assault PD Only",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-15T17:36:08Z",
    "created": "2026-12-15T17:17:53Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -243,37 +321,11 @@
    "notable": false
   },
   {
-   "id": "9869311",
-   "sequence": "2026-12-21659",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-15T17:11:45Z",
-   "created": "2026-12-15T17:11:45Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "812 GLENWOOD DR",
-   "cross": "CITICO AVE/ROBBINS ST",
-   "city": "CHATTANOOGA",
-   "zone": "407",
-   "priority": "PRI 2",
-   "lat": 35.042515,
-   "lon": -85.257537,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9869309",
    "sequence": "2026-12-21658",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-15T17:26:49Z",
+   "status": "Transporting",
+   "status_at": "2026-12-15T17:39:48Z",
    "created": "2026-12-15T17:10:46Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -659,32 +711,6 @@
    "notable": false
   },
   {
-   "id": "9869206",
-   "sequence": "2026-12-21586",
-   "type": "Property",
-   "status": "Enroute",
-   "status_at": "2026-12-15T17:08:00Z",
-   "created": "2026-12-15T16:21:34Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "816 MOUNTAIN CREEK RD",
-   "cross": "GRANDVIEW AVE/COMMERCIAL LN",
-   "city": "CHATTANOOGA",
-   "zone": "",
-   "priority": "PRI 4",
-   "lat": 35.100959,
-   "lon": -85.325966,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9869204",
    "sequence": "2026-12-21584",
    "type": "EMS CALL",
@@ -732,32 +758,6 @@
    "priority": "PRI 1",
    "lat": 35.12335,
    "lon": -85.365036,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9869133",
-   "sequence": "2026-12-21537",
-   "type": "Supplemental Reports",
-   "status": "Enroute",
-   "status_at": "2026-12-15T16:10:37Z",
-   "created": "2026-12-15T15:43:15Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2200 AMNICOLA HWY",
-   "cross": "CRUTCHFIELD ST/LATTA ST",
-   "city": "CHATTANOOGA",
-   "zone": "",
-   "priority": "PRI 4",
-   "lat": 35.070243,
-   "lon": -85.269493,
    "units": 1,
    "stacked": false,
    "notable": false
