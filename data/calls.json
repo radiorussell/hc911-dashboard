@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-15T15:15:41+00:00",
+ "updated": "2026-12-15T15:20:37+00:00",
  "counts": {
-  "year": 394901,
-  "upstream_day": 356,
-  "day": 517,
+  "year": 394926,
+  "upstream_day": 381,
+  "day": 526,
   "day_basis": "midnight"
  },
- "raw_rows": 45,
+ "raw_rows": 40,
  "incidents": [
+  {
+   "id": "9869099",
+   "sequence": "2026-12-21512",
+   "type": "MVC Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-15T15:19:16Z",
+   "created": "2026-12-15T15:19:16Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "MCCUTCHEON RD / LEE HWY",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "802 A",
+   "priority": "PRI 1",
+   "lat": 35.047414,
+   "lon": -85.1584,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9869098",
+   "sequence": "2026-12-21511",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-15T15:19:16Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "MCCUTCHEON RD / LEE HWY",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.047414,
+   "lon": -85.1584,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9869087",
+   "sequence": "2026-12-21505",
+   "type": "MVC Injuries",
+   "status": "On Scene",
+   "status_at": "2026-12-15T15:18:12Z",
+   "created": "2026-12-15T15:15:39Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "MCCUTCHEON RD / LEE HWY",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 1",
+   "lat": 35.047414,
+   "lon": -85.1584,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9869086",
    "sequence": "2026-12-21503",
@@ -113,58 +191,6 @@
    "notable": false
   },
   {
-   "id": "9869083",
-   "sequence": "2026-12-21500",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-15T15:12:42Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "110 N MARKET ST",
-   "cross": "CHEROKEE BLVD/E KENT ST",
-   "city": "CHATTANOOGA",
-   "zone": "1202 A",
-   "priority": "PRI 3",
-   "lat": 35.063253,
-   "lon": -85.3083,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9869080",
-   "sequence": "2026-12-21498",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-15T15:11:47Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "110 N MARKET ST",
-   "cross": "CHEROKEE BLVD/E KENT ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.063253,
-   "lon": -85.3083,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9869076",
    "sequence": "2026-12-21494",
    "type": "Abandoned Auto",
@@ -194,8 +220,8 @@
    "id": "9869072",
    "sequence": "2026-12-21492",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-15T15:09:16Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-15T15:09:16Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -219,9 +245,9 @@
   {
    "id": "9869071",
    "sequence": "2026-12-21491",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-15T15:09:16Z",
+   "type": "Backup EMS Unit",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-15T15:09:16Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -235,7 +261,7 @@
    "cross": "ROCKVIEW LN/CASSIE LN",
    "city": "CHATTANOOGA",
    "zone": "A1",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 35.185044,
    "lon": -85.249574,
    "units": 1,
@@ -264,32 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.185044,
    "lon": -85.249574,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9869063",
-   "sequence": "2026-12-21487",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-15T15:08:17Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3900 DALEVIEW TER",
-   "cross": "No Cross Street/DALEWOOD DR",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 3",
-   "lat": 35.043038,
-   "lon": -85.230177,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -425,32 +425,6 @@
    "notable": true
   },
   {
-   "id": "9869056",
-   "sequence": "2026-12-21481",
-   "type": "Commercial Fire",
-   "status": "On Scene",
-   "status_at": "2026-12-15T15:14:33Z",
-   "created": "2026-12-15T15:04:20Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4502 ROSSVILLE BLVD",
-   "cross": "E 45TH ST/E 46TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "902",
-   "priority": "PRI 1",
-   "lat": 34.99126,
-   "lon": -85.289436,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9869054",
    "sequence": "2026-12-21477",
    "type": "Auto Theft",
@@ -472,32 +446,6 @@
    "priority": "PRI 4",
    "lat": 35.030156,
    "lon": -85.308327,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9869053",
-   "sequence": "2026-12-21476",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-15T15:03:05Z",
-   "created": "2026-12-15T15:03:05Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1113 PERRY ST",
-   "cross": "NELSON RD/WHIRLAWAY DR",
-   "city": "CHATTANOOGA",
-   "zone": "1303",
-   "priority": "PRI 1",
-   "lat": 35.021216,
-   "lon": -85.194905,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -529,63 +477,11 @@
    "notable": false
   },
   {
-   "id": "9869046",
-   "sequence": "2026-12-21468",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-15T15:02:26Z",
-   "created": "2026-12-15T15:02:26Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "101 E 11TH ST",
-   "cross": "LINDSAY ST/NEWBY ST",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 3",
-   "lat": 35.043537,
-   "lon": -85.307428,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9869047",
-   "sequence": "2026-12-21469",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-15T15:02:26Z",
-   "created": "2026-12-15T15:02:26Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "101 E 11TH ST",
-   "cross": "LINDSAY ST/NEWBY ST",
-   "city": "CHATTANOOGA",
-   "zone": "101 B",
-   "priority": "PRI 1",
-   "lat": 35.043537,
-   "lon": -85.307428,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9869043",
    "sequence": "2026-12-21467",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-15T15:09:42Z",
+   "status": "Transporting",
+   "status_at": "2026-12-15T15:16:55Z",
    "created": "2026-12-15T15:02:16Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -662,8 +558,8 @@
    "id": "9869035",
    "sequence": "2026-12-21462",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-15T15:19:28Z",
    "created": "2026-12-15T15:00:12Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -689,7 +585,7 @@
    "sequence": "2026-12-21461",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-15T15:18:00Z",
    "created": "2026-12-15T14:59:59Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -715,7 +611,7 @@
    "sequence": "2026-12-21456",
    "type": "Theft",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-15T15:15:48Z",
    "created": "2026-12-15T14:57:20Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -737,37 +633,11 @@
    "notable": false
   },
   {
-   "id": "9869027",
-   "sequence": "2026-12-21453",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-15T14:54:33Z",
-   "created": "2026-12-15T14:54:33Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6046 RELOCATION WAY",
-   "cross": "LEE HWY/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "TRI-COMM FD 23-4 CH",
-   "priority": "PRI 1",
-   "lat": 35.086184,
-   "lon": -85.059545,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9869025",
    "sequence": "2026-12-21451",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-15T15:03:11Z",
+   "status": "Transporting",
+   "status_at": "2026-12-15T15:16:12Z",
    "created": "2026-12-15T14:54:25Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -896,8 +766,8 @@
    "id": "9868996",
    "sequence": "2026-12-21426",
    "type": "Property",
-   "status": "Queued",
-   "status_at": "2026-12-15T14:37:53Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-15T14:37:53Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
