@@ -1,13 +1,169 @@
 {
- "updated": "2026-12-15T10:35:37+00:00",
+ "updated": "2026-12-15T10:40:38+00:00",
  "counts": {
-  "year": 394659,
-  "upstream_day": 114,
-  "day": 162,
+  "year": 394660,
+  "upstream_day": 115,
+  "day": 169,
   "day_basis": "midnight"
  },
- "raw_rows": 13,
+ "raw_rows": 17,
  "incidents": [
+  {
+   "id": "9868657",
+   "sequence": "2026-12-21154",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-15T10:37:18Z",
+   "created": "2026-12-15T10:37:18Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1502 MCDONALD RD",
+   "cross": "RINGGOLD RD/GARNER ST",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
+   "priority": "PRI 1",
+   "lat": 34.988101,
+   "lon": -85.205348,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9868658",
+   "sequence": "2026-12-21155",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-15T10:37:18Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1502 MCDONALD RD",
+   "cross": "RINGGOLD RD/GARNER ST",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 2",
+   "priority": "PRI 1",
+   "lat": 34.988101,
+   "lon": -85.205348,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9868656",
+   "sequence": "2026-12-21153",
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2026-12-15T10:40:04Z",
+   "created": "2026-12-15T10:36:41Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1502 MCDONALD RD",
+   "cross": "RINGGOLD RD/GARNER ST",
+   "city": "EAST RIDGE",
+   "zone": "MEDIC 16 ER",
+   "priority": "PRI 1",
+   "lat": 34.988101,
+   "lon": -85.205348,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9868654",
+   "sequence": "2026-12-21151",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-15T10:36:07Z",
+   "created": "2026-12-15T10:36:07Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8249 STANDIFER GAP RD",
+   "cross": "CLIPPER DR/BANKS RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 2 A",
+   "priority": "PRI 1",
+   "lat": 35.03636,
+   "lon": -85.107885,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9868655",
+   "sequence": "2026-12-21152",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-15T10:36:07Z",
+   "created": "2026-12-15T10:36:07Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "8249 STANDIFER GAP RD",
+   "cross": "CLIPPER DR/BANKS RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 5 F",
+   "priority": "PRI 1",
+   "lat": 35.03636,
+   "lon": -85.107885,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9868653",
+   "sequence": "2026-12-21150",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-15T10:35:22Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "8249 STANDIFER GAP RD",
+   "cross": "CLIPPER DR/BANKS RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 05 HC C",
+   "priority": "PRI 1",
+   "lat": 35.03636,
+   "lon": -85.107885,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9868651",
    "sequence": "2026-12-21148",
@@ -37,9 +193,9 @@
   {
    "id": "9868650",
    "sequence": "2026-12-21147",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-15T10:29:03Z",
+   "type": "Backup EMS Unit",
+   "status": "Enroute",
+   "status_at": "2026-12-15T10:38:38Z",
    "created": "2026-12-15T10:29:03Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -53,7 +209,7 @@
    "cross": "W 18TH ST/W 19TH ST",
    "city": "CHATTANOOGA",
    "zone": "A10",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 35.034515,
    "lon": -85.313311,
    "units": 1,
@@ -64,8 +220,8 @@
    "id": "9868649",
    "sequence": "2026-12-21146",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-15T10:37:33Z",
    "created": "2026-12-15T10:28:38Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -220,8 +376,8 @@
    "id": "9868640",
    "sequence": "2026-12-21137",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-15T10:19:20Z",
+   "status": "Transporting",
+   "status_at": "2026-12-15T10:39:51Z",
    "created": "2026-12-15T10:05:57Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -238,58 +394,6 @@
    "priority": "PRI 1",
    "lat": 35.223275,
    "lon": -85.163035,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9868636",
-   "sequence": "2026-12-21132",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-15T10:24:20Z",
-   "created": "2026-12-15T10:00:53Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9420 E BRAINERD RD",
-   "cross": "ROLLING RIDGE DR/RAINTREE LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 1",
-   "priority": "PRI 3",
-   "lat": 35.000132,
-   "lon": -85.111043,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9868600",
-   "sequence": "2026-12-21104",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-15T09:58:00Z",
-   "created": "2026-12-15T08:53:55Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6310 WALDEN AVE",
-   "cross": "MEHARRY DR/WILBERFORCE ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.038687,
-   "lon": -85.18292,
    "units": 1,
    "stacked": false,
    "notable": false
