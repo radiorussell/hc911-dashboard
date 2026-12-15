@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-15T22:10:37+00:00",
+ "updated": "2026-12-15T22:15:37+00:00",
  "counts": {
   "year": 395452,
   "upstream_day": 907,
-  "day": 1149,
+  "day": 1154,
   "day_basis": "midnight"
  },
- "raw_rows": 42,
+ "raw_rows": 40,
  "incidents": [
+  {
+   "id": "9870000",
+   "sequence": "2026-12-22140",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-15T22:12:37Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2831 SILVERDALE RD",
+   "cross": "LEE HWY/WALKER RD",
+   "city": "CHATTANOOGA",
+   "zone": "701 A",
+   "priority": "PRI 3",
+   "lat": 35.058215,
+   "lon": -85.139983,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9869993",
    "sequence": "2026-12-22135",
@@ -217,32 +243,6 @@
    "notable": false
   },
   {
-   "id": "9869961",
-   "sequence": "2026-12-22117",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-15T21:52:37Z",
-   "created": "2026-12-15T21:52:37Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7902 OOLTEWAH GEORGETOWN RD",
-   "cross": "PROVIDENCE RD/FRONT GATE CIR",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 2",
-   "priority": "PRI 2",
-   "lat": 35.140643,
-   "lon": -85.039974,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9869960",
    "sequence": "2026-12-22118",
    "type": "EMS CALL",
@@ -272,8 +272,8 @@
    "id": "9869959",
    "sequence": "2026-12-22116",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-15T21:59:37Z",
+   "status": "Transporting",
+   "status_at": "2026-12-15T22:14:43Z",
    "created": "2026-12-15T21:52:15Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -345,32 +345,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9869943",
-   "sequence": "2026-12-22104",
-   "type": "Vehicle Fire",
-   "status": "On Scene",
-   "status_at": "2026-12-15T21:51:59Z",
-   "created": "2026-12-15T21:47:18Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "17820 - 17879 INTERSTATE 24 EB",
-   "cross": "EXIT 178A OFF RAMP EB/EXIT INTERSTATE 24 E OFF RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 2",
-   "lat": 35.025705,
-   "lon": -85.324006,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9869942",
@@ -481,7 +455,7 @@
    "sequence": "2026-12-22094",
    "type": "Well Being Check",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-15T22:14:25Z",
    "created": "2026-12-15T21:44:43Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -498,32 +472,6 @@
    "priority": "PRI 3",
    "lat": 35.039818,
    "lon": -85.149705,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9869929",
-   "sequence": "2026-12-22091",
-   "type": "Auto Broken Down Road",
-   "status": "On Scene",
-   "status_at": "2026-12-15T22:09:14Z",
-   "created": "2026-12-15T21:44:15Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "IGOU GAP RD / GUNBARREL RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 2",
-   "lat": 35.026882,
-   "lon": -85.157355,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -595,13 +543,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "OLD DAYTON PIKE / DEPOT ST",
+   "address": "DAYTON PIKE / DEPOT ST",
    "cross": "",
    "city": "SODDY DAISY",
    "zone": "SODDY DAISY 12",
    "priority": "PRI 4",
-   "lat": 35.288569,
-   "lon": -85.163536,
+   "lat": 35.292063,
+   "lon": -85.15355,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -610,8 +558,8 @@
    "id": "9869908",
    "sequence": "2026-12-22085",
    "type": "Supplemental Reports",
-   "status": "Stacked",
-   "status_at": "2026-12-15T21:37:41Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-15T21:34:43Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -629,7 +577,7 @@
    "lat": 35.124471,
    "lon": -85.238114,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -767,7 +715,7 @@
    "sequence": "2026-12-22023",
    "type": "Auto Theft",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-15T22:11:08Z",
    "created": "2026-12-15T21:03:02Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -971,32 +919,6 @@
    "notable": false
   },
   {
-   "id": "9869500",
-   "sequence": "2026-12-21790",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": "2026-12-15T19:00:25Z",
-   "created": "2026-12-15T18:44:58Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7469 RABBIT LN",
-   "cross": "DOLLY POND RD/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 7",
-   "priority": "PRI 3",
-   "lat": 35.283657,
-   "lon": -85.001307,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9869279",
    "sequence": "2026-12-21633",
    "type": "ROAD CLOSURE",
@@ -1047,6 +969,32 @@
    "units": 1,
    "stacked": false,
    "notable": true
+  },
+  {
+   "id": "9869218",
+   "sequence": "2026-12-21597",
+   "type": "Property",
+   "status": "Queued",
+   "status_at": "2026-12-15T22:14:05Z",
+   "created": "2026-12-15T16:31:51Z",
+   "jurisdiction": "Red Bank PD",
+   "agencies": [
+    "Red Bank PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "20 MASON DR",
+   "cross": "MASON DR/No Cross Street",
+   "city": "RED BANK",
+   "zone": "RED BANK 2",
+   "priority": "PRI 4",
+   "lat": 35.081603,
+   "lon": -85.314181,
+   "units": 1,
+   "stacked": false,
+   "notable": false
   },
   {
    "id": "9869123",
