@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-15T12:55:37+00:00",
+ "updated": "2026-12-15T13:00:37+00:00",
  "counts": {
-  "year": 394746,
-  "upstream_day": 201,
-  "day": 294,
+  "year": 394749,
+  "upstream_day": 204,
+  "day": 297,
   "day_basis": "midnight"
  },
- "raw_rows": 23,
+ "raw_rows": 21,
  "incidents": [
   {
-   "id": "9868827",
-   "sequence": "2026-12-21280",
-   "type": "Miscellaneous Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-15T12:55:32Z",
-   "created": "2026-12-15T12:53:58Z",
+   "id": "9868831",
+   "sequence": "2026-12-21283",
+   "type": "Police Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-15T12:57:36Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
     "Hamilton Co SO"
@@ -23,16 +23,42 @@
    "agency_types": [
     "Law"
    ],
-   "address": "9629 E BRAINERD RD",
-   "cross": "BRICKWELL LN/WATERBURY LN",
+   "address": "2317 MOWBRAY PIKE",
+   "cross": "GRANT RD/LOGSTONE LN",
    "city": "HAMILTON COUNTY",
-   "zone": "EAST 1",
-   "priority": "PRI 4",
-   "lat": 35.002,
-   "lon": -85.098367,
+   "zone": "WEST 8",
+   "priority": "PRI 3",
+   "lat": 35.282848,
+   "lon": -85.239431,
    "units": 1,
    "stacked": false,
    "notable": false
+  },
+  {
+   "id": "9868829",
+   "sequence": "2026-12-21281",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-15T12:55:16Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5726 TAGGART DR",
+   "cross": "FOREST RIDGE DR/MOODY SAWYER RD",
+   "city": "CHATTANOOGA",
+   "zone": "2202",
+   "priority": "PRI 3",
+   "lat": 35.158771,
+   "lon": -85.255001,
+   "units": 1,
+   "stacked": false,
+   "notable": true
   },
   {
    "id": "9868826",
@@ -64,8 +90,8 @@
    "id": "9868822",
    "sequence": "2026-12-21275",
    "type": "Fire Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-15T12:52:21Z",
+   "status": "On Scene",
+   "status_at": "2026-12-15T13:00:14Z",
    "created": "2026-12-15T12:51:52Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -142,7 +168,7 @@
    "id": "9868820",
    "sequence": "2026-12-21271",
    "type": "MVC Injuries",
-   "status": "Enroute",
+   "status": "Queued",
    "status_at": "2026-12-15T12:50:54Z",
    "created": "2026-12-15T12:50:54Z",
    "jurisdiction": "Chattanooga PD",
@@ -168,8 +194,8 @@
    "id": "9868813",
    "sequence": "2026-12-21268",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-15T12:59:16Z",
    "created": "2026-12-15T12:50:17Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -194,8 +220,8 @@
    "id": "9868814",
    "sequence": "2026-12-21269",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-15T12:56:28Z",
    "created": "2026-12-15T12:50:17Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -215,32 +241,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9868804",
-   "sequence": "2026-12-21264",
-   "type": "Miscellaneous Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-15T12:50:05Z",
-   "created": "2026-12-15T12:49:46Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1512 S HOLTZCLAW AVE",
-   "cross": "E MAIN ST/E 17TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 4",
-   "lat": 35.02808,
-   "lon": -85.288364,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9868808",
@@ -399,32 +399,6 @@
    "notable": false
   },
   {
-   "id": "9868772",
-   "sequence": "2026-12-21240",
-   "type": "Deceptive Practice",
-   "status": "Enroute",
-   "status_at": "2026-12-15T12:37:13Z",
-   "created": "2026-12-15T12:25:15Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2180 GUNBARREL RD",
-   "cross": "LANDRESS DR/COMMONS BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 4",
-   "lat": 35.034718,
-   "lon": -85.149653,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9868757",
    "sequence": "2026-12-21232",
    "type": "EMS CALL",
@@ -454,7 +428,7 @@
    "id": "9868747",
    "sequence": "2026-12-21227",
    "type": "Auto Theft",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-15T12:08:14Z",
    "created": "2026-12-15T12:07:17Z",
    "jurisdiction": "Chattanooga PD",
@@ -473,7 +447,7 @@
    "lat": 35.031281,
    "lon": -85.280343,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -498,32 +472,6 @@
    "priority": "PRI 4",
    "lat": 35.224025,
    "lon": -85.226725,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9868726",
-   "sequence": "2026-12-21213",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-15T11:52:18Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "501 SIGNAL MOUNTAIN RD",
-   "cross": "RAIDER LN/MUNDY ST",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 3",
-   "lat": 35.094368,
-   "lon": -85.331318,
    "units": 1,
    "stacked": false,
    "notable": false
