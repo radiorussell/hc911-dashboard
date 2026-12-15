@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-15T15:45:39+00:00",
+ "updated": "2026-12-15T15:50:38+00:00",
  "counts": {
-  "year": 394954,
-  "upstream_day": 409,
-  "day": 551,
+  "year": 394965,
+  "upstream_day": 420,
+  "day": 559,
   "day_basis": "midnight"
  },
- "raw_rows": 30,
+ "raw_rows": 32,
  "incidents": [
+  {
+   "id": "9869147",
+   "sequence": "2026-12-21545",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-15T15:48:09Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4266 BONNY OAKS DR",
+   "cross": "YOUNGSTOWN RD/S ACCESS RD",
+   "city": "CHATTANOOGA",
+   "zone": "C5",
+   "priority": "PRI 3",
+   "lat": 35.080507,
+   "lon": -85.214627,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9869141",
+   "sequence": "2026-12-21542",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-15T15:46:32Z",
+   "created": "2026-12-15T15:46:32Z",
+   "jurisdiction": "Signal Mountain PD",
+   "agencies": [
+    "Signal Mountain PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2308 WOOD SORRELL LN",
+   "cross": "FOX RUN DR/WOODLAIR WAY",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN 2 B",
+   "priority": "PRI 3",
+   "lat": 35.165083,
+   "lon": -85.327889,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9869142",
+   "sequence": "2026-12-21543",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-15T15:46:32Z",
+   "jurisdiction": "Signal Mountain FD",
+   "agencies": [
+    "Signal Mountain FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2308 WOOD SORRELL LN",
+   "cross": "FOX RUN DR/WOODLAIR WAY",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN FD 2",
+   "priority": "PRI 2",
+   "lat": 35.165083,
+   "lon": -85.327889,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9869136",
+   "sequence": "2026-12-21541",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-15T15:46:21Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2308 WOOD SORRELL LN",
+   "cross": "FOX RUN DR/WOODLAIR WAY",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "MEDIC 08 SM G",
+   "priority": "PRI 1",
+   "lat": 35.165083,
+   "lon": -85.327889,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9869133",
    "sequence": "2026-12-21537",
@@ -26,7 +130,7 @@
    "address": "2200 AMNICOLA HWY",
    "cross": "CRUTCHFIELD ST/LATTA ST",
    "city": "CHATTANOOGA",
-   "zone": "B2",
+   "zone": "",
    "priority": "PRI 4",
    "lat": 35.070243,
    "lon": -85.269493,
@@ -39,7 +143,7 @@
    "sequence": "2026-12-21536",
    "type": "Check For A Hazard",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-15T15:50:09Z",
    "created": "2026-12-15T15:42:43Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -64,7 +168,7 @@
    "id": "9869123",
    "sequence": "2026-12-21531",
    "type": "Theft From a Vehicle",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-15T15:37:17Z",
    "created": "2026-12-15T15:37:17Z",
    "jurisdiction": "Chattanooga PD",
@@ -78,12 +182,12 @@
    "address": "3782 OCCONECHEE TRL",
    "cross": "OCCONECHEE CIR/MAULDETH RD",
    "city": "CHATTANOOGA",
-   "zone": "A3 A",
+   "zone": "",
    "priority": "PRI 4",
    "lat": 35.113769,
    "lon": -85.277244,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -142,8 +246,8 @@
    "id": "9869118",
    "sequence": "2026-12-21526",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-15T15:49:44Z",
    "created": "2026-12-15T15:35:49Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -243,32 +347,6 @@
    "notable": false
   },
   {
-   "id": "9869102",
-   "sequence": "2026-12-21516",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-15T15:34:22Z",
-   "created": "2026-12-15T15:21:44Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1101 DODSON AVE",
-   "cross": "COOLEY ST/LAURA ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 14 CH",
-   "priority": "PRI 2",
-   "lat": 35.049609,
-   "lon": -85.262794,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9869100",
    "sequence": "2026-12-21514",
    "type": "Police Assist Citizen",
@@ -350,8 +428,8 @@
    "id": "9869081",
    "sequence": "2026-12-21501",
    "type": "Auto Improperly Parked",
-   "status": "Queued",
-   "status_at": "2026-12-15T15:13:31Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-15T15:12:52Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -628,32 +706,6 @@
    "priority": "PRI 4",
    "lat": 35.013799,
    "lon": -85.323359,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9868959",
-   "sequence": "2026-12-21392",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-15T15:11:10Z",
-   "created": "2026-12-15T14:15:38Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7111 RUNYAN RD",
-   "cross": "MELANIE LN/GAMBLE RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 01 HC",
-   "priority": "PRI 1",
-   "lat": 35.261634,
-   "lon": -85.011552,
    "units": 1,
    "stacked": false,
    "notable": false
