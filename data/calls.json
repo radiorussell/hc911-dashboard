@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-15T13:50:44+00:00",
+ "updated": "2026-12-15T13:55:38+00:00",
  "counts": {
   "year": 394801,
   "upstream_day": 256,
-  "day": 354,
+  "day": 361,
   "day_basis": "midnight"
  },
- "raw_rows": 27,
+ "raw_rows": 26,
  "incidents": [
+  {
+   "id": "9868913",
+   "sequence": "2026-12-21347",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-15T13:54:52Z",
+   "created": "2026-12-15T13:54:46Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3241 CLAUDE RAMSEY PKWY",
+   "cross": "DISCOVERY DR/OLD HICKORY VALLEY RD",
+   "city": "CHATTANOOGA",
+   "zone": "C6",
+   "priority": "PRI 3",
+   "lat": 35.080797,
+   "lon": -85.15349,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9868903",
    "sequence": "2026-12-21340",
@@ -30,32 +56,6 @@
    "priority": "PRI 3",
    "lat": 35.025002,
    "lon": -85.289298,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9868899",
-   "sequence": "2026-12-21337",
-   "type": "Commercial Fire",
-   "status": "On Scene",
-   "status_at": "2026-12-15T13:49:32Z",
-   "created": "2026-12-15T13:43:46Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1117 E 3RD ST",
-   "cross": "CENTRAL AVE/O NEAL ST",
-   "city": "CHATTANOOGA",
-   "zone": "204",
-   "priority": "PRI 1",
-   "lat": 35.046753,
-   "lon": -85.286955,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -137,32 +137,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9868894",
-   "sequence": "2026-12-21332",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-15T13:46:12Z",
-   "created": "2026-12-15T13:41:06Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6451 BROOKMEAD CIR",
-   "cross": "BROOKAIRE RD/LEASIDE LN",
-   "city": "CHATTANOOGA",
-   "zone": "1102",
-   "priority": "PRI 3",
-   "lat": 35.158451,
-   "lon": -85.198455,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9868892",
@@ -273,7 +247,7 @@
    "sequence": "2026-12-21321",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-15T13:52:31Z",
    "created": "2026-12-15T13:31:39Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -350,8 +324,8 @@
    "id": "9868874",
    "sequence": "2026-12-21318",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-15T13:45:25Z",
+   "status": "Transporting",
+   "status_at": "2026-12-15T13:54:34Z",
    "created": "2026-12-15T13:31:16Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -454,8 +428,8 @@
    "id": "9868856",
    "sequence": "2026-12-21303",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-15T13:28:45Z",
+   "status": "Transporting",
+   "status_at": "2026-12-15T13:52:38Z",
    "created": "2026-12-15T13:15:27Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -635,7 +609,7 @@
   {
    "id": "9868747",
    "sequence": "2026-12-21227",
-   "type": "Auto Theft",
+   "type": "Civil Matter",
    "status": "On Scene",
    "status_at": "2026-12-15T12:27:14Z",
    "created": "2026-12-15T12:07:17Z",
