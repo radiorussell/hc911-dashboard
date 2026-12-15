@@ -1,19 +1,97 @@
 {
- "updated": "2026-12-15T03:15:38+00:00",
+ "updated": "2026-12-15T03:20:37+00:00",
  "counts": {
-  "year": 394488,
+  "year": 394491,
   "upstream_day": 0,
-  "day": 1411,
+  "day": 1414,
   "day_basis": "midnight"
  },
  "raw_rows": 37,
  "incidents": [
   {
+   "id": "9868349",
+   "sequence": "2026-12-20913",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-15T03:16:05Z",
+   "created": "2026-12-15T03:16:05Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1109 MOSS DR",
+   "cross": "MOSS ST/HOYT ST",
+   "city": "CHATTANOOGA",
+   "zone": "C1",
+   "priority": "PRI 3",
+   "lat": 35.042483,
+   "lon": -85.243678,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9868350",
+   "sequence": "2026-12-20914",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-15T03:16:05Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1109 MOSS DR",
+   "cross": "MOSS ST/HOYT ST",
+   "city": "CHATTANOOGA",
+   "zone": "1501",
+   "priority": "PRI 1",
+   "lat": 35.042483,
+   "lon": -85.243678,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9868348",
+   "sequence": "2026-12-20912",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-15T03:15:24Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1109 MOSS DR",
+   "cross": "MOSS ST/HOYT ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 11 CH",
+   "priority": "PRI 1",
+   "lat": 35.042483,
+   "lon": -85.243678,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9868347",
    "sequence": "2026-12-20911",
    "type": "Domestic Disorder",
-   "status": "Queued",
-   "status_at": "2026-12-15T03:13:11Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-15T03:12:41Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -272,8 +350,8 @@
    "id": "9868324",
    "sequence": "2026-12-20895",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-15T03:13:57Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-15T03:19:29Z",
    "created": "2026-12-15T02:48:40Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -321,89 +399,11 @@
    "notable": true
   },
   {
-   "id": "9868305",
-   "sequence": "2026-12-20883",
-   "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-15T02:37:22Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "901 S HOLTZCLAW AVE",
-   "cross": "UNION AVE/BENNETT AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 3",
-   "lat": 35.033581,
-   "lon": -85.285535,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9868301",
-   "sequence": "2026-12-20880",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-15T02:36:23Z",
-   "created": "2026-12-15T02:36:23Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1502 MCDONALD RD",
-   "cross": "RINGGOLD RD/GARNER ST",
-   "city": "EAST RIDGE",
-   "zone": "ERPD EAST",
-   "priority": "PRI 3",
-   "lat": 34.988101,
-   "lon": -85.205348,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9868302",
-   "sequence": "2026-12-20881",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-15T02:36:23Z",
-   "created": "2026-12-15T02:36:23Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1502 MCDONALD RD",
-   "cross": "RINGGOLD RD/GARNER ST",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 2",
-   "priority": "PRI 2",
-   "lat": 34.988101,
-   "lon": -85.205348,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9868296",
    "sequence": "2026-12-20879",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-15T02:50:57Z",
+   "status": "Transporting",
+   "status_at": "2026-12-15T03:17:53Z",
    "created": "2026-12-15T02:35:33Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -454,8 +454,8 @@
    "id": "9868279",
    "sequence": "2026-12-20862",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-15T03:00:03Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-15T03:20:22Z",
    "created": "2026-12-15T02:17:04Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
