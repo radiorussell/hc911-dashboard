@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-15T18:30:38+00:00",
+ "updated": "2026-12-15T18:35:38+00:00",
  "counts": {
   "year": 395142,
   "upstream_day": 597,
-  "day": 781,
+  "day": 787,
   "day_basis": "midnight"
  },
- "raw_rows": 37,
+ "raw_rows": 34,
  "incidents": [
+  {
+   "id": "9869479",
+   "sequence": "2026-12-21773",
+   "type": "Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-15T18:33:37Z",
+   "created": "2026-12-15T18:33:23Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2333 MCCALLIE AVE",
+   "cross": "S LYERLY ST/S WATKINS ST",
+   "city": "CHATTANOOGA",
+   "zone": "B4",
+   "priority": "PRI 3",
+   "lat": 35.034727,
+   "lon": -85.26761,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9869476",
+   "sequence": "2026-12-21770",
+   "type": "Fire Assist EMS",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-15T18:31:14Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4482 AMETHYST RD",
+   "cross": "LIMELIGHT LN/GALENA CIR",
+   "city": "CHATTANOOGA",
+   "zone": "302",
+   "priority": "PRI 3",
+   "lat": 35.007721,
+   "lon": -85.415343,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9869469",
    "sequence": "2026-12-21763",
@@ -27,32 +79,6 @@
    "cross": "DODSON AVE/ARLINGTON AVE",
    "city": "CHATTANOOGA",
    "zone": "",
-   "priority": "PRI 4",
-   "lat": 35.049682,
-   "lon": -85.260739,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9869468",
-   "sequence": "2026-12-21767",
-   "type": "Harassment",
-   "status": "Queued",
-   "status_at": "2026-12-15T18:29:27Z",
-   "created": "2026-12-15T18:27:54Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2300 WILSON ST",
-   "cross": "DODSON AVE/ARLINGTON AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B3",
    "priority": "PRI 4",
    "lat": 35.049682,
    "lon": -85.260739,
@@ -194,8 +220,8 @@
    "id": "9869447",
    "sequence": "2026-12-21751",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-15T18:32:59Z",
    "created": "2026-12-15T18:20:26Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -290,32 +316,6 @@
    "priority": "PRI 3",
    "lat": 35.129292,
    "lon": -85.28305,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9869423",
-   "sequence": "2026-12-21737",
-   "type": "Open Door or Window",
-   "status": "On Scene",
-   "status_at": "2026-12-15T18:24:26Z",
-   "created": "2026-12-15T18:13:45Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3403 VAN BUREN ST",
-   "cross": "SLEEPY HOLLOW RD/LAWSON ST",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 1",
-   "lat": 35.105688,
-   "lon": -85.281836,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -480,8 +480,8 @@
    "id": "9869399",
    "sequence": "2026-12-21731",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-15T18:31:46Z",
    "created": "2026-12-15T18:07:28Z",
    "jurisdiction": "Highway 58 VFD",
    "agencies": [
@@ -501,32 +501,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9869406",
-   "sequence": "2026-12-21722",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-15T18:10:14Z",
-   "created": "2026-12-15T18:04:27Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4803 FAIRWOOD LN",
-   "cross": "SHOREWOOD DR/EASTWOOD DR",
-   "city": "CHATTANOOGA",
-   "zone": "602",
-   "priority": "PRI 2",
-   "lat": 35.081507,
-   "lon": -85.187563,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9869402",
@@ -659,32 +633,6 @@
    "notable": false
   },
   {
-   "id": "9869383",
-   "sequence": "2026-12-21707",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-15T18:02:21Z",
-   "created": "2026-12-15T17:53:33Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2765 TANGLEWOOD RD",
-   "cross": "FOLTS DR/HAYWOOD AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.095384,
-   "lon": -85.289282,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9869375",
    "sequence": "2026-12-21696",
    "type": "Property",
@@ -714,8 +662,8 @@
    "id": "9869359",
    "sequence": "2026-12-21686",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-15T18:22:37Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-15T18:31:56Z",
    "created": "2026-12-15T17:40:11Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -787,32 +735,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9869332",
-   "sequence": "2026-12-21668",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-15T17:44:15Z",
-   "created": "2026-12-15T17:23:01Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3602 BRAINERD RD",
-   "cross": "S GERMANTOWN RD/ORIOLE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 1",
-   "lat": 35.023658,
-   "lon": -85.246035,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9869327",
