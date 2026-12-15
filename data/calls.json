@@ -1,39 +1,13 @@
 {
- "updated": "2026-12-15T16:50:39+00:00",
+ "updated": "2026-12-15T16:55:38+00:00",
  "counts": {
   "year": 395018,
   "upstream_day": 473,
   "day": 636,
   "day_basis": "midnight"
  },
- "raw_rows": 27,
+ "raw_rows": 25,
  "incidents": [
-  {
-   "id": "9869254",
-   "sequence": "2026-12-21620",
-   "type": "Miscellaneous Complaint",
-   "status": "Enroute",
-   "status_at": "2026-12-15T16:46:46Z",
-   "created": "2026-12-15T16:46:46Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5596 LITTLE DEBBIE PKWY",
-   "cross": "JAC CATE RD/OLD LEE HWY",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 4",
-   "lat": 35.083215,
-   "lon": -85.063611,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
   {
    "id": "9869252",
    "sequence": "2026-12-21622",
@@ -90,8 +64,8 @@
    "id": "9869244",
    "sequence": "2026-12-21614",
    "type": "Theft",
-   "status": "Stacked",
-   "status_at": "2026-12-15T16:43:35Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-15T16:42:53Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -109,7 +83,7 @@
    "lat": 35.034528,
    "lon": -85.158706,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -142,8 +116,8 @@
    "id": "9869242",
    "sequence": "2026-12-21612",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-15T16:53:35Z",
    "created": "2026-12-15T16:41:23Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -269,32 +243,6 @@
    "notable": false
   },
   {
-   "id": "9869227",
-   "sequence": "2026-12-21601",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-15T16:34:55Z",
-   "created": "2026-12-15T16:34:55Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "631 SIGNAL MOUNTAIN RD",
-   "cross": "MUNDY ST/MOUNTAIN CREEK RD",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 3",
-   "lat": 35.096873,
-   "lon": -85.328038,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9869223",
    "sequence": "2026-12-21600",
    "type": "EMS CALL",
@@ -390,7 +338,7 @@
    "address": "816 MOUNTAIN CREEK RD",
    "cross": "GRANDVIEW AVE/COMMERCIAL LN",
    "city": "CHATTANOOGA",
-   "zone": "A5",
+   "zone": "",
    "priority": "PRI 4",
    "lat": 35.100959,
    "lon": -85.325966,
