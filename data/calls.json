@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-15T04:05:38+00:00",
+ "updated": "2026-12-15T04:10:38+00:00",
  "counts": {
-  "year": 394508,
+  "year": 394510,
   "upstream_day": 0,
-  "day": 1442,
+  "day": 1446,
   "day_basis": "midnight"
  },
- "raw_rows": 27,
+ "raw_rows": 29,
  "incidents": [
+  {
+   "id": "9868399",
+   "sequence": "2026-12-20946",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-15T04:08:54Z",
+   "created": "2026-12-15T04:08:54Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1501 SUNSET RD",
+   "cross": "MINNEKAHDA RD/SHADY CIR",
+   "city": "CHATTANOOGA",
+   "zone": "A4 A",
+   "priority": "PRI 3",
+   "lat": 35.074731,
+   "lon": -85.287237,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9868395",
+   "sequence": "2026-12-20944",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-15T04:07:51Z",
+   "created": "2026-12-15T04:07:51Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1501 SUNSET RD",
+   "cross": "MINNEKAHDA RD/SHADY CIR",
+   "city": "CHATTANOOGA",
+   "zone": "1201",
+   "priority": "PRI 1",
+   "lat": 35.074731,
+   "lon": -85.287237,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9868394",
+   "sequence": "2026-12-20943",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-15T04:07:19Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1501 SUNSET RD",
+   "cross": "MINNEKAHDA RD/SHADY CIR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 06 CH A",
+   "priority": "PRI 1",
+   "lat": 35.074731,
+   "lon": -85.287237,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9868392",
    "sequence": "2026-12-20941",
@@ -90,8 +168,8 @@
    "id": "9868389",
    "sequence": "2026-12-20938",
    "type": "AFA Hotel/Motel",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-15T04:09:13Z",
    "created": "2026-12-15T04:04:10Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -131,32 +209,6 @@
    "cross": "HICKORY VALLEY RD/JEWELL RD",
    "city": "HAMILTON COUNTY",
    "zone": "EAST 5",
-   "priority": "PRI 3",
-   "lat": 35.107025,
-   "lon": -85.157883,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9868376",
-   "sequence": "2026-12-20931",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-15T04:00:27Z",
-   "created": "2026-12-15T03:47:54Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5465 HIGHWAY 58",
-   "cross": "HICKORY VALLEY RD/JEWELL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 1",
    "priority": "PRI 3",
    "lat": 35.107025,
    "lon": -85.157883,
@@ -480,7 +532,7 @@
    "id": "9868260",
    "sequence": "2026-12-20851",
    "type": "Theft",
-   "status": "Stacked",
+   "status": "Queued",
    "status_at": "2026-12-15T02:06:07Z",
    "created": "2026-12-15T02:04:44Z",
    "jurisdiction": "Chattanooga PD",
@@ -499,7 +551,7 @@
    "lat": 35.03233,
    "lon": -85.15938,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
