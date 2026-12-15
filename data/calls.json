@@ -1,35 +1,139 @@
 {
- "updated": "2026-12-15T22:45:38+00:00",
+ "updated": "2026-12-15T22:50:38+00:00",
  "counts": {
-  "year": 395477,
-  "upstream_day": 932,
-  "day": 1186,
+  "year": 395481,
+  "upstream_day": 936,
+  "day": 1194,
   "day_basis": "midnight"
  },
- "raw_rows": 30,
+ "raw_rows": 34,
  "incidents": [
   {
-   "id": "9870044",
-   "sequence": "2026-12-22172",
-   "type": "Unknown 911",
+   "id": "9870053",
+   "sequence": "2026-12-22177",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-15T22:42:14Z",
-   "created": "2026-12-15T22:41:58Z",
-   "jurisdiction": "East Ridge PD",
+   "status_at": "2026-12-15T22:49:29Z",
+   "created": "2026-12-15T22:49:29Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "East Ridge PD"
+    "Chattanooga PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "5328 SPRIGGS ST",
-   "cross": "FELTON ST/PRIGMORE RD",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
+   "address": "1334 ELY RD",
+   "cross": "HIGHLAND WAY/NORCROSS RD",
+   "city": "CHATTANOOGA",
+   "zone": "A3 A",
    "priority": "PRI 3",
-   "lat": 34.989655,
-   "lon": -85.23563,
+   "lat": 35.121193,
+   "lon": -85.259811,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9870054",
+   "sequence": "2026-12-22178",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-15T22:49:29Z",
+   "created": "2026-12-15T22:49:29Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1334 ELY RD",
+   "cross": "HIGHLAND WAY/NORCROSS RD",
+   "city": "CHATTANOOGA",
+   "zone": "1602 A",
+   "priority": "PRI 1",
+   "lat": 35.121193,
+   "lon": -85.259811,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9870050",
+   "sequence": "2026-12-22180",
+   "type": "Auto Broken Down Road",
+   "status": "Queued",
+   "status_at": "2026-12-15T22:50:25Z",
+   "created": "2026-12-15T22:49:08Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "600 INTERSTATE 75 SB",
+   "cross": "EXIT 5 OFF RAMP SB/EXIT 7 ON RAMP SB",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 2",
+   "lat": 35.046837,
+   "lon": -85.151259,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9870051",
+   "sequence": "2026-12-22176",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-15T22:48:52Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1334 ELY RD",
+   "cross": "HIGHLAND WAY/NORCROSS RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 04 CH A",
+   "priority": "PRI 1",
+   "lat": 35.121193,
+   "lon": -85.259811,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9870049",
+   "sequence": "2026-12-22175",
+   "type": "Well Being Check",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-15T22:45:37Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7710 LEE HWY",
+   "cross": "BONNY OAKS DR/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.061233,
+   "lon": -85.131847,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -116,8 +220,8 @@
    "id": "9870032",
    "sequence": "2026-12-22163",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-15T22:46:39Z",
    "created": "2026-12-15T22:35:04Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -350,8 +454,8 @@
    "id": "9869963",
    "sequence": "2026-12-22120",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-15T22:18:40Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-15T22:46:00Z",
    "created": "2026-12-15T21:53:32Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
