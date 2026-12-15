@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-15T03:10:37+00:00",
+ "updated": "2026-12-15T03:15:38+00:00",
  "counts": {
   "year": 394488,
   "upstream_day": 0,
-  "day": 1408,
+  "day": 1411,
   "day_basis": "midnight"
  },
  "raw_rows": 37,
  "incidents": [
+  {
+   "id": "9868347",
+   "sequence": "2026-12-20911",
+   "type": "Domestic Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-15T03:13:11Z",
+   "created": "2026-12-15T03:12:41Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1905 GUNBARREL RD",
+   "cross": "IGOU GAP RD/JARNIGAN RD",
+   "city": "CHATTANOOGA",
+   "zone": "C7",
+   "priority": "PRI 2",
+   "lat": 35.02727,
+   "lon": -85.15766,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9868341",
    "sequence": "2026-12-20907",
@@ -142,8 +168,8 @@
    "id": "9868335",
    "sequence": "2026-12-20902",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-15T03:13:28Z",
    "created": "2026-12-15T02:54:29Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -243,37 +269,11 @@
    "notable": false
   },
   {
-   "id": "9868326",
-   "sequence": "2026-12-20896",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-15T02:51:23Z",
-   "created": "2026-12-15T02:51:23Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "804 N HOLTZCLAW AVE",
-   "cross": "CITICO AVE/WILSON ST",
-   "city": "CHATTANOOGA",
-   "zone": "401",
-   "priority": "PRI 2",
-   "lat": 35.049199,
-   "lon": -85.275837,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9868324",
    "sequence": "2026-12-20895",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Transporting",
+   "status_at": "2026-12-15T03:13:57Z",
    "created": "2026-12-15T02:48:40Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -324,8 +324,8 @@
    "id": "9868305",
    "sequence": "2026-12-20883",
    "type": "Noise Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-15T02:37:22Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-15T02:37:22Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -792,8 +792,8 @@
    "id": "9868108",
    "sequence": "2026-12-20738",
    "type": "Deceptive Practice",
-   "status": "Stacked",
-   "status_at": "2026-12-15T00:06:02Z",
+   "status": "On Scene",
+   "status_at": "2026-12-15T02:10:20Z",
    "created": "2026-12-15T00:06:02Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -811,7 +811,7 @@
    "lat": 34.988691,
    "lon": -85.280816,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
