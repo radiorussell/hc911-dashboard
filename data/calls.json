@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-15T11:35:37+00:00",
+ "updated": "2026-12-15T11:45:37+00:00",
  "counts": {
-  "year": 394692,
-  "upstream_day": 147,
-  "day": 210,
+  "year": 394697,
+  "upstream_day": 152,
+  "day": 219,
   "day_basis": "midnight"
  },
- "raw_rows": 20,
+ "raw_rows": 16,
  "incidents": [
+  {
+   "id": "9868718",
+   "sequence": "2026-12-21205",
+   "type": "Noise Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-15T11:44:16Z",
+   "created": "2026-12-15T11:44:16Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "901 S HOLTZCLAW AVE",
+   "cross": "UNION AVE/BENNETT AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B5",
+   "priority": "PRI 3",
+   "lat": 35.033581,
+   "lon": -85.285535,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9868716",
+   "sequence": "2026-12-21203",
+   "type": "Auto Broken Down Road",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-15T11:40:51Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "350 INTERSTATE 75 NB",
+   "cross": "EXIT 3B OFF RAMP NB/EXIT 4 OFF RAMP NB",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 2",
+   "lat": 35.017604,
+   "lon": -85.178457,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9868710",
+   "sequence": "2026-12-21199",
+   "type": "Check For A Hazard",
+   "status": "On Scene",
+   "status_at": "2026-12-15T11:45:19Z",
+   "created": "2026-12-15T11:37:11Z",
+   "jurisdiction": "Signal Mountain PD",
+   "agencies": [
+    "Signal Mountain PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "100 - 198 MALCOLM LN",
+   "cross": "STRATFORD WAY/PRIMROSE WAY",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN 1",
+   "priority": "PRI 2",
+   "lat": 35.13349,
+   "lon": -85.341407,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9868708",
    "sequence": "2026-12-21195",
@@ -64,8 +142,8 @@
    "id": "9868704",
    "sequence": "2026-12-21194",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-15T11:43:18Z",
    "created": "2026-12-15T11:34:11Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -87,79 +165,27 @@
    "notable": false
   },
   {
-   "id": "9868702",
-   "sequence": "2026-12-21192",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-15T11:32:58Z",
-   "created": "2026-12-15T11:32:58Z",
-   "jurisdiction": "Chattanooga PD",
+   "id": "9868699",
+   "sequence": "2026-12-21189",
+   "type": "Traffic Control",
+   "status": "Enroute",
+   "status_at": "2026-12-15T11:28:57Z",
+   "created": "2026-12-15T11:28:57Z",
+   "jurisdiction": "Collegedale PD",
    "agencies": [
-    "Chattanooga PD"
+    "Collegedale PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "2432 COLUMBINE TRL",
-   "cross": "No Cross Street/MIN TOM DR",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.042586,
-   "lon": -85.140373,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9868703",
-   "sequence": "2026-12-21193",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-15T11:32:58Z",
-   "created": "2026-12-15T11:32:58Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2432 COLUMBINE TRL",
-   "cross": "No Cross Street/MIN TOM DR",
-   "city": "CHATTANOOGA",
-   "zone": "802 B",
-   "priority": "PRI 2",
-   "lat": 35.042586,
-   "lon": -85.140373,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9868701",
-   "sequence": "2026-12-21191",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-15T11:32:58Z",
-   "created": "2026-12-15T11:32:35Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2432 COLUMBINE TRL",
-   "cross": "No Cross Street/MIN TOM DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.042586,
-   "lon": -85.140373,
+   "address": "5100 OOLTEWAH RINGGOLD RD",
+   "cross": "APISON PIKE/DAVID SMITH LN",
+   "city": "COLLEGEDALE",
+   "zone": "COLLEGEDALE WEST",
+   "priority": "PRI 4",
+   "lat": 35.06319,
+   "lon": -85.064175,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -243,63 +269,11 @@
    "notable": false
   },
   {
-   "id": "9868691",
-   "sequence": "2026-12-21177",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-15T11:17:49Z",
-   "created": "2026-12-15T11:17:49Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6698 PALMS CT",
-   "cross": "GREENWAY DR/N CONCORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 3",
-   "lat": 35.021295,
-   "lon": -85.174428,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9868692",
-   "sequence": "2026-12-21178",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-15T11:17:49Z",
-   "created": "2026-12-15T11:17:49Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6698 PALMS CT",
-   "cross": "GREENWAY DR/N CONCORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "2101",
-   "priority": "PRI 2",
-   "lat": 35.021295,
-   "lon": -85.174428,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9868686",
    "sequence": "2026-12-21176",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-15T11:32:27Z",
+   "status": "Transporting",
+   "status_at": "2026-12-15T11:40:03Z",
    "created": "2026-12-15T11:17:13Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -316,32 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.021295,
    "lon": -85.174428,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9868685",
-   "sequence": "2026-12-21181",
-   "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-15T11:16:46Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "901 S HOLTZCLAW AVE",
-   "cross": "UNION AVE/BENNETT AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 3",
-   "lat": 35.033581,
-   "lon": -85.285535,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -399,32 +347,6 @@
    "notable": false
   },
   {
-   "id": "9868656",
-   "sequence": "2026-12-21153",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-15T11:04:18Z",
-   "created": "2026-12-15T10:36:41Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1502 MCDONALD RD",
-   "cross": "RINGGOLD RD/GARNER ST",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 34.988101,
-   "lon": -85.205348,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9868653",
    "sequence": "2026-12-21150",
    "type": "EMS CALL",
@@ -446,32 +368,6 @@
    "priority": "PRI 1",
    "lat": 35.03636,
    "lon": -85.107885,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9868633",
-   "sequence": "2026-12-21130",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-15T09:58:27Z",
-   "created": "2026-12-15T09:55:40Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2302 UNION AVE",
-   "cross": "S LYERLY ST/S WATKINS ST",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 3",
-   "lat": 35.030177,
-   "lon": -85.270626,
    "units": 1,
    "stacked": false,
    "notable": false
