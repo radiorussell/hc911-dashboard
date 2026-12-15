@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-15T04:45:39+00:00",
+ "updated": "2026-12-15T04:50:38+00:00",
  "counts": {
-  "year": 394530,
+  "year": 394536,
   "upstream_day": 0,
-  "day": 1477,
+  "day": 1479,
   "day_basis": "midnight"
  },
- "raw_rows": 27,
+ "raw_rows": 25,
  "incidents": [
+  {
+   "id": "9868437",
+   "sequence": "2026-12-20978",
+   "type": "Domestic Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-15T04:48:49Z",
+   "created": "2026-12-15T04:48:28Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4905 CENTRAL AVE",
+   "cross": "W 47TH ST/HAWKINS OAK  LN",
+   "city": "CHATTANOOGA",
+   "zone": "A12",
+   "priority": "PRI 2",
+   "lat": 34.994277,
+   "lon": -85.317044,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9868436",
+   "sequence": "2026-12-20979",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-15T04:48:56Z",
+   "created": "2026-12-15T04:47:58Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "818 GEORGIA AVE",
+   "cross": "E 8TH ST/PATTEN PKWY",
+   "city": "CHATTANOOGA",
+   "zone": "A7",
+   "priority": "PRI 3",
+   "lat": 35.046579,
+   "lon": -85.307616,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9868435",
    "sequence": "2026-12-20977",
@@ -37,9 +89,9 @@
   {
    "id": "9868434",
    "sequence": "2026-12-20976",
-   "type": "Unknown Trouble",
-   "status": "Enroute",
-   "status_at": null,
+   "type": "Unknown 911",
+   "status": "On Scene",
+   "status_at": "2026-12-15T04:45:53Z",
    "created": "2026-12-15T04:44:12Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -49,13 +101,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1224 J ANDREWS PL",
+   "address": "1232 J ANDREWS PL",
    "cross": "BIG SHANTY WAY/E 13TH ST",
    "city": "CHATTANOOGA",
    "zone": "B5",
-   "priority": "PRI 1",
-   "lat": 35.030832,
-   "lon": -85.288012,
+   "priority": "PRI 3",
+   "lat": 35.030881,
+   "lon": -85.288149,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +142,8 @@
    "id": "9868429",
    "sequence": "2026-12-20970",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-15T04:46:30Z",
    "created": "2026-12-15T04:33:21Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -108,32 +160,6 @@
    "priority": "PRI 3",
    "lat": 34.990343,
    "lon": -85.268707,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9868426",
-   "sequence": "2026-12-20968",
-   "type": "Noise Complaint",
-   "status": "On Scene",
-   "status_at": "2026-12-15T04:38:43Z",
-   "created": "2026-12-15T04:31:02Z",
-   "jurisdiction": "Red Bank PD",
-   "agencies": [
-    "Red Bank PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "145 IVY ROW LN",
-   "cross": "DAYTON BLVD/No Cross Street",
-   "city": "RED BANK",
-   "zone": "RED BANK 1",
-   "priority": "PRI 3",
-   "lat": 35.123436,
-   "lon": -85.287313,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -347,32 +373,6 @@
    "notable": false
   },
   {
-   "id": "9868401",
-   "sequence": "2026-12-20949",
-   "type": "CON Transport",
-   "status": "Queued",
-   "status_at": "2026-12-15T04:12:06Z",
-   "created": "2026-12-15T04:11:51Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7641 LEE HWY",
-   "cross": "HAMILTON PARK DR/YERBEY DR",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.060567,
-   "lon": -85.135205,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9868394",
    "sequence": "2026-12-20943",
    "type": "EMS CALL",
@@ -470,32 +470,6 @@
    "city": "CHATTANOOGA",
    "zone": "C1",
    "priority": "PRI 2",
-   "lat": 35.042483,
-   "lon": -85.243678,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9868348",
-   "sequence": "2026-12-20912",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-15T04:14:01Z",
-   "created": "2026-12-15T03:15:24Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1109 MOSS DR",
-   "cross": "MOSS ST/HOYT ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
    "lat": 35.042483,
    "lon": -85.243678,
    "units": 1,
@@ -628,32 +602,6 @@
    "priority": "PRI 1",
    "lat": 34.995348,
    "lon": -85.06768,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9868108",
-   "sequence": "2026-12-20738",
-   "type": "Deceptive Practice",
-   "status": "On Scene",
-   "status_at": "2026-12-15T02:10:20Z",
-   "created": "2026-12-15T00:06:02Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4407 18TH AVE",
-   "cross": "E 44TH ST/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "B9",
-   "priority": "PRI 4",
-   "lat": 34.988691,
-   "lon": -85.280816,
    "units": 1,
    "stacked": false,
    "notable": false
