@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-15T22:40:37+00:00",
+ "updated": "2026-12-15T22:45:38+00:00",
  "counts": {
   "year": 395477,
   "upstream_day": 932,
-  "day": 1184,
+  "day": 1186,
   "day_basis": "midnight"
  },
- "raw_rows": 37,
+ "raw_rows": 30,
  "incidents": [
   {
-   "id": "9870040",
-   "sequence": "2026-12-22170",
+   "id": "9870044",
+   "sequence": "2026-12-22172",
    "type": "Unknown 911",
    "status": "Queued",
-   "status_at": "2026-12-15T22:39:05Z",
-   "created": "2026-12-15T22:39:00Z",
+   "status_at": "2026-12-15T22:42:14Z",
+   "created": "2026-12-15T22:41:58Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
     "East Ridge PD"
@@ -23,13 +23,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "4117 BELVOIR DR",
-   "cross": "BROOKFIELD AVE/HARDIN DR",
+   "address": "5328 SPRIGGS ST",
+   "cross": "FELTON ST/PRIGMORE RD",
    "city": "EAST RIDGE",
    "zone": "ERPD CENTRAL",
    "priority": "PRI 3",
-   "lat": 35.00075,
-   "lon": -85.244332,
+   "lat": 34.989655,
+   "lon": -85.23563,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9870041",
+   "sequence": "2026-12-22171",
+   "type": "Harassment",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-15T22:40:07Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1509 MCCALLIE FERRY RD",
+   "cross": "LILLARD RD/MOUNT ANNIE CHURCH RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 7",
+   "priority": "PRI 4",
+   "lat": 35.33761,
+   "lon": -85.081276,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -56,58 +82,6 @@
    "priority": "PRI 4",
    "lat": 34.98845,
    "lon": -85.235047,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9870035",
-   "sequence": "2026-12-22166",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-15T22:37:01Z",
-   "created": "2026-12-15T22:37:01Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "LEE HWY / HUNTER RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "EAST 8 A",
-   "priority": "PRI 2",
-   "lat": 35.087706,
-   "lon": -85.071057,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9870034",
-   "sequence": "2026-12-22165",
-   "type": "Alarm Holdup",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-15T22:36:56Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9627 DAYTON PIKE",
-   "cross": "MOUNTAIN RD/CRAWLEY RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 1",
-   "lat": 35.243279,
-   "lon": -85.191885,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -217,37 +191,11 @@
    "notable": false
   },
   {
-   "id": "9870018",
-   "sequence": "2026-12-22151",
-   "type": "Check For A Hazard",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-15T22:23:41Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "17600 INTERSTATE 24 WB",
-   "cross": "EXIT 175 OFF RAMP WB/EXIT INTERSTATE 24 W OFF RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "A13 A",
-   "priority": "PRI 2",
-   "lat": 35.028153,
-   "lon": -85.348646,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9870015",
    "sequence": "2026-12-22150",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-15T22:43:39Z",
    "created": "2026-12-15T22:22:29Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -272,8 +220,8 @@
    "id": "9870014",
    "sequence": "2026-12-22149",
    "type": "Police Assist Citizen",
-   "status": "Stacked",
-   "status_at": "2026-12-15T22:22:13Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-15T22:21:43Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -291,15 +239,15 @@
    "lat": 35.081783,
    "lon": -85.26321,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
    "id": "9870009",
    "sequence": "2026-12-22145",
    "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-15T22:43:15Z",
    "created": "2026-12-15T22:17:09Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -373,32 +321,6 @@
    "notable": false
   },
   {
-   "id": "9869984",
-   "sequence": "2026-12-22130",
-   "type": "Theft",
-   "status": "On Scene",
-   "status_at": "2026-12-15T22:27:57Z",
-   "created": "2026-12-15T22:04:52Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5764 HIGHWAY 153",
-   "cross": "CARMACK RD/GWYN RD",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 4",
-   "lat": 35.152975,
-   "lon": -85.24562,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9869980",
    "sequence": "2026-12-22128",
    "type": "Police Assist Citizen",
@@ -446,32 +368,6 @@
    "priority": "PRI 1",
    "lat": 35.201771,
    "lon": -85.197085,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9869960",
-   "sequence": "2026-12-22118",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-15T22:27:34Z",
-   "created": "2026-12-15T21:52:36Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5310 CLEMONS RD",
-   "cross": "MCBRIEN RD/No Cross Street",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 34.992268,
-   "lon": -85.235267,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -527,32 +423,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9869941",
-   "sequence": "2026-12-22099",
-   "type": "Harrassing Threats",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-15T21:46:26Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1547 BURNS AVE",
-   "cross": "ST JAMES AVE/STATE LINE RD",
-   "city": "EAST RIDGE",
-   "zone": "ERPD EAST",
-   "priority": "PRI 3",
-   "lat": 34.986982,
-   "lon": -85.220184,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9869936",
@@ -659,32 +529,6 @@
    "notable": false
   },
   {
-   "id": "9869904",
-   "sequence": "2026-12-22077",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-15T22:21:44Z",
-   "created": "2026-12-15T21:31:03Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2277 GUNBARREL RD",
-   "cross": "COMMONS BLVD/SHALLOWFORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 3",
-   "lat": 35.039243,
-   "lon": -85.151301,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9869901",
    "sequence": "2026-12-22074",
    "type": "Open Door or Window",
@@ -706,32 +550,6 @@
    "priority": "PRI 1",
    "lat": 35.075407,
    "lon": -85.287698,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9869879",
-   "sequence": "2026-12-22068",
-   "type": "Shoplifter",
-   "status": "On Scene",
-   "status_at": "2026-12-15T22:07:04Z",
-   "created": "2026-12-15T21:25:40Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "501 SIGNAL MOUNTAIN RD",
-   "cross": "RAIDER LN/MUNDY ST",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 4",
-   "lat": 35.094368,
-   "lon": -85.331318,
    "units": 1,
    "stacked": false,
    "notable": false
