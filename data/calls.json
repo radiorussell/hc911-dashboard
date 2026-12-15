@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-15T12:10:37+00:00",
+ "updated": "2026-12-15T12:15:37+00:00",
  "counts": {
   "year": 394718,
   "upstream_day": 173,
-  "day": 243,
+  "day": 247,
   "day_basis": "midnight"
  },
  "raw_rows": 18,
  "incidents": [
+  {
+   "id": "9868758",
+   "sequence": "2026-12-21233",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-15T12:11:26Z",
+   "created": "2026-12-15T12:11:26Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "490 GREENWAY VIEW DR",
+   "cross": "SKURLOCK RD/CORNELISON RD",
+   "city": "CHATTANOOGA",
+   "zone": "1303",
+   "priority": "PRI 1",
+   "lat": 35.008709,
+   "lon": -85.205213,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9868757",
+   "sequence": "2026-12-21232",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-15T12:11:12Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "490 GREENWAY VIEW DR",
+   "cross": "SKURLOCK RD/CORNELISON RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 11 CH",
+   "priority": "PRI 1",
+   "lat": 35.008709,
+   "lon": -85.205213,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9868755",
+   "sequence": "2026-12-21230",
+   "type": "Auto Broken Down Road",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-15T12:09:37Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "610 HIGHWAY 153 SB",
+   "cross": "HWY 153 SB @ N ACCESS RD - ON RAMP/HWY 153 SB @ AMNICOLA HWY - OFF RAMP",
+   "city": "CHATTANOOGA",
+   "zone": "A3 B",
+   "priority": "PRI 2",
+   "lat": 35.104437,
+   "lon": -85.229114,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9868754",
    "sequence": "2026-12-21229",
@@ -37,7 +115,7 @@
   {
    "id": "9868747",
    "sequence": "2026-12-21227",
-   "type": "Interpreter Call",
+   "type": "Auto Theft",
    "status": "Queued",
    "status_at": "2026-12-15T12:08:14Z",
    "created": "2026-12-15T12:07:17Z",
@@ -53,7 +131,7 @@
    "cross": "VANCE  AVE/ANDERSON AVE",
    "city": "CHATTANOOGA",
    "zone": "B5",
-   "priority": "PRI 0",
+   "priority": "PRI 4",
    "lat": 35.031281,
    "lon": -85.280343,
    "units": 1,
@@ -153,13 +231,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "2509 E 5TH ST",
+   "address": "2508 E 5TH ST",
    "cross": "KILMER ST/GLENWOOD DR",
    "city": "CHATTANOOGA",
    "zone": "B4",
    "priority": "PRI 2",
-   "lat": 35.035727,
-   "lon": -85.263528,
+   "lat": 35.035271,
+   "lon": -85.263017,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -179,13 +257,13 @@
    "agency_types": [
     "Fire"
    ],
-   "address": "2509 E 5TH ST",
+   "address": "2508 E 5TH ST",
    "cross": "KILMER ST/GLENWOOD DR",
    "city": "CHATTANOOGA",
    "zone": "503",
    "priority": "PRI 2",
-   "lat": 35.035727,
-   "lon": -85.263528,
+   "lat": 35.035271,
+   "lon": -85.263017,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -205,13 +283,13 @@
    "agency_types": [
     "EMS"
    ],
-   "address": "2509 E 5TH ST",
+   "address": "2508 E 5TH ST",
    "cross": "KILMER ST/GLENWOOD DR",
    "city": "CHATTANOOGA",
    "zone": "MEDIC 09 + 13 CH",
    "priority": "PRI 1",
-   "lat": 35.035727,
-   "lon": -85.263528,
+   "lat": 35.035271,
+   "lon": -85.263017,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -243,32 +321,6 @@
    "notable": false
   },
   {
-   "id": "9868723",
-   "sequence": "2026-12-21210",
-   "type": "MVC Unknown Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-15T11:54:44Z",
-   "created": "2026-12-15T11:49:03Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "DALLAS HOLLOW RD / CLAY HILL DR",
-   "cross": "",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 12",
-   "priority": "PRI 1",
-   "lat": 35.247841,
-   "lon": -85.15336,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9868718",
    "sequence": "2026-12-21205",
    "type": "Noise Complaint",
@@ -290,32 +342,6 @@
    "priority": "PRI 3",
    "lat": 35.033581,
    "lon": -85.285535,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9868716",
-   "sequence": "2026-12-21203",
-   "type": "Auto Broken Down Road",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-15T11:40:51Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "350 INTERSTATE 75 NB",
-   "cross": "EXIT 3B OFF RAMP NB/EXIT 4 OFF RAMP NB",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 2",
-   "lat": 35.017604,
-   "lon": -85.178457,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -371,32 +397,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9868676",
-   "sequence": "2026-12-21170",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-15T11:49:48Z",
-   "created": "2026-12-15T11:03:33Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6634 HILTON DR",
-   "cross": "MCDONALD RD/JENNINGS LN",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 34.986641,
-   "lon": -85.20311,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9868653",
