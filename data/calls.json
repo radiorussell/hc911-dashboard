@@ -1,35 +1,61 @@
 {
- "updated": "2026-12-16T23:25:26+00:00",
+ "updated": "2026-12-16T23:30:39+00:00",
  "counts": {
-  "year": 396806,
-  "upstream_day": 1038,
-  "day": 1376,
+  "year": 396819,
+  "upstream_day": 1051,
+  "day": 1380,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 34,
  "incidents": [
   {
-   "id": "9872424",
-   "sequence": "2026-12-23909",
-   "type": "EMS CALL",
+   "id": "9872431",
+   "sequence": "2026-12-23914",
+   "type": "MVC No Injuries",
    "status": "Queued",
-   "status_at": "2026-12-16T23:23:52Z",
-   "created": "2026-12-16T23:23:52Z",
-   "jurisdiction": "Chattanooga FD",
+   "status_at": "2026-12-16T23:28:55Z",
+   "created": "2026-12-16T23:28:17Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Chattanooga FD"
+    "Chattanooga PD"
    ],
-   "agency_type": "Fire",
+   "agency_type": "Law",
    "agency_types": [
-    "Fire"
+    "Law"
    ],
-   "address": "1609 FIVE SPRINGS DR",
-   "cross": "ISBILL RD/ISBILL RD",
+   "address": "1550 - 1599 SIGNAL MOUNTAIN BLVD",
+   "cross": "MUSHROOM WAY/SHOAL CREEK RD",
    "city": "CHATTANOOGA",
-   "zone": "301",
-   "priority": "PRI 1",
-   "lat": 35.032299,
-   "lon": -85.37255,
+   "zone": "A5",
+   "priority": "PRI 3",
+   "lat": 35.109116,
+   "lon": -85.350556,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9872429",
+   "sequence": "2026-12-23912",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-16T23:26:31Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "BIRCHWOOD PIKE / HIGHWAY 60",
+   "cross": "",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 7",
+   "priority": "PRI 3",
+   "lat": 35.354134,
+   "lon": -84.991985,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -61,11 +87,37 @@
    "notable": false
   },
   {
+   "id": "9872424",
+   "sequence": "2026-12-23909",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-16T23:23:52Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1609 FIVE SPRINGS DR",
+   "cross": "ISBILL RD/ISBILL RD",
+   "city": "CHATTANOOGA",
+   "zone": "301",
+   "priority": "PRI 1",
+   "lat": 35.032299,
+   "lon": -85.37255,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9872422",
    "sequence": "2026-12-23910",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-16T23:24:48Z",
+   "status": "On Scene",
+   "status_at": "2026-12-16T23:30:36Z",
    "created": "2026-12-16T23:23:27Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -425,32 +477,6 @@
    "notable": false
   },
   {
-   "id": "9872374",
-   "sequence": "2026-12-23867",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": "2026-12-16T22:52:49Z",
-   "created": "2026-12-16T22:45:40Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3021 ALTON PARK BLVD",
-   "cross": "SHIPP AVE/W 31ST ST",
-   "city": "CHATTANOOGA",
-   "zone": "A11",
-   "priority": "PRI 3",
-   "lat": 35.019709,
-   "lon": -85.315427,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9872375",
    "sequence": "2026-12-23868",
    "type": "EMS CALL",
@@ -524,58 +550,6 @@
    "priority": "PRI 4",
    "lat": 35.055843,
    "lon": -85.311021,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9872361",
-   "sequence": "2026-12-23857",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-16T23:00:14Z",
-   "created": "2026-12-16T22:40:46Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2101 MCCALLIE AVE",
-   "cross": "S WILLOW ST/N KELLEY ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.035017,
-   "lon": -85.271483,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9872358",
-   "sequence": "2026-12-23855",
-   "type": "Police Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-16T23:22:25Z",
-   "created": "2026-12-16T22:39:41Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4355 HIGHWAY 58",
-   "cross": "MURRAY HILLS DR/SHELBORNE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 3",
-   "lat": 35.084696,
-   "lon": -85.203333,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -706,32 +680,6 @@
    "priority": "PRI 1",
    "lat": 35.042288,
    "lon": -85.150031,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9872298",
-   "sequence": "2026-12-23816",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-16T22:56:05Z",
-   "created": "2026-12-16T22:17:35Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3530 CUMMINGS HWY",
-   "cross": "MYRTLE AVE/HEMLOCK CIR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 10 CH A",
-   "priority": "PRI 1",
-   "lat": 35.017746,
-   "lon": -85.374533,
    "units": 1,
    "stacked": false,
    "notable": false
