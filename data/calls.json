@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-16T23:05:39+00:00",
+ "updated": "2026-12-16T23:10:37+00:00",
  "counts": {
-  "year": 396794,
-  "upstream_day": 1026,
-  "day": 1357,
+  "year": 396799,
+  "upstream_day": 1031,
+  "day": 1358,
   "day_basis": "midnight"
  },
- "raw_rows": 37,
+ "raw_rows": 34,
  "incidents": [
+  {
+   "id": "9872404",
+   "sequence": "2026-12-23892",
+   "type": "City Shop",
+   "status": "Enroute",
+   "status_at": "2026-12-16T23:09:50Z",
+   "created": "2026-12-16T23:09:50Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3410 AMNICOLA HWY",
+   "cross": "RIVERPORT RD/JUDD RD",
+   "city": "CHATTANOOGA",
+   "zone": "B1 A",
+   "priority": "PRI 4",
+   "lat": 35.081783,
+   "lon": -85.26321,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9872402",
    "sequence": "2026-12-23890",
@@ -64,8 +90,8 @@
    "id": "9872401",
    "sequence": "2026-12-23889",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-16T23:05:34Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-16T23:05:10Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -108,32 +134,6 @@
    "priority": "PRI 2",
    "lat": 35.144283,
    "lon": -85.315663,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9872389",
-   "sequence": "2026-12-23881",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-16T22:56:45Z",
-   "created": "2026-12-16T22:51:21Z",
-   "jurisdiction": "Red Bank FD",
-   "agencies": [
-    "Red Bank FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "100 RIDGEWAY DR",
-   "cross": "DAYTON BLVD/KENNER AVE",
-   "city": "RED BANK",
-   "zone": "RED BANK FD 2",
-   "priority": "PRI 2",
-   "lat": 35.140798,
-   "lon": -85.275882,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -376,8 +376,8 @@
    "id": "9872358",
    "sequence": "2026-12-23855",
    "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-16T22:40:11Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-16T22:39:41Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -480,8 +480,8 @@
    "id": "9872337",
    "sequence": "2026-12-23843",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-16T23:09:29Z",
    "created": "2026-12-16T22:33:24Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -506,8 +506,8 @@
    "id": "9872326",
    "sequence": "2026-12-23839",
    "type": "Harassment",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-16T23:07:21Z",
    "created": "2026-12-16T22:29:33Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -550,58 +550,6 @@
    "priority": "PRI 3",
    "lat": 35.15323,
    "lon": -85.23611,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9872313",
-   "sequence": "2026-12-23823",
-   "type": "MVC Injuries",
-   "status": "At Hospital",
-   "status_at": "2026-12-16T22:44:44Z",
-   "created": "2026-12-16T22:19:46Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5301 - 5327 HIGHWAY 153",
-   "cross": "NORTHGATE MALL DR/EXIT HIGHWAY 153 S ON RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.12855,
-   "lon": -85.24324,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9872308",
-   "sequence": "2026-12-23832",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-16T22:19:04Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3301 PINEWOOD AVE",
-   "cross": "PINEWOOD TER/DELLWOOD PL",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 3",
-   "lat": 35.030627,
-   "lon": -85.252155,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -714,8 +662,8 @@
    "id": "9872283",
    "sequence": "2026-12-23804",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-16T22:54:10Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-16T23:09:38Z",
    "created": "2026-12-16T22:14:41Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -740,8 +688,8 @@
    "id": "9872281",
    "sequence": "2026-12-23800",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-16T22:36:37Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-16T23:06:04Z",
    "created": "2026-12-16T22:14:32Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -758,32 +706,6 @@
    "priority": "PRI 1",
    "lat": 35.079582,
    "lon": -85.171236,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9872277",
-   "sequence": "2026-12-23797",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-16T22:12:29Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1001 BROAD ST",
-   "cross": "W 10TH ST/W 11TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 4",
-   "lat": 35.04436,
-   "lon": -85.310763,
    "units": 1,
    "stacked": false,
    "notable": false
