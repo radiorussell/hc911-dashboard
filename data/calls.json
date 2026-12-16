@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-16T22:55:37+00:00",
+ "updated": "2026-12-16T23:00:37+00:00",
  "counts": {
-  "year": 396784,
-  "upstream_day": 1016,
-  "day": 1347,
+  "year": 396794,
+  "upstream_day": 1026,
+  "day": 1353,
   "day_basis": "midnight"
  },
- "raw_rows": 41,
+ "raw_rows": 39,
  "incidents": [
+  {
+   "id": "9872395",
+   "sequence": "2026-12-23887",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2026-12-16T22:56:42Z",
+   "created": "2026-12-16T22:56:12Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4496 W RD",
+   "cross": "SEAGLE DR/E BROW RD",
+   "city": "WALDEN",
+   "zone": "WEST 2 WALDEN",
+   "priority": "PRI 2",
+   "lat": 35.144283,
+   "lon": -85.315663,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9872389",
    "sequence": "2026-12-23881",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-16T22:56:45Z",
    "created": "2026-12-16T22:51:21Z",
    "jurisdiction": "Red Bank FD",
    "agencies": [
@@ -246,8 +272,8 @@
    "id": "9872370",
    "sequence": "2026-12-23865",
    "type": "Miscellaneous Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-16T22:44:12Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-16T22:44:06Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -269,37 +295,11 @@
    "notable": false
   },
   {
-   "id": "9872364",
-   "sequence": "2026-12-23858",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-16T22:41:10Z",
-   "created": "2026-12-16T22:41:10Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2101 MCCALLIE AVE",
-   "cross": "S WILLOW ST/N KELLEY ST",
-   "city": "CHATTANOOGA",
-   "zone": "503",
-   "priority": "PRI 1",
-   "lat": 35.035017,
-   "lon": -85.271483,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9872361",
    "sequence": "2026-12-23857",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-16T22:50:50Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-16T23:00:14Z",
    "created": "2026-12-16T22:40:46Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -376,8 +376,8 @@
    "id": "9872336",
    "sequence": "2026-12-23846",
    "type": "Harassment",
-   "status": "Queued",
-   "status_at": "2026-12-16T22:35:04Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-16T22:34:17Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -662,8 +662,8 @@
    "id": "9872298",
    "sequence": "2026-12-23816",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-16T22:36:42Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-16T22:56:05Z",
    "created": "2026-12-16T22:17:35Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -919,58 +919,6 @@
    "notable": false
   },
   {
-   "id": "9872156",
-   "sequence": "2026-12-23721",
-   "type": "Harassment",
-   "status": "Enroute",
-   "status_at": "2026-12-16T22:01:32Z",
-   "created": "2026-12-16T21:15:54Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4358 SHAWNEE CIR",
-   "cross": "HARGRAVES AVE/HARGRAVES AVE",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 4",
-   "lat": 35.028694,
-   "lon": -85.229621,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9872098",
-   "sequence": "2026-12-23672",
-   "type": "Unknown Trouble",
-   "status": "On Scene",
-   "status_at": "2026-12-16T21:19:23Z",
-   "created": "2026-12-16T20:55:15Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2809 E 50TH ST",
-   "cross": "ROSSVILLE BLVD/13TH AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B9",
-   "priority": "PRI 1",
-   "lat": 34.986078,
-   "lon": -85.286164,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9872096",
    "sequence": "2026-12-23670",
    "type": "Police Assist Citizen",
@@ -988,7 +936,7 @@
    "address": "915 OVERMAN ST",
    "cross": "DUGDALE ST/WORTHINGTON ST",
    "city": "CHATTANOOGA",
-   "zone": "",
+   "zone": "A4 A",
    "priority": "PRI 3",
    "lat": 35.068591,
    "lon": -85.291405,
