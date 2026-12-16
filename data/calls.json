@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-16T18:15:38+00:00",
+ "updated": "2026-12-16T18:20:37+00:00",
  "counts": {
-  "year": 396372,
-  "upstream_day": 605,
-  "day": 827,
+  "year": 396385,
+  "upstream_day": 618,
+  "day": 834,
   "day_basis": "midnight"
  },
- "raw_rows": 28,
+ "raw_rows": 25,
  "incidents": [
   {
-   "id": "9871632",
-   "sequence": "2026-12-23361",
-   "type": "Unknown 911",
+   "id": "9871641",
+   "sequence": "2026-12-23368",
+   "type": "Property",
    "status": "Queued",
-   "status_at": "2026-12-16T18:15:14Z",
-   "created": "2026-12-16T18:15:08Z",
+   "status_at": "2026-12-16T18:18:41Z",
+   "created": "2026-12-16T18:18:41Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "5705 MIDDLE VALLEY RD",
-   "cross": "OLD HIXSON PIKE/KAMIN RD",
+   "address": "651 LUPTON DR",
+   "cross": "SLEEPY HOLLOW RD/VAN BUREN ST",
    "city": "CHATTANOOGA",
-   "zone": "A1",
+   "zone": "A3 A",
+   "priority": "PRI 4",
+   "lat": 35.107782,
+   "lon": -85.279742,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9871635",
+   "sequence": "2026-12-23363",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-16T18:16:05Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1900 BROAD ST",
+   "cross": "W 19TH ST/W 20TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
    "priority": "PRI 3",
-   "lat": 35.154663,
-   "lon": -85.222384,
+   "lat": 35.033834,
+   "lon": -85.31284,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +64,8 @@
    "id": "9871625",
    "sequence": "2026-12-23355",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-16T18:18:07Z",
    "created": "2026-12-16T18:10:49Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -54,32 +80,6 @@
    "city": "CHATTANOOGA",
    "zone": "1701 A",
    "priority": "PRI 1",
-   "lat": 35.109456,
-   "lon": -85.323964,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9871624",
-   "sequence": "2026-12-23354",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-16T18:10:49Z",
-   "created": "2026-12-16T18:10:49Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "936 MOUNTAIN CREEK RD",
-   "cross": "W RD/N RUNYAN DR",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 3",
    "lat": 35.109456,
    "lon": -85.323964,
    "units": 1,
@@ -165,32 +165,6 @@
    "notable": false
   },
   {
-   "id": "9871614",
-   "sequence": "2026-12-23345",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-16T18:04:43Z",
-   "created": "2026-12-16T18:04:43Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1776 GENERATIONS WAY",
-   "cross": "No Cross Street/E BRAINERD RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 1",
-   "priority": "PRI 1",
-   "lat": 34.997589,
-   "lon": -85.091846,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9871615",
    "sequence": "2026-12-23346",
    "type": "EMS CALL",
@@ -247,7 +221,7 @@
    "sequence": "2026-12-23341",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-16T18:18:38Z",
    "created": "2026-12-16T18:02:23Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -347,32 +321,6 @@
    "notable": false
   },
   {
-   "id": "9871572",
-   "sequence": "2026-12-23312",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-16T18:05:50Z",
-   "created": "2026-12-16T17:45:38Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "W 8TH ST / MARKET ST",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.047092,
-   "lon": -85.3095,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9871552",
    "sequence": "2026-12-23301",
    "type": "EMS CALL",
@@ -402,8 +350,8 @@
    "id": "9871539",
    "sequence": "2026-12-23290",
    "type": "Theft",
-   "status": "Queued",
-   "status_at": "2026-12-16T17:32:51Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-16T17:32:14Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -420,32 +368,6 @@
    "priority": "PRI 4",
    "lat": 35.048005,
    "lon": -85.309458,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9871516",
-   "sequence": "2026-12-23277",
-   "type": "Auto Improperly Parked",
-   "status": "On Scene",
-   "status_at": "2026-12-16T18:11:33Z",
-   "created": "2026-12-16T17:21:36Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1412 SUNSET DR",
-   "cross": "HAVEN OAKS TRL/SETTING SUN DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 1 C",
-   "priority": "PRI 4",
-   "lat": 35.113075,
-   "lon": -85.332547,
    "units": 1,
    "stacked": false,
    "notable": false
