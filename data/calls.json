@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-16T08:20:38+00:00",
+ "updated": "2026-12-16T08:25:46+00:00",
  "counts": {
   "year": 395832,
   "upstream_day": 67,
-  "day": 82,
+  "day": 86,
   "day_basis": "midnight"
  },
- "raw_rows": 10,
+ "raw_rows": 9,
  "incidents": [
   {
-   "id": "9870600",
-   "sequence": "2026-12-22615",
-   "type": "EMS CALL",
+   "id": "9870605",
+   "sequence": "2026-12-22620",
+   "type": "Backup EMS Unit",
    "status": "Queued",
-   "status_at": "2026-12-16T08:06:41Z",
-   "created": "2026-12-16T08:06:41Z",
+   "status_at": "2026-12-16T08:24:19Z",
+   "created": "2026-12-16T08:24:19Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,24 +23,24 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1351 PASSENGER ST",
-   "cross": "CHOO CHOO AVE/E 14TH ST",
+   "address": "2615 LONG ST",
+   "cross": "W 26TH ST/W 27TH ST",
    "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 3",
-   "lat": 35.036412,
-   "lon": -85.304214,
+   "zone": "A10",
+   "priority": "PRI 2",
+   "lat": 35.025978,
+   "lon": -85.314322,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9870601",
-   "sequence": "2026-12-22616",
+   "id": "9870604",
+   "sequence": "2026-12-22619",
    "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-16T08:06:41Z",
-   "created": "2026-12-16T08:06:41Z",
+   "status_at": "2026-12-16T08:22:05Z",
+   "created": "2026-12-16T08:22:05Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
     "Chattanooga FD"
@@ -49,13 +49,65 @@
    "agency_types": [
     "Fire"
    ],
-   "address": "1351 PASSENGER ST",
-   "cross": "CHOO CHOO AVE/E 14TH ST",
+   "address": "2615 LONG ST",
+   "cross": "W 26TH ST/W 27TH ST",
    "city": "CHATTANOOGA",
-   "zone": "201 A",
+   "zone": "201 B",
+   "priority": "PRI 2",
+   "lat": 35.025978,
+   "lon": -85.314322,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9870603",
+   "sequence": "2026-12-22618",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-16T08:21:26Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2615 LONG ST",
+   "cross": "W 26TH ST/W 27TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
    "priority": "PRI 1",
-   "lat": 35.036412,
-   "lon": -85.304214,
+   "lat": 35.025978,
+   "lon": -85.314322,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9870602",
+   "sequence": "2026-12-22617",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-16T08:19:45Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "215 CHESTNUT ST",
+   "cross": "W AQUARIUM WAY/W 3RD ST",
+   "city": "CHATTANOOGA",
+   "zone": "A7",
+   "priority": "PRI 3",
+   "lat": 35.053764,
+   "lon": -85.312072,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +116,8 @@
    "id": "9870599",
    "sequence": "2026-12-22614",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-16T08:14:32Z",
+   "status": "Transporting",
+   "status_at": "2026-12-16T08:21:39Z",
    "created": "2026-12-16T08:06:12Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -82,84 +134,6 @@
    "priority": "PRI 1",
    "lat": 35.036412,
    "lon": -85.304214,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9870588",
-   "sequence": "2026-12-22610",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-16T07:32:48Z",
-   "created": "2026-12-16T07:32:48Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9813 HIXSON PIKE",
-   "cross": "W WIND DR/LADINO LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 5 D",
-   "priority": "PRI 3",
-   "lat": 35.215933,
-   "lon": -85.117785,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9870579",
-   "sequence": "2026-12-22601",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-16T07:25:26Z",
-   "created": "2026-12-16T07:09:26Z",
-   "jurisdiction": "Dallas Bay VFD",
-   "agencies": [
-    "Dallas Bay VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "9813 HIXSON PIKE",
-   "cross": "W WIND DR/LADINO LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "DALLAS BAY FD 2",
-   "priority": "PRI 3",
-   "lat": 35.215933,
-   "lon": -85.117785,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9870575",
-   "sequence": "2026-12-22598",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-16T08:06:45Z",
-   "created": "2026-12-16T07:05:40Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "9239 EVENING SHADOW DR",
-   "cross": "MOUNTAIN DALE LN/SHADOW PKWY",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 05 HC C",
-   "priority": "PRI 1",
-   "lat": 35.012897,
-   "lon": -85.108649,
    "units": 1,
    "stacked": false,
    "notable": false
