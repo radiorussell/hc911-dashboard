@@ -1,19 +1,123 @@
 {
- "updated": "2026-12-16T15:20:38+00:00",
+ "updated": "2026-12-16T15:25:38+00:00",
  "counts": {
   "year": 396166,
   "upstream_day": 400,
-  "day": 526,
+  "day": 533,
   "day_basis": "midnight"
  },
- "raw_rows": 38,
+ "raw_rows": 39,
  "incidents": [
+  {
+   "id": "9871209",
+   "sequence": "2026-12-23065",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-16T15:25:12Z",
+   "created": "2026-12-16T15:25:12Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2700 PARKWOOD AVE",
+   "cross": "DE SALES AVE/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "B4",
+   "priority": "PRI 1",
+   "lat": 35.039157,
+   "lon": -85.257754,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9871210",
+   "sequence": "2026-12-23066",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-16T15:25:12Z",
+   "created": "2026-12-16T15:25:12Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2700 PARKWOOD AVE",
+   "cross": "DE SALES AVE/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "503",
+   "priority": "PRI 1",
+   "lat": 35.039157,
+   "lon": -85.257754,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9871207",
+   "sequence": "2026-12-23067",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-16T15:25:33Z",
+   "created": "2026-12-16T15:24:53Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "271 NORTHGATE MALL DR",
+   "cross": "NORTHGATE PARK LN/EXECUTIVE DR",
+   "city": "CHATTANOOGA",
+   "zone": "A2",
+   "priority": "PRI 3",
+   "lat": 35.130285,
+   "lon": -85.239351,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9871208",
+   "sequence": "2026-12-23064",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-16T15:25:12Z",
+   "created": "2026-12-16T15:24:48Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2700 PARKWOOD AVE",
+   "cross": "DE SALES AVE/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 14 CH",
+   "priority": "PRI 1",
+   "lat": 35.039157,
+   "lon": -85.257754,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9871201",
    "sequence": "2026-12-23059",
    "type": "Burglary",
-   "status": "Queued",
-   "status_at": "2026-12-16T15:20:20Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-16T15:20:20Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +142,8 @@
    "id": "9871198",
    "sequence": "2026-12-23060",
    "type": "AFA Commercial",
-   "status": "Queued",
-   "status_at": "2026-12-16T15:20:35Z",
+   "status": "On Scene",
+   "status_at": "2026-12-16T15:25:20Z",
    "created": "2026-12-16T15:20:04Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -272,8 +376,8 @@
    "id": "9871154",
    "sequence": "2026-12-23030",
    "type": "Miscellaneous Complaint",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-16T15:22:00Z",
    "created": "2026-12-16T15:08:27Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -298,8 +402,8 @@
    "id": "9871140",
    "sequence": "2026-12-23018",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Transporting",
+   "status_at": "2026-12-16T15:24:34Z",
    "created": "2026-12-16T15:01:38Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -376,8 +480,8 @@
    "id": "9871123",
    "sequence": "2026-12-23006",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-16T15:14:00Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-16T15:22:13Z",
    "created": "2026-12-16T14:56:17Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -399,37 +503,11 @@
    "notable": false
   },
   {
-   "id": "9871118",
-   "sequence": "2026-12-23000",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-16T14:54:04Z",
-   "created": "2026-12-16T14:54:04Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "649 MORRISON SPRINGS RD",
-   "cross": "BLUE WATER CIR/PRICELESS VW",
-   "city": "CHATTANOOGA",
-   "zone": "1702",
-   "priority": "PRI 2",
-   "lat": 35.125529,
-   "lon": -85.304385,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9871117",
    "sequence": "2026-12-22999",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-16T15:05:29Z",
+   "status": "Transporting",
+   "status_at": "2026-12-16T15:22:00Z",
    "created": "2026-12-16T14:53:32Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -454,8 +532,8 @@
    "id": "9871099",
    "sequence": "2026-12-22986",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-16T15:15:16Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-16T15:20:50Z",
    "created": "2026-12-16T14:47:52Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -628,32 +706,6 @@
    "priority": "PRI 1",
    "lat": 35.05189,
    "lon": -85.149497,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9871019",
-   "sequence": "2026-12-22926",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-16T14:58:49Z",
-   "created": "2026-12-16T14:16:49Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3300 DELONG AVE",
-   "cross": "W 33RD ST/W 34TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 10 CH A",
-   "priority": "PRI 1",
-   "lat": 35.015744,
-   "lon": -85.31687,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -841,32 +893,6 @@
    "notable": false
   },
   {
-   "id": "9870932",
-   "sequence": "2026-12-22851",
-   "type": "Property",
-   "status": "On Scene",
-   "status_at": "2026-12-16T13:57:00Z",
-   "created": "2026-12-16T13:36:54Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2813 OOLTEWAH RINGGOLD RD",
-   "cross": "IMPERIAL DR/DEXTER LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 2 A",
-   "priority": "PRI 4",
-   "lat": 35.027139,
-   "lon": -85.08533,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9870867",
    "sequence": "2026-12-22810",
    "type": "Deceptive Practice",
@@ -922,8 +948,8 @@
    "id": "9869729",
    "sequence": "2026-12-21962",
    "type": "Domestic Disorder",
-   "status": "Queued",
-   "status_at": "2026-12-16T15:04:17Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-15T20:27:49Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
