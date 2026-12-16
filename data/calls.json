@@ -1,20 +1,98 @@
 {
- "updated": "2026-12-16T02:45:36+00:00",
+ "updated": "2026-12-16T02:50:38+00:00",
  "counts": {
   "year": 395679,
   "upstream_day": 0,
-  "day": 1425,
+  "day": 1441,
   "day_basis": "midnight"
  },
  "raw_rows": 18,
  "incidents": [
   {
-   "id": "9870340",
-   "sequence": "2026-12-22411",
-   "type": "Animal Call",
+   "id": "9870363",
+   "sequence": "2026-12-22427",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-16T02:50:00Z",
+   "created": "2026-12-16T02:49:51Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1315 STRATTON PLACE DR",
+   "cross": "No Cross Street/STRATMAN CIR",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 3",
+   "lat": 35.008797,
+   "lon": -85.161947,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9870357",
+   "sequence": "2026-12-22426",
+   "type": "Assault Delayed",
    "status": "Enroute",
-   "status_at": "2026-12-16T02:35:46Z",
-   "created": "2026-12-16T02:16:39Z",
+   "status_at": null,
+   "created": "2026-12-16T02:49:03Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1415 CARAMEL CIR",
+   "cross": "HALE RD/HALE RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 4",
+   "priority": "PRI 4",
+   "lat": 35.19595,
+   "lon": -85.175324,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9870361",
+   "sequence": "2026-12-22423",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-16T02:48:24Z",
+   "created": "2026-12-16T02:48:15Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5704 DOWLER LN",
+   "cross": "DOWLER CIR/TAFT HWY",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 2 A",
+   "priority": "PRI 3",
+   "lat": 35.181646,
+   "lon": -85.340134,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9870360",
+   "sequence": "2026-12-22424",
+   "type": "Animal Call",
+   "status": "Queued",
+   "status_at": "2026-12-16T02:48:30Z",
+   "created": "2026-12-16T02:48:14Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
     "East Ridge PD"
@@ -30,32 +108,6 @@
    "priority": "PRI 4",
    "lat": 34.992338,
    "lon": -85.253635,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9870339",
-   "sequence": "2026-12-22410",
-   "type": "Auto Broken Down",
-   "status": "Enroute",
-   "status_at": "2026-12-16T02:17:28Z",
-   "created": "2026-12-16T02:16:07Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4120 BENNETT RD",
-   "cross": "GREENS LAKE RD/PIONEER RIDGE TRL",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 4",
-   "lat": 34.989767,
-   "lon": -85.250533,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -191,37 +243,11 @@
    "notable": false
   },
   {
-   "id": "9870317",
-   "sequence": "2026-12-22391",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-16T02:32:09Z",
-   "created": "2026-12-16T02:02:24Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1160 TOWNE HILLS DR",
-   "cross": "WINDING LN/TOWNE HILLS LN",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.148062,
-   "lon": -85.246932,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9870314",
    "sequence": "2026-12-22388",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-16T02:26:15Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-16T02:48:21Z",
    "created": "2026-12-16T02:01:56Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -368,32 +394,6 @@
    "priority": "PRI 4",
    "lat": 35.082314,
    "lon": -85.201011,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9870067",
-   "sequence": "2026-12-22193",
-   "type": "Domestic Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-15T23:04:22Z",
-   "created": "2026-12-15T22:57:30Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "217 WATER ST",
-   "cross": "HUGHES AVE/KIRKLAND AVE",
-   "city": "CHATTANOOGA",
-   "zone": "A11",
-   "priority": "PRI 2",
-   "lat": 35.006867,
-   "lon": -85.311574,
    "units": 1,
    "stacked": false,
    "notable": false
