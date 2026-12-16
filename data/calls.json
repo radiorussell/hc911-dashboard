@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-16T11:20:38+00:00",
+ "updated": "2026-12-16T11:25:39+00:00",
  "counts": {
   "year": 395903,
   "upstream_day": 138,
   "day": 174,
   "day_basis": "midnight"
  },
- "raw_rows": 24,
+ "raw_rows": 17,
  "incidents": [
   {
    "id": "9870722",
@@ -64,8 +64,8 @@
    "id": "9870721",
    "sequence": "2026-12-22706",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-16T11:19:47Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-16T11:18:55Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -108,32 +108,6 @@
    "priority": "PRI 3",
    "lat": 34.985744,
    "lon": -85.241709,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9870719",
-   "sequence": "2026-12-22704",
-   "type": "CON Transport",
-   "status": "Queued",
-   "status_at": "2026-12-16T11:17:49Z",
-   "created": "2026-12-16T11:17:09Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "941 SPRING CREEK RD",
-   "cross": "N MACK SMITH RD/PECK DR",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
-   "lat": 34.998857,
-   "lon": -85.218956,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -191,35 +165,9 @@
    "notable": false
   },
   {
-   "id": "9870716",
-   "sequence": "2026-12-22701",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-16T11:07:19Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1109 MOSS DR",
-   "cross": "MOSS ST/HOYT ST",
-   "city": "CHATTANOOGA",
-   "zone": "1501",
-   "priority": "PRI 2",
-   "lat": 35.042483,
-   "lon": -85.243678,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9870714",
    "sequence": "2026-12-22699",
-   "type": "EMS CALL",
+   "type": "Backup EMS Unit",
    "status": "On Scene",
    "status_at": "2026-12-16T11:17:32Z",
    "created": "2026-12-16T11:06:39Z",
@@ -235,35 +183,9 @@
    "cross": "MOSS ST/HOYT ST",
    "city": "CHATTANOOGA",
    "zone": "C1",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 35.042483,
    "lon": -85.243678,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9870707",
-   "sequence": "2026-12-22695",
-   "type": "Odor Investigate",
-   "status": "Queued",
-   "status_at": "2026-12-16T11:00:56Z",
-   "created": "2026-12-16T11:00:56Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7604 STANDIFER GAP RD",
-   "cross": "WALKER RD/JUSTICE WAY",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.049544,
-   "lon": -85.133812,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -298,8 +220,8 @@
    "id": "9870692",
    "sequence": "2026-12-22691",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-16T11:21:23Z",
    "created": "2026-12-16T10:57:54Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -321,63 +243,11 @@
    "notable": false
   },
   {
-   "id": "9870690",
-   "sequence": "2026-12-22687",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-16T10:54:02Z",
-   "created": "2026-12-16T10:54:02Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "950 SISKIN DR",
-   "cross": "E 4TH ST/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "A8",
-   "priority": "PRI 3",
-   "lat": 35.050662,
-   "lon": -85.291613,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9870691",
-   "sequence": "2026-12-22688",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-16T10:54:02Z",
-   "created": "2026-12-16T10:54:02Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "950 SISKIN DR",
-   "cross": "E 4TH ST/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "204",
-   "priority": "PRI 1",
-   "lat": 35.050662,
-   "lon": -85.291613,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9870687",
    "sequence": "2026-12-22686",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-16T11:06:34Z",
+   "status": "Transporting",
+   "status_at": "2026-12-16T11:23:15Z",
    "created": "2026-12-16T10:53:11Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -472,58 +342,6 @@
    "priority": "PRI 2",
    "lat": 35.115356,
    "lon": -85.128985,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9870668",
-   "sequence": "2026-12-22669",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-16T10:51:16Z",
-   "created": "2026-12-16T10:22:15Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "536 FORRESTER WHITE DR",
-   "cross": "CREEKS BEND LN/DELASHMITT RD",
-   "city": "RED BANK",
-   "zone": "MEDIC 04 RB C",
-   "priority": "PRI 1",
-   "lat": 35.13949,
-   "lon": -85.262096,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9870665",
-   "sequence": "2026-12-22665",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-16T10:56:19Z",
-   "created": "2026-12-16T10:21:06Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2300 WILSON ST",
-   "cross": "DODSON AVE/ARLINGTON AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 14 CH",
-   "priority": "PRI 1",
-   "lat": 35.050168,
-   "lon": -85.261119,
    "units": 1,
    "stacked": false,
    "notable": false
