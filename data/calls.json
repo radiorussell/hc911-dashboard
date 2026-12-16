@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-16T17:40:38+00:00",
+ "updated": "2026-12-16T17:45:42+00:00",
  "counts": {
   "year": 396331,
   "upstream_day": 565,
   "day": 773,
   "day_basis": "midnight"
  },
- "raw_rows": 43,
+ "raw_rows": 37,
  "incidents": [
   {
    "id": "9871557",
    "sequence": "2026-12-23307",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-16T17:40:06Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-16T17:39:12Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +90,8 @@
    "id": "9871552",
    "sequence": "2026-12-23301",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-16T17:45:28Z",
    "created": "2026-12-16T17:37:33Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -108,58 +108,6 @@
    "priority": "PRI 1",
    "lat": 35.010456,
    "lon": -85.32141,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9871551",
-   "sequence": "2026-12-23297",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-16T17:37:07Z",
-   "created": "2026-12-16T17:36:59Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6220 SHALLOWFORD RD",
-   "cross": "STANDIFER GAP RD/EDGMON FOREST LN",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 3",
-   "lat": 35.048861,
-   "lon": -85.178994,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9871546",
-   "sequence": "2026-12-23296",
-   "type": "MVC Delayed",
-   "status": "Queued",
-   "status_at": "2026-12-16T17:36:04Z",
-   "created": "2026-12-16T17:35:55Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1362 MARKET ST",
-   "cross": "W 14TH ST/CHOO CHOO AVE",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 4",
-   "lat": 35.038268,
-   "lon": -85.307008,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -241,58 +189,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9871527",
-   "sequence": "2026-12-23280",
-   "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": "2026-12-16T17:26:09Z",
-   "created": "2026-12-16T17:23:48Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "119 HOLLYBERRY LN",
-   "cross": "N TUXEDO AVE/CHERRYTON DR",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 3",
-   "lat": 35.020146,
-   "lon": -85.238079,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9871522",
-   "sequence": "2026-12-23279",
-   "type": "Harrassing Threats",
-   "status": "Enroute",
-   "status_at": "2026-12-16T17:31:21Z",
-   "created": "2026-12-16T17:22:38Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9220 CHAMAELEON TRL",
-   "cross": "HYDRUS DR/ASTEROID LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 6",
-   "priority": "PRI 3",
-   "lat": 35.194674,
-   "lon": -85.066274,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9871516",
@@ -428,8 +324,8 @@
    "id": "9871505",
    "sequence": "2026-12-23266",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-16T17:26:06Z",
+   "status": "Transporting",
+   "status_at": "2026-12-16T17:43:45Z",
    "created": "2026-12-16T17:17:47Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -763,32 +659,6 @@
    "notable": false
   },
   {
-   "id": "9871370",
-   "sequence": "2026-12-23183",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-16T17:14:19Z",
-   "created": "2026-12-16T16:31:40Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3728 W ABERCROMBIE CIR",
-   "cross": "E ABERCROMBIE CIR/MARION CIR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.108469,
-   "lon": -85.268968,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9871365",
    "sequence": "2026-12-23178",
    "type": "Auto Broken Down Road",
@@ -810,32 +680,6 @@
    "priority": "PRI 2",
    "lat": 35.135848,
    "lon": -85.317814,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9871356",
-   "sequence": "2026-12-23172",
-   "type": "Theft From a Vehicle",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-16T16:24:25Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6931 DELLRIDGE PL",
-   "cross": "VANCE RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 4",
-   "lat": 35.026729,
-   "lon": -85.182546,
    "units": 1,
    "stacked": false,
    "notable": false
