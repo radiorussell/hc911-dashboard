@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-16T10:25:38+00:00",
+ "updated": "2026-12-16T10:30:37+00:00",
  "counts": {
-  "year": 395869,
-  "upstream_day": 104,
-  "day": 138,
+  "year": 395876,
+  "upstream_day": 111,
+  "day": 139,
   "day_basis": "midnight"
  },
- "raw_rows": 16,
+ "raw_rows": 15,
  "incidents": [
+  {
+   "id": "9870673",
+   "sequence": "2026-12-22673",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-16T10:30:32Z",
+   "created": "2026-12-16T10:25:50Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5628 BUNKER HILL RD",
+   "cross": "RUTHERFORD RD/HAMILTON LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 7",
+   "priority": "PRI 3",
+   "lat": 35.358089,
+   "lon": -84.981132,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9870670",
    "sequence": "2026-12-22672",
@@ -38,8 +64,8 @@
    "id": "9870671",
    "sequence": "2026-12-22670",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-16T10:28:46Z",
    "created": "2026-12-16T10:22:41Z",
    "jurisdiction": "Red Bank PD",
    "agencies": [
@@ -64,8 +90,8 @@
    "id": "9870672",
    "sequence": "2026-12-22671",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-16T10:29:47Z",
    "created": "2026-12-16T10:22:41Z",
    "jurisdiction": "Red Bank FD",
    "agencies": [
@@ -90,8 +116,8 @@
    "id": "9870668",
    "sequence": "2026-12-22669",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-16T10:30:31Z",
    "created": "2026-12-16T10:22:15Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -108,32 +134,6 @@
    "priority": "PRI 1",
    "lat": 35.13949,
    "lon": -85.262096,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9870669",
-   "sequence": "2026-12-22668",
-   "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-16T10:22:00Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3203 12TH AVE",
-   "cross": "E 32ND ST/E 33RD ST",
-   "city": "CHATTANOOGA",
-   "zone": "B8",
-   "priority": "PRI 3",
-   "lat": 35.003985,
-   "lon": -85.278824,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -168,8 +168,8 @@
    "id": "9870667",
    "sequence": "2026-12-22667",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-16T10:21:46Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-16T10:21:46Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -220,8 +220,8 @@
    "id": "9870662",
    "sequence": "2026-12-22662",
    "type": "Unknown 911",
-   "status": "On Scene",
-   "status_at": "2026-12-16T10:20:54Z",
+   "status": "Stacked",
+   "status_at": "2026-12-16T10:08:15Z",
    "created": "2026-12-16T10:07:27Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -239,7 +239,7 @@
    "lat": 35.049428,
    "lon": -85.283831,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -290,32 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.040129,
    "lon": -85.150941,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9870658",
-   "sequence": "2026-12-22658",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-16T09:55:37Z",
-   "created": "2026-12-16T09:55:37Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7725 NAUTICAL WAY",
-   "cross": "HOLIDAY HILLS CIR/BASSWOOD DR",
-   "city": "CHATTANOOGA",
-   "zone": "701 A",
-   "priority": "PRI 3",
-   "lat": 35.080671,
-   "lon": -85.17032,
    "units": 1,
    "stacked": false,
    "notable": false
