@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-15T23:55:37+00:00",
+ "updated": "2026-12-16T00:00:39+00:00",
  "counts": {
-  "year": 395551,
-  "upstream_day": 1006,
-  "day": 1282,
+  "year": 395558,
+  "upstream_day": 1013,
+  "day": 1283,
   "day_basis": "midnight"
  },
- "raw_rows": 35,
+ "raw_rows": 30,
  "incidents": [
   {
-   "id": "9870158",
-   "sequence": "2026-12-22268",
-   "type": "Open Door or Window",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-15T23:52:26Z",
+   "id": "9870160",
+   "sequence": "2026-12-22269",
+   "type": "Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-15T23:57:49Z",
+   "created": "2026-12-15T23:57:39Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,39 +23,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "6220 SHALLOWFORD RD",
-   "cross": "STANDIFER GAP RD/TETON TRL",
+   "address": "8098 FERDINAND PIECH WAY",
+   "cross": "No Cross Street/CLARK RD",
    "city": "CHATTANOOGA",
    "zone": "C6",
-   "priority": "PRI 1",
-   "lat": 35.048568,
-   "lon": -85.178256,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9870157",
-   "sequence": "2026-12-22267",
-   "type": "Deceptive Practice",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-15T23:51:52Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1680 FINEOUT DR",
-   "cross": "EICKHOFF LN/LILLARD RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 6",
-   "priority": "PRI 4",
-   "lat": 35.326438,
-   "lon": -85.090437,
+   "priority": "PRI 3",
+   "lat": 35.107332,
+   "lon": -85.139666,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -134,58 +108,6 @@
    "priority": "PRI 2",
    "lat": 35.0124,
    "lon": -85.247419,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9870149",
-   "sequence": "2026-12-22259",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-15T23:45:19Z",
-   "created": "2026-12-15T23:45:19Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7230 LEE HWY",
-   "cross": "ROBIN DR/STANDIFER GAP RD",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 1",
-   "lat": 35.051373,
-   "lon": -85.150741,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9870150",
-   "sequence": "2026-12-22260",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-15T23:52:53Z",
-   "created": "2026-12-15T23:45:19Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7230 LEE HWY",
-   "cross": "ROBIN DR/STANDIFER GAP RD",
-   "city": "CHATTANOOGA",
-   "zone": "802 A",
-   "priority": "PRI 3",
-   "lat": 35.051373,
-   "lon": -85.150741,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -272,8 +194,8 @@
    "id": "9870142",
    "sequence": "2026-12-22253",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-15T23:57:44Z",
    "created": "2026-12-15T23:43:41Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -298,7 +220,7 @@
    "id": "9870141",
    "sequence": "2026-12-22252",
    "type": "Auto Improperly Parked",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-15T23:42:05Z",
    "created": "2026-12-15T23:41:55Z",
    "jurisdiction": "Chattanooga PD",
@@ -317,7 +239,7 @@
    "lat": 35.035993,
    "lon": -85.309714,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -342,32 +264,6 @@
    "priority": "PRI 4",
    "lat": 35.058923,
    "lon": -85.211033,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9870124",
-   "sequence": "2026-12-22236",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-15T23:35:23Z",
-   "created": "2026-12-15T23:29:15Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3810 WOODBROOK DR",
-   "cross": "ROLLINGWOOD DR/JUANDALE TRL",
-   "city": "CHATTANOOGA",
-   "zone": "1506",
-   "priority": "PRI 3",
-   "lat": 35.051701,
-   "lon": -85.225041,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -680,32 +576,6 @@
    "priority": "PRI 4",
    "lat": 35.028745,
    "lon": -85.316952,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9870019",
-   "sequence": "2026-12-22154",
-   "type": "Harassment",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-15T22:25:49Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2285 WILCOX BLVD",
-   "cross": "BRADT ST/DODSON AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 4",
-   "lat": 35.053263,
-   "lon": -85.260921,
    "units": 1,
    "stacked": false,
    "notable": false
