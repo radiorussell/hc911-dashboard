@@ -1,20 +1,46 @@
 {
- "updated": "2026-12-16T18:05:41+00:00",
+ "updated": "2026-12-16T18:10:39+00:00",
  "counts": {
-  "year": 396354,
-  "upstream_day": 587,
-  "day": 812,
+  "year": 396372,
+  "upstream_day": 605,
+  "day": 817,
   "day_basis": "midnight"
  },
- "raw_rows": 34,
+ "raw_rows": 29,
  "incidents": [
   {
-   "id": "9871614",
-   "sequence": "2026-12-23345",
-   "type": "EMS CALL",
+   "id": "9871621",
+   "sequence": "2026-12-23351",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": "2026-12-16T18:09:59Z",
+   "created": "2026-12-16T18:09:59Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "298 ACORN OAKS CIR",
+   "cross": "FROSTY PINE TRL/PINEVILLE RD",
+   "city": "CHATTANOOGA",
+   "zone": "A5",
+   "priority": "PRI 3",
+   "lat": 35.082617,
+   "lon": -85.326746,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9871619",
+   "sequence": "2026-12-23350",
+   "type": "Disorder",
    "status": "Queued",
-   "status_at": "2026-12-16T18:04:43Z",
-   "created": "2026-12-16T18:04:43Z",
+   "status_at": "2026-12-16T18:08:38Z",
+   "created": "2026-12-16T18:08:13Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
     "Hamilton Co SO"
@@ -23,13 +49,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1776 GENERATIONS WAY",
-   "cross": "No Cross Street/E BRAINERD RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 1",
-   "priority": "PRI 1",
-   "lat": 34.997589,
-   "lon": -85.091846,
+   "address": "8530 HIXSON PIKE",
+   "cross": "MCCONNELL SCHOOL LN/CAMP COLUMBUS RD",
+   "city": "LAKESITE",
+   "zone": "WEST 5 LAKESITE",
+   "priority": "PRI 3",
+   "lat": 35.198938,
+   "lon": -85.159282,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -61,11 +87,37 @@
    "notable": false
   },
   {
+   "id": "9871614",
+   "sequence": "2026-12-23345",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-16T18:04:43Z",
+   "created": "2026-12-16T18:04:43Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1776 GENERATIONS WAY",
+   "cross": "No Cross Street/E BRAINERD RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 1",
+   "priority": "PRI 1",
+   "lat": 34.997589,
+   "lon": -85.091846,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9871613",
    "sequence": "2026-12-23344",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-16T18:07:49Z",
    "created": "2026-12-16T18:03:58Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -139,32 +191,6 @@
    "notable": false
   },
   {
-   "id": "9871608",
-   "sequence": "2026-12-23338",
-   "type": "AFA Commercial",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-16T18:02:16Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3033 ALTON PARK BLVD",
-   "cross": "SHIPP AVE/W 31ST ST",
-   "city": "CHATTANOOGA",
-   "zone": "1404",
-   "priority": "PRI 1",
-   "lat": 35.018048,
-   "lon": -85.315564,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9871603",
    "sequence": "2026-12-23335",
    "type": "Intoxicated Person",
@@ -186,32 +212,6 @@
    "priority": "PRI 2",
    "lat": 35.025318,
    "lon": -85.289132,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9871599",
-   "sequence": "2026-12-23331",
-   "type": "Civil Matter",
-   "status": "Queued",
-   "status_at": "2026-12-16T17:58:57Z",
-   "created": "2026-12-16T17:58:57Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "900 MOUNTAIN CREEK RD",
-   "cross": "RUSSELL AVE/GLENDALE DR",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 4",
-   "lat": 35.102678,
-   "lon": -85.325203,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -272,8 +272,8 @@
    "id": "9871586",
    "sequence": "2026-12-23323",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-16T18:05:53Z",
    "created": "2026-12-16T17:53:39Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -324,8 +324,8 @@
    "id": "9871572",
    "sequence": "2026-12-23312",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-16T17:58:55Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-16T18:05:50Z",
    "created": "2026-12-16T17:45:38Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -342,32 +342,6 @@
    "priority": "PRI 1",
    "lat": 35.047092,
    "lon": -85.3095,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9871557",
-   "sequence": "2026-12-23307",
-   "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": "2026-12-16T17:52:24Z",
-   "created": "2026-12-16T17:39:12Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2103 UNION AVE",
-   "cross": "S WILLOW ST/S KELLEY ST",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 3",
-   "lat": 35.031624,
-   "lon": -85.273219,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -503,32 +477,6 @@
    "notable": false
   },
   {
-   "id": "9871514",
-   "sequence": "2026-12-23276",
-   "type": "Harassment",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-16T17:20:17Z",
-   "jurisdiction": "Red Bank PD",
-   "agencies": [
-    "Red Bank PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "507 ROYAL CREST DR",
-   "cross": "No Cross Street/GADD RD",
-   "city": "RED BANK",
-   "zone": "RED BANK 1",
-   "priority": "PRI 4",
-   "lat": 35.142296,
-   "lon": -85.265102,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9871505",
    "sequence": "2026-12-23266",
    "type": "EMS CALL",
@@ -550,32 +498,6 @@
    "priority": "",
    "lat": 35.052227,
    "lon": -85.174917,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9871479",
-   "sequence": "2026-12-23255",
-   "type": "Property",
-   "status": "Enroute",
-   "status_at": "2026-12-16T17:48:32Z",
-   "created": "2026-12-16T17:12:52Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "298 ACORN OAKS CIR",
-   "cross": "FROSTY PINE TRL/PINEVILLE RD",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 4",
-   "lat": 35.082617,
-   "lon": -85.326746,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -607,37 +529,11 @@
    "notable": false
   },
   {
-   "id": "9871462",
-   "sequence": "2026-12-23247",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-16T17:19:59Z",
-   "created": "2026-12-16T17:06:30Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5235 HIGHWAY 153",
-   "cross": "HAMILL RD/NORTHGATE MALL DR",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 3",
-   "lat": 35.125373,
-   "lon": -85.241583,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9871452",
    "sequence": "2026-12-23239",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-16T17:38:54Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-16T18:06:42Z",
    "created": "2026-12-16T17:01:36Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -683,32 +579,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9871344",
-   "sequence": "2026-12-23168",
-   "type": "Not Endangered",
-   "status": "Queued",
-   "status_at": "2026-12-16T16:21:36Z",
-   "created": "2026-12-16T16:19:02Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7116 WHITE OAK VALLEY CIR",
-   "cross": "BORING WAY/PINE HILL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 3 A",
-   "priority": "PRI 2",
-   "lat": 35.091464,
-   "lon": -85.015599,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9871315",
