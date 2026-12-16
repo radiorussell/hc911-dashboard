@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-16T12:45:40+00:00",
+ "updated": "2026-12-16T12:50:37+00:00",
  "counts": {
-  "year": 395949,
-  "upstream_day": 184,
-  "day": 248,
+  "year": 395964,
+  "upstream_day": 199,
+  "day": 252,
   "day_basis": "midnight"
  },
  "raw_rows": 24,
  "incidents": [
+  {
+   "id": "9870828",
+   "sequence": "2026-12-22786",
+   "type": "Harassment",
+   "status": "Queued",
+   "status_at": "2026-12-16T12:49:48Z",
+   "created": "2026-12-16T12:49:48Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "209 WATER ST",
+   "cross": "HUGHES AVE/KIRKLAND AVE",
+   "city": "CHATTANOOGA",
+   "zone": "A11",
+   "priority": "PRI 4",
+   "lat": 35.006806,
+   "lon": -85.311397,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9870824",
+   "sequence": "2026-12-22784",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-16T12:47:02Z",
+   "created": "2026-12-16T12:46:49Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1301 HICKORY VALLEY RD",
+   "cross": "EXIT 3 ON RAMP SB/EXIT 3 OFF RAMP SB",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 3",
+   "lat": 35.01745,
+   "lon": -85.182407,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9870822",
    "sequence": "2026-12-22780",
@@ -64,8 +116,8 @@
    "id": "9870821",
    "sequence": "2026-12-22779",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-16T12:45:14Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-16T12:45:07Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -87,37 +139,11 @@
    "notable": false
   },
   {
-   "id": "9870820",
-   "sequence": "2026-12-22778",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-16T12:44:37Z",
-   "created": "2026-12-16T12:44:28Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "951 BOYNTON DR",
-   "cross": "W MARTIN LUTHER KING BLVD/GATEWAY AVE",
-   "city": "CHATTANOOGA",
-   "zone": "A6",
-   "priority": "PRI 3",
-   "lat": 35.047818,
-   "lon": -85.32064,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9870818",
    "sequence": "2026-12-22782",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-16T12:45:22Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-16T12:44:03Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -134,32 +160,6 @@
    "priority": "PRI 3",
    "lat": 35.01681,
    "lon": -85.182621,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9870819",
-   "sequence": "2026-12-22777",
-   "type": "Animal Call",
-   "status": "Queued",
-   "status_at": "2026-12-16T12:44:23Z",
-   "created": "2026-12-16T12:44:01Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "SEQUOYAH ACCESS RD / HIXSON PIKE",
-   "cross": "",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 5 D",
-   "priority": "PRI 4",
-   "lat": 35.227713,
-   "lon": -85.111863,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -324,8 +324,8 @@
    "id": "9870808",
    "sequence": "2026-12-22769",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-16T12:48:55Z",
    "created": "2026-12-16T12:38:32Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -506,8 +506,8 @@
    "id": "9870755",
    "sequence": "2026-12-22734",
    "type": "Theft From a Vehicle",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Queued",
+   "status_at": "2026-12-16T11:53:35Z",
    "created": "2026-12-16T11:53:35Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -520,7 +520,7 @@
    "address": "712 N MARKET ST",
    "cross": "CHAMBLISS ST/DALLAS RD",
    "city": "CHATTANOOGA",
-   "zone": "A4 A",
+   "zone": "",
    "priority": "PRI 4",
    "lat": 35.070672,
    "lon": -85.308352,
