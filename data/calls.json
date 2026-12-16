@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-16T15:40:37+00:00",
+ "updated": "2026-12-16T15:45:37+00:00",
  "counts": {
   "year": 396187,
   "upstream_day": 421,
-  "day": 562,
+  "day": 570,
   "day_basis": "midnight"
  },
- "raw_rows": 37,
+ "raw_rows": 39,
  "incidents": [
   {
-   "id": "9871250",
-   "sequence": "2026-12-23096",
-   "type": "Unknown 911",
+   "id": "9871259",
+   "sequence": "2026-12-23104",
+   "type": "Supplemental Reports",
    "status": "Queued",
-   "status_at": "2026-12-16T15:40:23Z",
-   "created": "2026-12-16T15:40:12Z",
+   "status_at": "2026-12-16T15:45:29Z",
+   "created": "2026-12-16T15:45:14Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,91 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1020 N MOORE RD",
-   "cross": "MIDLAND PIKE/BELLE VISTA DR",
+   "address": "1200 BAILEY AVE",
+   "cross": "SPRUCE ST/S HOLTZCLAW AVE",
    "city": "CHATTANOOGA",
-   "zone": "C3 A",
+   "zone": "B5",
+   "priority": "PRI 4",
+   "lat": 35.037309,
+   "lon": -85.286389,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9871262",
+   "sequence": "2026-12-23103",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-16T15:44:59Z",
+   "created": "2026-12-16T15:44:59Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "701 N GERMANTOWN RD",
+   "cross": "MENLO ST/TUNNEL BLVD",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
    "priority": "PRI 3",
-   "lat": 35.027863,
-   "lon": -85.21911,
+   "lat": 35.033338,
+   "lon": -85.242018,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9871261",
+   "sequence": "2026-12-23102",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-16T15:44:41Z",
+   "created": "2026-12-16T15:44:41Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "701 N GERMANTOWN RD",
+   "cross": "MENLO ST/TUNNEL BLVD",
+   "city": "CHATTANOOGA",
+   "zone": "1506",
+   "priority": "PRI 2",
+   "lat": 35.033338,
+   "lon": -85.242018,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9871256",
+   "sequence": "2026-12-23101",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-16T15:44:06Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "701 N GERMANTOWN RD",
+   "cross": "MENLO ST/TUNNEL BLVD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 11 CH",
+   "priority": "PRI 1",
+   "lat": 35.033338,
+   "lon": -85.242018,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +168,8 @@
    "id": "9871245",
    "sequence": "2026-12-23094",
    "type": "Property",
-   "status": "Queued",
-   "status_at": "2026-12-16T15:39:28Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-16T15:38:42Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -168,8 +246,8 @@
    "id": "9871237",
    "sequence": "2026-12-23086",
    "type": "Deceptive Practice",
-   "status": "Queued",
-   "status_at": "2026-12-16T15:35:58Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-16T15:35:58Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -194,8 +272,8 @@
    "id": "9871225",
    "sequence": "2026-12-23081",
    "type": "Backup EMS Unit",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-16T15:40:56Z",
    "created": "2026-12-16T15:31:11Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -789,32 +867,6 @@
    "notable": false
   },
   {
-   "id": "9870992",
-   "sequence": "2026-12-22899",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-16T15:02:29Z",
-   "created": "2026-12-16T14:01:49Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7000 SYLAR RD",
-   "cross": "BRITTANY FARM LN/GREYSTONE VALLEY DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 15 HC",
-   "priority": "PRI 1",
-   "lat": 35.109535,
-   "lon": -85.043892,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9870978",
    "sequence": "2026-12-22888",
    "type": "EMS CALL",
@@ -896,8 +948,8 @@
    "id": "9870816",
    "sequence": "2026-12-22775",
    "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2026-12-16T12:42:50Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-16T12:42:50Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
