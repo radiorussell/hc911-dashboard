@@ -1,64 +1,38 @@
 {
- "updated": "2026-12-16T17:50:37+00:00",
+ "updated": "2026-12-16T17:55:42+00:00",
  "counts": {
   "year": 396346,
   "upstream_day": 579,
-  "day": 782,
+  "day": 789,
   "day_basis": "midnight"
  },
- "raw_rows": 38,
+ "raw_rows": 29,
  "incidents": [
   {
-   "id": "9871578",
-   "sequence": "2026-12-23316",
-   "type": "Repossessed Auto",
-   "status": "Queued",
-   "status_at": "2026-12-16T17:49:32Z",
-   "created": "2026-12-16T17:49:32Z",
-   "jurisdiction": "Chattanooga PD",
+   "id": "9871586",
+   "sequence": "2026-12-23323",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-16T17:53:39Z",
+   "jurisdiction": "Chattanooga FD",
    "agencies": [
-    "Chattanooga PD"
+    "Chattanooga FD"
    ],
-   "agency_type": "Law",
+   "agency_type": "Fire",
    "agency_types": [
-    "Law"
+    "Fire"
    ],
-   "address": "3606 CENTRAL AVE",
-   "cross": "DORRIS ST/E 37TH ST",
+   "address": "1721 GANASITA TRL",
+   "cross": "AGAWELA DR/CONAHANEY TRL",
    "city": "CHATTANOOGA",
-   "zone": "A11",
-   "priority": "PRI 0",
-   "lat": 35.00707,
-   "lon": -85.309431,
+   "zone": "1506",
+   "priority": "PRI 3",
+   "lat": 35.048327,
+   "lon": -85.228448,
    "units": 1,
    "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9871577",
-   "sequence": "2026-12-23315",
-   "type": "Property",
-   "status": "Queued",
-   "status_at": "2026-12-16T17:47:38Z",
-   "created": "2026-12-16T17:47:38Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3925 BONNY OAKS DR",
-   "cross": "TALATHA TRL/HOMER ST",
-   "city": "CHATTANOOGA",
-   "zone": "B1 A",
-   "priority": "PRI 4",
-   "lat": 35.079241,
-   "lon": -85.228334,
-   "units": 1,
-   "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9871574",
@@ -116,8 +90,8 @@
    "id": "9871572",
    "sequence": "2026-12-23312",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-16T17:51:53Z",
    "created": "2026-12-16T17:45:38Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -127,13 +101,13 @@
    "agency_types": [
     "EMS"
    ],
-   "address": "W 6TH ST / MARKET ST",
+   "address": "W 8TH ST / MARKET ST",
    "cross": "",
    "city": "CHATTANOOGA",
    "zone": "MEDIC 06 CH A",
    "priority": "PRI 1",
-   "lat": 35.049661,
-   "lon": -85.309563,
+   "lat": 35.047092,
+   "lon": -85.3095,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -143,7 +117,7 @@
    "sequence": "2026-12-23307",
    "type": "Well Being Check",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-16T17:52:24Z",
    "created": "2026-12-16T17:39:12Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -160,58 +134,6 @@
    "priority": "PRI 3",
    "lat": 35.031624,
    "lon": -85.273219,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9871558",
-   "sequence": "2026-12-23302",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-16T17:38:14Z",
-   "created": "2026-12-16T17:38:14Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1020 W 37TH ST",
-   "cross": "PIROLA ST/CHARGER DR",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 3",
-   "lat": 35.010456,
-   "lon": -85.32141,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9871559",
-   "sequence": "2026-12-23303",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-16T17:46:05Z",
-   "created": "2026-12-16T17:38:14Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1020 W 37TH ST",
-   "cross": "PIROLA ST/CHARGER DR",
-   "city": "CHATTANOOGA",
-   "zone": "1402",
-   "priority": "PRI 3",
-   "lat": 35.010456,
-   "lon": -85.32141,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -267,32 +189,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9871528",
-   "sequence": "2026-12-23281",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-16T17:46:28Z",
-   "created": "2026-12-16T17:24:12Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5022 HUNTER VILLAGE DR",
-   "cross": "No Cross Street/TROUBADOUR WAY",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 4 HC F",
-   "priority": "PRI 3",
-   "lat": 35.08043,
-   "lon": -85.094746,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9871516",
@@ -477,32 +373,6 @@
    "notable": false
   },
   {
-   "id": "9871475",
-   "sequence": "2026-12-23251",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-16T17:10:30Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1012 MARKET ST",
-   "cross": "W 10TH ST/GEORGIA AVE",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 4",
-   "lat": 35.044433,
-   "lon": -85.309169,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9871462",
    "sequence": "2026-12-23247",
    "type": "MVC No Injuries",
@@ -553,32 +423,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9871457",
-   "sequence": "2026-12-23243",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": "2026-12-16T17:04:51Z",
-   "created": "2026-12-16T17:04:51Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9585 DAISY DALLAS RD",
-   "cross": "HIXSON ST/KINGSBORO ST",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 4",
-   "lat": 35.238078,
-   "lon": -85.189636,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9871452",
@@ -737,32 +581,6 @@
    "notable": true
   },
   {
-   "id": "9871321",
-   "sequence": "2026-12-23147",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-16T16:57:21Z",
-   "created": "2026-12-16T16:09:26Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7646 LEE HWY",
-   "cross": "YERBEY DR/BONNY OAKS DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.059536,
-   "lon": -85.135296,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9871315",
    "sequence": "2026-12-23142",
    "type": "EMS CALL",
@@ -815,32 +633,6 @@
    "notable": false
   },
   {
-   "id": "9871244",
-   "sequence": "2026-12-23092",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-16T16:23:06Z",
-   "created": "2026-12-16T15:38:37Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6819 CHISWICK DR",
-   "cross": "HICKORY VALLEY RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.031427,
-   "lon": -85.171288,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9871213",
    "sequence": "2026-12-23071",
    "type": "EMS CALL",
@@ -862,32 +654,6 @@
    "priority": "PRI 1",
    "lat": 35.14707,
    "lon": -85.06473,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9870953",
-   "sequence": "2026-12-22866",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-16T14:52:21Z",
-   "created": "2026-12-16T13:48:39Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4586 FORSYTHIA WAY",
-   "cross": "ILENE CT/SWINYAR DR",
-   "city": "COLLEGEDALE",
-   "zone": "MEDIC 05 CO B",
-   "priority": "PRI 1",
-   "lat": 35.055393,
-   "lon": -85.073061,
    "units": 1,
    "stacked": false,
    "notable": false
