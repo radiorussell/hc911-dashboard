@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-16T14:55:39+00:00",
+ "updated": "2026-12-16T15:00:38+00:00",
  "counts": {
-  "year": 396116,
-  "upstream_day": 351,
-  "day": 469,
+  "year": 396130,
+  "upstream_day": 365,
+  "day": 479,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 35,
  "incidents": [
   {
-   "id": "9871121",
-   "sequence": "2026-12-23003",
-   "type": "Unknown 911",
+   "id": "9871128",
+   "sequence": "2026-12-23013",
+   "type": "Property",
    "status": "Queued",
-   "status_at": "2026-12-16T14:55:24Z",
-   "created": "2026-12-16T14:55:18Z",
+   "status_at": "2026-12-16T14:59:41Z",
+   "created": "2026-12-16T14:59:18Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,65 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1300 - 1399 MCCALLIE AVE",
-   "cross": "N HOLTZCLAW AVE/S GREENWOOD AVE",
+   "address": "4600 HIGHWAY 58",
+   "cross": "ROCKY RIVER RD/TRAILWOOD DR",
    "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 3",
-   "lat": 35.038928,
-   "lon": -85.282858,
+   "zone": "C5",
+   "priority": "PRI 4",
+   "lat": 35.084826,
+   "lon": -85.193545,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9871126",
+   "sequence": "2026-12-23007",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-16T14:56:45Z",
+   "created": "2026-12-16T14:56:45Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2315 DAISY ST",
+   "cross": "O REAR ST/WHEELER AVE",
+   "city": "CHATTANOOGA",
+   "zone": "404",
+   "priority": "PRI 2",
+   "lat": 35.065734,
+   "lon": -85.250657,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9871123",
+   "sequence": "2026-12-23006",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-16T14:56:17Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2315 DAISY ST",
+   "cross": "O REAR ST/WHEELER AVE",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 14 CH",
+   "priority": "PRI 1",
+   "lat": 35.065734,
+   "lon": -85.250657,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -91,7 +143,7 @@
    "sequence": "2026-12-22998",
    "type": "Disorder",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-16T14:57:50Z",
    "created": "2026-12-16T14:52:19Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -101,13 +153,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "4906 JEFFERY LN",
+   "address": "4901 JEFFERY LN",
    "cross": "E 49TH ST/WOODLAND VIEW CIR",
    "city": "CHATTANOOGA",
    "zone": "A12",
    "priority": "PRI 3",
-   "lat": 34.99102,
-   "lon": -85.30603,
+   "lat": 34.991695,
+   "lon": -85.306214,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -142,8 +194,8 @@
    "id": "9871099",
    "sequence": "2026-12-22986",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-16T14:55:42Z",
    "created": "2026-12-16T14:47:52Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -169,7 +221,7 @@
    "sequence": "2026-12-22988",
    "type": "Well Being Check",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-16T14:59:23Z",
    "created": "2026-12-16T14:47:50Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -350,8 +402,8 @@
    "id": "9871045",
    "sequence": "2026-12-22948",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-16T14:54:08Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-16T14:58:31Z",
    "created": "2026-12-16T14:23:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -394,32 +446,6 @@
    "priority": "PRI 1",
    "lat": 35.001316,
    "lon": -85.282145,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9871036",
-   "sequence": "2026-12-22938",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-16T14:35:08Z",
-   "created": "2026-12-16T14:20:56Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1201 E MAIN ST",
-   "cross": "GULF ST/S HOLTZCLAW AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.029887,
-   "lon": -85.289574,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -480,8 +506,8 @@
    "id": "9871019",
    "sequence": "2026-12-22926",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-16T14:44:50Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-16T14:58:49Z",
    "created": "2026-12-16T14:16:49Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -789,32 +815,6 @@
    "notable": false
   },
   {
-   "id": "9870911",
-   "sequence": "2026-12-22836",
-   "type": "Well Being Check",
-   "status": "On Scene",
-   "status_at": "2026-12-16T13:33:13Z",
-   "created": "2026-12-16T13:25:31Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5483 LITTLE DEBBIE PKWY",
-   "cross": "INTEGRA HILLS LN/JAC CATE RD",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 3",
-   "lat": 35.08074,
-   "lon": -85.070095,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9870867",
    "sequence": "2026-12-22810",
    "type": "Deceptive Practice",
@@ -836,32 +836,6 @@
    "priority": "PRI 4",
    "lat": 35.008021,
    "lon": -85.232644,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9870846",
-   "sequence": "2026-12-22794",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-16T13:13:22Z",
-   "created": "2026-12-16T13:00:06Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1100 - 1199 N MOORE RD",
-   "cross": "BELLE VISTA DR/VANNOY DR",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 3",
-   "lat": 35.028678,
-   "lon": -85.219573,
    "units": 1,
    "stacked": false,
    "notable": false
