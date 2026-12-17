@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-17T11:10:37+00:00",
+ "updated": "2026-12-17T11:15:41+00:00",
  "counts": {
-  "year": 397208,
-  "upstream_day": 121,
-  "day": 186,
+  "year": 397215,
+  "upstream_day": 128,
+  "day": 194,
   "day_basis": "midnight"
  },
- "raw_rows": 11,
+ "raw_rows": 13,
  "incidents": [
   {
-   "id": "9873136",
-   "sequence": "2026-12-24455",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-17T11:07:22Z",
-   "created": "2026-12-17T11:07:22Z",
+   "id": "9873145",
+   "sequence": "2026-12-24465",
+   "type": "Auto Improperly Parked",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T11:12:54Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,65 @@
    "agency_types": [
     "Law"
    ],
-   "address": "6115 ATLANTA AVE",
-   "cross": "WALDEN AVE/SPELLMAN ST",
+   "address": "1818 WASHINGTON ST",
+   "cross": "E 18TH ST/E 19TH ST",
    "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 3",
-   "lat": 35.039231,
-   "lon": -85.185905,
+   "zone": "A10",
+   "priority": "PRI 4",
+   "lat": 35.031397,
+   "lon": -85.303652,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9873144",
+   "sequence": "2026-12-24464",
+   "type": "AFA Residential",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T11:12:29Z",
+   "jurisdiction": "Dallas Bay VFD",
+   "agencies": [
+    "Dallas Bay VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7707 N DENT RD",
+   "cross": "GANN RD/CAMBRIDGE POINT DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "DALLAS BAY FD 1",
+   "priority": "PRI 1",
+   "lat": 35.191808,
+   "lon": -85.202701,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9873139",
+   "sequence": "2026-12-24459",
+   "type": "Auto Theft",
+   "status": "Queued",
+   "status_at": "2026-12-17T11:11:10Z",
+   "created": "2026-12-17T11:08:35Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "950 SPRING CREEK RD",
+   "cross": "N MACK SMITH RD/PECK DR",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
+   "priority": "PRI 4",
+   "lat": 34.998738,
+   "lon": -85.216161,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -61,11 +113,37 @@
    "notable": false
   },
   {
+   "id": "9873136",
+   "sequence": "2026-12-24455",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-17T11:07:22Z",
+   "created": "2026-12-17T11:07:22Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6115 ATLANTA AVE",
+   "cross": "WALDEN AVE/SPELLMAN ST",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 3",
+   "lat": 35.039231,
+   "lon": -85.185905,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9873135",
    "sequence": "2026-12-24457",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T11:13:55Z",
    "created": "2026-12-17T11:07:09Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -108,32 +186,6 @@
    "priority": "PRI 1",
    "lat": 35.039231,
    "lon": -85.185905,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9873132",
-   "sequence": "2026-12-24451",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-17T11:07:16Z",
-   "created": "2026-12-17T11:00:23Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5505 BRAINERD RD",
-   "cross": "SPRING CREEK RD/EASTGATE LOOP",
-   "city": "CHATTANOOGA",
-   "zone": "1302 A",
-   "priority": "PRI 3",
-   "lat": 35.010725,
-   "lon": -85.219474,
    "units": 1,
    "stacked": false,
    "notable": false
