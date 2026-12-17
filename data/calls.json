@@ -1,23 +1,49 @@
 {
- "updated": "2026-12-17T16:40:38+00:00",
+ "updated": "2026-12-17T16:45:39+00:00",
  "counts": {
-  "year": 397509,
-  "upstream_day": 422,
-  "day": 638,
+  "year": 397519,
+  "upstream_day": 432,
+  "day": 639,
   "day_basis": "midnight"
  },
  "raw_rows": 27,
  "incidents": [
   {
-   "id": "9873738",
-   "sequence": "2026-12-24909",
-   "type": "AFA Commercial",
+   "id": "9873739",
+   "sequence": "2026-12-24910",
+   "type": "Supplemental Reports",
    "status": "Queued",
-   "status_at": "2026-12-17T16:40:12Z",
-   "created": "2026-12-17T16:40:12Z",
-   "jurisdiction": "Chattanooga FD",
+   "status_at": "2026-12-17T16:40:49Z",
+   "created": "2026-12-17T16:40:49Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Chattanooga FD"
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "454 LUPTON DR",
+   "cross": "EASTON AVE/THRUSHWOOD DR",
+   "city": "CHATTANOOGA",
+   "zone": "A3 A",
+   "priority": "PRI 4",
+   "lat": 35.108802,
+   "lon": -85.285311,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9873737",
+   "sequence": "2026-12-24908",
+   "type": "AFA Commercial",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T16:40:12Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
    ],
    "agency_type": "Fire",
    "agency_types": [
@@ -35,15 +61,15 @@
    "notable": false
   },
   {
-   "id": "9873737",
-   "sequence": "2026-12-24908",
+   "id": "9873738",
+   "sequence": "2026-12-24909",
    "type": "AFA Commercial",
-   "status": "Queued",
-   "status_at": "2026-12-17T16:40:12Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-17T16:40:12Z",
-   "jurisdiction": "Tri-Community FD",
+   "jurisdiction": "Chattanooga FD",
    "agencies": [
-    "Tri-Community FD"
+    "Chattanooga FD"
    ],
    "agency_type": "Fire",
    "agency_types": [
@@ -220,8 +246,8 @@
    "id": "9873698",
    "sequence": "2026-12-24885",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T16:42:35Z",
    "created": "2026-12-17T16:26:18Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -272,8 +298,8 @@
    "id": "9873695",
    "sequence": "2026-12-24881",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T16:44:12Z",
    "created": "2026-12-17T16:25:20Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -293,32 +319,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9873692",
-   "sequence": "2026-12-24878",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-17T16:27:29Z",
-   "created": "2026-12-17T16:21:29Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5310 CLEMONS RD",
-   "cross": "MCBRIEN RD/No Cross Street",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 1",
-   "priority": "PRI 3",
-   "lat": 34.992164,
-   "lon": -85.235214,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9873688",
@@ -376,8 +376,8 @@
    "id": "9873675",
    "sequence": "2026-12-24866",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-17T16:29:44Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-17T16:41:11Z",
    "created": "2026-12-17T16:08:28Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -454,8 +454,8 @@
    "id": "9873640",
    "sequence": "2026-12-24844",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-17T16:26:54Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-17T16:42:55Z",
    "created": "2026-12-17T15:56:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
