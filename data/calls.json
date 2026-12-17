@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-17T17:10:38+00:00",
+ "updated": "2026-12-17T17:15:41+00:00",
  "counts": {
-  "year": 397540,
-  "upstream_day": 453,
-  "day": 679,
+  "year": 397544,
+  "upstream_day": 457,
+  "day": 686,
   "day_basis": "midnight"
  },
- "raw_rows": 35,
+ "raw_rows": 32,
  "incidents": [
+  {
+   "id": "9873812",
+   "sequence": "2026-12-24957",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-17T17:15:41Z",
+   "created": "2026-12-17T17:15:41Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1605 OCOEE ST",
+   "cross": "SHOLAR AVE/N HICKORY ST",
+   "city": "CHATTANOOGA",
+   "zone": "403",
+   "priority": "PRI 2",
+   "lat": 35.058597,
+   "lon": -85.266525,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9873809",
+   "sequence": "2026-12-24956",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-17T17:15:41Z",
+   "created": "2026-12-17T17:15:37Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1605 OCOEE ST",
+   "cross": "SHOLAR AVE/N HICKORY ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 14 CH",
+   "priority": "PRI 1",
+   "lat": 35.058597,
+   "lon": -85.266525,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9873804",
+   "sequence": "2026-12-24953",
+   "type": "MVC Delayed",
+   "status": "Queued",
+   "status_at": "2026-12-17T17:13:09Z",
+   "created": "2026-12-17T17:12:32Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8430 PROVIDENCE RD",
+   "cross": "MCDANIEL LN/WHITE PINE DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 8 A",
+   "priority": "PRI 4",
+   "lat": 35.135778,
+   "lon": -85.052118,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9873802",
    "sequence": "2026-12-24950",
@@ -64,8 +142,8 @@
    "id": "9873797",
    "sequence": "2026-12-24948",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T17:12:36Z",
    "created": "2026-12-17T17:06:17Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -79,58 +157,6 @@
    "cross": "",
    "city": "COLLEGEDALE",
    "zone": "TRI-COMM FD 23-4 CH",
-   "priority": "PRI 1",
-   "lat": 35.084553,
-   "lon": -85.063558,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9873798",
-   "sequence": "2026-12-24949",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-17T17:06:17Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "LITTLE DEBBIE PKWY / LEE HWY",
-   "cross": "",
-   "city": "COLLEGEDALE",
-   "zone": "TRI-COMM FD 23-4 CH",
-   "priority": "PRI 1",
-   "lat": 35.084553,
-   "lon": -85.063558,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9873795",
-   "sequence": "2026-12-24946",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-17T17:05:38Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "LITTLE DEBBIE PKWY / LEE HWY",
-   "cross": "",
-   "city": "COLLEGEDALE",
-   "zone": "C9",
    "priority": "PRI 1",
    "lat": 35.084553,
    "lon": -85.063558,
@@ -245,7 +271,7 @@
   {
    "id": "9873774",
    "sequence": "2026-12-24933",
-   "type": "EMS CALL",
+   "type": "Backup EMS Unit",
    "status": "On Scene",
    "status_at": "2026-12-17T17:03:09Z",
    "created": "2026-12-17T16:52:24Z",
@@ -261,7 +287,7 @@
    "cross": "TIMESVILLE RD/CHICORY PL",
    "city": "WALDEN",
    "zone": "WEST 2 WALDEN",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 35.156016,
    "lon": -85.315984,
    "units": 1,
@@ -321,32 +347,6 @@
    "notable": false
   },
   {
-   "id": "9873764",
-   "sequence": "2026-12-24922",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-17T16:49:32Z",
-   "created": "2026-12-17T16:49:32Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5807 TYNER LN",
-   "cross": "EASTER DR/JACKSON DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 5",
-   "priority": "PRI 3",
-   "lat": 35.113334,
-   "lon": -85.140013,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9873761",
    "sequence": "2026-12-24926",
    "type": "EMS CALL",
@@ -399,32 +399,6 @@
    "notable": false
   },
   {
-   "id": "9873757",
-   "sequence": "2026-12-24918",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": "2026-12-17T16:54:45Z",
-   "created": "2026-12-17T16:47:14Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7201 TANYA DR",
-   "cross": "CONDRA DR/TYSON DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 6",
-   "priority": "PRI 3",
-   "lat": 35.190702,
-   "lon": -85.067073,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9873755",
    "sequence": "2026-12-24917",
    "type": "MVC Injuries",
@@ -454,8 +428,8 @@
    "id": "9873754",
    "sequence": "2026-12-24916",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T17:10:43Z",
    "created": "2026-12-17T16:47:06Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -761,58 +735,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9873640",
-   "sequence": "2026-12-24844",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-17T16:42:55Z",
-   "created": "2026-12-17T15:56:53Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "500 W MARTIN LUTHER KING BLVD",
-   "cross": "GATEWAY AVE/BOYNTON DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.047866,
-   "lon": -85.319039,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9873609",
-   "sequence": "2026-12-24824",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-17T15:54:27Z",
-   "created": "2026-12-17T15:45:47Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1 - 9 EXIT 185B OFF RAMP EB",
-   "cross": "EXIT 185A OFF RAMP EB/EXIT 1B ON RAMP NB",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 1",
-   "lat": 35.005038,
-   "lon": -85.213567,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9873567",
