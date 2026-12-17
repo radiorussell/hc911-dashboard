@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-17T04:55:37+00:00",
+ "updated": "2026-12-17T05:00:51+00:00",
  "counts": {
-  "year": 397080,
+  "year": 397086,
   "upstream_day": 0,
-  "day": 1734,
+  "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 25,
  "incidents": [
+  {
+   "id": "9872891",
+   "sequence": "2026-12-24271",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-17T05:00:50Z",
+   "created": "2026-12-17T04:59:09Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "E 23RD ST / ROSSVILLE BLVD",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "B6A",
+   "priority": "PRI 3",
+   "lat": 35.024506,
+   "lon": -85.297975,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9872887",
    "sequence": "2026-12-24268",
@@ -37,7 +63,7 @@
   {
    "id": "9872885",
    "sequence": "2026-12-24266",
-   "type": "EMS CALL",
+   "type": "Backup EMS Unit",
    "status": "Queued",
    "status_at": "2026-12-17T04:49:47Z",
    "created": "2026-12-17T04:49:47Z",
@@ -53,61 +79,9 @@
    "cross": "",
    "city": "COLLEGEDALE",
    "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 35.047607,
    "lon": -85.072668,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9872886",
-   "sequence": "2026-12-24267",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-17T04:49:47Z",
-   "created": "2026-12-17T04:49:47Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "BILL REED RD / OOLTEWAH RINGGOLD RD",
-   "cross": "",
-   "city": "COLLEGEDALE",
-   "zone": "TRI-COMM FD 1-5 CO A",
-   "priority": "PRI 1",
-   "lat": 35.047607,
-   "lon": -85.072668,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9872883",
-   "sequence": "2026-12-24265",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-17T04:49:32Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "9328 APISON PIKE",
-   "cross": "SWINYAR DR/OOLTEWAH RINGGOLD RD",
-   "city": "COLLEGEDALE",
-   "zone": "MEDIC 05 CO B",
-   "priority": "PRI 1",
-   "lat": 35.060249,
-   "lon": -85.069663,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -116,8 +90,8 @@
    "id": "9872884",
    "sequence": "2026-12-24264",
    "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-17T04:49:08Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-17T04:49:05Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -142,8 +116,8 @@
    "id": "9872882",
    "sequence": "2026-12-24263",
    "type": "AFA Commercial",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T04:56:00Z",
    "created": "2026-12-17T04:47:02Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
