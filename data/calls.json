@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-17T14:50:37+00:00",
+ "updated": "2026-12-17T14:55:37+00:00",
  "counts": {
-  "year": 397401,
-  "upstream_day": 314,
-  "day": 468,
+  "year": 397411,
+  "upstream_day": 324,
+  "day": 478,
   "day_basis": "midnight"
  },
- "raw_rows": 22,
+ "raw_rows": 21,
  "incidents": [
   {
-   "id": "9873498",
-   "sequence": "2026-12-24739",
-   "type": "Repossessed Auto",
+   "id": "9873515",
+   "sequence": "2026-12-24749",
+   "type": "Backup Fire Unit",
    "status": "Queued",
-   "status_at": "2026-12-17T14:49:13Z",
-   "created": "2026-12-17T14:49:13Z",
+   "status_at": "2026-12-17T14:54:59Z",
+   "created": "2026-12-17T14:54:59Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,65 @@
    "agency_types": [
     "Law"
    ],
-   "address": "401 S LYERLY ST",
-   "cross": "DUNCAN AVE/CHAMBERLAIN AVE",
+   "address": "5707 ALABAMA AVE",
+   "cross": "W 57TH ST/No Cross Street",
    "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 0",
-   "lat": 35.032848,
-   "lon": -85.269583,
+   "zone": "A12",
+   "priority": "PRI 2",
+   "lat": 34.985086,
+   "lon": -85.334005,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9873512",
+   "sequence": "2026-12-24747",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2026-12-17T14:53:52Z",
+   "created": "2026-12-17T14:53:33Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "HIXSON PIKE / HAMILL RD",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "A3 A",
+   "priority": "PRI 2",
+   "lat": 35.118536,
+   "lon": -85.24972,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9873501",
+   "sequence": "2026-12-24743",
+   "type": "Police Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T14:51:38Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1705 MOWBRAY PIKE",
+   "cross": "CAREY RD/ARNAT DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 8",
+   "priority": "PRI 3",
+   "lat": 35.274781,
+   "lon": -85.218002,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +90,8 @@
    "id": "9873495",
    "sequence": "2026-12-24737",
    "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-17T14:48:06Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-17T14:47:22Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -217,32 +269,6 @@
    "notable": true
   },
   {
-   "id": "9873479",
-   "sequence": "2026-12-24722",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-17T14:49:27Z",
-   "created": "2026-12-17T14:36:13Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4303 JERSEY PIKE",
-   "cross": "PELICAN DR/GEMINUS DR",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 3",
-   "lat": 35.069598,
-   "lon": -85.193008,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9873471",
    "sequence": "2026-12-24714",
    "type": "EMS CALL",
@@ -399,32 +425,6 @@
    "notable": false
   },
   {
-   "id": "9873420",
-   "sequence": "2026-12-24676",
-   "type": "Abandoned Auto",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-17T14:11:12Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "232 W 18TH ST",
-   "cross": "WILLIAMS ST/COWART ST",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 4",
-   "lat": 35.034476,
-   "lon": -85.311437,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9873418",
    "sequence": "2026-12-24674",
    "type": "Backup Fire Unit",
@@ -472,32 +472,6 @@
    "priority": "PRI 1",
    "lat": 35.004022,
    "lon": -85.287974,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9873306",
-   "sequence": "2026-12-24589",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-17T13:45:09Z",
-   "created": "2026-12-17T13:11:20Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3231 6TH AVE",
-   "cross": "E 32ND ST/E 34TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.004099,
-   "lon": -85.284815,
    "units": 1,
    "stacked": false,
    "notable": false
