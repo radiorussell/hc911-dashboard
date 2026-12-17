@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-17T02:35:38+00:00",
+ "updated": "2026-12-17T02:40:41+00:00",
  "counts": {
-  "year": 396976,
+  "year": 396980,
   "upstream_day": 0,
-  "day": 1590,
+  "day": 1597,
   "day_basis": "midnight"
  },
- "raw_rows": 14,
+ "raw_rows": 16,
  "incidents": [
   {
-   "id": "9872709",
-   "sequence": "2026-12-24124",
-   "type": "Backup Other Agency",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-17T02:28:27Z",
+   "id": "9872719",
+   "sequence": "2026-12-24130",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-17T02:36:16Z",
+   "created": "2026-12-17T02:36:16Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,65 @@
    "agency_types": [
     "Law"
    ],
-   "address": "3829 AZALEAN DR",
-   "cross": "MERCER ST/ELM ST",
+   "address": "2642 CHURCHILL DOWNS CIR",
+   "cross": "DERBY DOWNS DR/DERBY DOWNS DR",
    "city": "CHATTANOOGA",
-   "zone": "A3 A",
+   "zone": "C6",
+   "priority": "PRI 3",
+   "lat": 35.057078,
+   "lon": -85.162198,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9872720",
+   "sequence": "2026-12-24131",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-17T02:36:16Z",
+   "created": "2026-12-17T02:36:16Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2642 CHURCHILL DOWNS CIR",
+   "cross": "DERBY DOWNS DR/DERBY DOWNS DR",
+   "city": "CHATTANOOGA",
+   "zone": "801 A",
    "priority": "PRI 2",
-   "lat": 35.10807,
-   "lon": -85.261055,
+   "lat": 35.057078,
+   "lon": -85.162198,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9872718",
+   "sequence": "2026-12-24129",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T02:35:27Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2642 CHURCHILL DOWNS CIR",
+   "cross": "DERBY DOWNS DR/DERBY DOWNS DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 03 CH A",
+   "priority": "PRI 1",
+   "lat": 35.057078,
+   "lon": -85.162198,
    "units": 1,
    "stacked": false,
    "notable": false
