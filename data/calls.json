@@ -1,19 +1,123 @@
 {
- "updated": "2026-12-17T22:45:37+00:00",
+ "updated": "2026-12-17T22:50:42+00:00",
  "counts": {
   "year": 397925,
   "upstream_day": 837,
-  "day": 1188,
+  "day": 1197,
   "day_basis": "midnight"
  },
- "raw_rows": 19,
+ "raw_rows": 22,
  "incidents": [
+  {
+   "id": "9874518",
+   "sequence": "2026-12-25468",
+   "type": "Auto Broken Down Road",
+   "status": "Queued",
+   "status_at": "2026-12-17T22:50:22Z",
+   "created": "2026-12-17T22:49:55Z",
+   "jurisdiction": "Collegedale PD",
+   "agencies": [
+    "Collegedale PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "9901 - 9989 APISON PIKE",
+   "cross": "SANBORN DR/COLCORD DR",
+   "city": "COLLEGEDALE",
+   "zone": "COLLEGEDALE SOUTH",
+   "priority": "PRI 2",
+   "lat": 35.053622,
+   "lon": -85.052437,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9874517",
+   "sequence": "2026-12-25467",
+   "type": "Domestic Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-17T22:49:59Z",
+   "created": "2026-12-17T22:49:28Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "900 AIRPORT RD",
+   "cross": "HANCOCK RD/APPROACH PATH",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 2",
+   "lat": 35.029426,
+   "lon": -85.194265,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9874514",
+   "sequence": "2026-12-25466",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T22:46:47Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2288 GUNBARREL RD",
+   "cross": "COMMONS BLVD/SHALLOWFORD RD",
+   "city": "CHATTANOOGA",
+   "zone": "2101",
+   "priority": "PRI 1",
+   "lat": 35.039357,
+   "lon": -85.148665,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9874513",
+   "sequence": "2026-12-25465",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T22:46:47Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2288 GUNBARREL RD",
+   "cross": "COMMONS BLVD/SHALLOWFORD RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.039357,
+   "lon": -85.148665,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9874505",
    "sequence": "2026-12-25459",
    "type": "MVC Unknown Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-17T22:45:37Z",
+   "status": "On Scene",
+   "status_at": "2026-12-17T22:49:39Z",
    "created": "2026-12-17T22:45:28Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -35,11 +139,37 @@
    "notable": false
   },
   {
+   "id": "9874506",
+   "sequence": "2026-12-25460",
+   "type": "Fire Assist Citizen",
+   "status": "On Scene",
+   "status_at": "2026-12-17T22:48:25Z",
+   "created": "2026-12-17T22:45:27Z",
+   "jurisdiction": "Red Bank FD",
+   "agencies": [
+    "Red Bank FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "83 FREUDENBURG LN",
+   "cross": "DAYTON BLVD/OLD TRL",
+   "city": "RED BANK",
+   "zone": "RED BANK FD 2",
+   "priority": "PRI 3",
+   "lat": 35.140132,
+   "lon": -85.27637,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
    "id": "9874500",
    "sequence": "2026-12-25454",
    "type": "Assault EMS Needed",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T22:49:17Z",
    "created": "2026-12-17T22:37:25Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -142,8 +272,8 @@
    "id": "9874491",
    "sequence": "2026-12-25449",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T22:46:03Z",
    "created": "2026-12-17T22:31:03Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -264,32 +394,6 @@
    "priority": "PRI 3",
    "lat": 35.245309,
    "lon": -85.19552,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9874469",
-   "sequence": "2026-12-25424",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": "2026-12-17T22:15:00Z",
-   "created": "2026-12-17T22:15:00Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4214 RINGGOLD RD",
-   "cross": "MARLBORO AVE/TOMBRAS AVE",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
-   "lat": 34.996637,
-   "lon": -85.242414,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -420,32 +524,6 @@
    "priority": "PRI 3",
    "lat": 35.016618,
    "lon": -85.293852,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9874374",
-   "sequence": "2026-12-25353",
-   "type": "Deceptive Practice",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-17T21:12:16Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3617 PROSPECT CHURCH RD",
-   "cross": "MERCY LN/BARTLETT BLF",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 1",
-   "priority": "PRI 4",
-   "lat": 35.016175,
-   "lon": -85.043742,
    "units": 1,
    "stacked": false,
    "notable": false
