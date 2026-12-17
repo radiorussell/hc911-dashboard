@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-17T18:55:36+00:00",
+ "updated": "2026-12-17T19:00:38+00:00",
  "counts": {
   "year": 397692,
   "upstream_day": 605,
-  "day": 878,
+  "day": 884,
   "day_basis": "midnight"
  },
- "raw_rows": 48,
+ "raw_rows": 44,
  "incidents": [
+  {
+   "id": "9874080",
+   "sequence": "2026-12-25155",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2026-12-17T18:59:32Z",
+   "created": "2026-12-17T18:59:22Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1370 - 1399 GUNBARREL RD",
+   "cross": "KENMOOR TER/E BRAINERD RD",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 2",
+   "lat": 35.014248,
+   "lon": -85.164172,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9874073",
+   "sequence": "2026-12-25152",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-17T18:56:59Z",
+   "created": "2026-12-17T18:56:59Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "3400 JENKINS RD",
+   "cross": "STANDIFER GAP RD/XPRESS DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 5 F",
+   "priority": "PRI 2",
+   "lat": 35.050821,
+   "lon": -85.125262,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9874071",
+   "sequence": "2026-12-25151",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T18:56:18Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "3400 JENKINS RD",
+   "cross": "STANDIFER GAP RD/XPRESS DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 05 HC C",
+   "priority": "PRI 1",
+   "lat": 35.050821,
+   "lon": -85.125262,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9874067",
    "sequence": "2026-12-25149",
@@ -27,7 +105,7 @@
    "cross": "HOOKER RD/E 48TH ST",
    "city": "CHATTANOOGA",
    "zone": "A12",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 34.993636,
    "lon": -85.307095,
    "units": 1,
@@ -38,8 +116,8 @@
    "id": "9874066",
    "sequence": "2026-12-25148",
    "type": "Property",
-   "status": "Queued",
-   "status_at": "2026-12-17T18:54:49Z",
+   "status": "On Scene",
+   "status_at": "2026-12-17T18:59:53Z",
    "created": "2026-12-17T18:54:31Z",
    "jurisdiction": "Red Bank PD",
    "agencies": [
@@ -113,32 +191,6 @@
    "notable": true
   },
   {
-   "id": "9874059",
-   "sequence": "2026-12-25142",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-17T18:51:31Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6950 LEE HWY",
-   "cross": "PARK DR/SHALLOWFORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.043908,
-   "lon": -85.163104,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9874058",
    "sequence": "2026-12-25141",
    "type": "MVC Injuries",
@@ -186,32 +238,6 @@
    "priority": "PRI 3",
    "lat": 35.127465,
    "lon": -85.242861,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9874053",
-   "sequence": "2026-12-25137",
-   "type": "MVC Unknown Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-17T18:54:45Z",
-   "created": "2026-12-17T18:49:49Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9758 SANBORN DR",
-   "cross": "No Cross Street/APISON PIKE",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE SOUTH",
-   "priority": "PRI 1",
-   "lat": 35.054065,
-   "lon": -85.055522,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -298,8 +324,8 @@
    "id": "9874046",
    "sequence": "2026-12-25131",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Transporting",
+   "status_at": "2026-12-17T19:00:08Z",
    "created": "2026-12-17T18:44:39Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -347,63 +373,11 @@
    "notable": false
   },
   {
-   "id": "9874044",
-   "sequence": "2026-12-25128",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-17T18:43:40Z",
-   "created": "2026-12-17T18:43:40Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1312 MOSS DR",
-   "cross": "THROUGH ST/WILCOX BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "1501",
-   "priority": "PRI 1",
-   "lat": 35.045555,
-   "lon": -85.241443,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9874042",
-   "sequence": "2026-12-25126",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-17T18:43:25Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1312 MOSS DR",
-   "cross": "THROUGH ST/WILCOX BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.045555,
-   "lon": -85.241443,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9874032",
    "sequence": "2026-12-25122",
    "type": "Theft",
-   "status": "Stacked",
-   "status_at": "2026-12-17T18:39:37Z",
+   "status": "Enroute",
+   "status_at": "2026-12-17T18:56:36Z",
    "created": "2026-12-17T18:39:37Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -421,7 +395,7 @@
    "lat": 35.151879,
    "lon": -85.248584,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -498,32 +472,6 @@
    "priority": "PRI 2",
    "lat": 35.108637,
    "lon": -85.149598,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9874020",
-   "sequence": "2026-12-25110",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-17T18:36:08Z",
-   "created": "2026-12-17T18:36:08Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4121 SHALLOWFORD RD",
-   "cross": "N MOORE RD/CAINE LN",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 3",
-   "lat": 35.043662,
-   "lon": -85.219746,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -610,8 +558,8 @@
    "id": "9874011",
    "sequence": "2026-12-25106",
    "type": "Theft",
-   "status": "Queued",
-   "status_at": "2026-12-17T18:34:02Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-17T18:33:49Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -678,32 +626,6 @@
    "city": "EAST RIDGE",
    "zone": "EAST RIDGE FD 2",
    "priority": "PRI 2",
-   "lat": 34.996074,
-   "lon": -85.206733,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9874009",
-   "sequence": "2026-12-25102",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-17T18:42:53Z",
-   "created": "2026-12-17T18:31:25Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "100 INTERSTATE 75 NB",
-   "cross": "EXIT 2 OFF RAMP NB/EXIT 185B OFF RAMP EB",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
    "lat": 34.996074,
    "lon": -85.206733,
    "units": 1,
@@ -844,8 +766,8 @@
    "id": "9873968",
    "sequence": "2026-12-25072",
    "type": "Civil Matter",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-17T18:15:31Z",
    "created": "2026-12-17T18:14:44Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -863,7 +785,7 @@
    "lat": 35.004259,
    "lon": -85.31793,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -923,7 +845,7 @@
    "sequence": "2026-12-25066",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-17T18:57:04Z",
    "created": "2026-12-17T18:12:56Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -1018,32 +940,6 @@
    "priority": "PRI 1",
    "lat": 34.995914,
    "lon": -85.249752,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9873862",
-   "sequence": "2026-12-25001",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-17T18:27:23Z",
-   "created": "2026-12-17T17:39:35Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5310 CLEMONS RD",
-   "cross": "MCBRIEN RD/No Cross Street",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 34.992245,
-   "lon": -85.235222,
    "units": 1,
    "stacked": false,
    "notable": false
