@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-17T17:25:43+00:00",
+ "updated": "2026-12-17T17:30:39+00:00",
  "counts": {
   "year": 397552,
   "upstream_day": 465,
-  "day": 704,
+  "day": 707,
   "day_basis": "midnight"
  },
- "raw_rows": 33,
+ "raw_rows": 31,
  "incidents": [
+  {
+   "id": "9873831",
+   "sequence": "2026-12-24978",
+   "type": "Auto Broken Down Road",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T17:26:01Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2131 NORTHGATE PARK LN",
+   "cross": "HIXSON PIKE/NORTHGATE MALL DR",
+   "city": "CHATTANOOGA",
+   "zone": "A2",
+   "priority": "PRI 2",
+   "lat": 35.133071,
+   "lon": -85.24068,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9873827",
    "sequence": "2026-12-24975",
@@ -90,8 +116,8 @@
    "id": "9873817",
    "sequence": "2026-12-24967",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T17:27:07Z",
    "created": "2026-12-17T17:17:03Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -168,8 +194,8 @@
    "id": "9873814",
    "sequence": "2026-12-24961",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-17T17:16:44Z",
    "created": "2026-12-17T17:16:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -187,7 +213,7 @@
    "lat": 35.168116,
    "lon": -85.24729,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -273,7 +299,7 @@
    "sequence": "2026-12-24953",
    "type": "MVC Delayed",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-17T17:28:52Z",
    "created": "2026-12-17T17:12:32Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -316,32 +342,6 @@
    "priority": "PRI 1",
    "lat": 35.08334,
    "lon": -85.064357,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9873796",
-   "sequence": "2026-12-24947",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-17T17:07:19Z",
-   "created": "2026-12-17T17:06:17Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "LITTLE DEBBIE PKWY / LEE HWY",
-   "cross": "",
-   "city": "COLLEGEDALE",
-   "zone": "MEDIC 15 HC",
-   "priority": "PRI 1",
-   "lat": 35.084553,
-   "lon": -85.063558,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -428,8 +428,8 @@
    "id": "9873761",
    "sequence": "2026-12-24926",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-17T17:15:39Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-17T17:26:31Z",
    "created": "2026-12-17T16:49:17Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -454,8 +454,8 @@
    "id": "9873759",
    "sequence": "2026-12-24919",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T17:26:25Z",
    "created": "2026-12-17T16:48:09Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -610,8 +610,8 @@
    "id": "9873745",
    "sequence": "2026-12-24911",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-17T17:17:32Z",
+   "status": "Transporting",
+   "status_at": "2026-12-17T17:30:17Z",
    "created": "2026-12-17T16:44:52Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -628,32 +628,6 @@
    "priority": "PRI 1",
    "lat": 35.16155,
    "lon": -85.266238,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9873698",
-   "sequence": "2026-12-24885",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-17T17:05:22Z",
-   "created": "2026-12-17T16:26:18Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2143 NORTHPOINT BLVD",
-   "cross": "ALPHA LN/EXECUTIVE DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.13452,
-   "lon": -85.23575,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -758,32 +732,6 @@
    "priority": "PRI 3",
    "lat": 35.09172,
    "lon": -85.178458,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9873567",
-   "sequence": "2026-12-24794",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-17T16:21:35Z",
-   "created": "2026-12-17T15:20:38Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1106 CRANBROOK DR",
-   "cross": "ELY RD/CRANBROOK CIR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.122153,
-   "lon": -85.255531,
    "units": 1,
    "stacked": false,
    "notable": false
