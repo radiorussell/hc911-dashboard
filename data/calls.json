@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-17T04:00:37+00:00",
+ "updated": "2026-12-17T04:05:43+00:00",
  "counts": {
   "year": 397046,
   "upstream_day": 0,
-  "day": 1685,
+  "day": 1691,
   "day_basis": "midnight"
  },
  "raw_rows": 20,
  "incidents": [
   {
+   "id": "9872833",
+   "sequence": "2026-12-24223",
+   "type": "Noise Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-17T04:04:14Z",
+   "created": "2026-12-17T04:03:39Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2737 6TH AVENUE CT",
+   "cross": "E 27TH STREET CT/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "B8",
+   "priority": "PRI 3",
+   "lat": 35.011434,
+   "lon": -85.281788,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9872830",
+   "sequence": "2026-12-24225",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-17T04:04:22Z",
+   "created": "2026-12-17T04:03:04Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6334 CHAMPION RD",
+   "cross": "WOOTEN RD/HARRISON PIKE",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 5",
+   "priority": "PRI 3",
+   "lat": 35.116804,
+   "lon": -85.162196,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9872829",
    "sequence": "2026-12-24219",
    "type": "Disorder",
-   "status": "Queued",
-   "status_at": "2026-12-17T04:00:34Z",
+   "status": "On Scene",
+   "status_at": "2026-12-17T04:03:52Z",
    "created": "2026-12-17T04:00:06Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +90,8 @@
    "id": "9872826",
    "sequence": "2026-12-24217",
    "type": "Civil Matter",
-   "status": "Queued",
-   "status_at": "2026-12-17T03:58:13Z",
+   "status": "On Scene",
+   "status_at": "2026-12-17T04:05:13Z",
    "created": "2026-12-17T03:55:19Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -64,8 +116,8 @@
    "id": "9872825",
    "sequence": "2026-12-24215",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T04:03:02Z",
    "created": "2026-12-17T03:53:49Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -194,8 +246,8 @@
    "id": "9872809",
    "sequence": "2026-12-24207",
    "type": "Supplemental Reports",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Queued",
+   "status_at": "2026-12-17T03:42:06Z",
    "created": "2026-12-17T03:41:03Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -220,8 +272,8 @@
    "id": "9872806",
    "sequence": "2026-12-24204",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-17T03:48:11Z",
+   "status": "Transporting",
+   "status_at": "2026-12-17T04:04:28Z",
    "created": "2026-12-17T03:39:44Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -264,32 +316,6 @@
    "priority": "PRI 3",
    "lat": 35.053003,
    "lon": -85.25338,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9872804",
-   "sequence": "2026-12-24201",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-17T03:38:58Z",
-   "created": "2026-12-17T03:38:48Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "10400 SNOW HILL RD",
-   "cross": "SNOWHILL VIEW LN/AYERS LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 4",
-   "priority": "PRI 3",
-   "lat": 35.225947,
-   "lon": -85.016085,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -420,32 +446,6 @@
    "priority": "PRI 1",
    "lat": 35.089732,
    "lon": -85.181901,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9872696",
-   "sequence": "2026-12-24120",
-   "type": "Shots Fired",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-17T02:19:35Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1201 ISABELLE ST",
-   "cross": "HOYT ST/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 1",
-   "lat": 35.041361,
-   "lon": -85.233947,
    "units": 1,
    "stacked": false,
    "notable": true
