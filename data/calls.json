@@ -1,19 +1,123 @@
 {
- "updated": "2026-12-17T20:25:53+00:00",
+ "updated": "2026-12-17T20:30:47+00:00",
  "counts": {
   "year": 397795,
   "upstream_day": 707,
-  "day": 1018,
+  "day": 1027,
   "day_basis": "midnight"
  },
- "raw_rows": 41,
+ "raw_rows": 43,
  "incidents": [
+  {
+   "id": "9874286",
+   "sequence": "2026-12-25298",
+   "type": "Domestic Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-17T20:29:45Z",
+   "created": "2026-12-17T20:29:18Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5531 HIGHWAY 58",
+   "cross": "JEWELL RD/CLARK RD",
+   "city": "CHATTANOOGA",
+   "zone": "C5",
+   "priority": "PRI 2",
+   "lat": 35.108672,
+   "lon": -85.1459,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9874285",
+   "sequence": "2026-12-25296",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-17T20:28:58Z",
+   "created": "2026-12-17T20:28:58Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1635 S SEMINOLE DR",
+   "cross": "S CLAYTON AVE/CHEROKEE AVE",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 1",
+   "priority": "PRI 2",
+   "lat": 34.991528,
+   "lon": -85.273568,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9874281",
+   "sequence": "2026-12-25293",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-17T20:28:56Z",
+   "created": "2026-12-17T20:28:45Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "10 - 19 EXIT 7A OFF RAMP NB",
+   "cross": "EXIT 7 OFF RAMP NB/EXIT 7A S OFF RAMP NB",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.056317,
+   "lon": -85.135267,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9874282",
+   "sequence": "2026-12-25295",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T20:28:22Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1635 S SEMINOLE DR",
+   "cross": "S CLAYTON AVE/CHEROKEE AVE",
+   "city": "EAST RIDGE",
+   "zone": "MEDIC 16 ER",
+   "priority": "PRI 1",
+   "lat": 34.991528,
+   "lon": -85.273568,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9874278",
    "sequence": "2026-12-25289",
    "type": "Assault PD Only",
-   "status": "Queued",
-   "status_at": "2026-12-17T20:24:56Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-17T20:24:27Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -64,8 +168,8 @@
    "id": "9874275",
    "sequence": "2026-12-25285",
    "type": "Property",
-   "status": "Queued",
-   "status_at": "2026-12-17T20:23:19Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-17T20:22:51Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -82,6 +186,32 @@
    "priority": "PRI 4",
    "lat": 35.062841,
    "lon": -85.043655,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9874273",
+   "sequence": "2026-12-25291",
+   "type": "Well Being Check",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T20:22:27Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "203 CHEROKEE BLVD",
+   "cross": "SPEARS AVE/MINOR ST",
+   "city": "CHATTANOOGA",
+   "zone": "A4 A",
+   "priority": "PRI 3",
+   "lat": 35.064495,
+   "lon": -85.311248,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -116,8 +246,8 @@
    "id": "9874272",
    "sequence": "2026-12-25282",
    "type": "MVC Unknown Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T20:30:04Z",
    "created": "2026-12-17T20:20:52Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -220,8 +350,8 @@
    "id": "9874259",
    "sequence": "2026-12-25273",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T20:29:45Z",
    "created": "2026-12-17T20:15:50Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -550,32 +680,6 @@
    "priority": "PRI 3",
    "lat": 35.004886,
    "lon": -85.395756,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9874199",
-   "sequence": "2026-12-25246",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-17T19:57:28Z",
-   "created": "2026-12-17T19:50:11Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3700 TENNESSEE AVE",
-   "cross": "W 37TH ST/W 38TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 2",
-   "lat": 35.012799,
-   "lon": -85.32595,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -919,32 +1023,6 @@
    "notable": false
   },
   {
-   "id": "9874011",
-   "sequence": "2026-12-25106",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-17T18:33:49Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8105 CANEADEA TRL",
-   "cross": "No Cross Street/KARR ST",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 4",
-   "lat": 34.990477,
-   "lon": -85.152041,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9874013",
    "sequence": "2026-12-25104",
    "type": "Miscellaneous Complaint",
@@ -992,32 +1070,6 @@
    "priority": "PRI 2",
    "lat": 35.11939,
    "lon": -85.228906,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9873208",
-   "sequence": "2026-12-24515",
-   "type": "Pedestrian Struck",
-   "status": "Enroute",
-   "status_at": "2026-12-17T12:05:39Z",
-   "created": "2026-12-17T12:02:26Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1 - 9 EXIT HIXSON PIKE N OFF RAMP NB",
-   "cross": "HIGHWAY 153/HIXSON PIKE",
-   "city": "CHATTANOOGA",
-   "zone": "A2",
-   "priority": "PRI 1",
-   "lat": 35.129545,
-   "lon": -85.243576,
    "units": 1,
    "stacked": false,
    "notable": false
