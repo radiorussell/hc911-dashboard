@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-17T20:55:37+00:00",
+ "updated": "2026-12-17T21:00:37+00:00",
  "counts": {
   "year": 397834,
   "upstream_day": 746,
-  "day": 1061,
+  "day": 1068,
   "day_basis": "midnight"
  },
- "raw_rows": 31,
+ "raw_rows": 26,
  "incidents": [
   {
-   "id": "9874343",
-   "sequence": "2026-12-25332",
-   "type": "EMS CALL",
+   "id": "9874352",
+   "sequence": "2026-12-25339",
+   "type": "Unknown 911",
    "status": "Queued",
-   "status_at": "2026-12-17T20:51:20Z",
-   "created": "2026-12-17T20:51:20Z",
-   "jurisdiction": "Chattanooga FD",
+   "status_at": "2026-12-17T20:59:50Z",
+   "created": "2026-12-17T20:59:47Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Chattanooga FD"
+    "Chattanooga PD"
    ],
-   "agency_type": "Fire",
+   "agency_type": "Law",
    "agency_types": [
-    "Fire"
+    "Law"
    ],
-   "address": "1209 ROCKWAY DR",
-   "cross": "DYER ST/THROUGH ST",
+   "address": "6810 ROBIN DR",
+   "cross": "HICKORY VALLEY RD/ROBIN GLEN DR",
    "city": "CHATTANOOGA",
-   "zone": "1501",
-   "priority": "PRI 1",
-   "lat": 35.044323,
-   "lon": -85.241551,
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.053583,
+   "lon": -85.16131,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -54,6 +54,32 @@
    "city": "CHATTANOOGA",
    "zone": "C1",
    "priority": "PRI 3",
+   "lat": 35.044323,
+   "lon": -85.241551,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9874343",
+   "sequence": "2026-12-25332",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-17T20:51:20Z",
+   "created": "2026-12-17T20:51:20Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1209 ROCKWAY DR",
+   "cross": "DYER ST/THROUGH ST",
+   "city": "CHATTANOOGA",
+   "zone": "1501",
+   "priority": "PRI 1",
    "lat": 35.044323,
    "lon": -85.241551,
    "units": 1,
@@ -90,8 +116,8 @@
    "id": "9874338",
    "sequence": "2026-12-25330",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T21:00:02Z",
    "created": "2026-12-17T20:50:18Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -116,8 +142,8 @@
    "id": "9874337",
    "sequence": "2026-12-25328",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T20:58:32Z",
    "created": "2026-12-17T20:49:55Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -194,8 +220,8 @@
    "id": "9874330",
    "sequence": "2026-12-25323",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T20:56:04Z",
    "created": "2026-12-17T20:45:10Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -215,32 +241,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9874308",
-   "sequence": "2026-12-25312",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-17T20:43:22Z",
-   "created": "2026-12-17T20:34:11Z",
-   "jurisdiction": "Dallas Bay VFD",
-   "agencies": [
-    "Dallas Bay VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1019 OLDE MILL LN",
-   "cross": "No Cross Street/LOWER MILL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "DALLAS BAY FD 1",
-   "priority": "PRI 3",
-   "lat": 35.167515,
-   "lon": -85.227353,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9874301",
@@ -321,32 +321,6 @@
    "notable": false
   },
   {
-   "id": "9874299",
-   "sequence": "2026-12-25308",
-   "type": "Well Being Check",
-   "status": "On Scene",
-   "status_at": "2026-12-17T20:49:23Z",
-   "created": "2026-12-17T20:31:59Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "626 - 699 MANUFACTURERS RD",
-   "cross": "EXIT MANUFACTURERS RD OFF RAMP SB/COMPRESS ST",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 3",
-   "lat": 35.061222,
-   "lon": -85.319113,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9874286",
    "sequence": "2026-12-25298",
    "type": "Domestic Disorder",
@@ -368,32 +342,6 @@
    "priority": "PRI 2",
    "lat": 35.108672,
    "lon": -85.1459,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9874285",
-   "sequence": "2026-12-25296",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-17T20:28:58Z",
-   "created": "2026-12-17T20:28:58Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1635 S SEMINOLE DR",
-   "cross": "S CLAYTON AVE/CHEROKEE AVE",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 1",
-   "priority": "PRI 2",
-   "lat": 34.991528,
-   "lon": -85.273568,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -503,32 +451,6 @@
    "notable": false
   },
   {
-   "id": "9874272",
-   "sequence": "2026-12-25282",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-17T20:30:04Z",
-   "created": "2026-12-17T20:20:52Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "CRUTCHFIELD ST / DODSON AVE",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 1",
-   "lat": 35.064247,
-   "lon": -85.254485,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9874259",
    "sequence": "2026-12-25273",
    "type": "EMS CALL",
@@ -581,32 +503,6 @@
    "notable": false
   },
   {
-   "id": "9874233",
-   "sequence": "2026-12-25257",
-   "type": "Supplemental Reports",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-17T20:03:12Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1118 MOSS DR",
-   "cross": "MOSS ST/HOYT ST",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 4",
-   "lat": 35.04333,
-   "lon": -85.242612,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9874226",
    "sequence": "2026-12-25251",
    "type": "EMS CALL",
@@ -654,32 +550,6 @@
    "priority": "PRI 3",
    "lat": 35.052329,
    "lon": -85.308571,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9874211",
-   "sequence": "2026-12-25239",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-17T20:45:21Z",
-   "created": "2026-12-17T19:54:04Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "17271 INTERSTATE 24 EB",
-   "cross": "EXIT 169 ON RAMP EB/EXIT 174 OFF RAMP EB",
-   "city": "CHATTANOOGA",
-   "zone": "A13 A",
-   "priority": "PRI 3",
-   "lat": 35.004886,
-   "lon": -85.395756,
    "units": 1,
    "stacked": false,
    "notable": false
