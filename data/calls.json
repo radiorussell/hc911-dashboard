@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-17T13:55:40+00:00",
+ "updated": "2026-12-17T14:00:38+00:00",
  "counts": {
   "year": 397343,
   "upstream_day": 256,
-  "day": 375,
+  "day": 384,
   "day_basis": "midnight"
  },
- "raw_rows": 27,
+ "raw_rows": 26,
  "incidents": [
   {
-   "id": "9873385",
-   "sequence": "2026-12-24646",
-   "type": "Auto Broken Down",
+   "id": "9873398",
+   "sequence": "2026-12-24654",
+   "type": "Abandoned Auto",
    "status": "Queued",
-   "status_at": "2026-12-17T13:55:24Z",
-   "created": "2026-12-17T13:54:29Z",
+   "status_at": "2026-12-17T13:59:26Z",
+   "created": "2026-12-17T13:59:26Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,39 +23,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "400 HIGHWAY 153 SB",
-   "cross": "EXIT BONNY OAKS DR ON RAMP SB/EXIT BONNY OAKS DR E OFF RAMP SB",
+   "address": "450 - 468 HIGHWAY 153 SB",
+   "cross": "EXIT HIGHWAY 58 ON RAMP SB/EXIT HIGHWAY 58 N OFF RAMP SB",
    "city": "CHATTANOOGA",
    "zone": "C5",
    "priority": "PRI 4",
-   "lat": 35.075078,
-   "lon": -85.199157,
+   "lat": 35.082408,
+   "lon": -85.206626,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9873384",
-   "sequence": "2026-12-24642",
-   "type": "Unknown 911",
+   "id": "9873397",
+   "sequence": "2026-12-24655",
+   "type": "Well Being Check",
    "status": "Queued",
-   "status_at": "2026-12-17T13:54:35Z",
-   "created": "2026-12-17T13:54:25Z",
-   "jurisdiction": "Chattanooga PD",
+   "status_at": "2026-12-17T13:59:31Z",
+   "created": "2026-12-17T13:59:19Z",
+   "jurisdiction": "Hamilton Co SO",
    "agencies": [
-    "Chattanooga PD"
+    "Hamilton Co SO"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "1751 GUNBARREL RD",
-   "cross": "ZIEGLER RD/CRANE RD",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
+   "address": "8701 RIVER COVE DR",
+   "cross": "CEDAR RIDGE LN/PINE THICKET TRL",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 5",
    "priority": "PRI 3",
-   "lat": 35.022259,
-   "lon": -85.161168,
+   "lat": 35.175413,
+   "lon": -85.097948,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +64,8 @@
    "id": "9873386",
    "sequence": "2026-12-24645",
    "type": "Fire Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-17T13:55:23Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-17T13:54:16Z",
    "jurisdiction": "Soddy Daisy FD",
    "agencies": [
@@ -116,8 +116,8 @@
    "id": "9873380",
    "sequence": "2026-12-24639",
    "type": "Property",
-   "status": "Queued",
-   "status_at": "2026-12-17T13:52:08Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-17T13:52:08Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -142,8 +142,8 @@
    "id": "9873379",
    "sequence": "2026-12-24638",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T13:59:32Z",
    "created": "2026-12-17T13:51:20Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -186,6 +186,32 @@
    "priority": "PRI 1",
    "lat": 35.122724,
    "lon": -85.271157,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9873371",
+   "sequence": "2026-12-24653",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-17T13:59:23Z",
+   "created": "2026-12-17T13:47:46Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "VOLKSWAGEN DR / EXIT 9 OFF RAMP SB",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.074742,
+   "lon": -85.113151,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -272,8 +298,8 @@
    "id": "9873358",
    "sequence": "2026-12-24625",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-17T13:46:19Z",
+   "status": "Transporting",
+   "status_at": "2026-12-17T13:57:17Z",
    "created": "2026-12-17T13:38:14Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -347,58 +373,6 @@
    "notable": false
   },
   {
-   "id": "9873332",
-   "sequence": "2026-12-24610",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-17T13:19:40Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7700 NOAH REID RD",
-   "cross": "MILDRED LN/BONNY OAKS DR",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 3",
-   "lat": 35.073896,
-   "lon": -85.170655,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9873325",
-   "sequence": "2026-12-24606",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-17T13:35:25Z",
-   "created": "2026-12-17T13:19:23Z",
-   "jurisdiction": "Red Bank PD",
-   "agencies": [
-    "Red Bank PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1 - 9 EXIT SIGNAL MOUNTAIN RD ON RAMP SB",
-   "cross": "SIGNAL MOUNTAIN RD/HIGHWAY 27 SB",
-   "city": "CHATTANOOGA",
-   "zone": "RED BANK 2",
-   "priority": "PRI 3",
-   "lat": 35.085011,
-   "lon": -85.324781,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9873327",
    "sequence": "2026-12-24603",
    "type": "EMS CALL",
@@ -454,8 +428,8 @@
    "id": "9873316",
    "sequence": "2026-12-24595",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-17T13:33:19Z",
+   "status": "Transporting",
+   "status_at": "2026-12-17T13:58:07Z",
    "created": "2026-12-17T13:13:57Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
