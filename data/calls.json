@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-17T04:40:37+00:00",
+ "updated": "2026-12-17T04:45:38+00:00",
  "counts": {
   "year": 397071,
   "upstream_day": 0,
-  "day": 1719,
+  "day": 1726,
   "day_basis": "midnight"
  },
- "raw_rows": 20,
+ "raw_rows": 21,
  "incidents": [
   {
-   "id": "9872872",
-   "sequence": "2026-12-24253",
-   "type": "Repossessed Auto",
+   "id": "9872879",
+   "sequence": "2026-12-24260",
+   "type": "Animal Call",
    "status": "Queued",
-   "status_at": "2026-12-17T04:37:49Z",
-   "created": "2026-12-17T04:37:49Z",
+   "status_at": "2026-12-17T04:45:19Z",
+   "created": "2026-12-17T04:45:08Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,91 @@
    "agency_types": [
     "Law"
    ],
-   "address": "40 HAWKINS OAK LN",
-   "cross": "CENTRAL AVE/No Cross Street",
+   "address": "432 MANCHESTER DR",
+   "cross": "PREMIUM DR/MORTON DR",
    "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 0",
-   "lat": 34.994013,
-   "lon": -85.317614,
+   "zone": "A3 A",
+   "priority": "PRI 4",
+   "lat": 35.112011,
+   "lon": -85.281345,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9872878",
+   "sequence": "2026-12-24259",
+   "type": "AFA Commercial",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T04:44:42Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "600 WAUHATCHIE PIKE",
+   "cross": "CUMMINGS RD/GORDON RD",
+   "city": "CHATTANOOGA",
+   "zone": "2002",
+   "priority": "PRI 1",
+   "lat": 34.997547,
+   "lon": -85.381587,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9872877",
+   "sequence": "2026-12-24258",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T04:43:34Z",
+   "jurisdiction": "Dallas Bay VFD",
+   "agencies": [
+    "Dallas Bay VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7537 GANN RD",
+   "cross": "MIDDLE VALLEY RD/WINDERMERE WAY",
+   "city": "HAMILTON COUNTY",
+   "zone": "DALLAS BAY FD 1",
+   "priority": "PRI 3",
+   "lat": 35.184202,
+   "lon": -85.196232,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9872876",
+   "sequence": "2026-12-24257",
+   "type": "Backup Other Agency",
+   "status": "On Scene",
+   "status_at": "2026-12-17T04:44:06Z",
+   "created": "2026-12-17T04:42:20Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "E MAIN ST / S WILLOW ST",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "B6A",
+   "priority": "PRI 2",
+   "lat": 35.025034,
+   "lon": -85.277148,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -87,32 +165,6 @@
    "notable": false
   },
   {
-   "id": "9872862",
-   "sequence": "2026-12-24245",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-17T04:37:25Z",
-   "created": "2026-12-17T04:28:09Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "12668 WITT SPRINGS RD",
-   "cross": "No Cross Street/HIGHWAY 60",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 4",
-   "priority": "PRI 1",
-   "lat": 35.296292,
-   "lon": -84.954543,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9872861",
    "sequence": "2026-12-24244",
    "type": "Backup EMS Unit",
@@ -132,6 +184,32 @@
    "city": "HAMILTON COUNTY",
    "zone": "EAST 7",
    "priority": "PRI 2",
+   "lat": 35.296292,
+   "lon": -84.954543,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9872862",
+   "sequence": "2026-12-24245",
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2026-12-17T04:37:25Z",
+   "created": "2026-12-17T04:28:09Z",
+   "jurisdiction": "Highway 58 VFD",
+   "agencies": [
+    "Highway 58 VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "12668 WITT SPRINGS RD",
+   "cross": "No Cross Street/HIGHWAY 60",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 4",
+   "priority": "PRI 1",
    "lat": 35.296292,
    "lon": -84.954543,
    "units": 1,
@@ -160,32 +238,6 @@
    "priority": "PRI 1",
    "lat": 35.296292,
    "lon": -84.954543,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9872853",
-   "sequence": "2026-12-24239",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-17T04:33:27Z",
-   "created": "2026-12-17T04:18:00Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4922 BRAINERD RD",
-   "cross": "CLUB DR/S LOVELL AVE",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 3",
-   "lat": 35.012131,
-   "lon": -85.227565,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -290,32 +342,6 @@
    "priority": "PRI 3",
    "lat": 35.042766,
    "lon": -85.158877,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9872825",
-   "sequence": "2026-12-24215",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-17T04:03:02Z",
-   "created": "2026-12-17T03:53:49Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7717 LEE HWY",
-   "cross": "BONNY OAKS DR/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.06237,
-   "lon": -85.132835,
    "units": 1,
    "stacked": false,
    "notable": false
