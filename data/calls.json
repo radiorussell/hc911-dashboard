@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-17T03:40:42+00:00",
+ "updated": "2026-12-17T03:45:36+00:00",
  "counts": {
   "year": 397033,
   "upstream_day": 0,
-  "day": 1671,
+  "day": 1678,
   "day_basis": "midnight"
  },
- "raw_rows": 24,
+ "raw_rows": 25,
  "incidents": [
+  {
+   "id": "9872813",
+   "sequence": "2026-12-24211",
+   "type": "Assault EMS Needed",
+   "status": "Queued",
+   "status_at": "2026-12-17T03:44:09Z",
+   "created": "2026-12-17T03:44:09Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7019 HIGHWAY 153",
+   "cross": "BEA LN/ARDIS LN",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 04 CH A",
+   "priority": "PRI 1",
+   "lat": 35.185226,
+   "lon": -85.247015,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9872814",
+   "sequence": "2026-12-24212",
+   "type": "Assault EMS Needed",
+   "status": "Queued",
+   "status_at": "2026-12-17T03:44:09Z",
+   "created": "2026-12-17T03:44:09Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7019 HIGHWAY 153",
+   "cross": "BEA LN/ARDIS LN",
+   "city": "CHATTANOOGA",
+   "zone": "2203",
+   "priority": "PRI 1",
+   "lat": 35.185226,
+   "lon": -85.247015,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9872812",
+   "sequence": "2026-12-24210",
+   "type": "Assault EMS Needed",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T03:43:48Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7019 HIGHWAY 153",
+   "cross": "BEA LN/ARDIS LN",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 1",
+   "lat": 35.185226,
+   "lon": -85.247015,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9872809",
+   "sequence": "2026-12-24207",
+   "type": "Supplemental Reports",
+   "status": "Queued",
+   "status_at": "2026-12-17T03:42:06Z",
+   "created": "2026-12-17T03:41:03Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7623 GANN RD",
+   "cross": "HUNTINGTON CIR/IRONGATE DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 3 B",
+   "priority": "PRI 4",
+   "lat": 35.186021,
+   "lon": -85.199856,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9872806",
    "sequence": "2026-12-24204",
@@ -38,8 +142,8 @@
    "id": "9872807",
    "sequence": "2026-12-24205",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-17T03:39:44Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-17T03:39:44Z",
    "jurisdiction": "Highway 58 VFD",
    "agencies": [
@@ -64,8 +168,8 @@
    "id": "9872805",
    "sequence": "2026-12-24202",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T03:43:42Z",
    "created": "2026-12-17T03:38:54Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -165,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9872793",
-   "sequence": "2026-12-24190",
-   "type": "Gas Leak",
-   "status": "Queued",
-   "status_at": "2026-12-17T03:30:43Z",
-   "created": "2026-12-17T03:30:43Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3558 REFLECTING DR",
-   "cross": "ENCLAVE RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 2",
-   "lat": 35.092718,
-   "lon": -85.2782,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9872789",
    "sequence": "2026-12-24191",
    "type": "Check For A Hazard",
@@ -212,32 +290,6 @@
    "priority": "PRI 2",
    "lat": 35.188685,
    "lon": -85.245276,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9872790",
-   "sequence": "2026-12-24189",
-   "type": "Gas Leak",
-   "status": "On Scene",
-   "status_at": "2026-12-17T03:37:01Z",
-   "created": "2026-12-17T03:30:18Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3558 REFLECTING DR",
-   "cross": "ENCLAVE RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "1601",
-   "priority": "PRI 2",
-   "lat": 35.092718,
-   "lon": -85.2782,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -269,32 +321,6 @@
    "notable": false
   },
   {
-   "id": "9872777",
-   "sequence": "2026-12-24181",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-17T03:25:05Z",
-   "created": "2026-12-17T03:25:05Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1502 MCDONALD RD",
-   "cross": "RINGGOLD RD/GARNER ST",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 2",
-   "priority": "PRI 1",
-   "lat": 34.98813,
-   "lon": -85.20508,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9872776",
    "sequence": "2026-12-24180",
    "type": "EMS CALL",
@@ -314,6 +340,32 @@
    "city": "EAST RIDGE",
    "zone": "ERPD EAST",
    "priority": "PRI 3",
+   "lat": 34.98813,
+   "lon": -85.20508,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9872777",
+   "sequence": "2026-12-24181",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-17T03:25:05Z",
+   "created": "2026-12-17T03:25:05Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1502 MCDONALD RD",
+   "cross": "RINGGOLD RD/GARNER ST",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 2",
+   "priority": "PRI 1",
    "lat": 34.98813,
    "lon": -85.20508,
    "units": 1,
@@ -428,8 +480,8 @@
    "id": "9872743",
    "sequence": "2026-12-24153",
    "type": "MVC No Injuries",
-   "status": "Stacked",
-   "status_at": "2026-12-17T02:56:45Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-17T02:56:14Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -447,7 +499,7 @@
    "lat": 35.017424,
    "lon": -85.176618,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -605,32 +657,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9659915",
-   "sequence": "2026-09-11928",
-   "type": "Property",
-   "status": "Queued",
-   "status_at": "2026-12-17T03:39:49Z",
-   "created": "2026-09-08T16:34:10Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7623 GANN RD",
-   "cross": "HUNTINGTON CIR/IRONGATE DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 3 B",
-   "priority": "PRI 4",
-   "lat": 35.186021,
-   "lon": -85.199856,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   }
  ]
 }
