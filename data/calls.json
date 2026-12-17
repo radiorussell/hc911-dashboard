@@ -1,19 +1,97 @@
 {
- "updated": "2026-12-17T21:35:37+00:00",
+ "updated": "2026-12-17T21:40:39+00:00",
  "counts": {
   "year": 397870,
   "upstream_day": 782,
-  "day": 1112,
+  "day": 1117,
   "day_basis": "midnight"
  },
- "raw_rows": 21,
+ "raw_rows": 23,
  "incidents": [
+  {
+   "id": "9874423",
+   "sequence": "2026-12-25388",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-17T21:40:23Z",
+   "created": "2026-12-17T21:40:23Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "251 N LYERLY ST",
+   "cross": "E 5TH ST/E 4TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "503",
+   "priority": "PRI 2",
+   "lat": 35.037558,
+   "lon": -85.268246,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9874422",
+   "sequence": "2026-12-25387",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-17T21:40:23Z",
+   "created": "2026-12-17T21:39:51Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "251 N LYERLY ST",
+   "cross": "E 5TH ST/E 4TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.037558,
+   "lon": -85.268246,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9874421",
+   "sequence": "2026-12-25386",
+   "type": "Assault PD Only",
+   "status": "Queued",
+   "status_at": "2026-12-17T21:39:00Z",
+   "created": "2026-12-17T21:38:39Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4412 JERSEY PIKE",
+   "cross": "BONNY OAKS DR/PRESERVATION DR",
+   "city": "CHATTANOOGA",
+   "zone": "C5",
+   "priority": "PRI 3",
+   "lat": 35.074971,
+   "lon": -85.189252,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9874415",
    "sequence": "2026-12-25382",
    "type": "MVC Delayed",
-   "status": "Queued",
-   "status_at": "2026-12-17T21:33:33Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-17T21:33:33Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -38,8 +116,8 @@
    "id": "9874414",
    "sequence": "2026-12-25383",
    "type": "Property",
-   "status": "Queued",
-   "status_at": "2026-12-17T21:33:49Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-17T21:33:04Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -165,32 +243,6 @@
    "notable": false
   },
   {
-   "id": "9874389",
-   "sequence": "2026-12-25366",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-17T21:26:10Z",
-   "created": "2026-12-17T21:20:00Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5013 HIXSON PIKE",
-   "cross": "TRINITY LN/NORTHGATE PARK LN",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 3",
-   "lat": 35.13371,
-   "lon": -85.242389,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9874388",
    "sequence": "2026-12-25367",
    "type": "MVC No Injuries",
@@ -212,6 +264,32 @@
    "priority": "PRI 3",
    "lat": 35.10782,
    "lon": -85.144984,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9874374",
+   "sequence": "2026-12-25353",
+   "type": "Deceptive Practice",
+   "status": "Queued",
+   "status_at": "2026-12-17T21:40:13Z",
+   "created": "2026-12-17T21:12:16Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3617 PROSPECT CHURCH RD",
+   "cross": "MERCY LN/BARTLETT BLF",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 1",
+   "priority": "PRI 4",
+   "lat": 35.016175,
+   "lon": -85.043742,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -272,8 +350,8 @@
    "id": "9874364",
    "sequence": "2026-12-25346",
    "type": "Theft",
-   "status": "Queued",
-   "status_at": "2026-12-17T21:10:25Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-17T21:10:25Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -446,32 +524,6 @@
    "priority": "PRI 4",
    "lat": 35.03059,
    "lon": -85.240149,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9874219",
-   "sequence": "2026-12-25247",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-17T20:35:52Z",
-   "created": "2026-12-17T19:58:07Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "CHERRY ST / E 4TH ST",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 3",
-   "lat": 35.052329,
-   "lon": -85.308571,
    "units": 1,
    "stacked": false,
    "notable": false
