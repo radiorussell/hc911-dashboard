@@ -1,19 +1,97 @@
 {
- "updated": "2026-12-17T23:25:57+00:00",
+ "updated": "2026-12-17T23:30:42+00:00",
  "counts": {
   "year": 397963,
   "upstream_day": 875,
-  "day": 1241,
+  "day": 1248,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 27,
  "incidents": [
+  {
+   "id": "9874579",
+   "sequence": "2026-12-25519",
+   "type": "Auto Broken Down",
+   "status": "Queued",
+   "status_at": "2026-12-17T23:30:05Z",
+   "created": "2026-12-17T23:28:15Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1560 INTERSTATE 75 SB",
+   "cross": "EXIT 11 OFF RAMP SB/INTERSTATE 75 NB",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 3 A",
+   "priority": "PRI 4",
+   "lat": 35.126948,
+   "lon": -85.025977,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9874578",
+   "sequence": "2026-12-25516",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-17T23:28:43Z",
+   "created": "2026-12-17T23:27:41Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2100 HAMILTON PLACE BLVD",
+   "cross": "EXIT 4A ON RAMP SB/BAMS DR",
+   "city": "CHATTANOOGA",
+   "zone": "C7",
+   "priority": "PRI 3",
+   "lat": 35.031788,
+   "lon": -85.155976,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9874576",
+   "sequence": "2026-12-25515",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": "2026-12-17T23:29:40Z",
+   "created": "2026-12-17T23:27:18Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7710 LEE HWY",
+   "cross": "BONNY OAKS DR/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.061233,
+   "lon": -85.131847,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9874570",
    "sequence": "2026-12-25512",
    "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-17T23:24:26Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-17T23:22:53Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -38,8 +116,8 @@
    "id": "9874568",
    "sequence": "2026-12-25510",
    "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T23:27:11Z",
    "created": "2026-12-17T23:20:42Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -56,32 +134,6 @@
    "priority": "PRI 2",
    "lat": 35.16739,
    "lon": -85.088564,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9874567",
-   "sequence": "2026-12-25509",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-17T23:20:23Z",
-   "created": "2026-12-17T23:20:14Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4963 SWAN RD",
-   "cross": "UPSHAW DR/IRVIN RD",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 3",
-   "lat": 35.092008,
-   "lon": -85.175332,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -139,32 +191,6 @@
    "notable": false
   },
   {
-   "id": "9874557",
-   "sequence": "2026-12-25503",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-17T23:20:39Z",
-   "created": "2026-12-17T23:14:37Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1200 - 1299 E 3RD ST",
-   "cross": "SCRUGGS ST/N HOLTZCLAW AVE",
-   "city": "CHATTANOOGA",
-   "zone": "501",
-   "priority": "PRI 1",
-   "lat": 35.045907,
-   "lon": -85.28547,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9874556",
    "sequence": "2026-12-25502",
    "type": "MVC Injuries",
@@ -220,8 +246,8 @@
    "id": "9874553",
    "sequence": "2026-12-25499",
    "type": "Animal Call",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-17T23:13:43Z",
    "created": "2026-12-17T23:13:13Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -239,15 +265,15 @@
    "lat": 35.007253,
    "lon": -85.25442,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
    "id": "9874549",
    "sequence": "2026-12-25494",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T23:28:32Z",
    "created": "2026-12-17T23:11:39Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -272,7 +298,7 @@
    "id": "9874546",
    "sequence": "2026-12-25495",
    "type": "Miscellaneous Complaint",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-17T23:12:09Z",
    "created": "2026-12-17T23:10:00Z",
    "jurisdiction": "Chattanooga PD",
@@ -291,7 +317,7 @@
    "lat": 35.016146,
    "lon": -85.293538,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -428,8 +454,8 @@
    "id": "9874535",
    "sequence": "2026-12-25484",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T23:28:52Z",
    "created": "2026-12-17T23:04:56Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
