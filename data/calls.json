@@ -1,19 +1,97 @@
 {
- "updated": "2026-12-17T19:20:37+00:00",
+ "updated": "2026-12-17T19:25:59+00:00",
  "counts": {
-  "year": 397715,
-  "upstream_day": 627,
-  "day": 916,
+  "year": 397726,
+  "upstream_day": 638,
+  "day": 925,
   "day_basis": "midnight"
  },
- "raw_rows": 39,
+ "raw_rows": 34,
  "incidents": [
+  {
+   "id": "9874146",
+   "sequence": "2026-12-25196",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-17T19:24:18Z",
+   "created": "2026-12-17T19:24:18Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2200 E 3RD ST",
+   "cross": "N KELLEY ST/N LYERLY ST",
+   "city": "CHATTANOOGA",
+   "zone": "503",
+   "priority": "PRI 1",
+   "lat": 35.038627,
+   "lon": -85.267716,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9874144",
+   "sequence": "2026-12-25195",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T19:23:34Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2200 E 3RD ST",
+   "cross": "N KELLEY ST/N LYERLY ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.038627,
+   "lon": -85.267716,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9874143",
+   "sequence": "2026-12-25193",
+   "type": "Traffic Control",
+   "status": "Enroute",
+   "status_at": "2026-12-17T19:22:23Z",
+   "created": "2026-12-17T19:22:23Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2015 OOLTEWAH RINGGOLD RD",
+   "cross": "FROST CREEK DR/LESLIE SANDIDGE DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 1",
+   "priority": "PRI 4",
+   "lat": 35.005729,
+   "lon": -85.096785,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9874132",
    "sequence": "2026-12-25187",
    "type": "Deceptive Practice",
-   "status": "Stacked",
-   "status_at": "2026-12-17T19:17:09Z",
+   "status": "Enroute",
+   "status_at": "2026-12-17T19:21:38Z",
    "created": "2026-12-17T19:17:09Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -31,7 +109,7 @@
    "lat": 35.1983,
    "lon": -85.172251,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -113,84 +191,6 @@
    "notable": false
   },
   {
-   "id": "9874124",
-   "sequence": "2026-12-25182",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-17T19:15:38Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8245 W LAKESIDE CIR",
-   "cross": "OXFORD DR/AMBROSE LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 4",
-   "priority": "PRI 3",
-   "lat": 35.192192,
-   "lon": -85.167866,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9874120",
-   "sequence": "2026-12-25178",
-   "type": "AFA Commercial",
-   "status": "On Scene",
-   "status_at": "2026-12-17T19:18:30Z",
-   "created": "2026-12-17T19:13:18Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "230 N HIGHLAND PARK AVE",
-   "cross": "IVY ST/E 5TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "501",
-   "priority": "PRI 1",
-   "lat": 35.040877,
-   "lon": -85.278393,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9874119",
-   "sequence": "2026-12-25177",
-   "type": "Traffic Control",
-   "status": "Enroute",
-   "status_at": "2026-12-17T19:12:25Z",
-   "created": "2026-12-17T19:12:25Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "200 TURNER RD",
-   "cross": "WALDEN ST/No Cross Street",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 4",
-   "lat": 35.262808,
-   "lon": -85.171632,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9874108",
    "sequence": "2026-12-25174",
    "type": "MVC No Injuries",
@@ -238,32 +238,6 @@
    "priority": "PRI 3",
    "lat": 34.988091,
    "lon": -85.28847,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9874106",
-   "sequence": "2026-12-25168",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-17T19:08:17Z",
-   "created": "2026-12-17T19:08:17Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "610 SPRING VALLEY LN",
-   "cross": "N VALLEY DR/VALLEY BRIDGE RD",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 3",
-   "lat": 35.118307,
-   "lon": -85.306863,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -373,37 +347,11 @@
    "notable": false
   },
   {
-   "id": "9874073",
-   "sequence": "2026-12-25152",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-17T18:56:59Z",
-   "created": "2026-12-17T18:56:59Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3400 JENKINS RD",
-   "cross": "STANDIFER GAP RD/XPRESS DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 5 F",
-   "priority": "PRI 2",
-   "lat": 35.050821,
-   "lon": -85.125262,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9874071",
    "sequence": "2026-12-25151",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-17T19:07:05Z",
+   "status": "Transporting",
+   "status_at": "2026-12-17T19:24:44Z",
    "created": "2026-12-17T18:56:18Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -451,32 +399,6 @@
    "notable": false
   },
   {
-   "id": "9874063",
-   "sequence": "2026-12-25145",
-   "type": "MVC Unknown Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-17T19:04:42Z",
-   "created": "2026-12-17T18:52:44Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4700 - 4799 WILSON RD",
-   "cross": "HOOKER RD/E 48TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 1",
-   "lat": 34.994085,
-   "lon": -85.307111,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9874058",
    "sequence": "2026-12-25141",
    "type": "MVC Injuries",
@@ -506,8 +428,8 @@
    "id": "9874055",
    "sequence": "2026-12-25139",
    "type": "MVC No Injuries",
-   "status": "Stacked",
-   "status_at": "2026-12-17T18:50:34Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-17T18:50:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -525,7 +447,7 @@
    "lat": 35.127465,
    "lon": -85.242861,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -576,32 +498,6 @@
    "priority": "PRI 1",
    "lat": 35.056683,
    "lon": -85.253438,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9874032",
-   "sequence": "2026-12-25122",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": "2026-12-17T18:56:36Z",
-   "created": "2026-12-17T18:39:37Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5624 HIGHWAY 153",
-   "cross": "OYLER LN/CARMACK RD",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 4",
-   "lat": 35.151879,
-   "lon": -85.248584,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -792,8 +688,8 @@
    "id": "9873968",
    "sequence": "2026-12-25072",
    "type": "Civil Matter",
-   "status": "Stacked",
-   "status_at": "2026-12-17T18:15:31Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-17T18:14:44Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -811,7 +707,7 @@
    "lat": 35.004259,
    "lon": -85.31793,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -836,32 +732,6 @@
    "priority": "PRI 2",
    "lat": 35.11939,
    "lon": -85.228906,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9873964",
-   "sequence": "2026-12-25068",
-   "type": "Backup Other Agency",
-   "status": "On Scene",
-   "status_at": "2026-12-17T18:50:31Z",
-   "created": "2026-12-17T18:13:01Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3825 HIXSON PIKE",
-   "cross": "MAULDETH RD/W FAIRFAX DR",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 2",
-   "lat": 35.112739,
-   "lon": -85.270736,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -948,8 +818,8 @@
    "id": "9872644",
    "sequence": "2026-12-24083",
    "type": "Harrassing Threats",
-   "status": "Queued",
-   "status_at": "2026-12-17T18:46:32Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-17T01:42:06Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
