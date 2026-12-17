@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-17T12:40:42+00:00",
+ "updated": "2026-12-17T12:45:40+00:00",
  "counts": {
-  "year": 397280,
-  "upstream_day": 193,
-  "day": 296,
+  "year": 397289,
+  "upstream_day": 202,
+  "day": 299,
   "day_basis": "midnight"
  },
- "raw_rows": 30,
+ "raw_rows": 28,
  "incidents": [
+  {
+   "id": "9873278",
+   "sequence": "2026-12-24570",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T12:41:04Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4280 - 4299 BONNY OAKS DR",
+   "cross": "CHICKAMAUGA AVE/BENTON DR",
+   "city": "CHATTANOOGA",
+   "zone": "C5",
+   "priority": "PRI 3",
+   "lat": 35.081102,
+   "lon": -85.212658,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9873272",
    "sequence": "2026-12-24564",
    "type": "Theft",
-   "status": "Queued",
-   "status_at": "2026-12-17T12:38:05Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-17T12:38:05Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +64,8 @@
    "id": "9873271",
    "sequence": "2026-12-24563",
    "type": "Theft From a Vehicle",
-   "status": "Queued",
-   "status_at": "2026-12-17T12:37:59Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-17T12:37:59Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -272,8 +298,8 @@
    "id": "9873253",
    "sequence": "2026-12-24550",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T12:42:13Z",
    "created": "2026-12-17T12:30:02Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -298,8 +324,8 @@
    "id": "9873243",
    "sequence": "2026-12-24545",
    "type": "Deceptive Practice",
-   "status": "Queued",
-   "status_at": "2026-12-17T12:27:31Z",
+   "status": "Enroute",
+   "status_at": "2026-12-17T12:42:55Z",
    "created": "2026-12-17T12:26:55Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -376,8 +402,8 @@
    "id": "9873241",
    "sequence": "2026-12-24539",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T12:42:06Z",
    "created": "2026-12-17T12:24:42Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -402,8 +428,8 @@
    "id": "9873230",
    "sequence": "2026-12-24534",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T12:43:19Z",
    "created": "2026-12-17T12:21:49Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -454,8 +480,8 @@
    "id": "9873211",
    "sequence": "2026-12-24516",
    "type": "Pedestrian Struck",
-   "status": "Transporting",
-   "status_at": "2026-12-17T12:28:37Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-17T12:43:07Z",
    "created": "2026-12-17T12:02:41Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -503,37 +529,11 @@
    "notable": false
   },
   {
-   "id": "9873203",
-   "sequence": "2026-12-24514",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-17T12:01:46Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7014 SHALLOWFORD RD",
-   "cross": "CENTER ST/SHALLOWFORD VILLAGE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 4",
-   "lat": 35.043087,
-   "lon": -85.15911,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9873202",
    "sequence": "2026-12-24519",
    "type": "Missing Endangered",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-17T12:04:54Z",
    "created": "2026-12-17T12:00:22Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -551,34 +551,8 @@
    "lat": 35.05259,
    "lon": -85.263391,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": true
-  },
-  {
-   "id": "9873191",
-   "sequence": "2026-12-24502",
-   "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-17T11:51:38Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1424 WILLIAMS RD",
-   "cross": "NORCROSS RD/FALLEN STAR CIR",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 3",
-   "lat": 35.125986,
-   "lon": -85.253769,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9873184",
@@ -680,32 +654,6 @@
    "priority": "PRI 4",
    "lat": 35.063196,
    "lon": -85.06418,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9873173",
-   "sequence": "2026-12-24489",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-17T11:41:27Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "901 E MAIN ST",
-   "cross": "CENTRAL AVE/FAGAN ST",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 4",
-   "lat": 35.031998,
-   "lon": -85.295693,
    "units": 1,
    "stacked": false,
    "notable": false
