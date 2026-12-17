@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-17T03:45:36+00:00",
+ "updated": "2026-12-17T03:50:36+00:00",
  "counts": {
-  "year": 397033,
+  "year": 397044,
   "upstream_day": 0,
-  "day": 1678,
+  "day": 1680,
   "day_basis": "midnight"
  },
- "raw_rows": 25,
+ "raw_rows": 22,
  "incidents": [
+  {
+   "id": "9872821",
+   "sequence": "2026-12-24214",
+   "type": "Backup Other Agency",
+   "status": "Queued",
+   "status_at": "2026-12-17T03:50:02Z",
+   "created": "2026-12-17T03:49:47Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "300 INTERSTATE 75 NB",
+   "cross": "EXIT 185B OFF RAMP EB/EXIT 3A OFF RAMP NB",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 2",
+   "lat": 35.012476,
+   "lon": -85.184617,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9872813",
    "sequence": "2026-12-24211",
    "type": "Assault EMS Needed",
-   "status": "Queued",
-   "status_at": "2026-12-17T03:44:09Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-17T03:44:09Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -64,8 +90,8 @@
    "id": "9872812",
    "sequence": "2026-12-24210",
    "type": "Assault EMS Needed",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T03:47:07Z",
    "created": "2026-12-17T03:43:48Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +116,8 @@
    "id": "9872809",
    "sequence": "2026-12-24207",
    "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2026-12-17T03:42:06Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-17T03:41:03Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -116,8 +142,8 @@
    "id": "9872806",
    "sequence": "2026-12-24204",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T03:48:11Z",
    "created": "2026-12-17T03:39:44Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -269,53 +295,27 @@
    "notable": false
   },
   {
-   "id": "9872789",
-   "sequence": "2026-12-24191",
-   "type": "Check For A Hazard",
-   "status": "On Scene",
-   "status_at": "2026-12-17T03:36:57Z",
-   "created": "2026-12-17T03:30:42Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1290 - 1319 HIGHWAY 27 SB",
-   "cross": "EXIT DAYTON PIKE S OFF RAMP SB/EXIT DAYTON PIKE N OFF RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 2",
-   "lat": 35.188685,
-   "lon": -85.245276,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9872779",
-   "sequence": "2026-12-24183",
+   "id": "9872777",
+   "sequence": "2026-12-24181",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-17T03:30:41Z",
-   "created": "2026-12-17T03:25:54Z",
-   "jurisdiction": "Chattanooga PD",
+   "status": "Queued",
+   "status_at": "2026-12-17T03:25:05Z",
+   "created": "2026-12-17T03:25:05Z",
+   "jurisdiction": "East Ridge FD",
    "agencies": [
-    "Chattanooga PD"
+    "East Ridge FD"
    ],
-   "agency_type": "Law",
+   "agency_type": "Fire",
    "agency_types": [
-    "Law"
+    "Fire"
    ],
-   "address": "1001 OAK ST",
-   "cross": "CENTRAL AVE/O NEAL ST",
-   "city": "CHATTANOOGA",
-   "zone": "A8",
+   "address": "1502 MCDONALD RD",
+   "cross": "RINGGOLD RD/GARNER ST",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 2",
    "priority": "PRI 1",
-   "lat": 35.042806,
-   "lon": -85.29045,
+   "lat": 34.98813,
+   "lon": -85.20508,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -347,32 +347,6 @@
    "notable": false
   },
   {
-   "id": "9872777",
-   "sequence": "2026-12-24181",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-17T03:25:05Z",
-   "created": "2026-12-17T03:25:05Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1502 MCDONALD RD",
-   "cross": "RINGGOLD RD/GARNER ST",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 2",
-   "priority": "PRI 1",
-   "lat": 34.98813,
-   "lon": -85.20508,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9872775",
    "sequence": "2026-12-24179",
    "type": "EMS CALL",
@@ -394,32 +368,6 @@
    "priority": "PRI 1",
    "lat": 34.98813,
    "lon": -85.20508,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9872770",
-   "sequence": "2026-12-24176",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": "2026-12-17T03:22:20Z",
-   "created": "2026-12-17T03:20:49Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8165 MAHAN GAP RD",
-   "cross": "LONG SAVANNAH RD/OOLTEWAH GEORGETOWN RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 4",
-   "priority": "PRI 3",
-   "lat": 35.17612,
-   "lon": -85.029452,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -472,32 +420,6 @@
    "priority": "PRI 1",
    "lat": 35.033548,
    "lon": -85.315497,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9872743",
-   "sequence": "2026-12-24153",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-17T02:56:14Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6890 - 6899 E BRAINERD RD",
-   "cross": "EXIT 3A OFF RAMP NB/EXIT 3B ON RAMP NB",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 3",
-   "lat": 35.017424,
-   "lon": -85.176618,
    "units": 1,
    "stacked": false,
    "notable": false
