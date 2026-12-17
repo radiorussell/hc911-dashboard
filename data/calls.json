@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-17T00:05:41+00:00",
+ "updated": "2026-12-17T00:10:37+00:00",
  "counts": {
-  "year": 396839,
-  "upstream_day": 1071,
+  "year": 396851,
+  "upstream_day": 0,
   "day": 1420,
   "day_basis": "midnight"
  },
- "raw_rows": 25,
+ "raw_rows": 21,
  "incidents": [
   {
    "id": "9872488",
    "sequence": "2026-12-23954",
    "type": "Auto Broken Down",
-   "status": "Queued",
-   "status_at": "2026-12-17T00:04:47Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-17T00:04:34Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -37,9 +37,9 @@
   {
    "id": "9872483",
    "sequence": "2026-12-23950",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-17T00:02:27Z",
+   "type": "Unknown Trouble",
+   "status": "Enroute",
+   "status_at": "2026-12-17T00:10:02Z",
    "created": "2026-12-17T00:02:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -53,7 +53,7 @@
    "cross": "BELLFLOWER CIR/TUNNEL BLVD",
    "city": "CHATTANOOGA",
    "zone": "C2",
-   "priority": "PRI 3",
+   "priority": "PRI 1",
    "lat": 35.02551,
    "lon": -85.249194,
    "units": 1,
@@ -64,8 +64,8 @@
    "id": "9872480",
    "sequence": "2026-12-23952",
    "type": "Harassment",
-   "status": "Queued",
-   "status_at": "2026-12-17T00:03:36Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-17T00:01:45Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -116,8 +116,8 @@
    "id": "9872464",
    "sequence": "2026-12-23935",
    "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-17T00:01:02Z",
+   "status": "Transporting",
+   "status_at": "2026-12-17T00:10:36Z",
    "created": "2026-12-16T23:47:10Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -137,32 +137,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9872462",
-   "sequence": "2026-12-23939",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-16T23:56:24Z",
-   "created": "2026-12-16T23:46:55Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "307 DERBY ST",
-   "cross": "E 5TH ST/E 4TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 3",
-   "lat": 35.036619,
-   "lon": -85.264919,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9872461",
@@ -373,58 +347,6 @@
    "notable": false
   },
   {
-   "id": "9872414",
-   "sequence": "2026-12-23902",
-   "type": "Assault Delayed",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-16T23:18:36Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4103 SUNBURY AVE",
-   "cross": "BROOKFIELD AVE/MARLBORO AVE",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 4",
-   "lat": 35.010903,
-   "lon": -85.239501,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9872415",
-   "sequence": "2026-12-23900",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-16T23:58:53Z",
-   "created": "2026-12-16T23:17:26Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1717 WHITE OAK RD",
-   "cross": "W OXFORD RD/AUBURNDALE AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.08327,
-   "lon": -85.300912,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9872410",
    "sequence": "2026-12-23896",
    "type": "Intoxicated Person",
@@ -446,32 +368,6 @@
    "priority": "PRI 2",
    "lat": 35.08327,
    "lon": -85.300912,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9872404",
-   "sequence": "2026-12-23892",
-   "type": "City Shop",
-   "status": "Enroute",
-   "status_at": "2026-12-16T23:09:50Z",
-   "created": "2026-12-16T23:09:50Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3410 AMNICOLA HWY",
-   "cross": "RIVERPORT RD/JUDD RD",
-   "city": "CHATTANOOGA",
-   "zone": "B1 A",
-   "priority": "PRI 4",
-   "lat": 35.081783,
-   "lon": -85.26321,
    "units": 1,
    "stacked": false,
    "notable": false
