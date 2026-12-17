@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-17T11:25:36+00:00",
+ "updated": "2026-12-17T11:30:40+00:00",
  "counts": {
-  "year": 397222,
-  "upstream_day": 135,
-  "day": 199,
+  "year": null,
+  "upstream_day": null,
+  "day": 202,
   "day_basis": "midnight"
  },
- "raw_rows": 11,
+ "raw_rows": 12,
  "incidents": [
+  {
+   "id": "9873156",
+   "sequence": "2026-12-24473",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-17T11:27:49Z",
+   "created": "2026-12-17T11:27:33Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "722 S GERMANTOWN RD",
+   "cross": "CATHY LN/GERMANTOWN CIR",
+   "city": "EAST RIDGE",
+   "zone": "ERPD WEST",
+   "priority": "PRI 3",
+   "lat": 35.008821,
+   "lon": -85.254538,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9873157",
+   "sequence": "2026-12-24472",
+   "type": "AFA Residential",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T11:27:28Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4705 BRENTWOOD DR",
+   "cross": "RIGHTON LN/LOCKINGTON LN",
+   "city": "CHATTANOOGA",
+   "zone": "602",
+   "priority": "PRI 1",
+   "lat": 35.078262,
+   "lon": -85.193258,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9873152",
    "sequence": "2026-12-24470",
@@ -38,8 +90,8 @@
    "id": "9873150",
    "sequence": "2026-12-24469",
    "type": "Odor Investigation",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T11:28:35Z",
    "created": "2026-12-17T11:22:46Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -56,32 +108,6 @@
    "priority": "PRI 2",
    "lat": 35.089343,
    "lon": -85.185005,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9873146",
-   "sequence": "2026-12-24466",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-17T11:23:17Z",
-   "created": "2026-12-17T11:18:15Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "17821 - 17869 INTERSTATE 24 WB",
-   "cross": "EXIT INTERSTATE 24 W OFF RAMP SB/EXIT 178 S ON RAMP WB",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 3",
-   "lat": 35.032261,
-   "lon": -85.317866,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -142,8 +168,8 @@
    "id": "9873134",
    "sequence": "2026-12-24454",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-17T11:19:57Z",
+   "status": "Transporting",
+   "status_at": "2026-12-17T11:29:18Z",
    "created": "2026-12-17T11:06:55Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -168,8 +194,8 @@
    "id": "9873129",
    "sequence": "2026-12-24450",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-17T11:17:08Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-17T11:25:41Z",
    "created": "2026-12-17T10:59:39Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
