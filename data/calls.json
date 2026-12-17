@@ -1,19 +1,123 @@
 {
- "updated": "2026-12-17T01:05:37+00:00",
+ "updated": "2026-12-17T01:10:38+00:00",
  "counts": {
-  "year": 396896,
+  "year": 396906,
   "upstream_day": 0,
-  "day": 1493,
+  "day": 1502,
   "day_basis": "midnight"
  },
  "raw_rows": 30,
  "incidents": [
   {
+   "id": "9872582",
+   "sequence": "2026-12-24036",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-17T01:10:19Z",
+   "created": "2026-12-17T01:10:02Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "490 GREENWAY VIEW DR",
+   "cross": "SKURLOCK RD/SOFIAS CIR",
+   "city": "CHATTANOOGA",
+   "zone": "C3 A",
+   "priority": "PRI 3",
+   "lat": 35.008702,
+   "lon": -85.205208,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9872575",
+   "sequence": "2026-12-24031",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-17T01:07:30Z",
+   "created": "2026-12-17T01:07:30Z",
+   "jurisdiction": "Red Bank PD",
+   "agencies": [
+    "Red Bank PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "541 SIMS DR",
+   "cross": "LEANING TREE LN/LULLWATER RD",
+   "city": "RED BANK",
+   "zone": "RED BANK 2",
+   "priority": "PRI 3",
+   "lat": 35.103318,
+   "lon": -85.309049,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9872576",
+   "sequence": "2026-12-24032",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-17T01:07:30Z",
+   "created": "2026-12-17T01:07:30Z",
+   "jurisdiction": "Red Bank FD",
+   "agencies": [
+    "Red Bank FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "541 SIMS DR",
+   "cross": "LEANING TREE LN/LULLWATER RD",
+   "city": "RED BANK",
+   "zone": "RED BANK FD 1",
+   "priority": "PRI 1",
+   "lat": 35.103318,
+   "lon": -85.309049,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9872574",
+   "sequence": "2026-12-24030",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T01:06:06Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "541 SIMS DR",
+   "cross": "LEANING TREE LN/LULLWATER RD",
+   "city": "RED BANK",
+   "zone": "MEDIC 06 RB C",
+   "priority": "PRI 1",
+   "lat": 35.103318,
+   "lon": -85.309049,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9872571",
    "sequence": "2026-12-24027",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-17T01:02:50Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-17T01:02:50Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -64,8 +168,8 @@
    "id": "9872566",
    "sequence": "2026-12-24026",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T01:08:35Z",
    "created": "2026-12-17T01:02:24Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -82,32 +186,6 @@
    "priority": "PRI 1",
    "lat": 35.035467,
    "lon": -85.282161,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9872559",
-   "sequence": "2026-12-24019",
-   "type": "Miscellaneous Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-17T01:01:00Z",
-   "created": "2026-12-17T01:00:57Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1100 HIXSON PIKE",
-   "cross": "HANOVER ST/TREMONT ST",
-   "city": "CHATTANOOGA",
-   "zone": "A4 A",
-   "priority": "PRI 4",
-   "lat": 35.068682,
-   "lon": -85.288948,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -654,84 +732,6 @@
    "priority": "PRI 3",
    "lat": 35.055324,
    "lon": -85.257279,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9872410",
-   "sequence": "2026-12-23896",
-   "type": "Intoxicated Person",
-   "status": "On Scene",
-   "status_at": "2026-12-16T23:34:55Z",
-   "created": "2026-12-16T23:13:48Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1717 WHITE OAK RD",
-   "cross": "W OXFORD RD/AUBURNDALE AVE",
-   "city": "CHATTANOOGA",
-   "zone": "A4 A",
-   "priority": "PRI 2",
-   "lat": 35.08327,
-   "lon": -85.300912,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9872372",
-   "sequence": "2026-12-23866",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-16T23:53:58Z",
-   "created": "2026-12-16T22:44:55Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3021 ALTON PARK BLVD",
-   "cross": "SHIPP AVE/W 31ST ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.019709,
-   "lon": -85.315427,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9872173",
-   "sequence": "2026-12-23726",
-   "type": "Theft",
-   "status": "On Scene",
-   "status_at": "2026-12-16T21:27:28Z",
-   "created": "2026-12-16T21:18:25Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2307 STUART ST",
-   "cross": "TAYLOR ST/WHEELER AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 4",
-   "lat": 35.071337,
-   "lon": -85.248252,
    "units": 1,
    "stacked": false,
    "notable": false
