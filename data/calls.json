@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-17T03:15:38+00:00",
+ "updated": "2026-12-17T03:20:43+00:00",
  "counts": {
-  "year": 397005,
+  "year": 397012,
   "upstream_day": 0,
-  "day": 1635,
+  "day": 1638,
   "day_basis": "midnight"
  },
  "raw_rows": 19,
  "incidents": [
+  {
+   "id": "9872767",
+   "sequence": "2026-12-24171",
+   "type": "Animal Call",
+   "status": "Queued",
+   "status_at": "2026-12-17T03:18:47Z",
+   "created": "2026-12-17T03:18:26Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "500 - 599 W MARTIN LUTHER KING BLVD",
+   "cross": "GATEWAY AVE/BOYNTON DR",
+   "city": "CHATTANOOGA",
+   "zone": "A6",
+   "priority": "PRI 4",
+   "lat": 35.048078,
+   "lon": -85.318109,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9872766",
+   "sequence": "2026-12-24170",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-17T03:18:21Z",
+   "created": "2026-12-17T03:18:17Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2000 E 23RD ST",
+   "cross": "S ORCHARD KNOB AVE/S WILLOW ST",
+   "city": "CHATTANOOGA",
+   "zone": "B6A",
+   "priority": "PRI 3",
+   "lat": 35.01856,
+   "lon": -85.28253,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9872765",
+   "sequence": "2026-12-24172",
+   "type": "Disorder Weapon Involve",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T03:18:09Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5003 - 5015 HIXSON PIKE",
+   "cross": "TRINITY LN/NORTHGATE PARK LN",
+   "city": "CHATTANOOGA",
+   "zone": "A2",
+   "priority": "PRI 1",
+   "lat": 35.133835,
+   "lon": -85.2418,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9872764",
    "sequence": "2026-12-24169",
@@ -38,8 +116,8 @@
    "id": "9872763",
    "sequence": "2026-12-24168",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-17T03:15:09Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-17T03:14:56Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -87,37 +165,11 @@
    "notable": false
   },
   {
-   "id": "9872760",
-   "sequence": "2026-12-24165",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-17T03:10:25Z",
-   "created": "2026-12-17T03:10:11Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "LARKIN AVE / WILSONIA AVE",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 3",
-   "lat": 35.032907,
-   "lon": -85.230981,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9872758",
    "sequence": "2026-12-24164",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T03:18:03Z",
    "created": "2026-12-17T03:09:19Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -347,32 +399,6 @@
    "notable": true
   },
   {
-   "id": "9872666",
-   "sequence": "2026-12-24094",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-17T02:30:53Z",
-   "created": "2026-12-17T01:54:43Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7014 SHALLOWFORD RD",
-   "cross": "CENTER ST/SHALLOWFORD VILLAGE DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.043087,
-   "lon": -85.15911,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9872615",
    "sequence": "2026-12-24062",
    "type": "MVC No Injuries",
@@ -394,32 +420,6 @@
    "priority": "PRI 3",
    "lat": 35.093292,
    "lon": -85.253499,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9872588",
-   "sequence": "2026-12-24041",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-17T02:22:49Z",
-   "created": "2026-12-17T01:16:06Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "297 ALEXIAN WAY",
-   "cross": "OHIO AVE/SIGNAL POINT RD",
-   "city": "SIGNAL MOUNTAIN",
-   "zone": "MEDIC 08 SM G",
-   "priority": "PRI 1",
-   "lat": 35.124174,
-   "lon": -85.364021,
    "units": 1,
    "stacked": false,
    "notable": false
