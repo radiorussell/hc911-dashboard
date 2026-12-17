@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-17T23:15:43+00:00",
+ "updated": "2026-12-17T23:20:37+00:00",
  "counts": {
   "year": 397949,
   "upstream_day": 861,
-  "day": 1232,
+  "day": 1238,
   "day_basis": "midnight"
  },
  "raw_rows": 30,
  "incidents": [
+  {
+   "id": "9874567",
+   "sequence": "2026-12-25509",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-17T23:20:23Z",
+   "created": "2026-12-17T23:20:14Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4963 SWAN RD",
+   "cross": "UPSHAW DR/IRVIN RD",
+   "city": "CHATTANOOGA",
+   "zone": "C5",
+   "priority": "PRI 3",
+   "lat": 35.092008,
+   "lon": -85.175332,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9874562",
+   "sequence": "2026-12-25508",
+   "type": "Supplemental Reports",
+   "status": "Queued",
+   "status_at": "2026-12-17T23:19:51Z",
+   "created": "2026-12-17T23:18:00Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2413 QUEENS LACE TRL",
+   "cross": "No Cross Street/MIN TOM DR",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 4",
+   "lat": 35.042309,
+   "lon": -85.142244,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9874558",
+   "sequence": "2026-12-25504",
+   "type": "Burglary",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T23:15:59Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "214 E MASTERS RD",
+   "cross": "MASTERS RD/MASTERS CT",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 4",
+   "lat": 35.156709,
+   "lon": -85.210558,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9874557",
    "sequence": "2026-12-25503",
@@ -64,8 +142,8 @@
    "id": "9874554",
    "sequence": "2026-12-25501",
    "type": "MVC Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-17T23:14:37Z",
+   "status": "On Scene",
+   "status_at": "2026-12-17T23:19:19Z",
    "created": "2026-12-17T23:13:37Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +194,8 @@
    "id": "9874549",
    "sequence": "2026-12-25494",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-17T23:11:51Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-17T23:11:39Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -321,32 +399,6 @@
    "notable": false
   },
   {
-   "id": "9874531",
-   "sequence": "2026-12-25480",
-   "type": "Backup Fire Unit",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-17T23:00:03Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "312 MCBRIEN RD",
-   "cross": "LYNNLAND TER/N TERRACE",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 2",
-   "lat": 35.005801,
-   "lon": -85.223461,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9874528",
    "sequence": "2026-12-25476",
    "type": "EMS CALL",
@@ -477,35 +529,9 @@
    "notable": false
   },
   {
-   "id": "9874517",
-   "sequence": "2026-12-25467",
-   "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-17T22:49:28Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "900 AIRPORT RD",
-   "cross": "HANCOCK RD/APPROACH PATH",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 2",
-   "lat": 35.029426,
-   "lon": -85.194265,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9874505",
    "sequence": "2026-12-25459",
-   "type": "MVC Unknown Injuries",
+   "type": "MVC No Injuries",
    "status": "On Scene",
    "status_at": "2026-12-17T22:49:39Z",
    "created": "2026-12-17T22:45:28Z",
@@ -521,7 +547,7 @@
    "cross": "COMMONS BLVD/SHALLOWFORD RD",
    "city": "CHATTANOOGA",
    "zone": "C7",
-   "priority": "PRI 1",
+   "priority": "PRI 3",
    "lat": 35.039243,
    "lon": -85.151301,
    "units": 1,
@@ -611,7 +637,7 @@
    "sequence": "2026-12-25435",
    "type": "MVC Delayed",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-17T23:16:46Z",
    "created": "2026-12-17T22:21:40Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -628,32 +654,6 @@
    "priority": "PRI 4",
    "lat": 35.20585,
    "lon": -85.074699,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9874474",
-   "sequence": "2026-12-25429",
-   "type": "Supplemental Reports",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-17T22:18:21Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1795 UNION AVE",
-   "cross": "S HICKORY ST/S HAWTHORNE ST",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 4",
-   "lat": 35.033133,
-   "lon": -85.277942,
    "units": 1,
    "stacked": false,
    "notable": false
