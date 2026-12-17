@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-17T13:35:39+00:00",
+ "updated": "2026-12-17T13:40:38+00:00",
  "counts": {
   "year": 397332,
   "upstream_day": 245,
-  "day": 351,
+  "day": 355,
   "day_basis": "midnight"
  },
- "raw_rows": 30,
+ "raw_rows": 28,
  "incidents": [
   {
-   "id": "9873355",
-   "sequence": "2026-12-24622",
-   "type": "AFA Commercial",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-17T13:31:49Z",
+   "id": "9873359",
+   "sequence": "2026-12-24626",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-17T13:38:57Z",
+   "created": "2026-12-17T13:38:57Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
     "Chattanooga FD"
@@ -23,13 +23,39 @@
    "agency_types": [
     "Fire"
    ],
-   "address": "727 E 11TH ST",
-   "cross": "BALDWIN ST/PEEPLES ST",
+   "address": "4922 BRAINERD RD",
+   "cross": "CLUB DR/S LOVELL AVE",
    "city": "CHATTANOOGA",
-   "zone": "203",
+   "zone": "1302 A",
+   "priority": "PRI 2",
+   "lat": 35.012131,
+   "lon": -85.227565,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9873358",
+   "sequence": "2026-12-24625",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T13:38:14Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "4922 BRAINERD RD",
+   "cross": "CLUB DR/S LOVELL AVE",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 11 CH",
    "priority": "PRI 1",
-   "lat": 35.040477,
-   "lon": -85.299892,
+   "lat": 35.012131,
+   "lon": -85.227565,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +90,8 @@
    "id": "9873353",
    "sequence": "2026-12-24620",
    "type": "Gas Leak",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T13:35:55Z",
    "created": "2026-12-17T13:29:47Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -217,32 +243,6 @@
    "notable": false
   },
   {
-   "id": "9873331",
-   "sequence": "2026-12-24605",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-17T13:27:04Z",
-   "created": "2026-12-17T13:19:04Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7310 STANDIFER GAP RD",
-   "cross": "LEE HWY/COURAGE WAY",
-   "city": "CHATTANOOGA",
-   "zone": "802 A",
-   "priority": "PRI 1",
-   "lat": 35.051663,
-   "lon": -85.148513,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9873327",
    "sequence": "2026-12-24603",
    "type": "EMS CALL",
@@ -350,8 +350,8 @@
    "id": "9873319",
    "sequence": "2026-12-24597",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-17T13:14:53Z",
+   "status": "Enroute",
+   "status_at": "2026-12-17T13:38:28Z",
    "created": "2026-12-17T13:14:53Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -480,8 +480,8 @@
    "id": "9873289",
    "sequence": "2026-12-24577",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-17T13:27:05Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-17T13:35:43Z",
    "created": "2026-12-17T12:57:52Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -498,32 +498,6 @@
    "priority": "PRI 1",
    "lat": 35.040477,
    "lon": -85.299892,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9873282",
-   "sequence": "2026-12-24572",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-17T12:55:44Z",
-   "created": "2026-12-17T12:48:15Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5238 HIGHWAY 153",
-   "cross": "HAMILL RD/NORTHGATE MALL DR",
-   "city": "CHATTANOOGA",
-   "zone": "A2",
-   "priority": "PRI 3",
-   "lat": 35.12493,
-   "lon": -85.240088,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -654,32 +628,6 @@
    "priority": "PRI 1",
    "lat": 35.033546,
    "lon": -85.058548,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9873211",
-   "sequence": "2026-12-24516",
-   "type": "Pedestrian Struck",
-   "status": "At Hospital",
-   "status_at": "2026-12-17T12:43:07Z",
-   "created": "2026-12-17T12:02:41Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1 - 9 EXIT HIXSON PIKE N OFF RAMP NB",
-   "cross": "HIGHWAY 153/HIXSON PIKE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.129545,
-   "lon": -85.243576,
    "units": 1,
    "stacked": false,
    "notable": false
