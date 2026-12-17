@@ -1,19 +1,123 @@
 {
- "updated": "2026-12-17T06:20:41+00:00",
+ "updated": "2026-12-17T06:25:40+00:00",
  "counts": {
   "year": 397123,
   "upstream_day": 36,
-  "day": 44,
+  "day": 53,
   "day_basis": "midnight"
  },
- "raw_rows": 16,
+ "raw_rows": 19,
  "incidents": [
+  {
+   "id": "9872956",
+   "sequence": "2026-12-24324",
+   "type": "Noise Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-17T06:24:17Z",
+   "created": "2026-12-17T06:23:59Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7025 DELLRIDGE PL",
+   "cross": "VANCE RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 3",
+   "lat": 35.025459,
+   "lon": -85.182689,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9872955",
+   "sequence": "2026-12-24323",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-17T06:23:10Z",
+   "created": "2026-12-17T06:23:10Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "11306 BLAIR RD",
+   "cross": "PARKERSON RD/TRANQUIL TRL",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 3 HC C",
+   "priority": "PRI 2",
+   "lat": 35.037091,
+   "lon": -85.004092,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9872953",
+   "sequence": "2026-12-24322",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T06:22:31Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "11306 BLAIR RD",
+   "cross": "PARKERSON RD/TRANQUIL TRL",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 05 HC C",
+   "priority": "PRI 1",
+   "lat": 35.037091,
+   "lon": -85.004092,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9872951",
+   "sequence": "2026-12-24319",
+   "type": "Unknown 911",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T06:21:57Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2000 E 23RD ST",
+   "cross": "S ORCHARD KNOB AVE/S WILLOW ST",
+   "city": "CHATTANOOGA",
+   "zone": "B6A",
+   "priority": "PRI 3",
+   "lat": 35.018553,
+   "lon": -85.282525,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9872945",
    "sequence": "2026-12-24315",
    "type": "Harassment",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-17T06:20:53Z",
    "created": "2026-12-17T06:13:17Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -49,13 +153,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "708 BARLOW WAY",
-   "cross": "BELVOIR CIR/No Cross Street",
+   "address": "7 BELVOIR CIR",
+   "cross": "BELVOIR AVE/BARLOW WAY",
    "city": "EAST RIDGE",
    "zone": "ERPD WEST",
    "priority": "PRI 3",
-   "lat": 35.006092,
-   "lon": -85.245549,
+   "lat": 35.006443,
+   "lon": -85.245994,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -80,32 +184,6 @@
    "city": "SIGNAL MOUNTAIN",
    "zone": "SIGNAL MOUNTAIN 1",
    "priority": "PRI 2",
-   "lat": 35.151548,
-   "lon": -85.327245,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9872936",
-   "sequence": "2026-12-24311",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-17T06:14:20Z",
-   "created": "2026-12-17T06:06:48Z",
-   "jurisdiction": "Signal Mountain FD",
-   "agencies": [
-    "Signal Mountain FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "908 MURRELL RD",
-   "cross": "SKYLINE PARK DR/AUTUMN WAY LN",
-   "city": "SIGNAL MOUNTAIN",
-   "zone": "SIGNAL MOUNTAIN FD 1",
-   "priority": "PRI 1",
    "lat": 35.151548,
    "lon": -85.327245,
    "units": 1,
