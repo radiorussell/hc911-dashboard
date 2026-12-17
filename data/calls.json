@@ -1,20 +1,72 @@
 {
- "updated": "2026-12-17T10:55:37+00:00",
+ "updated": "2026-12-17T11:00:38+00:00",
  "counts": {
-  "year": 397207,
-  "upstream_day": 120,
-  "day": 171,
+  "year": null,
+  "upstream_day": null,
+  "day": 180,
   "day_basis": "midnight"
  },
- "raw_rows": 6,
+ "raw_rows": 10,
  "incidents": [
   {
-   "id": "9873119",
-   "sequence": "2026-12-24442",
-   "type": "Unknown 911",
+   "id": "9873132",
+   "sequence": "2026-12-24451",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-17T10:52:33Z",
-   "created": "2026-12-17T10:52:21Z",
+   "status_at": "2026-12-17T11:00:23Z",
+   "created": "2026-12-17T11:00:23Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5505 BRAINERD RD",
+   "cross": "SPRING CREEK RD/EASTGATE LOOP",
+   "city": "CHATTANOOGA",
+   "zone": "1302 A",
+   "priority": "PRI 3",
+   "lat": 35.010725,
+   "lon": -85.219474,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9873129",
+   "sequence": "2026-12-24450",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-17T11:00:23Z",
+   "created": "2026-12-17T10:59:39Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5505 BRAINERD RD",
+   "cross": "SPRING CREEK RD/EASTGATE LOOP",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 11 CH",
+   "priority": "PRI 1",
+   "lat": 35.010725,
+   "lon": -85.219474,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9873127",
+   "sequence": "2026-12-24446",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-17T10:59:17Z",
+   "created": "2026-12-17T10:58:47Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +75,65 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1 - 9 EXIT W M L KING BLVD W ON RAMP NB",
-   "cross": "EXIT W M L KING BLVD OFF RAMP NB/EXIT W 4TH ST ON RAMP NB",
+   "address": "4513 N ACCESS RD",
+   "cross": "EXIT N ACCESS RD OFF RAMP NB/PINNACLE LN",
    "city": "CHATTANOOGA",
-   "zone": "A9",
+   "zone": "A3 B",
    "priority": "PRI 3",
-   "lat": 35.046041,
-   "lon": -85.312567,
+   "lat": 35.110692,
+   "lon": -85.245406,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9873128",
+   "sequence": "2026-12-24447",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T10:58:38Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3725 JENKINS RD",
+   "cross": "STANDIFER GAP RD/XPRESS DR",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.05508,
+   "lon": -85.127884,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9873126",
+   "sequence": "2026-12-24445",
+   "type": "AFA Residential",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T10:57:59Z",
+   "jurisdiction": "Soddy Daisy FD",
+   "agencies": [
+    "Soddy Daisy FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "724 ASHBROOK DR",
+   "cross": "BROOKHILL DR/FOREST HILL DR",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY FD 3",
+   "priority": "PRI 1",
+   "lat": 35.215552,
+   "lon": -85.189666,
    "units": 1,
    "stacked": false,
    "notable": false
