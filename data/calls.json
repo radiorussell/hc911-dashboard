@@ -1,13 +1,143 @@
 {
- "updated": "2026-12-17T22:55:57+00:00",
+ "updated": "2026-12-17T23:00:42+00:00",
  "counts": {
   "year": 397930,
   "upstream_day": 842,
-  "day": 1201,
+  "day": 1209,
   "day_basis": "midnight"
  },
- "raw_rows": 22,
+ "raw_rows": 24,
  "incidents": [
+  {
+   "id": "9874531",
+   "sequence": "2026-12-25480",
+   "type": "Backup Fire Unit",
+   "status": "Queued",
+   "status_at": "2026-12-17T23:00:03Z",
+   "created": "2026-12-17T23:00:03Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "312 MCBRIEN RD",
+   "cross": "LYNNLAND TER/N TERRACE",
+   "city": "CHATTANOOGA",
+   "zone": "C3 A",
+   "priority": "PRI 2",
+   "lat": 35.005801,
+   "lon": -85.223461,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9874528",
+   "sequence": "2026-12-25476",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-17T22:56:59Z",
+   "created": "2026-12-17T22:56:59Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "3309 RONDABOO DR",
+   "cross": "BROWNS FERRY RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "301",
+   "priority": "PRI 1",
+   "lat": 35.042495,
+   "lon": -85.35786,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9874527",
+   "sequence": "2026-12-25475",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T22:56:59Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3309 RONDABOO DR",
+   "cross": "BROWNS FERRY RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "A13 A",
+   "priority": "PRI 3",
+   "lat": 35.042495,
+   "lon": -85.35786,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9874525",
+   "sequence": "2026-12-25477",
+   "type": "Smoke Investigation",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T22:56:58Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "312 MCBRIEN RD",
+   "cross": "LYNNLAND TER/N TERRACE",
+   "city": "CHATTANOOGA",
+   "zone": "1302 A",
+   "priority": "PRI 1",
+   "lat": 35.005801,
+   "lon": -85.223461,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9874524",
+   "sequence": "2026-12-25474",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-17T22:56:40Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "3309 RONDABOO DR",
+   "cross": "BROWNS FERRY RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 10 CH A",
+   "priority": "PRI 1",
+   "lat": 35.042495,
+   "lon": -85.35786,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9874522",
    "sequence": "2026-12-25472",
@@ -87,32 +217,6 @@
    "notable": false
   },
   {
-   "id": "9874513",
-   "sequence": "2026-12-25465",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-17T22:46:47Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2288 GUNBARREL RD",
-   "cross": "COMMONS BLVD/SHALLOWFORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.039357,
-   "lon": -85.148665,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9874514",
    "sequence": "2026-12-25466",
    "type": "MVC Injuries",
@@ -139,6 +243,32 @@
    "notable": true
   },
   {
+   "id": "9874513",
+   "sequence": "2026-12-25465",
+   "type": "MVC Injuries",
+   "status": "On Scene",
+   "status_at": "2026-12-17T22:59:15Z",
+   "created": "2026-12-17T22:46:47Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2288 GUNBARREL RD",
+   "cross": "COMMONS BLVD/SHALLOWFORD RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.039357,
+   "lon": -85.148665,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
    "id": "9874505",
    "sequence": "2026-12-25459",
    "type": "MVC Unknown Injuries",
@@ -153,42 +283,16 @@
    "agency_types": [
     "Law"
    ],
-   "address": "2200 - 2299 GUNBARREL RD",
+   "address": "2277 GUNBARREL RD",
    "cross": "COMMONS BLVD/SHALLOWFORD RD",
    "city": "CHATTANOOGA",
    "zone": "C7",
    "priority": "PRI 1",
-   "lat": 35.036953,
-   "lon": -85.151819,
+   "lat": 35.039243,
+   "lon": -85.151301,
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9874500",
-   "sequence": "2026-12-25454",
-   "type": "Assault EMS Needed",
-   "status": "On Scene",
-   "status_at": "2026-12-17T22:49:17Z",
-   "created": "2026-12-17T22:37:25Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6231 PERIMETER DR",
-   "cross": "LEE HWY/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.02992,
-   "lon": -85.18408,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9874501",
@@ -217,30 +321,30 @@
    "notable": true
   },
   {
-   "id": "9874496",
-   "sequence": "2026-12-25450",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-17T22:32:07Z",
-   "created": "2026-12-17T22:32:07Z",
-   "jurisdiction": "Chattanooga FD",
+   "id": "9874500",
+   "sequence": "2026-12-25454",
+   "type": "Assault EMS Needed",
+   "status": "On Scene",
+   "status_at": "2026-12-17T22:49:17Z",
+   "created": "2026-12-17T22:37:25Z",
+   "jurisdiction": "Hamilton Co EMS",
    "agencies": [
-    "Chattanooga FD"
+    "Hamilton Co EMS"
    ],
-   "agency_type": "Fire",
+   "agency_type": "EMS",
    "agency_types": [
-    "Fire"
+    "EMS"
    ],
-   "address": "5798 HIXSON HOME PL",
-   "cross": "OLD HIXSON PIKE/No Cross Street",
+   "address": "6231 PERIMETER DR",
+   "cross": "LEE HWY/No Cross Street",
    "city": "CHATTANOOGA",
-   "zone": "1102",
+   "zone": "MEDIC 07 CH A",
    "priority": "PRI 1",
-   "lat": 35.152001,
-   "lon": -85.226459,
+   "lat": 35.02992,
+   "lon": -85.18408,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9874493",
@@ -272,8 +376,8 @@
    "id": "9874491",
    "sequence": "2026-12-25449",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-17T22:46:03Z",
+   "status": "Transporting",
+   "status_at": "2026-12-17T22:59:23Z",
    "created": "2026-12-17T22:31:03Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -420,58 +524,6 @@
    "priority": "PRI 1",
    "lat": 35.152001,
    "lon": -85.226459,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9874463",
-   "sequence": "2026-12-25418",
-   "type": "MVC Delayed",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-17T22:06:50Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5256 HIGHWAY 153",
-   "cross": "HAMILL RD/NORTHGATE MALL DR",
-   "city": "CHATTANOOGA",
-   "zone": "A2",
-   "priority": "PRI 4",
-   "lat": 35.126395,
-   "lon": -85.240755,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9874441",
-   "sequence": "2026-12-25400",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-17T22:42:00Z",
-   "created": "2026-12-17T21:52:35Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6017 OOLTEWAH GEORGETOWN RD",
-   "cross": "BRADMORE LN/LAWFORD WAY",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.084496,
-   "lon": -85.058251,
    "units": 1,
    "stacked": false,
    "notable": false
