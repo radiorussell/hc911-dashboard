@@ -1,20 +1,72 @@
 {
- "updated": "2026-12-18T04:10:40+00:00",
+ "updated": "2026-12-18T04:15:39+00:00",
  "counts": {
-  "year": 398189,
-  "upstream_day": 0,
-  "day": 1533,
+  "year": null,
+  "upstream_day": null,
+  "day": 1537,
   "day_basis": "midnight"
  },
  "raw_rows": 21,
  "incidents": [
   {
-   "id": "9874955",
-   "sequence": "2026-12-25804",
-   "type": "Harassment",
+   "id": "9874960",
+   "sequence": "2026-12-25806",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-18T04:10:18Z",
-   "created": "2026-12-18T04:10:18Z",
+   "status_at": "2026-12-18T04:14:12Z",
+   "created": "2026-12-18T04:14:12Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "3231 6TH AVE",
+   "cross": "E 32ND ST/E 34TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "902",
+   "priority": "PRI 2",
+   "lat": 35.004099,
+   "lon": -85.284815,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9874959",
+   "sequence": "2026-12-25805",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-18T04:13:58Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "3231 6TH AVE",
+   "cross": "E 32ND ST/E 34TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.004099,
+   "lon": -85.284815,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9874958",
+   "sequence": "2026-12-25808",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-18T04:14:29Z",
+   "created": "2026-12-18T04:13:57Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +75,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1020 W 37TH ST",
-   "cross": "PIROLA ST/CHARGER DR",
+   "address": "900 LATTA ST",
+   "cross": "RIVER TERMINAL RD/BELLE ARBOR AVE",
    "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 4",
-   "lat": 35.010456,
-   "lon": -85.32141,
+   "zone": "B2",
+   "priority": "PRI 3",
+   "lat": 35.071159,
+   "lon": -85.269766,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +90,8 @@
    "id": "9874953",
    "sequence": "2026-12-25803",
    "type": "AFA Residential",
-   "status": "Queued",
-   "status_at": "2026-12-18T04:10:05Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-18T04:09:40Z",
    "jurisdiction": "Dallas Bay VFD",
    "agencies": [
@@ -165,37 +217,11 @@
    "notable": true
   },
   {
-   "id": "9874946",
-   "sequence": "2026-12-25796",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-18T04:00:17Z",
-   "created": "2026-12-18T03:57:18Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5465 HIGHWAY 58",
-   "cross": "HICKORY VALLEY RD/JEWELL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 03 HC B",
-   "priority": "PRI 2",
-   "lat": 35.107025,
-   "lon": -85.157883,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9874925",
    "sequence": "2026-12-25785",
    "type": "Theft",
-   "status": "Queued",
-   "status_at": "2026-12-18T03:37:30Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-18T03:37:30Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -264,32 +290,6 @@
    "priority": "PRI 3",
    "lat": 35.029927,
    "lon": -85.184085,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9874880",
-   "sequence": "2026-12-25750",
-   "type": "MVC Delayed",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-18T02:51:01Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "ADDI LN / GOODWIN RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 4",
-   "lat": 35.027618,
-   "lon": -85.148564,
    "units": 1,
    "stacked": false,
    "notable": false
