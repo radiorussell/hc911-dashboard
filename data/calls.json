@@ -1,19 +1,123 @@
 {
- "updated": "2026-12-18T12:55:42+00:00",
+ "updated": "2026-12-18T13:00:45+00:00",
  "counts": {
   "year": 398408,
   "upstream_day": 179,
-  "day": 244,
+  "day": 251,
   "day_basis": "midnight"
  },
- "raw_rows": 17,
+ "raw_rows": 16,
  "incidents": [
+  {
+   "id": "9875326",
+   "sequence": "2026-12-26096",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-18T13:00:04Z",
+   "created": "2026-12-18T12:59:34Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1 - 9 EXIT 185A OFF RAMP EB",
+   "cross": "EXIT 185B OFF RAMP EB/INTERSTATE 75 SB",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 3",
+   "lat": 35.004129,
+   "lon": -85.218901,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9875327",
+   "sequence": "2026-12-26094",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-18T12:58:44Z",
+   "created": "2026-12-18T12:58:44Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1024 RYAN RIDGE RD",
+   "cross": "NATURE TRL/SIR CARLOS DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 6",
+   "priority": "PRI 3",
+   "lat": 35.320772,
+   "lon": -85.114225,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9875328",
+   "sequence": "2026-12-26095",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-18T12:58:44Z",
+   "jurisdiction": "Sale Creek VFD",
+   "agencies": [
+    "Sale Creek VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1024 RYAN RIDGE RD",
+   "cross": "NATURE TRL/SIR CARLOS DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "SALE CREEK FD",
+   "priority": "PRI 2",
+   "lat": 35.320772,
+   "lon": -85.114225,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9875324",
+   "sequence": "2026-12-26093",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-18T12:58:10Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1024 RYAN RIDGE RD",
+   "cross": "NATURE TRL/SIR CARLOS DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 02 HC A",
+   "priority": "PRI 1",
+   "lat": 35.320772,
+   "lon": -85.114225,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9875318",
    "sequence": "2026-12-26089",
    "type": "AFA Commercial",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-18T13:00:28Z",
    "created": "2026-12-18T12:54:10Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -37,7 +141,7 @@
   {
    "id": "9875317",
    "sequence": "2026-12-26088",
-   "type": "Residential Fire",
+   "type": "AFA Residential",
    "status": "Queued",
    "status_at": "2026-12-18T12:53:18Z",
    "created": "2026-12-18T12:53:18Z",
@@ -53,43 +157,17 @@
    "cross": "No Cross Street/BROCK RD",
    "city": "HAMILTON COUNTY",
    "zone": "EAST 2 A",
-   "priority": "PRI 2",
+   "priority": "PRI 3",
    "lat": 35.046197,
    "lon": -85.122702,
    "units": 1,
    "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9875316",
-   "sequence": "2026-12-26087",
-   "type": "Commercial Bldg Fire",
-   "status": "Queued",
-   "status_at": "2026-12-18T12:53:05Z",
-   "created": "2026-12-18T12:53:05Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8218 TYNE RIDGE RD",
-   "cross": "No Cross Street/BROCK RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 2 A",
-   "priority": "PRI 1",
-   "lat": 35.046197,
-   "lon": -85.122702,
-   "units": 1,
-   "stacked": false,
-   "notable": true
+   "notable": false
   },
   {
    "id": "9875314",
    "sequence": "2026-12-26086",
-   "type": "Residential Fire",
+   "type": "AFA Residential",
    "status": "Enroute",
    "status_at": null,
    "created": "2026-12-18T12:52:15Z",
@@ -110,7 +188,7 @@
    "lon": -85.122702,
    "units": 1,
    "stacked": false,
-   "notable": true
+   "notable": false
   },
   {
    "id": "9875303",
@@ -217,84 +295,6 @@
    "notable": false
   },
   {
-   "id": "9875265",
-   "sequence": "2026-12-26056",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-18T12:39:49Z",
-   "created": "2026-12-18T11:52:43Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5706 JANA LN",
-   "cross": "No Cross Street/FOREST RIDGE DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.158802,
-   "lon": -85.257749,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9875258",
-   "sequence": "2026-12-26050",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-18T11:53:06Z",
-   "created": "2026-12-18T11:47:11Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "11600 - 12107 HIGHWAY 111 NB",
-   "cross": "EXIT BACK VALLEY RD ON RAMP NB/EXIT JONES GAP RD OFF RAMP NB",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 12",
-   "priority": "PRI 3",
-   "lat": 35.304892,
-   "lon": -85.163073,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9875248",
-   "sequence": "2026-12-26041",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-18T12:28:02Z",
-   "created": "2026-12-18T11:37:07Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6050 SHALLOWFORD RD",
-   "cross": "STEIN DR/OLAN MILLS DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.052355,
-   "lon": -85.186172,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9875237",
    "sequence": "2026-12-26030",
    "type": "Traffic Control",
@@ -345,32 +345,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9875214",
-   "sequence": "2026-12-26010",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-18T11:19:51Z",
-   "created": "2026-12-18T11:08:01Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "90 HUNT AVE",
-   "cross": "HAZELWOOD AVE/VISTON AVE",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 1",
-   "lat": 35.008389,
-   "lon": -85.222125,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9874669",
