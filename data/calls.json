@@ -1,35 +1,61 @@
 {
- "updated": "2026-12-18T17:05:47+00:00",
+ "updated": "2026-12-18T17:10:42+00:00",
  "counts": {
   "year": 398672,
   "upstream_day": 443,
-  "day": 591,
+  "day": 593,
   "day_basis": "midnight"
  },
- "raw_rows": 38,
+ "raw_rows": 36,
  "incidents": [
   {
-   "id": "9875814",
-   "sequence": "2026-12-26435",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-18T17:03:59Z",
-   "created": "2026-12-18T17:03:52Z",
-   "jurisdiction": "Chattanooga PD",
+   "id": "9875817",
+   "sequence": "2026-12-26438",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-18T17:05:56Z",
+   "jurisdiction": "Dallas Bay VFD",
    "agencies": [
-    "Chattanooga PD"
+    "Dallas Bay VFD"
    ],
-   "agency_type": "Law",
+   "agency_type": "Fire",
    "agency_types": [
-    "Law"
+    "Fire"
    ],
-   "address": "2220 HAMILTON PLACE BLVD",
-   "cross": "BAMS DR/PINE GROVE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 3",
-   "lat": 35.040256,
-   "lon": -85.15372,
+   "address": "5823 SUNSET CANYON DR",
+   "cross": "No Cross Street/DEER VALLEY DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "DALLAS BAY FD 3",
+   "priority": "PRI 2",
+   "lat": 35.188318,
+   "lon": -85.267775,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9875816",
+   "sequence": "2026-12-26437",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-18T17:05:14Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5823 SUNSET CANYON DR",
+   "cross": "No Cross Street/DEER VALLEY DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 04 HC B",
+   "priority": "PRI 1",
+   "lat": 35.188318,
+   "lon": -85.267775,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +64,8 @@
    "id": "9875813",
    "sequence": "2026-12-26436",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-18T17:04:36Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-18T17:03:18Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -454,8 +480,8 @@
    "id": "9875759",
    "sequence": "2026-12-26403",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-18T16:47:01Z",
+   "status": "Transporting",
+   "status_at": "2026-12-18T17:10:05Z",
    "created": "2026-12-18T16:33:09Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -685,32 +711,6 @@
    "notable": false
   },
   {
-   "id": "9875682",
-   "sequence": "2026-12-26357",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-18T16:04:00Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "975 E 3RD ST",
-   "cross": "HAMPTON ST/WIEHL ST",
-   "city": "CHATTANOOGA",
-   "zone": "A8",
-   "priority": "PRI 3",
-   "lat": 35.048719,
-   "lon": -85.290431,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9875674",
    "sequence": "2026-12-26349",
    "type": "MVC No Injuries",
@@ -732,32 +732,6 @@
    "priority": "PRI 3",
    "lat": 35.047332,
    "lon": -85.313128,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9875657",
-   "sequence": "2026-12-26336",
-   "type": "Traffic Control",
-   "status": "On Scene",
-   "status_at": "2026-12-18T15:54:45Z",
-   "created": "2026-12-18T15:50:52Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5100 OOLTEWAH RINGGOLD RD",
-   "cross": "APISON PIKE/DAVID SMITH LN",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 4",
-   "lat": 35.063196,
-   "lon": -85.06418,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -787,32 +761,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9875615",
-   "sequence": "2026-12-26309",
-   "type": "Harrassing Threats",
-   "status": "On Scene",
-   "status_at": "2026-12-18T16:58:47Z",
-   "created": "2026-12-18T15:35:31Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6900 TY HI DR",
-   "cross": "GRANDA DR/TYNER RD",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.059215,
-   "lon": -85.152147,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9875607",
