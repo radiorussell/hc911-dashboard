@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-18T12:00:43+00:00",
+ "updated": "2026-12-18T12:05:41+00:00",
  "counts": {
-  "year": 398384,
-  "upstream_day": 155,
-  "day": 213,
+  "year": 398390,
+  "upstream_day": 161,
+  "day": 217,
   "day_basis": "midnight"
  },
- "raw_rows": 21,
+ "raw_rows": 20,
  "incidents": [
+  {
+   "id": "9875276",
+   "sequence": "2026-12-26062",
+   "type": "MVC Delayed",
+   "status": "Queued",
+   "status_at": "2026-12-18T12:05:20Z",
+   "created": "2026-12-18T12:05:20Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4320 BENNETT RD",
+   "cross": "MYRTLE AVE/TOMBRAS AVE",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 4",
+   "lat": 34.988065,
+   "lon": -85.245341,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9875266",
    "sequence": "2026-12-26057",
@@ -38,8 +64,8 @@
    "id": "9875267",
    "sequence": "2026-12-26058",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-18T12:04:14Z",
    "created": "2026-12-18T11:53:16Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -64,8 +90,8 @@
    "id": "9875265",
    "sequence": "2026-12-26056",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-18T12:04:58Z",
    "created": "2026-12-18T11:52:43Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -87,35 +113,9 @@
    "notable": false
   },
   {
-   "id": "9875264",
-   "sequence": "2026-12-26055",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-18T11:58:43Z",
-   "created": "2026-12-18T11:50:11Z",
-   "jurisdiction": "Soddy Daisy FD",
-   "agencies": [
-    "Soddy Daisy FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "11600 - 12107 HIGHWAY 111 NB",
-   "cross": "EXIT BACK VALLEY RD ON RAMP NB/EXIT JONES GAP RD OFF RAMP NB",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY FD 2",
-   "priority": "PRI 1",
-   "lat": 35.304892,
-   "lon": -85.163073,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9875258",
    "sequence": "2026-12-26050",
-   "type": "MVC Injuries",
+   "type": "MVC No Injuries",
    "status": "On Scene",
    "status_at": "2026-12-18T11:53:06Z",
    "created": "2026-12-18T11:47:11Z",
@@ -131,12 +131,12 @@
    "cross": "EXIT BACK VALLEY RD ON RAMP NB/EXIT JONES GAP RD OFF RAMP NB",
    "city": "SODDY DAISY",
    "zone": "SODDY DAISY 12",
-   "priority": "PRI 1",
+   "priority": "PRI 3",
    "lat": 35.304892,
    "lon": -85.163073,
    "units": 1,
    "stacked": false,
-   "notable": true
+   "notable": false
   },
   {
    "id": "9875251",
@@ -183,32 +183,6 @@
    "cross": "STEIN DR/OLAN MILLS DR",
    "city": "CHATTANOOGA",
    "zone": "C6",
-   "priority": "PRI 1",
-   "lat": 35.052355,
-   "lon": -85.186172,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9875250",
-   "sequence": "2026-12-26043",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-18T11:44:25Z",
-   "created": "2026-12-18T11:37:47Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6050 SHALLOWFORD RD",
-   "cross": "STEIN DR/OLAN MILLS DR",
-   "city": "CHATTANOOGA",
-   "zone": "801 A",
    "priority": "PRI 1",
    "lat": 35.052355,
    "lon": -85.186172,
