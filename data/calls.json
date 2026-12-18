@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-18T15:41:38+00:00",
+ "updated": "2026-12-18T15:45:41+00:00",
  "counts": {
-  "year": 398579,
-  "upstream_day": 350,
-  "day": 475,
+  "year": 398590,
+  "upstream_day": 361,
+  "day": 478,
   "day_basis": "midnight"
  },
  "raw_rows": 37,
  "incidents": [
   {
+   "id": "9875638",
+   "sequence": "2026-12-26323",
+   "type": "AFA Residential",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-18T15:44:36Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "709 CREEK DR",
+   "cross": "MOUNTAIN CREEK RD/CREEK OVERLOOK",
+   "city": "CHATTANOOGA",
+   "zone": "1702",
+   "priority": "PRI 1",
+   "lat": 35.134684,
+   "lon": -85.302513,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9875624",
    "sequence": "2026-12-26320",
    "type": "Assault PD Only",
-   "status": "Queued",
-   "status_at": "2026-12-18T15:41:04Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-18T15:40:16Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -87,32 +113,6 @@
    "notable": false
   },
   {
-   "id": "9875622",
-   "sequence": "2026-12-26314",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-18T15:37:18Z",
-   "jurisdiction": "Dallas Bay VFD",
-   "agencies": [
-    "Dallas Bay VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "9001 - 9039 DALLAS HOLLOW RD",
-   "cross": "S WINER DR/YOGI LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "DALLAS BAY FD 2",
-   "priority": "PRI 1",
-   "lat": 35.214246,
-   "lon": -85.155215,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9875621",
    "sequence": "2026-12-26313",
    "type": "MVC Injuries",
@@ -131,6 +131,32 @@
    "cross": "S WINER DR/YOGI LN",
    "city": "HAMILTON COUNTY",
    "zone": "MEDIC 12 HC C",
+   "priority": "PRI 1",
+   "lat": 35.214246,
+   "lon": -85.155215,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9875622",
+   "sequence": "2026-12-26314",
+   "type": "MVC Injuries",
+   "status": "On Scene",
+   "status_at": "2026-12-18T15:42:04Z",
+   "created": "2026-12-18T15:37:18Z",
+   "jurisdiction": "Dallas Bay VFD",
+   "agencies": [
+    "Dallas Bay VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "9001 - 9039 DALLAS HOLLOW RD",
+   "cross": "S WINER DR/YOGI LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "DALLAS BAY FD 2",
    "priority": "PRI 1",
    "lat": 35.214246,
    "lon": -85.155215,
@@ -191,32 +217,6 @@
    "notable": false
   },
   {
-   "id": "9875614",
-   "sequence": "2026-12-26308",
-   "type": "Traffic Control",
-   "status": "Enroute",
-   "status_at": "2026-12-18T15:35:20Z",
-   "created": "2026-12-18T15:35:20Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "200 TURNER RD",
-   "cross": "WALDEN ST/No Cross Street",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 4",
-   "lat": 35.262808,
-   "lon": -85.171632,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9875607",
    "sequence": "2026-12-26305",
    "type": "Backup Other Agency",
@@ -271,7 +271,7 @@
   {
    "id": "9875605",
    "sequence": "2026-12-26303",
-   "type": "EMS CALL",
+   "type": "Backup EMS Unit",
    "status": "Enroute",
    "status_at": null,
    "created": "2026-12-18T15:29:34Z",
@@ -287,7 +287,7 @@
    "cross": "WOOD GROVE CIR/THURMAN LN",
    "city": "CHATTANOOGA",
    "zone": "A1",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 35.152671,
    "lon": -85.242406,
    "units": 1,
@@ -298,8 +298,8 @@
    "id": "9875601",
    "sequence": "2026-12-26302",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-18T15:43:22Z",
    "created": "2026-12-18T15:28:42Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -350,8 +350,8 @@
    "id": "9875597",
    "sequence": "2026-12-26297",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-18T15:44:21Z",
    "created": "2026-12-18T15:25:39Z",
    "jurisdiction": "Sale Creek VFD",
    "agencies": [
@@ -402,8 +402,8 @@
    "id": "9875591",
    "sequence": "2026-12-26291",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-18T15:42:26Z",
    "created": "2026-12-18T15:20:24Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -792,8 +792,8 @@
    "id": "9875462",
    "sequence": "2026-12-26198",
    "type": "Property",
-   "status": "Enroute",
-   "status_at": "2026-12-18T15:19:18Z",
+   "status": "Stacked",
+   "status_at": "2026-12-18T14:24:33Z",
    "created": "2026-12-18T14:23:54Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -811,7 +811,7 @@
    "lat": 35.171824,
    "lon": -85.198506,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
