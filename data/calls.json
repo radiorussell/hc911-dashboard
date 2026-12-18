@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-18T22:40:41+00:00",
+ "updated": "2026-12-18T22:45:41+00:00",
  "counts": {
   "year": null,
   "upstream_day": null,
-  "day": 1130,
+  "day": 1133,
   "day_basis": "midnight"
  },
- "raw_rows": 46,
+ "raw_rows": 42,
  "incidents": [
+  {
+   "id": "9876581",
+   "sequence": "2026-12-26978",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-18T22:40:32Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1139 CARTER DR",
+   "cross": "ENCLAVE RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 06 CH A",
+   "priority": "PRI 1",
+   "lat": 35.101024,
+   "lon": -85.271827,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9876574",
    "sequence": "2026-12-26973",
    "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-18T22:38:18Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-18T22:37:57Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -38,8 +64,8 @@
    "id": "9876575",
    "sequence": "2026-12-26975",
    "type": "Disorder",
-   "status": "Queued",
-   "status_at": "2026-12-18T22:39:01Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-18T22:37:53Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +116,8 @@
    "id": "9876572",
    "sequence": "2026-12-26970",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-18T22:45:26Z",
    "created": "2026-12-18T22:36:14Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -134,32 +160,6 @@
    "priority": "PRI 4",
    "lat": 35.030156,
    "lon": -85.308327,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9876568",
-   "sequence": "2026-12-26972",
-   "type": "Smoke Investigation",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-18T22:34:02Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4327 - 4499 N ACCESS RD",
-   "cross": "EXIT N ACCESS RD W ON RAMP SB/EXIT N ACCESS RD OFF RAMP NB",
-   "city": "CHATTANOOGA",
-   "zone": "1603",
-   "priority": "PRI 1",
-   "lat": 35.112042,
-   "lon": -85.251249,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -295,32 +295,6 @@
    "notable": false
   },
   {
-   "id": "9876555",
-   "sequence": "2026-12-26955",
-   "type": "Auto Theft",
-   "status": "Queued",
-   "status_at": "2026-12-18T22:28:28Z",
-   "created": "2026-12-18T22:28:28Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6895 POPULUS LOOP",
-   "cross": "MIN TOM DR/GUNBARREL RD",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 4",
-   "lat": 35.046339,
-   "lon": -85.148337,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9876551",
    "sequence": "2026-12-26958",
    "type": "Auto Improperly Parked",
@@ -342,32 +316,6 @@
    "priority": "PRI 4",
    "lat": 35.114376,
    "lon": -85.279332,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9876544",
-   "sequence": "2026-12-26949",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-18T22:29:07Z",
-   "created": "2026-12-18T22:22:30Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2101 E 3RD ST",
-   "cross": "N WILLOW ST/N KELLEY ST",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 3",
-   "lat": 35.039964,
-   "lon": -85.268586,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -402,8 +350,8 @@
    "id": "9876540",
    "sequence": "2026-12-26947",
    "type": "Odor Investigation",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-18T22:42:59Z",
    "created": "2026-12-18T22:21:00Z",
    "jurisdiction": "Highway 58 VFD",
    "agencies": [
@@ -498,32 +446,6 @@
    "priority": "PRI 3",
    "lat": 35.212973,
    "lon": -85.126316,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9876514",
-   "sequence": "2026-12-26926",
-   "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2026-12-18T22:05:47Z",
-   "created": "2026-12-18T22:05:42Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "190 INTERSTATE 75 NB",
-   "cross": "EXIT 2 OFF RAMP NB/EXIT 185B OFF RAMP EB",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 4",
-   "lat": 35.007431,
-   "lon": -85.202414,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -818,8 +740,8 @@
    "id": "9876443",
    "sequence": "2026-12-26877",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-18T22:19:10Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-18T22:45:02Z",
    "created": "2026-12-18T21:31:44Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -969,32 +891,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9876382",
-   "sequence": "2026-12-26835",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-18T22:04:10Z",
-   "created": "2026-12-18T21:02:08Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "9108 VILLAGE WOOD DR",
-   "cross": "EASTER DR/RIVER OAKS RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 03 HC B",
-   "priority": "PRI 1",
-   "lat": 35.114154,
-   "lon": -85.140686,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9876370",
