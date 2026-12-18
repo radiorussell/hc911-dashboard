@@ -1,38 +1,64 @@
 {
- "updated": "2026-12-18T04:00:54+00:00",
+ "updated": "2026-12-18T04:05:42+00:00",
  "counts": {
-  "year": 398187,
+  "year": 398189,
   "upstream_day": 0,
-  "day": 1526,
+  "day": 1529,
   "day_basis": "midnight"
  },
  "raw_rows": 17,
  "incidents": [
   {
-   "id": "9874947",
-   "sequence": "2026-12-25797",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-18T04:00:17Z",
-   "created": "2026-12-18T04:00:17Z",
-   "jurisdiction": "Highway 58 VFD",
+   "id": "9874950",
+   "sequence": "2026-12-25800",
+   "type": "Elevator Emergency",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-18T04:03:40Z",
+   "jurisdiction": "Chattanooga FD",
    "agencies": [
-    "Highway 58 VFD"
+    "Chattanooga FD"
    ],
    "agency_type": "Fire",
    "agency_types": [
     "Fire"
    ],
-   "address": "5465 HIGHWAY 58",
-   "cross": "HICKORY VALLEY RD/JEWELL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 1",
+   "address": "1315 DISTRICT LN",
+   "cross": "WATERWALK PL/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "1001",
    "priority": "PRI 3",
-   "lat": 35.107025,
-   "lon": -85.157883,
+   "lat": 35.053893,
+   "lon": -85.284948,
    "units": 1,
    "stacked": false,
    "notable": false
+  },
+  {
+   "id": "9874949",
+   "sequence": "2026-12-25799",
+   "type": "Missing Juv Not 21",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-18T04:02:30Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5722 CARMACK RD",
+   "cross": "GARRETT DR/NORTHWOODS DR",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 1",
+   "lat": 35.152116,
+   "lon": -85.251023,
+   "units": 1,
+   "stacked": false,
+   "notable": true
   },
   {
    "id": "9874946",
@@ -54,32 +80,6 @@
    "city": "HAMILTON COUNTY",
    "zone": "MEDIC 03 HC B",
    "priority": "PRI 2",
-   "lat": 35.107025,
-   "lon": -85.157883,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9874930",
-   "sequence": "2026-12-25789",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-18T03:40:18Z",
-   "created": "2026-12-18T03:40:18Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5465 HIGHWAY 58",
-   "cross": "HICKORY VALLEY RD/JEWELL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 1",
-   "priority": "PRI 3",
    "lat": 35.107025,
    "lon": -85.157883,
    "units": 1,
@@ -195,7 +195,7 @@
    "sequence": "2026-12-25745",
    "type": "Well Being Check",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-18T04:01:22Z",
    "created": "2026-12-18T02:49:24Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
