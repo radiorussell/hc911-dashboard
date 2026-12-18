@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-18T07:05:36+00:00",
+ "updated": "2026-12-18T07:10:43+00:00",
  "counts": {
   "year": 398291,
   "upstream_day": 62,
-  "day": 87,
+  "day": 92,
   "day_basis": "midnight"
  },
- "raw_rows": 13,
+ "raw_rows": 15,
  "incidents": [
+  {
+   "id": "9875127",
+   "sequence": "2026-12-25937",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-18T07:10:05Z",
+   "created": "2026-12-18T07:10:05Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1409 BRADT ST",
+   "cross": "WILCOX BLVD/CAMDEN ST",
+   "city": "CHATTANOOGA",
+   "zone": "402",
+   "priority": "PRI 1",
+   "lat": 35.054221,
+   "lon": -85.262624,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9875126",
+   "sequence": "2026-12-25936",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-18T07:10:05Z",
+   "created": "2026-12-18T07:10:05Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1409 BRADT ST",
+   "cross": "WILCOX BLVD/CAMDEN ST",
+   "city": "CHATTANOOGA",
+   "zone": "B2",
+   "priority": "PRI 3",
+   "lat": 35.054221,
+   "lon": -85.262624,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9875125",
+   "sequence": "2026-12-25935",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-18T07:09:53Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1409 BRADT ST",
+   "cross": "WILCOX BLVD/CAMDEN ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 14 CH",
+   "priority": "PRI 1",
+   "lat": 35.054221,
+   "lon": -85.262624,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9875119",
    "sequence": "2026-12-25932",
@@ -64,8 +142,8 @@
    "id": "9875115",
    "sequence": "2026-12-25928",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-18T07:05:54Z",
    "created": "2026-12-18T06:55:41Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -85,32 +163,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9875111",
-   "sequence": "2026-12-25925",
-   "type": "Backup Fire Unit",
-   "status": "Enroute",
-   "status_at": "2026-12-18T06:54:45Z",
-   "created": "2026-12-18T06:44:03Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1932 TURNBERRY CIR",
-   "cross": "SIGNATURE PKWY/SIGNATURE PKWY",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 4",
-   "priority": "PRI 2",
-   "lat": 35.181784,
-   "lon": -85.179152,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9875104",
@@ -142,8 +194,8 @@
    "id": "9875098",
    "sequence": "2026-12-25915",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-18T06:59:47Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-18T07:09:13Z",
    "created": "2026-12-18T06:32:37Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
