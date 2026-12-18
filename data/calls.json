@@ -1,20 +1,72 @@
 {
- "updated": "2026-12-18T03:35:37+00:00",
+ "updated": "2026-12-18T03:40:37+00:00",
  "counts": {
   "year": 398168,
   "upstream_day": 0,
-  "day": 1511,
+  "day": 1518,
   "day_basis": "midnight"
  },
  "raw_rows": 22,
  "incidents": [
   {
-   "id": "9874920",
-   "sequence": "2026-12-25782",
-   "type": "Unknown 911",
+   "id": "9874930",
+   "sequence": "2026-12-25789",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-18T03:35:32Z",
-   "created": "2026-12-18T03:35:25Z",
+   "status_at": "2026-12-18T03:40:18Z",
+   "created": "2026-12-18T03:40:18Z",
+   "jurisdiction": "Highway 58 VFD",
+   "agencies": [
+    "Highway 58 VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5465 HIGHWAY 58",
+   "cross": "HICKORY VALLEY RD/JEWELL RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 1",
+   "priority": "PRI 3",
+   "lat": 35.107025,
+   "lon": -85.157883,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9874929",
+   "sequence": "2026-12-25788",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-18T03:40:17Z",
+   "created": "2026-12-18T03:39:46Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5465 HIGHWAY 58",
+   "cross": "HICKORY VALLEY RD/JEWELL RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 03 HC B",
+   "priority": "PRI 2",
+   "lat": 35.107025,
+   "lon": -85.157883,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9874925",
+   "sequence": "2026-12-25785",
+   "type": "Theft",
+   "status": "Queued",
+   "status_at": "2026-12-18T03:37:30Z",
+   "created": "2026-12-18T03:37:30Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +75,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "5613 MCABEE LN",
-   "cross": "WEBB CIR/No Cross Street",
+   "address": "2017 GUNBARREL RD",
+   "cross": "GOODWIN RD/LANDRESS DR",
    "city": "CHATTANOOGA",
-   "zone": "A1",
+   "zone": "C7",
+   "priority": "PRI 4",
+   "lat": 35.031677,
+   "lon": -85.155287,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9874923",
+   "sequence": "2026-12-25784",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-18T03:35:37Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5305 ALABAMA RD",
+   "cross": "LAKE HOUSE LN/BLAIR RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 3 B",
    "priority": "PRI 3",
-   "lat": 35.151735,
-   "lon": -85.271401,
+   "lat": 35.033794,
+   "lon": -84.996975,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +116,8 @@
    "id": "9874914",
    "sequence": "2026-12-25776",
    "type": "Carbon Monoxide Alarm",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-18T03:39:50Z",
    "created": "2026-12-18T03:32:06Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -82,32 +160,6 @@
    "priority": "PRI 4",
    "lat": 35.010456,
    "lon": -85.32141,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9874907",
-   "sequence": "2026-12-25768",
-   "type": "Unknown Trouble",
-   "status": "On Scene",
-   "status_at": "2026-12-18T03:31:18Z",
-   "created": "2026-12-18T03:25:07Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1241 CYPRESS STREET CT",
-   "cross": "No Cross Street/W 13TH STREET CT",
-   "city": "CHATTANOOGA",
-   "zone": "A6",
-   "priority": "PRI 1",
-   "lat": 35.043082,
-   "lon": -85.317641,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -186,32 +238,6 @@
    "priority": "PRI 3",
    "lat": 35.112027,
    "lon": -85.268343,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9874881",
-   "sequence": "2026-12-25751",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-18T03:23:25Z",
-   "created": "2026-12-18T02:51:09Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "601 JUSTICE WAY",
-   "cross": "STANDIFER GAP RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.050831,
-   "lon": -85.133053,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -342,32 +368,6 @@
    "priority": "PRI 4",
    "lat": 35.073896,
    "lon": -85.170655,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9874853",
-   "sequence": "2026-12-25725",
-   "type": "Harassment",
-   "status": "Enroute",
-   "status_at": "2026-12-18T03:07:59Z",
-   "created": "2026-12-18T02:37:06Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6574 E BRAINERD RD",
-   "cross": "BENHAM DR/PREMIER DR",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 4",
-   "lat": 35.018333,
-   "lon": -85.189464,
    "units": 1,
    "stacked": false,
    "notable": false
