@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-18T14:20:42+00:00",
+ "updated": "2026-12-18T14:25:44+00:00",
  "counts": {
-  "year": 398473,
-  "upstream_day": 244,
-  "day": 346,
+  "year": 398490,
+  "upstream_day": 261,
+  "day": 356,
   "day_basis": "midnight"
  },
  "raw_rows": 34,
  "incidents": [
+  {
+   "id": "9875467",
+   "sequence": "2026-12-26200",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-18T14:24:54Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5500 BEULAH AVE",
+   "cross": "W 55TH ST/TENNESSEE AVE",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 10 CH A",
+   "priority": "PRI 1",
+   "lat": 34.98808,
+   "lon": -85.329534,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9875468",
+   "sequence": "2026-12-26201",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-18T14:24:54Z",
+   "created": "2026-12-18T14:24:54Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5500 BEULAH AVE",
+   "cross": "W 55TH ST/TENNESSEE AVE",
+   "city": "CHATTANOOGA",
+   "zone": "1402",
+   "priority": "PRI 2",
+   "lat": 34.98808,
+   "lon": -85.329534,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9875462",
+   "sequence": "2026-12-26198",
+   "type": "Property",
+   "status": "Queued",
+   "status_at": "2026-12-18T14:24:33Z",
+   "created": "2026-12-18T14:23:54Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1829 CHADWICK CT",
+   "cross": "AUTUMN LAKE TRL/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 4",
+   "lat": 35.171824,
+   "lon": -85.198506,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9875458",
+   "sequence": "2026-12-26193",
+   "type": "Auto Broken Down",
+   "status": "Enroute",
+   "status_at": "2026-12-18T14:20:49Z",
+   "created": "2026-12-18T14:20:49Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "WILLIAMS ST / EXIT 178 S ON RAMP WB",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
+   "priority": "PRI 4",
+   "lat": 35.030337,
+   "lon": -85.312845,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9875455",
    "sequence": "2026-12-26190",
@@ -89,7 +193,7 @@
   {
    "id": "9875450",
    "sequence": "2026-12-26184",
-   "type": "MVC No Response",
+   "type": "MVC No Injuries",
    "status": "Queued",
    "status_at": "2026-12-18T14:19:05Z",
    "created": "2026-12-18T14:18:33Z",
@@ -105,35 +209,9 @@
    "cross": "W MAIN STREET CT/EXIT W MAIN ST ON RAMP SB",
    "city": "CHATTANOOGA",
    "zone": "",
-   "priority": "PRI 0",
+   "priority": "PRI 3",
    "lat": 35.040189,
    "lon": -85.31821,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9875449",
-   "sequence": "2026-12-26187",
-   "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-18T14:19:25Z",
-   "created": "2026-12-18T14:17:54Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5840 LAKE RESORT TER",
-   "cross": "LAKE RESORT DR/LAKESHORE LN",
-   "city": "CHATTANOOGA",
-   "zone": "A2",
-   "priority": "PRI 3",
-   "lat": 35.109439,
-   "lon": -85.213935,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -142,8 +220,8 @@
    "id": "9875446",
    "sequence": "2026-12-26182",
    "type": "Auto Broken Down Road",
-   "status": "Queued",
-   "status_at": "2026-12-18T14:17:04Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-18T14:16:26Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -246,8 +324,8 @@
    "id": "9875435",
    "sequence": "2026-12-26173",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-18T14:23:08Z",
    "created": "2026-12-18T14:13:28Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -264,32 +342,6 @@
    "priority": "PRI 1",
    "lat": 35.268901,
    "lon": -84.990158,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9875430",
-   "sequence": "2026-12-26171",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-18T14:12:52Z",
-   "created": "2026-12-18T14:12:22Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "18311 - 18399 INTERSTATE 24 WB",
-   "cross": "EXIT 183 ON RAMP WB/EXIT 183A OFF RAMP WB",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 2",
-   "lat": 35.010718,
-   "lon": -85.242841,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -347,58 +399,6 @@
    "notable": true
   },
   {
-   "id": "9875428",
-   "sequence": "2026-12-26165",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-18T14:15:34Z",
-   "created": "2026-12-18T14:10:19Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2732 6TH AVE",
-   "cross": "E 25TH STREET CT/E 28TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "902",
-   "priority": "PRI 1",
-   "lat": 35.011343,
-   "lon": -85.281156,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9875427",
-   "sequence": "2026-12-26164",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-18T14:10:18Z",
-   "created": "2026-12-18T14:10:18Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2732 6TH AVE",
-   "cross": "E 25TH STREET CT/E 28TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B8",
-   "priority": "PRI 3",
-   "lat": 35.011343,
-   "lon": -85.281156,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9875426",
    "sequence": "2026-12-26163",
    "type": "EMS CALL",
@@ -428,8 +428,8 @@
    "id": "9875424",
    "sequence": "2026-12-26167",
    "type": "Shooting/Person Shot",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-18T14:25:03Z",
    "created": "2026-12-18T14:09:10Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
