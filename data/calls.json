@@ -1,19 +1,97 @@
 {
- "updated": "2026-12-18T17:15:43+00:00",
+ "updated": "2026-12-18T17:20:43+00:00",
  "counts": {
   "year": 398683,
   "upstream_day": 454,
-  "day": 607,
+  "day": 614,
   "day_basis": "midnight"
  },
- "raw_rows": 41,
+ "raw_rows": 42,
  "incidents": [
+  {
+   "id": "9875832",
+   "sequence": "2026-12-26459",
+   "type": "Miscellaneous Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-18T17:19:48Z",
+   "created": "2026-12-18T17:19:24Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "336 HIXSON ST",
+   "cross": "DAISY DALLAS RD/HYATTE RD",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 11",
+   "priority": "PRI 4",
+   "lat": 35.234837,
+   "lon": -85.189815,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9875847",
+   "sequence": "2026-12-26458",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-18T17:18:59Z",
+   "created": "2026-12-18T17:18:59Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1001 AIRPORT RD",
+   "cross": "AIRPORT CONN RD @ AIRPORT - OF RAMP/LOVELL FIELD LOOP",
+   "city": "CHATTANOOGA",
+   "zone": "1303",
+   "priority": "PRI 2",
+   "lat": 35.037454,
+   "lon": -85.197073,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9875845",
+   "sequence": "2026-12-26456",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-18T17:18:28Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1001 AIRPORT RD",
+   "cross": "AIRPORT CONN RD @ AIRPORT - OF RAMP/LOVELL FIELD LOOP",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 11 CH",
+   "priority": "PRI 1",
+   "lat": 35.037454,
+   "lon": -85.197073,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9875822",
    "sequence": "2026-12-26452",
    "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-18T17:15:29Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-18T17:14:09Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -116,8 +194,8 @@
    "id": "9875828",
    "sequence": "2026-12-26446",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-18T17:17:49Z",
    "created": "2026-12-18T17:12:01Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -142,8 +220,8 @@
    "id": "9875826",
    "sequence": "2026-12-26443",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-18T17:12:00Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-18T17:11:51Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -194,8 +272,8 @@
    "id": "9875817",
    "sequence": "2026-12-26438",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-18T17:20:30Z",
    "created": "2026-12-18T17:05:56Z",
    "jurisdiction": "Dallas Bay VFD",
    "agencies": [
@@ -220,8 +298,8 @@
    "id": "9875816",
    "sequence": "2026-12-26437",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-18T17:15:48Z",
    "created": "2026-12-18T17:05:14Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -264,32 +342,6 @@
    "priority": "PRI 3",
    "lat": 35.042059,
    "lon": -85.233807,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9875811",
-   "sequence": "2026-12-26434",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-18T17:02:23Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1720 STRAWBERRY LN",
-   "cross": "HIXSON PIKE/DUNN LN",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 3",
-   "lat": 35.121653,
-   "lon": -85.244352,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -636,8 +688,8 @@
    "id": "9875750",
    "sequence": "2026-12-26396",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-18T16:59:20Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-18T17:17:30Z",
    "created": "2026-12-18T16:29:45Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -732,32 +784,6 @@
    "priority": "PRI 4",
    "lat": 35.011296,
    "lon": -85.282433,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9875720",
-   "sequence": "2026-12-26381",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": "2026-12-18T16:26:46Z",
-   "created": "2026-12-18T16:15:54Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2200 HAMILTON PLACE BLVD",
-   "cross": "BAMS DR/COMMONS BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 3",
-   "lat": 35.036934,
-   "lon": -85.156737,
    "units": 1,
    "stacked": false,
    "notable": false
