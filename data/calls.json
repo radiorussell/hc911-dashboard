@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-18T16:45:56+00:00",
+ "updated": "2026-12-18T16:50:40+00:00",
  "counts": {
   "year": 398654,
   "upstream_day": 425,
-  "day": 570,
+  "day": 575,
   "day_basis": "midnight"
  },
  "raw_rows": 34,
  "incidents": [
+  {
+   "id": "9875785",
+   "sequence": "2026-12-26420",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-18T16:48:10Z",
+   "created": "2026-12-18T16:47:57Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "9448 BRADMORE LN",
+   "cross": "ARBURY WAY/CHESTERTON WAY",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.082562,
+   "lon": -85.055665,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9875780",
+   "sequence": "2026-12-26417",
+   "type": "Well Being Check",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-18T16:44:53Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2307 CITICO AVE",
+   "cross": "ARLINGTON AVE/WHEELER AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B3",
+   "priority": "PRI 3",
+   "lat": 35.043629,
+   "lon": -85.262801,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9875775",
    "sequence": "2026-12-26415",
@@ -30,58 +82,6 @@
    "priority": "PRI 4",
    "lat": 35.029911,
    "lon": -85.187659,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9875774",
-   "sequence": "2026-12-26414",
-   "type": "Abandoned Auto",
-   "status": "Enroute",
-   "status_at": "2026-12-18T16:41:54Z",
-   "created": "2026-12-18T16:41:54Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2715 TAYLOR ST",
-   "cross": "FAIRLEIGH ST/BACHMAN ST",
-   "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 4",
-   "lat": 35.069148,
-   "lon": -85.250513,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9875769",
-   "sequence": "2026-12-26410",
-   "type": "Traffic Control",
-   "status": "Enroute",
-   "status_at": "2026-12-18T16:38:58Z",
-   "created": "2026-12-18T16:38:58Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9629 E BRAINERD RD",
-   "cross": "BRICKWELL LN/WATERBURY LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 1",
-   "priority": "PRI 4",
-   "lat": 35.002,
-   "lon": -85.098367,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -142,8 +142,8 @@
    "id": "9875766",
    "sequence": "2026-12-26411",
    "type": "MVC No Injuries",
-   "status": "Stacked",
-   "status_at": "2026-12-18T16:39:23Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-18T16:38:06Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -161,7 +161,7 @@
    "lat": 35.033508,
    "lon": -85.157824,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -221,7 +221,7 @@
    "sequence": "2026-12-26405",
    "type": "Harassment",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-18T16:46:34Z",
    "created": "2026-12-18T16:33:59Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -272,8 +272,8 @@
    "id": "9875759",
    "sequence": "2026-12-26403",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-18T16:47:01Z",
    "created": "2026-12-18T16:33:09Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -659,6 +659,32 @@
    "notable": true
   },
   {
+   "id": "9875637",
+   "sequence": "2026-12-26324",
+   "type": "Police Assist Citizen",
+   "status": "On Scene",
+   "status_at": "2026-12-18T16:23:43Z",
+   "created": "2026-12-18T15:44:17Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2333 DOCKSIDE DR",
+   "cross": "HIXSON PIKE/GENEVA TRL",
+   "city": "LAKESITE",
+   "zone": "WEST 5 LAKESITE",
+   "priority": "PRI 3",
+   "lat": 35.212973,
+   "lon": -85.126316,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9875615",
    "sequence": "2026-12-26309",
    "type": "Harrassing Threats",
@@ -708,32 +734,6 @@
    "lon": -85.197073,
    "units": 1,
    "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9875600",
-   "sequence": "2026-12-26300",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-18T15:36:46Z",
-   "created": "2026-12-18T15:28:13Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1700 TAYLOR ST",
-   "cross": "OCOEE ST/OLIVE ST",
-   "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 3",
-   "lat": 35.055101,
-   "lon": -85.258252,
-   "units": 1,
-   "stacked": false,
    "notable": false
   },
   {
