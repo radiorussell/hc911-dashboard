@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-18T15:55:44+00:00",
+ "updated": "2026-12-18T16:00:43+00:00",
  "counts": {
   "year": 398602,
   "upstream_day": 373,
-  "day": 502,
+  "day": 505,
   "day_basis": "midnight"
  },
- "raw_rows": 38,
+ "raw_rows": 34,
  "incidents": [
+  {
+   "id": "9875677",
+   "sequence": "2026-12-26350",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-18T15:59:44Z",
+   "created": "2026-12-18T15:59:29Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5507 BROWNTOWN RD",
+   "cross": "MCCAHILL RD/MOUNTAIN CREEK RD",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 3",
+   "lat": 35.152707,
+   "lon": -85.282676,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9875674",
+   "sequence": "2026-12-26349",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-18T15:56:21Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "801 PINE ST",
+   "cross": "W 8TH ST/HWY 27 NB @ M L KING BLVD - OFF RAMP",
+   "city": "CHATTANOOGA",
+   "zone": "A7",
+   "priority": "PRI 3",
+   "lat": 35.047332,
+   "lon": -85.313128,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9875672",
    "sequence": "2026-12-26347",
@@ -59,58 +111,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9875662",
-   "sequence": "2026-12-26337",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-18T15:51:46Z",
-   "jurisdiction": "Flat Top Mountain VFD",
-   "agencies": [
-    "Flat Top Mountain VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2052 FLAT TOP LN",
-   "cross": "No Cross Street/JONES GAP RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "FLAT TOP MOUNTAIN FD",
-   "priority": "PRI 1",
-   "lat": 35.350468,
-   "lon": -85.182325,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9875661",
-   "sequence": "2026-12-26341",
-   "type": "Assault PD Only",
-   "status": "Queued",
-   "status_at": "2026-12-18T15:55:28Z",
-   "created": "2026-12-18T15:51:45Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "12981 JONES GAP RD",
-   "cross": "HEISS MOUNTAIN RD/FLAT TOP LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 8",
-   "priority": "PRI 3",
-   "lat": 35.350059,
-   "lon": -85.184052,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9875657",
@@ -168,8 +168,8 @@
    "id": "9875646",
    "sequence": "2026-12-26329",
    "type": "Property",
-   "status": "Queued",
-   "status_at": "2026-12-18T15:48:37Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-18T15:47:53Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -189,32 +189,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9875650",
-   "sequence": "2026-12-26327",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-18T15:47:44Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2052 FLAT TOP LN",
-   "cross": "No Cross Street/JONES GAP RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 02 HC A",
-   "priority": "PRI 1",
-   "lat": 35.350468,
-   "lon": -85.182325,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9875643",
@@ -298,8 +272,8 @@
    "id": "9875624",
    "sequence": "2026-12-26320",
    "type": "Assault PD Only",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-18T15:57:25Z",
    "created": "2026-12-18T15:40:16Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -321,32 +295,6 @@
    "notable": true
   },
   {
-   "id": "9875630",
-   "sequence": "2026-12-26317",
-   "type": "Traffic Control",
-   "status": "Enroute",
-   "status_at": "2026-12-18T15:39:50Z",
-   "created": "2026-12-18T15:39:50Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8520 DAYTON PIKE",
-   "cross": "SUMMERS DR/MONTLAKE RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 13",
-   "priority": "PRI 4",
-   "lat": 35.221021,
-   "lon": -85.221821,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9875621",
    "sequence": "2026-12-26313",
    "type": "MVC Injuries",
@@ -365,32 +313,6 @@
    "cross": "S WINER DR/YOGI LN",
    "city": "HAMILTON COUNTY",
    "zone": "MEDIC 12 HC C",
-   "priority": "PRI 1",
-   "lat": 35.214246,
-   "lon": -85.155215,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9875622",
-   "sequence": "2026-12-26314",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-18T15:42:04Z",
-   "created": "2026-12-18T15:37:18Z",
-   "jurisdiction": "Dallas Bay VFD",
-   "agencies": [
-    "Dallas Bay VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "9001 - 9039 DALLAS HOLLOW RD",
-   "cross": "S WINER DR/YOGI LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "DALLAS BAY FD 2",
    "priority": "PRI 1",
    "lat": 35.214246,
    "lon": -85.155215,
@@ -862,32 +784,6 @@
    "priority": "PRI 1",
    "lat": 35.01979,
    "lon": -85.393329,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9875487",
-   "sequence": "2026-12-26217",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-18T15:09:18Z",
-   "created": "2026-12-18T14:33:47Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "998 N HAWTHORNE ST",
-   "cross": "PORTLAND ST/WILSON ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 14 CH",
-   "priority": "PRI 1",
-   "lat": 35.050002,
-   "lon": -85.268062,
    "units": 1,
    "stacked": false,
    "notable": false
