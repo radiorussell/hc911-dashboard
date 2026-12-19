@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-19T11:05:42+00:00",
+ "updated": "2026-12-19T11:10:43+00:00",
  "counts": {
-  "year": 399571,
-  "upstream_day": 141,
-  "day": 186,
+  "year": 399578,
+  "upstream_day": 148,
+  "day": 193,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 22,
  "incidents": [
   {
-   "id": "9877400",
-   "sequence": "2026-12-27589",
-   "type": "Backup EMS Unit",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-19T11:04:17Z",
+   "id": "9877406",
+   "sequence": "2026-12-27596",
+   "type": "Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-19T11:09:33Z",
+   "created": "2026-12-19T11:09:16Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,143 @@
    "agency_types": [
     "Law"
    ],
-   "address": "4162 ZEPHYR LN",
-   "cross": "PRESERVE DR/PRESERVE DR",
+   "address": "3812 CLIO AVE",
+   "cross": "3RD AVE/E 39TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "B9",
+   "priority": "PRI 3",
+   "lat": 34.999377,
+   "lon": -85.290304,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9877405",
+   "sequence": "2026-12-27594",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-19T11:08:15Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3812 CLIO AVE",
+   "cross": "3RD AVE/E 39TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "B9",
+   "priority": "PRI 3",
+   "lat": 34.999377,
+   "lon": -85.290304,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9877403",
+   "sequence": "2026-12-27592",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-19T11:07:35Z",
+   "created": "2026-12-19T11:07:35Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1323 KOBLAN DR",
+   "cross": "KOBLAN CT/CLOVERDALE LOOP",
+   "city": "CHATTANOOGA",
+   "zone": "A3 A",
+   "priority": "PRI 1",
+   "lat": 35.128119,
+   "lon": -85.253447,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9877404",
+   "sequence": "2026-12-27593",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-19T11:07:35Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1323 KOBLAN DR",
+   "cross": "KOBLAN CT/CLOVERDALE LOOP",
+   "city": "CHATTANOOGA",
+   "zone": "1903",
+   "priority": "PRI 1",
+   "lat": 35.128119,
+   "lon": -85.253447,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9877402",
+   "sequence": "2026-12-27590",
+   "type": "Domestic Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-19T11:06:37Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4048 ARBOR PLACE LN",
+   "cross": "No Cross Street/TEAKWOOD DR",
    "city": "CHATTANOOGA",
    "zone": "C5",
    "priority": "PRI 2",
-   "lat": 35.098378,
-   "lon": -85.181424,
+   "lat": 35.09408,
+   "lon": -85.18641,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9877401",
+   "sequence": "2026-12-27591",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-19T11:06:37Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1323 KOBLAN DR",
+   "cross": "KOBLAN CT/CLOVERDALE LOOP",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 04 CH A",
+   "priority": "PRI 1",
+   "lat": 35.128119,
+   "lon": -85.253447,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +168,8 @@
    "id": "9877399",
    "sequence": "2026-12-27588",
    "type": "Fire Assist EMS",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-19T11:07:47Z",
    "created": "2026-12-19T11:03:32Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -65,7 +195,7 @@
    "sequence": "2026-12-27586",
    "type": "Backup EMS Unit",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-19T11:07:02Z",
    "created": "2026-12-19T11:01:12Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +220,8 @@
    "id": "9877398",
    "sequence": "2026-12-27587",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-19T11:10:39Z",
    "created": "2026-12-19T11:01:12Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -116,8 +246,8 @@
    "id": "9877396",
    "sequence": "2026-12-27585",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-19T11:09:48Z",
    "created": "2026-12-19T11:00:42Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -142,8 +272,8 @@
    "id": "9877395",
    "sequence": "2026-12-27584",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-19T11:07:24Z",
    "created": "2026-12-19T10:57:11Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -168,8 +298,8 @@
    "id": "9877394",
    "sequence": "2026-12-27583",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-19T11:08:01Z",
    "created": "2026-12-19T10:56:34Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -272,8 +402,8 @@
    "id": "9877388",
    "sequence": "2026-12-27580",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-19T10:53:58Z",
+   "status": "Transporting",
+   "status_at": "2026-12-19T11:09:01Z",
    "created": "2026-12-19T10:46:11Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -290,32 +420,6 @@
    "priority": "PRI 1",
    "lat": 35.021295,
    "lon": -85.174428,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9877384",
-   "sequence": "2026-12-27573",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-19T10:41:23Z",
-   "created": "2026-12-19T10:32:53Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3725 JENKINS RD",
-   "cross": "STANDIFER GAP RD/XPRESS DR",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.05508,
-   "lon": -85.127884,
    "units": 1,
    "stacked": false,
    "notable": false
