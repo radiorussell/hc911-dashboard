@@ -1,20 +1,46 @@
 {
- "updated": "2026-12-19T15:35:51+00:00",
+ "updated": "2026-12-19T15:40:50+00:00",
  "counts": {
-  "year": 399748,
-  "upstream_day": 318,
-  "day": 424,
+  "year": 399753,
+  "upstream_day": 323,
+  "day": 430,
   "day_basis": "midnight"
  },
- "raw_rows": 28,
+ "raw_rows": 26,
  "incidents": [
   {
-   "id": "9877742",
-   "sequence": "2026-12-27827",
-   "type": "Fire Assist Citizen",
+   "id": "9877749",
+   "sequence": "2026-12-27832",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-19T15:32:26Z",
-   "created": "2026-12-19T15:32:05Z",
+   "status_at": "2026-12-19T15:40:45Z",
+   "created": "2026-12-19T15:40:45Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1160 TOWNE HILLS DR",
+   "cross": "WINDING LN/TOWNE HILLS LN",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 3",
+   "lat": 35.148062,
+   "lon": -85.246932,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9877750",
+   "sequence": "2026-12-27833",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-19T15:40:45Z",
+   "created": "2026-12-19T15:40:45Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
     "Chattanooga FD"
@@ -23,39 +49,39 @@
    "agency_types": [
     "Fire"
    ],
-   "address": "7683 SHALLOWFORD RD",
-   "cross": "ASHFORD DR/BASKETTE WAY",
+   "address": "1160 TOWNE HILLS DR",
+   "cross": "WINDING LN/TOWNE HILLS LN",
    "city": "CHATTANOOGA",
-   "zone": "802 B",
+   "zone": "1902",
    "priority": "PRI 3",
-   "lat": 35.038905,
-   "lon": -85.138958,
+   "lat": 35.148062,
+   "lon": -85.246932,
    "units": 1,
    "stacked": false,
-   "notable": true
+   "notable": false
   },
   {
-   "id": "9877739",
-   "sequence": "2026-12-27826",
-   "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-19T15:29:05Z",
-   "jurisdiction": "Hamilton Co SO",
+   "id": "9877748",
+   "sequence": "2026-12-27831",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-19T15:40:45Z",
+   "created": "2026-12-19T15:40:02Z",
+   "jurisdiction": "Hamilton Co EMS",
    "agencies": [
-    "Hamilton Co SO"
+    "Hamilton Co EMS"
    ],
-   "agency_type": "Law",
+   "agency_type": "EMS",
    "agency_types": [
-    "Law"
+    "EMS"
    ],
-   "address": "BOY SCOUT RD / MOSES RD",
-   "cross": "",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 3 B",
-   "priority": "PRI 3",
-   "lat": 35.176192,
-   "lon": -85.226255,
+   "address": "1160 TOWNE HILLS DR",
+   "cross": "WINDING LN/TOWNE HILLS LN",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 04 CH A",
+   "priority": "PRI 1",
+   "lat": 35.148062,
+   "lon": -85.246932,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -165,37 +191,11 @@
    "notable": false
   },
   {
-   "id": "9877716",
-   "sequence": "2026-12-27808",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-19T15:11:55Z",
-   "created": "2026-12-19T15:11:55Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "403 SWEET PECAN LN",
-   "cross": "PECAN SPRINGS CIR/PECAN SPRINGS CIR",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 5-3 HC",
-   "priority": "PRI 1",
-   "lat": 34.993111,
-   "lon": -85.10415,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9877712",
    "sequence": "2026-12-27807",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-19T15:24:56Z",
+   "status": "Transporting",
+   "status_at": "2026-12-19T15:37:40Z",
    "created": "2026-12-19T15:11:19Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -272,8 +272,8 @@
    "id": "9877699",
    "sequence": "2026-12-27793",
    "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2026-12-19T15:02:07Z",
+   "status": "On Scene",
+   "status_at": "2026-12-19T15:38:03Z",
    "created": "2026-12-19T15:01:33Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -527,58 +527,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9877572",
-   "sequence": "2026-12-27707",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-19T14:51:11Z",
-   "created": "2026-12-19T13:51:02Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "9212 OLD HIXSON PIKE",
-   "cross": "DALLAS PL/CHIMNEY HILLS DR",
-   "city": "LAKESITE",
-   "zone": "MEDIC 12 LK E",
-   "priority": "PRI 1",
-   "lat": 35.204274,
-   "lon": -85.136197,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9877551",
-   "sequence": "2026-12-27694",
-   "type": "Assault PD Only",
-   "status": "Enroute",
-   "status_at": "2026-12-19T13:48:13Z",
-   "created": "2026-12-19T13:38:23Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4850 HIGHWAY 58",
-   "cross": "OAKWOOD DR/GOLD WING WAY",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 3",
-   "lat": 35.091411,
-   "lon": -85.181487,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9877500",
