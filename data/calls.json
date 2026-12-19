@@ -1,35 +1,61 @@
 {
- "updated": "2026-12-19T15:30:42+00:00",
+ "updated": "2026-12-19T15:35:51+00:00",
  "counts": {
   "year": 399748,
   "upstream_day": 318,
-  "day": 423,
+  "day": 424,
   "day_basis": "midnight"
  },
- "raw_rows": 31,
+ "raw_rows": 28,
  "incidents": [
+  {
+   "id": "9877742",
+   "sequence": "2026-12-27827",
+   "type": "Fire Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-19T15:32:26Z",
+   "created": "2026-12-19T15:32:05Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7683 SHALLOWFORD RD",
+   "cross": "ASHFORD DR/BASKETTE WAY",
+   "city": "CHATTANOOGA",
+   "zone": "802 B",
+   "priority": "PRI 3",
+   "lat": 35.038905,
+   "lon": -85.138958,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9877739",
    "sequence": "2026-12-27826",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-19T15:29:51Z",
+   "type": "Well Being Check",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-19T15:29:05Z",
-   "jurisdiction": "Chattanooga PD",
+   "jurisdiction": "Hamilton Co SO",
    "agencies": [
-    "Chattanooga PD"
+    "Hamilton Co SO"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "E BOY SCOUT RD / HIXSON PIKE",
+   "address": "BOY SCOUT RD / MOSES RD",
    "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 3 B",
    "priority": "PRI 3",
-   "lat": 35.162573,
-   "lon": -85.191306,
+   "lat": 35.176192,
+   "lon": -85.226255,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +90,8 @@
    "id": "9877738",
    "sequence": "2026-12-27824",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-19T15:28:12Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-19T15:28:12Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -108,32 +134,6 @@
    "priority": "PRI 4",
    "lat": 35.018462,
    "lon": -85.193309,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9877733",
-   "sequence": "2026-12-27825",
-   "type": "Animal Call",
-   "status": "Queued",
-   "status_at": "2026-12-19T15:28:15Z",
-   "created": "2026-12-19T15:25:30Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4321 OAKDALE AVE",
-   "cross": "BOYD ST/ARMOUR ST",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 4",
-   "lat": 34.998053,
-   "lon": -85.238192,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -272,8 +272,8 @@
    "id": "9877699",
    "sequence": "2026-12-27793",
    "type": "Supplemental Reports",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Queued",
+   "status_at": "2026-12-19T15:02:07Z",
    "created": "2026-12-19T15:01:33Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -295,63 +295,11 @@
    "notable": false
   },
   {
-   "id": "9877688",
-   "sequence": "2026-12-27783",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-19T14:53:07Z",
-   "created": "2026-12-19T14:53:07Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "100 MOCCASIN BEND RD",
-   "cross": "No Cross Street/HAMM RD",
-   "city": "CHATTANOOGA",
-   "zone": "1204 A",
-   "priority": "PRI 2",
-   "lat": 35.025713,
-   "lon": -85.335435,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9877689",
-   "sequence": "2026-12-27784",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-19T14:53:07Z",
-   "created": "2026-12-19T14:53:07Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "100 MOCCASIN BEND RD",
-   "cross": "No Cross Street/HAMM RD",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 3",
-   "lat": 35.025713,
-   "lon": -85.335435,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9877684",
    "sequence": "2026-12-27782",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-19T15:14:18Z",
+   "status": "Transporting",
+   "status_at": "2026-12-19T15:33:43Z",
    "created": "2026-12-19T14:51:30Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -425,37 +373,11 @@
    "notable": false
   },
   {
-   "id": "9877676",
-   "sequence": "2026-12-27771",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-19T14:44:09Z",
-   "created": "2026-12-19T14:44:09Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "406 BROWN RD",
-   "cross": "BASS RD/BENHAM DR",
-   "city": "CHATTANOOGA",
-   "zone": "1303",
-   "priority": "PRI 1",
-   "lat": 35.011387,
-   "lon": -85.19712,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9877667",
    "sequence": "2026-12-27767",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-19T15:10:21Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-19T15:31:04Z",
    "created": "2026-12-19T14:39:00Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -480,8 +402,8 @@
    "id": "9877664",
    "sequence": "2026-12-27764",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-19T15:04:28Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-19T15:32:45Z",
    "created": "2026-12-19T14:38:22Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -506,8 +428,8 @@
    "id": "9877648",
    "sequence": "2026-12-27754",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": "2026-12-19T14:50:09Z",
+   "status": "Stacked",
+   "status_at": "2026-12-19T14:30:34Z",
    "created": "2026-12-19T14:29:43Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -525,7 +447,7 @@
    "lat": 35.184846,
    "lon": -85.261487,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
