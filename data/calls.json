@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-19T21:40:39+00:00",
+ "updated": "2026-12-19T21:45:41+00:00",
  "counts": {
   "year": 400080,
   "upstream_day": 650,
-  "day": 856,
+  "day": 860,
   "day_basis": "midnight"
  },
- "raw_rows": 35,
+ "raw_rows": 30,
  "incidents": [
+  {
+   "id": "9878342",
+   "sequence": "2026-12-28263",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-19T21:44:06Z",
+   "created": "2026-12-19T21:44:02Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5681 OLD HIXSON PIKE",
+   "cross": "HIXSON HOME PL/MIDDLE VALLEY RD",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 3",
+   "lat": 35.1532,
+   "lon": -85.22385,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9878341",
+   "sequence": "2026-12-28262",
+   "type": "Alarm Holdup",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-19T21:43:46Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2000 GUNBARREL RD",
+   "cross": "GOODWIN RD/LANDRESS DR",
+   "city": "CHATTANOOGA",
+   "zone": "C7",
+   "priority": "PRI 1",
+   "lat": 35.0303,
+   "lon": -85.155054,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9878338",
+   "sequence": "2026-12-28260",
+   "type": "Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-19T21:41:25Z",
+   "created": "2026-12-19T21:40:32Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5764 HIGHWAY 153",
+   "cross": "CARMACK RD/GWYN RD",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 3",
+   "lat": 35.152975,
+   "lon": -85.24562,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9878337",
    "sequence": "2026-12-28258",
@@ -142,8 +220,8 @@
    "id": "9878330",
    "sequence": "2026-12-28253",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-19T21:43:21Z",
    "created": "2026-12-19T21:37:48Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -194,8 +272,8 @@
    "id": "9878320",
    "sequence": "2026-12-28251",
    "type": "Civil Matter",
-   "status": "Queued",
-   "status_at": "2026-12-19T21:33:44Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-19T21:32:29Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -212,32 +290,6 @@
    "priority": "PRI 4",
    "lat": 35.03734,
    "lon": -85.143722,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9878321",
-   "sequence": "2026-12-28249",
-   "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": "2026-12-19T21:38:21Z",
-   "created": "2026-12-19T21:28:13Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "S WILLOW ST / BAILEY AVE",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 3",
-   "lat": 35.032364,
-   "lon": -85.273214,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -373,32 +425,6 @@
    "notable": false
   },
   {
-   "id": "9878305",
-   "sequence": "2026-12-28237",
-   "type": "Backup EMS Unit",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-19T21:17:49Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1521 GUNBARREL RD",
-   "cross": "E BRAINERD RD/APPLEGATE LN",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 2",
-   "lat": 35.017699,
-   "lon": -85.162845,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9878302",
    "sequence": "2026-12-28236",
    "type": "Private Property Tow",
@@ -451,84 +477,6 @@
    "notable": false
   },
   {
-   "id": "9878296",
-   "sequence": "2026-12-28233",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-19T21:24:01Z",
-   "created": "2026-12-19T21:14:29Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1521 GUNBARREL RD",
-   "cross": "E BRAINERD RD/APPLEGATE LN",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.017699,
-   "lon": -85.162845,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9878292",
-   "sequence": "2026-12-28229",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-19T21:14:02Z",
-   "created": "2026-12-19T21:14:02Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5798 HIXSON HOME PL",
-   "cross": "OLD HIXSON PIKE/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 3",
-   "lat": 35.152001,
-   "lon": -85.226459,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9878293",
-   "sequence": "2026-12-28230",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-19T21:14:02Z",
-   "created": "2026-12-19T21:14:02Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5798 HIXSON HOME PL",
-   "cross": "OLD HIXSON PIKE/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "1102",
-   "priority": "PRI 1",
-   "lat": 35.152001,
-   "lon": -85.226459,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9878291",
    "sequence": "2026-12-28228",
    "type": "EMS CALL",
@@ -558,8 +506,8 @@
    "id": "9878290",
    "sequence": "2026-12-28227",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-19T21:43:52Z",
    "created": "2026-12-19T21:12:53Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -581,37 +529,11 @@
    "notable": false
   },
   {
-   "id": "9878284",
-   "sequence": "2026-12-28222",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-19T21:22:04Z",
-   "created": "2026-12-19T21:08:52Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9239 LEE HWY",
-   "cross": "ELEMENTARY WAY/MAIN ST",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.083892,
-   "lon": -85.058387,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9878272",
    "sequence": "2026-12-28217",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-19T21:31:15Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-19T21:43:11Z",
    "created": "2026-12-19T21:05:58Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -786,58 +708,6 @@
    "lon": -85.149568,
    "units": 1,
    "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9878078",
-   "sequence": "2026-12-28076",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-19T19:18:54Z",
-   "created": "2026-12-19T19:10:32Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "400 E 4TH ST",
-   "cross": "HIGH ST/GEORGIA AVE",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 1",
-   "lat": 35.05225,
-   "lon": -85.305442,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9878075",
-   "sequence": "2026-12-28074",
-   "type": "Disorder",
-   "status": "Stacked",
-   "status_at": "2026-12-19T19:09:17Z",
-   "created": "2026-12-19T19:08:52Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7165 HOLLAND LN",
-   "cross": "N CONCORD RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 3",
-   "lat": 35.011522,
-   "lon": -85.173317,
-   "units": 1,
-   "stacked": true,
    "notable": false
   },
   {
