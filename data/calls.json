@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-19T19:30:41+00:00",
+ "updated": "2026-12-19T19:35:40+00:00",
  "counts": {
   "year": 399971,
   "upstream_day": 541,
-  "day": 705,
+  "day": 712,
   "day_basis": "midnight"
  },
  "raw_rows": 39,
  "incidents": [
+  {
+   "id": "9878122",
+   "sequence": "2026-12-28115",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-19T19:31:37Z",
+   "created": "2026-12-19T19:31:37Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "99 TUXEDO CIR",
+   "cross": "W MARLBORO AVE/CONNER ST",
+   "city": "CHATTANOOGA",
+   "zone": "1301 A",
+   "priority": "PRI 2",
+   "lat": 35.015451,
+   "lon": -85.237906,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9878119",
+   "sequence": "2026-12-28114",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-19T19:30:51Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "99 TUXEDO CIR",
+   "cross": "W MARLBORO AVE/CONNER ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 11 CH",
+   "priority": "PRI 1",
+   "lat": 35.015451,
+   "lon": -85.237906,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9878118",
+   "sequence": "2026-12-28111",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-19T19:30:06Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8700 COVE WOOD LN",
+   "cross": "No Cross Street/N BROOK DR",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 13",
+   "priority": "PRI 3",
+   "lat": 35.213217,
+   "lon": -85.187846,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9878115",
    "sequence": "2026-12-28108",
@@ -64,8 +142,8 @@
    "id": "9878110",
    "sequence": "2026-12-28104",
    "type": "Noise Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-19T19:25:28Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-19T19:24:53Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -91,7 +169,7 @@
    "sequence": "2026-12-28102",
    "type": "Disorder",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-19T19:32:08Z",
    "created": "2026-12-19T19:23:27Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -108,32 +186,6 @@
    "priority": "PRI 3",
    "lat": 35.049011,
    "lon": -85.177158,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9878105",
-   "sequence": "2026-12-28100",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-19T19:21:34Z",
-   "created": "2026-12-19T19:20:30Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1000 LOWER MILL RD",
-   "cross": "SANDSWITCH RD/FOREST MEADE DR",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 2",
-   "lat": 35.162686,
-   "lon": -85.23785,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -272,8 +324,8 @@
    "id": "9878096",
    "sequence": "2026-12-28092",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-19T19:31:20Z",
    "created": "2026-12-19T19:15:46Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -321,32 +373,6 @@
    "notable": false
   },
   {
-   "id": "9878094",
-   "sequence": "2026-12-28088",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-19T19:14:16Z",
-   "created": "2026-12-19T19:14:16Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1502 MCDONALD RD",
-   "cross": "RINGGOLD RD/GARNER ST",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 2",
-   "priority": "PRI 2",
-   "lat": 34.988101,
-   "lon": -85.205348,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9878088",
    "sequence": "2026-12-28087",
    "type": "EMS CALL",
@@ -376,8 +402,8 @@
    "id": "9878083",
    "sequence": "2026-12-28079",
    "type": "Theft From a Vehicle",
-   "status": "Queued",
-   "status_at": "2026-12-19T19:12:24Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-19T19:12:24Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -480,8 +506,8 @@
    "id": "9878070",
    "sequence": "2026-12-28068",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-19T19:24:37Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-19T19:32:30Z",
    "created": "2026-12-19T19:07:18Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -610,8 +636,8 @@
    "id": "9878040",
    "sequence": "2026-12-28048",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-19T19:16:41Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-19T19:31:56Z",
    "created": "2026-12-19T18:43:37Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -740,8 +766,8 @@
    "id": "9878021",
    "sequence": "2026-12-28031",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-19T19:12:01Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-19T19:31:40Z",
    "created": "2026-12-19T18:31:17Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -836,32 +862,6 @@
    "priority": "PRI 1",
    "lat": 35.03935,
    "lon": -85.138797,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9877994",
-   "sequence": "2026-12-28012",
-   "type": "Supplemental Reports",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-19T18:16:52Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1051 MONTAGUE PL",
-   "cross": "No Cross Street/E 16TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "",
-   "priority": "PRI 4",
-   "lat": 35.029334,
-   "lon": -85.292743,
    "units": 1,
    "stacked": false,
    "notable": false
