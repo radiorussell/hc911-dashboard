@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-19T23:35:41+00:00",
+ "updated": "2026-12-19T23:40:41+00:00",
  "counts": {
-  "year": 400197,
-  "upstream_day": 766,
-  "day": 1010,
+  "year": 400205,
+  "upstream_day": 774,
+  "day": 1013,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 22,
  "incidents": [
+  {
+   "id": "9878564",
+   "sequence": "2026-12-28416",
+   "type": "Theft",
+   "status": "Queued",
+   "status_at": "2026-12-19T23:39:10Z",
+   "created": "2026-12-19T23:39:10Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "804 N HOLTZCLAW AVE",
+   "cross": "CITICO AVE/WILSON ST",
+   "city": "CHATTANOOGA",
+   "zone": "B3",
+   "priority": "PRI 4",
+   "lat": 35.049199,
+   "lon": -85.275837,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9878560",
    "sequence": "2026-12-28413",
    "type": "Disorder",
-   "status": "Queued",
-   "status_at": "2026-12-19T23:35:36Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-19T23:35:17Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +64,8 @@
    "id": "9878559",
    "sequence": "2026-12-28412",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-19T23:38:10Z",
    "created": "2026-12-19T23:31:25Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -49,13 +75,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "4011 RINGGOLD RD",
-   "cross": "JOHN ROSS RD/BELVOIR AVE",
+   "address": "6708 RINGGOLD RD",
+   "cross": "CAMP JORDAN PKWY/FRAWLEY RD",
    "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
+   "zone": "ERPD EAST",
    "priority": "PRI 3",
-   "lat": 34.998014,
-   "lon": -85.249079,
+   "lat": 34.989554,
+   "lon": -85.198923,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +116,8 @@
    "id": "9878558",
    "sequence": "2026-12-28410",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-19T23:30:02Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-19T23:30:02Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -116,8 +142,8 @@
    "id": "9878555",
    "sequence": "2026-12-28408",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-19T23:36:54Z",
    "created": "2026-12-19T23:29:41Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -134,58 +160,6 @@
    "priority": "PRI 1",
    "lat": 35.027786,
    "lon": -85.156328,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9878556",
-   "sequence": "2026-12-28407",
-   "type": "Smoke Investigation",
-   "status": "Enroute",
-   "status_at": "2026-12-19T23:32:02Z",
-   "created": "2026-12-19T23:29:34Z",
-   "jurisdiction": "Dallas Bay VFD",
-   "agencies": [
-    "Dallas Bay VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "MIDDLE VALLEY RD / THRASHER PIKE",
-   "cross": "",
-   "city": "HAMILTON COUNTY",
-   "zone": "DALLAS BAY FD 1",
-   "priority": "PRI 1",
-   "lat": 35.189045,
-   "lon": -85.189898,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9878552",
-   "sequence": "2026-12-28406",
-   "type": "Smoke Investigation",
-   "status": "On Scene",
-   "status_at": "2026-12-19T23:35:31Z",
-   "created": "2026-12-19T23:27:43Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "MIDDLE VALLEY RD / THRASHER PIKE",
-   "cross": "",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 4",
-   "priority": "PRI 3",
-   "lat": 35.189045,
-   "lon": -85.189898,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -217,63 +191,11 @@
    "notable": true
   },
   {
-   "id": "9878530",
-   "sequence": "2026-12-28393",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-19T23:13:01Z",
-   "created": "2026-12-19T23:13:01Z",
-   "jurisdiction": "Signal Mountain PD",
-   "agencies": [
-    "Signal Mountain PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "31 OLIVER CT",
-   "cross": "NARROW BRIDGE LN/JAMES BLVD",
-   "city": "SIGNAL MOUNTAIN",
-   "zone": "SIGNAL MOUNTAIN 2 A",
-   "priority": "PRI 3",
-   "lat": 35.130764,
-   "lon": -85.336706,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9878531",
-   "sequence": "2026-12-28394",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-19T23:14:37Z",
-   "created": "2026-12-19T23:13:01Z",
-   "jurisdiction": "Signal Mountain FD",
-   "agencies": [
-    "Signal Mountain FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "31 OLIVER CT",
-   "cross": "NARROW BRIDGE LN/JAMES BLVD",
-   "city": "SIGNAL MOUNTAIN",
-   "zone": "SIGNAL MOUNTAIN FD 1",
-   "priority": "PRI 2",
-   "lat": 35.130764,
-   "lon": -85.336706,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9878529",
    "sequence": "2026-12-28392",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-19T23:17:14Z",
+   "status": "Transporting",
+   "status_at": "2026-12-19T23:36:27Z",
    "created": "2026-12-19T23:12:51Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -298,8 +220,8 @@
    "id": "9878517",
    "sequence": "2026-12-28387",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-19T23:33:05Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-19T23:36:59Z",
    "created": "2026-12-19T23:06:37Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -376,8 +298,8 @@
    "id": "9878480",
    "sequence": "2026-12-28363",
    "type": "Backup Police",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-19T22:46:41Z",
    "created": "2026-12-19T22:46:41Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -395,33 +317,7 @@
    "lat": 35.033687,
    "lon": -85.23288,
    "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9878472",
-   "sequence": "2026-12-28359",
-   "type": "Sex Offense",
-   "status": "Enroute",
-   "status_at": "2026-12-19T23:09:17Z",
-   "created": "2026-12-19T22:43:05Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "625 E MAIN ST",
-   "cross": "PARK AVE/MADISON ST",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 3",
-   "lat": 35.03321,
-   "lon": -85.298968,
-   "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -454,8 +350,8 @@
    "id": "9878452",
    "sequence": "2026-12-28345",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-19T23:02:02Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-19T23:14:30Z",
    "created": "2026-12-19T22:36:13Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
