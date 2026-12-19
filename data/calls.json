@@ -1,20 +1,98 @@
 {
- "updated": "2026-12-19T04:55:40+00:00",
+ "updated": "2026-12-19T05:00:40+00:00",
  "counts": {
-  "year": 399419,
+  "year": 399426,
   "upstream_day": 0,
-  "day": 1549,
+  "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 17,
+ "raw_rows": 20,
  "incidents": [
   {
-   "id": "9877148",
-   "sequence": "2026-12-27394",
+   "id": "9877157",
+   "sequence": "2026-12-27403",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-19T05:00:15Z",
+   "created": "2026-12-19T04:59:56Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3809 DODDS AVE",
+   "cross": "E 38TH ST/E 39TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "B9",
+   "priority": "PRI 3",
+   "lat": 34.997603,
+   "lon": -85.28332,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9877155",
+   "sequence": "2026-12-27402",
    "type": "Fire Assist Citizen",
    "status": "Queued",
-   "status_at": "2026-12-19T04:54:29Z",
-   "created": "2026-12-19T04:53:26Z",
+   "status_at": "2026-12-19T05:00:05Z",
+   "created": "2026-12-19T04:59:11Z",
+   "jurisdiction": "Highway 58 VFD",
+   "agencies": [
+    "Highway 58 VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "10118 FIELDING RD",
+   "cross": "MOULTON LN/OLIN LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 1",
+   "priority": "PRI 3",
+   "lat": 35.10722,
+   "lon": -85.100556,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9877151",
+   "sequence": "2026-12-27396",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-19T04:55:59Z",
+   "created": "2026-12-19T04:55:59Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1742 CRESTWOOD DR",
+   "cross": "ASHTON ST/AVALON AVE",
+   "city": "CHATTANOOGA",
+   "zone": "A4 A",
+   "priority": "PRI 3",
+   "lat": 35.084828,
+   "lon": -85.294976,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9877152",
+   "sequence": "2026-12-27397",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-19T04:55:59Z",
+   "created": "2026-12-19T04:55:59Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
     "Chattanooga FD"
@@ -23,16 +101,68 @@
    "agency_types": [
     "Fire"
    ],
-   "address": "4612 MALINTA LN",
-   "cross": "PARKSIDE LN/No Cross Street",
+   "address": "1742 CRESTWOOD DR",
+   "cross": "ASHTON ST/AVALON AVE",
    "city": "CHATTANOOGA",
-   "zone": "602",
+   "zone": "1201",
+   "priority": "PRI 1",
+   "lat": 35.084828,
+   "lon": -85.294976,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9877150",
+   "sequence": "2026-12-27398",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-19T04:55:55Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "198 BLACKWELL FARM RD",
+   "cross": "BRIDGECREEK RD/SCRAPESHIN TRL",
+   "city": "CHATTANOOGA",
+   "zone": "2101",
    "priority": "PRI 3",
-   "lat": 35.081025,
-   "lon": -85.195183,
+   "lat": 34.990198,
+   "lon": -85.170096,
    "units": 1,
    "stacked": false,
    "notable": true
+  },
+  {
+   "id": "9877149",
+   "sequence": "2026-12-27395",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-19T04:55:08Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1742 CRESTWOOD DR",
+   "cross": "ASHTON ST/AVALON AVE",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 06 CH A",
+   "priority": "PRI 1",
+   "lat": 35.084828,
+   "lon": -85.294976,
+   "units": 1,
+   "stacked": false,
+   "notable": false
   },
   {
    "id": "9877147",
@@ -90,8 +220,8 @@
    "id": "9877143",
    "sequence": "2026-12-27389",
    "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-19T04:59:08Z",
    "created": "2026-12-19T04:47:06Z",
    "jurisdiction": "Signal Mountain PD",
    "agencies": [
@@ -160,58 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.237181,
    "lon": -85.166868,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9877140",
-   "sequence": "2026-12-27386",
-   "type": "Child Locked in Vehicle",
-   "status": "Enroute",
-   "status_at": "2026-12-19T04:52:17Z",
-   "created": "2026-12-19T04:43:56Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9798 BERRY MEADOW WAY",
-   "cross": "No Cross Street/GREEN POND RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 1",
-   "lat": 35.237181,
-   "lon": -85.166868,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9877127",
-   "sequence": "2026-12-27377",
-   "type": "Property",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-19T04:24:34Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "INTERSTATE 75 SB / EXIT 185A OFF RAMP EB",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "ERPD EAST",
-   "priority": "PRI 4",
-   "lat": 34.997013,
-   "lon": -85.208819,
    "units": 1,
    "stacked": false,
    "notable": false
