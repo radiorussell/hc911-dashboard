@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-19T23:05:40+00:00",
+ "updated": "2026-12-19T23:10:42+00:00",
  "counts": {
-  "year": 400172,
-  "upstream_day": 741,
-  "day": 979,
+  "year": 400181,
+  "upstream_day": 750,
+  "day": 985,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 33,
  "incidents": [
+  {
+   "id": "9878520",
+   "sequence": "2026-12-28388",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-19T23:07:07Z",
+   "created": "2026-12-19T23:07:07Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2626 WALKER RD",
+   "cross": "STANDIFER GAP RD/TYNER RD",
+   "city": "CHATTANOOGA",
+   "zone": "701 B",
+   "priority": "PRI 2",
+   "lat": 35.056528,
+   "lon": -85.13274,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9878517",
+   "sequence": "2026-12-28387",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-19T23:06:37Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2626 WALKER RD",
+   "cross": "STANDIFER GAP RD/TYNER RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.056528,
+   "lon": -85.13274,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9878513",
    "sequence": "2026-12-28382",
    "type": "Assault PD Only",
-   "status": "Queued",
-   "status_at": "2026-12-19T23:05:00Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-19T23:04:24Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -38,8 +90,8 @@
    "id": "9878511",
    "sequence": "2026-12-28381",
    "type": "Backup EMS Unit",
-   "status": "Queued",
-   "status_at": "2026-12-19T23:02:54Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-19T23:02:54Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +142,8 @@
    "id": "9878506",
    "sequence": "2026-12-28378",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-19T23:06:29Z",
    "created": "2026-12-19T23:01:04Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -217,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9878487",
-   "sequence": "2026-12-28368",
-   "type": "Brush Fire",
-   "status": "Queued",
-   "status_at": "2026-12-19T22:52:15Z",
-   "created": "2026-12-19T22:52:15Z",
-   "jurisdiction": "Signal Mountain PD",
-   "agencies": [
-    "Signal Mountain PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "849 SKYLINE PARK DR",
-   "cross": "CHALET CIR/MURRELL RD",
-   "city": "SIGNAL MOUNTAIN",
-   "zone": "SIGNAL MOUNTAIN 1",
-   "priority": "PRI 3",
-   "lat": 35.149999,
-   "lon": -85.326085,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9878485",
    "sequence": "2026-12-28365",
    "type": "Auto Broken Down Road",
@@ -267,32 +293,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9878484",
-   "sequence": "2026-12-28367",
-   "type": "Brush Fire",
-   "status": "On Scene",
-   "status_at": "2026-12-19T22:57:35Z",
-   "created": "2026-12-19T22:51:51Z",
-   "jurisdiction": "Signal Mountain FD",
-   "agencies": [
-    "Signal Mountain FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "849 SKYLINE PARK DR",
-   "cross": "CHALET CIR/MURRELL RD",
-   "city": "SIGNAL MOUNTAIN",
-   "zone": "SIGNAL MOUNTAIN FD 1",
-   "priority": "PRI 2",
-   "lat": 35.149999,
-   "lon": -85.326085,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9878480",
@@ -377,7 +377,7 @@
    "sequence": "2026-12-28359",
    "type": "Sex Offense",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-19T23:09:17Z",
    "created": "2026-12-19T22:43:05Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -423,32 +423,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9878466",
-   "sequence": "2026-12-28351",
-   "type": "Property",
-   "status": "On Scene",
-   "status_at": "2026-12-19T22:47:58Z",
-   "created": "2026-12-19T22:39:43Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5588 LITTLE DEBBIE PKWY",
-   "cross": "JAC CATE RD/OLD LEE HWY",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 4",
-   "lat": 35.08082,
-   "lon": -85.06329,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9878465",
@@ -498,32 +472,6 @@
    "priority": "PRI 1",
    "lat": 35.002228,
    "lon": -85.239038,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9878450",
-   "sequence": "2026-12-28343",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-19T22:59:02Z",
-   "created": "2026-12-19T22:34:38Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2100 HAMILTON PLACE BLVD",
-   "cross": "EXIT 4A ON RAMP SB/BAMS DR",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 3",
-   "lat": 35.033372,
-   "lon": -85.159309,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -602,32 +550,6 @@
    "priority": "PRI 4",
    "lat": 35.061835,
    "lon": -85.133853,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9878418",
-   "sequence": "2026-12-28323",
-   "type": "Abandoned Auto",
-   "status": "On Scene",
-   "status_at": "2026-12-19T23:02:01Z",
-   "created": "2026-12-19T22:23:08Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5026 GOLFVIEW DR",
-   "cross": "N HOWELL AVE/GREENVIEW DR",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 4",
-   "lat": 35.020329,
-   "lon": -85.219455,
    "units": 1,
    "stacked": false,
    "notable": false
