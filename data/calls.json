@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-19T13:40:41+00:00",
+ "updated": "2026-12-19T13:45:40+00:00",
  "counts": {
   "year": 399641,
   "upstream_day": 211,
-  "day": 291,
+  "day": 295,
   "day_basis": "midnight"
  },
- "raw_rows": 23,
+ "raw_rows": 26,
  "incidents": [
+  {
+   "id": "9877560",
+   "sequence": "2026-12-27698",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2026-12-19T13:44:10Z",
+   "created": "2026-12-19T13:44:04Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "240 HIGHWAY 27 NB",
+   "cross": "EXIT MANUFACTURERS RD OFF RAMP NB/EXIT MANUFACTURERS RD ON RAMP NB",
+   "city": "CHATTANOOGA",
+   "zone": "A5",
+   "priority": "PRI 2",
+   "lat": 35.063789,
+   "lon": -85.317958,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9877558",
+   "sequence": "2026-12-27696",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-19T13:41:49Z",
+   "created": "2026-12-19T13:41:49Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "E 37TH ST / JEROME AVE",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "903",
+   "priority": "PRI 2",
+   "lat": 35.000885,
+   "lon": -85.298303,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9877556",
+   "sequence": "2026-12-27695",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-19T13:41:41Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "E 37TH ST / JEROME AVE",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.000885,
+   "lon": -85.298303,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9877551",
    "sequence": "2026-12-27694",
@@ -64,8 +142,8 @@
    "id": "9877549",
    "sequence": "2026-12-27688",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-19T13:37:48Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-19T13:37:48Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +194,8 @@
    "id": "9877544",
    "sequence": "2026-12-27691",
    "type": "Animal Call",
-   "status": "Queued",
-   "status_at": "2026-12-19T13:38:08Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-19T13:37:12Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -220,8 +298,8 @@
    "id": "9877530",
    "sequence": "2026-12-27680",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-19T13:44:23Z",
    "created": "2026-12-19T13:28:37Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -243,6 +321,32 @@
    "notable": false
   },
   {
+   "id": "9877527",
+   "sequence": "2026-12-27677",
+   "type": "MVC Injuries",
+   "status": "On Scene",
+   "status_at": "2026-12-19T13:41:54Z",
+   "created": "2026-12-19T13:27:44Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7603 GREENWOOD RD",
+   "cross": "ISLAND POINT DR/SNOW HILL RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 15 HC",
+   "priority": "PRI 1",
+   "lat": 35.168942,
+   "lon": -85.060834,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
    "id": "9877528",
    "sequence": "2026-12-27678",
    "type": "MVC Injuries",
@@ -261,32 +365,6 @@
    "cross": "ISLAND POINT DR/SNOW HILL RD",
    "city": "HAMILTON COUNTY",
    "zone": "HIGHWAY 58 FD 2",
-   "priority": "PRI 1",
-   "lat": 35.168942,
-   "lon": -85.060834,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9877527",
-   "sequence": "2026-12-27677",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-19T13:27:44Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7603 GREENWOOD RD",
-   "cross": "ISLAND POINT DR/SNOW HILL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 15 HC",
    "priority": "PRI 1",
    "lat": 35.168942,
    "lon": -85.060834,
