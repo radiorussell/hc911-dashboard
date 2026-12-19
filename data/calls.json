@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-19T16:55:46+00:00",
+ "updated": "2026-12-19T17:00:53+00:00",
  "counts": {
   "year": null,
   "upstream_day": null,
-  "day": 519,
+  "day": 524,
   "day_basis": "midnight"
  },
  "raw_rows": 40,
  "incidents": [
+  {
+   "id": "9877877",
+   "sequence": "2026-12-27927",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-19T17:00:29Z",
+   "created": "2026-12-19T16:59:42Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "901 - 1499 MUELLER AVE",
+   "cross": "No Cross Street/N HAWTHORNE ST",
+   "city": "CHATTANOOGA",
+   "zone": "B1 A",
+   "priority": "PRI 3",
+   "lat": 35.085012,
+   "lon": -85.255281,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9877873",
+   "sequence": "2026-12-27925",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-19T16:57:38Z",
+   "created": "2026-12-19T16:57:38Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1502 MCDONALD RD",
+   "cross": "RINGGOLD RD/GARNER ST",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 2",
+   "priority": "PRI 2",
+   "lat": 34.988101,
+   "lon": -85.205348,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9877870",
+   "sequence": "2026-12-27924",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-19T16:56:37Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1502 MCDONALD RD",
+   "cross": "RINGGOLD RD/GARNER ST",
+   "city": "EAST RIDGE",
+   "zone": "MEDIC 16 ER",
+   "priority": "PRI 1",
+   "lat": 34.988101,
+   "lon": -85.205348,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9877868",
    "sequence": "2026-12-27922",
@@ -142,8 +220,8 @@
    "id": "9877863",
    "sequence": "2026-12-27920",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-19T17:00:21Z",
    "created": "2026-12-19T16:53:10Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -221,7 +299,7 @@
    "sequence": "2026-12-27914",
    "type": "Alarm Holdup",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-19T17:00:24Z",
    "created": "2026-12-19T16:49:45Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -324,8 +402,8 @@
    "id": "9877855",
    "sequence": "2026-12-27909",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-19T16:57:46Z",
    "created": "2026-12-19T16:48:21Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -342,58 +420,6 @@
    "priority": "PRI 1",
    "lat": 35.050589,
    "lon": -85.212678,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9877853",
-   "sequence": "2026-12-27907",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-19T16:53:39Z",
-   "created": "2026-12-19T16:47:48Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5475 HIXSON PIKE",
-   "cross": "SKILLERN DR/LONGVIEW DR",
-   "city": "CHATTANOOGA",
-   "zone": "A2",
-   "priority": "PRI 1",
-   "lat": 35.143534,
-   "lon": -85.227516,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9877854",
-   "sequence": "2026-12-27908",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-19T16:52:50Z",
-   "created": "2026-12-19T16:47:48Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5475 HIXSON PIKE",
-   "cross": "SKILLERN DR/LONGVIEW DR",
-   "city": "CHATTANOOGA",
-   "zone": "1901",
-   "priority": "PRI 1",
-   "lat": 35.143534,
-   "lon": -85.227516,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -454,8 +480,8 @@
    "id": "9877838",
    "sequence": "2026-12-27898",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-19T16:47:28Z",
+   "status": "Transporting",
+   "status_at": "2026-12-19T17:00:34Z",
    "created": "2026-12-19T16:41:03Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -532,8 +558,8 @@
    "id": "9877813",
    "sequence": "2026-12-27886",
    "type": "Well Being Check",
-   "status": "Stacked",
-   "status_at": "2026-12-19T16:28:23Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-19T16:27:01Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -551,7 +577,7 @@
    "lat": 35.157761,
    "lon": -85.198437,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -602,32 +628,6 @@
    "priority": "PRI 4",
    "lat": 35.054656,
    "lon": -85.146128,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9877806",
-   "sequence": "2026-12-27878",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-19T16:20:55Z",
-   "created": "2026-12-19T16:20:55Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6775 NEVILLE DR",
-   "cross": "BELLEAU RIDGE DR/SWIFF LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 4 HC F",
-   "priority": "PRI 3",
-   "lat": 35.105453,
-   "lon": -85.044945,
    "units": 1,
    "stacked": false,
    "notable": false
