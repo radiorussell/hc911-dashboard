@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-19T21:15:42+00:00",
+ "updated": "2026-12-19T21:20:42+00:00",
  "counts": {
-  "year": 400053,
-  "upstream_day": 623,
-  "day": 831,
+  "year": 400067,
+  "upstream_day": 637,
+  "day": 835,
   "day_basis": "midnight"
  },
- "raw_rows": 25,
+ "raw_rows": 26,
  "incidents": [
+  {
+   "id": "9878305",
+   "sequence": "2026-12-28237",
+   "type": "Backup EMS Unit",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-19T21:17:49Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1521 GUNBARREL RD",
+   "cross": "E BRAINERD RD/APPLEGATE LN",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 2",
+   "lat": 35.017699,
+   "lon": -85.162845,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9878303",
+   "sequence": "2026-12-28238",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-19T21:17:15Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1302 PHYLLIS LN",
+   "cross": "No Cross Street/DURHAM DR",
+   "city": "CHATTANOOGA",
+   "zone": "2101",
+   "priority": "PRI 3",
+   "lat": 35.01464,
+   "lon": -85.177067,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9878302",
+   "sequence": "2026-12-28236",
+   "type": "Private Property Tow",
+   "status": "Queued",
+   "status_at": "2026-12-19T21:16:30Z",
+   "created": "2026-12-19T21:16:30Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7720 LEE HWY",
+   "cross": "BONNY OAKS DR/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 9",
+   "lat": 35.061434,
+   "lon": -85.130195,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9878299",
    "sequence": "2026-12-28234",
@@ -38,8 +116,8 @@
    "id": "9878296",
    "sequence": "2026-12-28233",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-19T21:15:33Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-19T21:14:29Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -347,32 +425,6 @@
    "notable": false
   },
   {
-   "id": "9878214",
-   "sequence": "2026-12-28176",
-   "type": "Pedestrian Struck",
-   "status": "Queued",
-   "status_at": "2026-12-19T20:29:49Z",
-   "created": "2026-12-19T20:29:49Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4150 RINGGOLD RD",
-   "cross": "CEMETERY RD/E RIDGE AVE",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 1",
-   "priority": "PRI 1",
-   "lat": 34.996398,
-   "lon": -85.245409,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9878210",
    "sequence": "2026-12-28174",
    "type": "Pedestrian Struck",
@@ -420,32 +472,6 @@
    "priority": "PRI 1",
    "lat": 35.090326,
    "lon": -85.196711,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9878145",
-   "sequence": "2026-12-28130",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-19T20:26:08Z",
-   "created": "2026-12-19T19:43:29Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3550 CUMMINGS HWY",
-   "cross": "HEMLOCK CIR/STARVIEW LN",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 10 CH A",
-   "priority": "PRI 1",
-   "lat": 35.015591,
-   "lon": -85.376588,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -532,7 +558,7 @@
    "id": "9878075",
    "sequence": "2026-12-28074",
    "type": "Disorder",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-19T19:09:17Z",
    "created": "2026-12-19T19:08:52Z",
    "jurisdiction": "Chattanooga PD",
@@ -551,7 +577,7 @@
    "lat": 35.011522,
    "lon": -85.173317,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
