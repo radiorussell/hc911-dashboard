@@ -1,19 +1,97 @@
 {
- "updated": "2026-12-19T13:00:52+00:00",
+ "updated": "2026-12-19T13:05:54+00:00",
  "counts": {
   "year": 399621,
   "upstream_day": 191,
-  "day": 257,
+  "day": 260,
   "day_basis": "midnight"
  },
- "raw_rows": 16,
+ "raw_rows": 17,
  "incidents": [
+  {
+   "id": "9877501",
+   "sequence": "2026-12-27662",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-19T13:05:06Z",
+   "created": "2026-12-19T13:05:06Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "601 JUSTICE WAY",
+   "cross": "STANDIFER GAP RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.050831,
+   "lon": -85.133053,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9877502",
+   "sequence": "2026-12-27663",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-19T13:05:06Z",
+   "created": "2026-12-19T13:05:06Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "601 JUSTICE WAY",
+   "cross": "STANDIFER GAP RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "701 B",
+   "priority": "PRI 3",
+   "lat": 35.050831,
+   "lon": -85.133053,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9877500",
+   "sequence": "2026-12-27661",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-19T13:04:54Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "601 JUSTICE WAY",
+   "cross": "STANDIFER GAP RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.050831,
+   "lon": -85.133053,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9877495",
    "sequence": "2026-12-27660",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-19T13:00:09Z",
+   "type": "Unknown Trouble",
+   "status": "Enroute",
+   "status_at": "2026-12-19T13:03:53Z",
    "created": "2026-12-19T13:00:01Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -27,7 +105,7 @@
    "cross": "BALLARD DR/VADEN DR",
    "city": "CHATTANOOGA",
    "zone": "C6",
-   "priority": "PRI 3",
+   "priority": "PRI 1",
    "lat": 35.041771,
    "lon": -85.172512,
    "units": 1,
@@ -64,8 +142,8 @@
    "id": "9877487",
    "sequence": "2026-12-27652",
    "type": "Check For A Hazard",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-19T13:01:50Z",
    "created": "2026-12-19T12:51:11Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -191,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9877473",
-   "sequence": "2026-12-27639",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-19T12:53:26Z",
-   "created": "2026-12-19T12:40:20Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4498 BILL JONES RD",
-   "cross": "E BRAINERD RD/PARK PL",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 3 B",
-   "priority": "PRI 3",
-   "lat": 35.016643,
-   "lon": -85.027133,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9877465",
    "sequence": "2026-12-27633",
    "type": "Domestic Disorder",
@@ -293,32 +345,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9877421",
-   "sequence": "2026-12-27604",
-   "type": "Civil Matter",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-19T11:27:04Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2206 IVY ST",
-   "cross": "N KELLEY ST/N LYERLY ST",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 4",
-   "lat": 35.036502,
-   "lon": -85.268894,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9877402",
