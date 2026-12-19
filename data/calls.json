@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-19T19:00:46+00:00",
+ "updated": "2026-12-19T19:06:26+00:00",
  "counts": {
   "year": 399932,
   "upstream_day": 502,
-  "day": 657,
+  "day": 661,
   "day_basis": "midnight"
  },
- "raw_rows": 30,
+ "raw_rows": 31,
  "incidents": [
+  {
+   "id": "9878063",
+   "sequence": "2026-12-28063",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-19T19:03:09Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1306 DODDS AVE",
+   "cross": "E 13TH ST/E 14TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.023681,
+   "lon": -85.268243,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9878064",
+   "sequence": "2026-12-28064",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-19T19:03:09Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1306 DODDS AVE",
+   "cross": "E 13TH ST/E 14TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "502 A",
+   "priority": "PRI 1",
+   "lat": 35.023681,
+   "lon": -85.268243,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9878061",
+   "sequence": "2026-12-28062",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-19T19:01:35Z",
+   "created": "2026-12-19T19:01:05Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "354 S CREST RD",
+   "cross": "OLD RINGGOLD RD/E VIEW DR",
+   "city": "CHATTANOOGA",
+   "zone": "B6A",
+   "priority": "PRI 3",
+   "lat": 35.009366,
+   "lon": -85.26961,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9878060",
    "sequence": "2026-12-28060",
@@ -64,8 +142,8 @@
    "id": "9878056",
    "sequence": "2026-12-28057",
    "type": "Alarm Holdup",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-19T18:54:06Z",
    "created": "2026-12-19T18:54:06Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -83,15 +161,15 @@
    "lat": 35.093377,
    "lon": -85.328199,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
    "id": "9878051",
    "sequence": "2026-12-28054",
    "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-19T19:02:57Z",
    "created": "2026-12-19T18:50:24Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -269,32 +347,6 @@
    "notable": false
   },
   {
-   "id": "9878030",
-   "sequence": "2026-12-28039",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-19T18:56:31Z",
-   "created": "2026-12-19T18:39:23Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5478 HIGHWAY 153",
-   "cross": "HELENA DR/GADD RD",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 3",
-   "lat": 35.141391,
-   "lon": -85.248037,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9878024",
    "sequence": "2026-12-28034",
    "type": "MVC No Injuries",
@@ -394,32 +446,6 @@
    "priority": "PRI 2",
    "lat": 35.038007,
    "lon": -85.238953,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9878015",
-   "sequence": "2026-12-28024",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-19T18:52:03Z",
-   "created": "2026-12-19T18:27:39Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1329 ST THOMAS ST",
-   "cross": "No Cross Street/WRIGHT ST",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 34.993322,
-   "lon": -85.198042,
    "units": 1,
    "stacked": false,
    "notable": false
