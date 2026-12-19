@@ -1,72 +1,98 @@
 {
- "updated": "2026-12-19T21:45:41+00:00",
+ "updated": "2026-12-19T21:50:40+00:00",
  "counts": {
-  "year": 400080,
-  "upstream_day": 650,
-  "day": 860,
+  "year": 400092,
+  "upstream_day": 662,
+  "day": 867,
   "day_basis": "midnight"
  },
- "raw_rows": 30,
+ "raw_rows": 28,
  "incidents": [
   {
-   "id": "9878342",
-   "sequence": "2026-12-28263",
-   "type": "Unknown 911",
+   "id": "9878352",
+   "sequence": "2026-12-28269",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-19T21:44:06Z",
-   "created": "2026-12-19T21:44:02Z",
-   "jurisdiction": "Chattanooga PD",
+   "status_at": "2026-12-19T21:49:36Z",
+   "created": "2026-12-19T21:49:36Z",
+   "jurisdiction": "Chattanooga FD",
    "agencies": [
-    "Chattanooga PD"
+    "Chattanooga FD"
    ],
-   "agency_type": "Law",
+   "agency_type": "Fire",
    "agency_types": [
-    "Law"
+    "Fire"
    ],
-   "address": "5681 OLD HIXSON PIKE",
-   "cross": "HIXSON HOME PL/MIDDLE VALLEY RD",
+   "address": "2824 OHANA WAY",
+   "cross": "TYNER RD/No Cross Street",
    "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 3",
-   "lat": 35.1532,
-   "lon": -85.22385,
+   "zone": "801 A",
+   "priority": "PRI 2",
+   "lat": 35.063185,
+   "lon": -85.155832,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9878341",
-   "sequence": "2026-12-28262",
-   "type": "Alarm Holdup",
+   "id": "9878350",
+   "sequence": "2026-12-28268",
+   "type": "EMS CALL",
    "status": "Enroute",
    "status_at": null,
-   "created": "2026-12-19T21:43:46Z",
-   "jurisdiction": "Chattanooga PD",
+   "created": "2026-12-19T21:49:03Z",
+   "jurisdiction": "Hamilton Co EMS",
    "agencies": [
-    "Chattanooga PD"
+    "Hamilton Co EMS"
    ],
-   "agency_type": "Law",
+   "agency_type": "EMS",
    "agency_types": [
-    "Law"
+    "EMS"
    ],
-   "address": "2000 GUNBARREL RD",
-   "cross": "GOODWIN RD/LANDRESS DR",
+   "address": "2824 OHANA WAY",
+   "cross": "TYNER RD/No Cross Street",
    "city": "CHATTANOOGA",
-   "zone": "C7",
+   "zone": "MEDIC 03 CH A",
    "priority": "PRI 1",
-   "lat": 35.0303,
-   "lon": -85.155054,
+   "lat": 35.063185,
+   "lon": -85.155832,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9878338",
-   "sequence": "2026-12-28260",
-   "type": "Disorder",
+   "id": "9878348",
+   "sequence": "2026-12-28270",
+   "type": "Check For A Hazard",
    "status": "Queued",
-   "status_at": "2026-12-19T21:41:25Z",
-   "created": "2026-12-19T21:40:32Z",
+   "status_at": "2026-12-19T21:49:37Z",
+   "created": "2026-12-19T21:49:00Z",
+   "jurisdiction": "Collegedale PD",
+   "agencies": [
+    "Collegedale PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "LITTLE DEBBIE PKWY / OLD LEE HWY",
+   "cross": "",
+   "city": "COLLEGEDALE",
+   "zone": "COLLEGEDALE WEST",
+   "priority": "PRI 2",
+   "lat": 35.08334,
+   "lon": -85.064357,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9878345",
+   "sequence": "2026-12-28265",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-19T21:47:25Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -75,13 +101,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "5764 HIGHWAY 153",
-   "cross": "CARMACK RD/GWYN RD",
+   "address": "7734 LEE HWY",
+   "cross": "BONNY OAKS DR/No Cross Street",
    "city": "CHATTANOOGA",
-   "zone": "A1",
+   "zone": "C9",
    "priority": "PRI 3",
-   "lat": 35.152975,
-   "lon": -85.24562,
+   "lat": 35.062573,
+   "lon": -85.130056,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9878344",
+   "sequence": "2026-12-28264",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-19T21:46:04Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "11765 WALKER RD",
+   "cross": "GUTH RD/BACK VALLEY RD",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 12",
+   "priority": "PRI 3",
+   "lat": 35.300531,
+   "lon": -85.16066,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +142,8 @@
    "id": "9878337",
    "sequence": "2026-12-28258",
    "type": "Deceptive Practice",
-   "status": "Queued",
-   "status_at": "2026-12-19T21:39:45Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-19T21:39:45Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -238,32 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.140506,
    "lon": -85.253852,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9878329",
-   "sequence": "2026-12-28252",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-19T21:36:52Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "302 NORTHGATE MALL DR",
-   "cross": "EXECUTIVE DR/MEADOW LN",
-   "city": "CHATTANOOGA",
-   "zone": "A2",
-   "priority": "PRI 3",
-   "lat": 35.129816,
-   "lon": -85.240253,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -425,58 +451,6 @@
    "notable": false
   },
   {
-   "id": "9878302",
-   "sequence": "2026-12-28236",
-   "type": "Private Property Tow",
-   "status": "Queued",
-   "status_at": "2026-12-19T21:16:30Z",
-   "created": "2026-12-19T21:16:30Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7720 LEE HWY",
-   "cross": "BONNY OAKS DR/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 9",
-   "lat": 35.061434,
-   "lon": -85.130195,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9878299",
-   "sequence": "2026-12-28234",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-19T21:15:33Z",
-   "created": "2026-12-19T21:15:33Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1521 GUNBARREL RD",
-   "cross": "E BRAINERD RD/APPLEGATE LN",
-   "city": "CHATTANOOGA",
-   "zone": "2101",
-   "priority": "PRI 2",
-   "lat": 35.017699,
-   "lon": -85.162845,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9878291",
    "sequence": "2026-12-28228",
    "type": "EMS CALL",
@@ -517,13 +491,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "HIGHWAY 58 / FERDINAND PIECH WAY",
-   "cross": "",
+   "address": "6800 FERDINAND PIECH WAY",
+   "cross": "VOLKSWAGEN DR/CLARK RD",
    "city": "CHATTANOOGA",
    "zone": "C6",
    "priority": "PRI 3",
-   "lat": 35.108263,
-   "lon": -85.145157,
+   "lat": 35.076467,
+   "lon": -85.127338,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -654,32 +628,6 @@
    "priority": "PRI 1",
    "lat": 34.988101,
    "lon": -85.205348,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9878210",
-   "sequence": "2026-12-28174",
-   "type": "Pedestrian Struck",
-   "status": "On Scene",
-   "status_at": "2026-12-19T20:31:40Z",
-   "created": "2026-12-19T20:29:08Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4150 RINGGOLD RD",
-   "cross": "CEMETERY RD/E RIDGE AVE",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 1",
-   "lat": 34.996398,
-   "lon": -85.245409,
    "units": 1,
    "stacked": false,
    "notable": false
