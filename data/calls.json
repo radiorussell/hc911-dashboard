@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-19T22:45:39+00:00",
+ "updated": "2026-12-19T22:50:52+00:00",
  "counts": {
-  "year": 400152,
-  "upstream_day": 721,
-  "day": 957,
+  "year": 400163,
+  "upstream_day": 732,
+  "day": 961,
   "day_basis": "midnight"
  },
- "raw_rows": 43,
+ "raw_rows": 42,
  "incidents": [
+  {
+   "id": "9878481",
+   "sequence": "2026-12-28364",
+   "type": "Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-19T22:49:21Z",
+   "created": "2026-12-19T22:49:06Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1330 - 1560 INTERSTATE 75 SB",
+   "cross": "EXIT 11 OFF RAMP SB/INTERSTATE 75 NB",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 3 A",
+   "priority": "PRI 3",
+   "lat": 35.119034,
+   "lon": -85.044859,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9878480",
+   "sequence": "2026-12-28363",
+   "type": "Backup Police",
+   "status": "Queued",
+   "status_at": "2026-12-19T22:46:41Z",
+   "created": "2026-12-19T22:46:41Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "725 MCGOWAN AVE",
+   "cross": "BELLE VISTA AVE/WILSONIA AVE",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
+   "priority": "PRI 2",
+   "lat": 35.033687,
+   "lon": -85.23288,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9878478",
+   "sequence": "2026-12-28362",
+   "type": "Check For A Hazard",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-19T22:46:15Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "10816 HARBOR RD",
+   "cross": "BIG CEDAR RD/N HARBOR RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 6",
+   "priority": "PRI 2",
+   "lat": 35.247783,
+   "lon": -85.105367,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9878476",
    "sequence": "2026-12-28360",
@@ -38,8 +116,8 @@
    "id": "9878472",
    "sequence": "2026-12-28359",
    "type": "Sex Offense",
-   "status": "Queued",
-   "status_at": "2026-12-19T22:44:27Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-19T22:43:05Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -49,13 +127,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "506 E 8TH ST",
-   "cross": "MABEL ST/DOUGLAS ST",
+   "address": "1617 ROSSVILLE AVE",
+   "cross": "READ AVE/WILHOIT ST",
    "city": "CHATTANOOGA",
-   "zone": "A8",
+   "zone": "A10",
    "priority": "PRI 3",
-   "lat": 35.045185,
-   "lon": -85.303075,
+   "lat": 35.034035,
+   "lon": -85.304909,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -116,8 +194,8 @@
    "id": "9878466",
    "sequence": "2026-12-28351",
    "type": "Property",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-19T22:47:58Z",
    "created": "2026-12-19T22:39:43Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -399,32 +477,6 @@
    "notable": false
   },
   {
-   "id": "9878422",
-   "sequence": "2026-12-28324",
-   "type": "Auto Broken Down Road",
-   "status": "Enroute",
-   "status_at": "2026-12-19T22:40:40Z",
-   "created": "2026-12-19T22:24:19Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5929 HIGHWAY 153",
-   "cross": "GRUBB RD/STONE RIDGE DR",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 2",
-   "lat": 35.164597,
-   "lon": -85.250384,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9878421",
    "sequence": "2026-12-28322",
    "type": "Theft",
@@ -477,37 +529,11 @@
    "notable": false
   },
   {
-   "id": "9878417",
-   "sequence": "2026-12-28318",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-19T22:33:07Z",
-   "created": "2026-12-19T22:22:57Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "9206 CHARBAR CIR",
-   "cross": "RAINTREE LN/SANDPIPER LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 05 HC C",
-   "priority": "PRI 1",
-   "lat": 35.003553,
-   "lon": -85.110382,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9878414",
    "sequence": "2026-12-28321",
    "type": "Theft",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-19T22:46:23Z",
    "created": "2026-12-19T22:21:41Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -584,8 +610,8 @@
    "id": "9878404",
    "sequence": "2026-12-28312",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-19T22:38:22Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-19T22:46:48Z",
    "created": "2026-12-19T22:17:45Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -688,8 +714,8 @@
    "id": "9878398",
    "sequence": "2026-12-28306",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-19T22:47:33Z",
    "created": "2026-12-19T22:16:36Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -841,32 +867,6 @@
    "notable": false
   },
   {
-   "id": "9878353",
-   "sequence": "2026-12-28273",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-19T22:35:10Z",
-   "created": "2026-12-19T21:50:37Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2521 LIFESTYLE WAY",
-   "cross": "ELAM LN/MCCUTCHEON RD",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.04433,
-   "lon": -85.152334,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9878352",
    "sequence": "2026-12-28269",
    "type": "EMS CALL",
@@ -886,32 +886,6 @@
    "city": "CHATTANOOGA",
    "zone": "801 A",
    "priority": "PRI 2",
-   "lat": 35.063185,
-   "lon": -85.155832,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9878350",
-   "sequence": "2026-12-28268",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-19T21:53:20Z",
-   "created": "2026-12-19T21:49:03Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2824 OHANA WAY",
-   "cross": "TYNER RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 03 CH A",
-   "priority": "PRI 1",
    "lat": 35.063185,
    "lon": -85.155832,
    "units": 1,
