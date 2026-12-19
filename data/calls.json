@@ -1,18 +1,44 @@
 {
- "updated": "2026-12-19T18:10:41+00:00",
+ "updated": "2026-12-19T18:15:51+00:00",
  "counts": {
   "year": 399886,
   "upstream_day": 456,
-  "day": 604,
+  "day": 605,
   "day_basis": "midnight"
  },
- "raw_rows": 31,
+ "raw_rows": 26,
  "incidents": [
+  {
+   "id": "9877990",
+   "sequence": "2026-12-28008",
+   "type": "Theft",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-19T18:13:14Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1604 DALLAS LAKE RD",
+   "cross": "WOMACK AVE/ROBERTS AVE",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 4",
+   "priority": "PRI 4",
+   "lat": 35.20861,
+   "lon": -85.160074,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9877983",
    "sequence": "2026-12-28007",
    "type": "Well Being Check",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-19T18:08:21Z",
    "created": "2026-12-19T18:06:50Z",
    "jurisdiction": "Chattanooga PD",
@@ -31,15 +57,15 @@
    "lat": 35.104677,
    "lon": -85.324614,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
    "id": "9877984",
    "sequence": "2026-12-28005",
    "type": "Civil Matter",
-   "status": "Queued",
-   "status_at": "2026-12-19T18:06:57Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-19T18:06:45Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -61,37 +87,11 @@
    "notable": false
   },
   {
-   "id": "9877980",
-   "sequence": "2026-12-28002",
-   "type": "MVC Entrapment",
-   "status": "Queued",
-   "status_at": "2026-12-19T18:05:50Z",
-   "created": "2026-12-19T18:05:50Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1825 DUPONT PKWY NB",
-   "cross": "EXIT AMNICOLA HWY W ON RAMP NB/EXIT N ACCESS RD OFF RAMP NB",
-   "city": "CHATTANOOGA",
-   "zone": "1006",
-   "priority": "PRI 1",
-   "lat": 35.101614,
-   "lon": -85.254018,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9877977",
    "sequence": "2026-12-27999",
    "type": "MVC Entrapment",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-19T18:12:22Z",
    "created": "2026-12-19T18:05:50Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -116,8 +116,8 @@
    "id": "9877979",
    "sequence": "2026-12-28001",
    "type": "MVC Entrapment",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-19T18:11:52Z",
    "created": "2026-12-19T18:05:50Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -137,32 +137,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9877970",
-   "sequence": "2026-12-28003",
-   "type": "Backup Police",
-   "status": "Queued",
-   "status_at": "2026-12-19T18:06:11Z",
-   "created": "2026-12-19T18:05:35Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5075 OOLTEWAH RINGGOLD RD",
-   "cross": "APISON PIKE/DAVID SMITH LN",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 2",
-   "lat": 35.062954,
-   "lon": -85.06738,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9877969",
@@ -189,32 +163,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9877968",
-   "sequence": "2026-12-27994",
-   "type": "MVC Entrapment",
-   "status": "Queued",
-   "status_at": "2026-12-19T18:04:53Z",
-   "created": "2026-12-19T18:04:44Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1825 DUPONT PKWY SB",
-   "cross": "EXIT AMNICOLA HWY E OFF RAMP SB/EXIT N ACCESS RD E ON RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 1",
-   "lat": 35.102196,
-   "lon": -85.254569,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9877967",
@@ -324,8 +272,8 @@
    "id": "9877961",
    "sequence": "2026-12-27988",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-19T18:11:44Z",
    "created": "2026-12-19T17:56:29Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -368,32 +316,6 @@
    "priority": "PRI 4",
    "lat": 35.007548,
    "lon": -85.315602,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9877946",
-   "sequence": "2026-12-27976",
-   "type": "Property",
-   "status": "On Scene",
-   "status_at": "2026-12-19T17:54:21Z",
-   "created": "2026-12-19T17:42:45Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3916 6TH AVE",
-   "cross": "E 39TH ST/E 40TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B9",
-   "priority": "PRI 4",
-   "lat": 34.998181,
-   "lon": -85.28747,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -529,32 +451,6 @@
    "notable": false
   },
   {
-   "id": "9877900",
-   "sequence": "2026-12-27946",
-   "type": "Supplemental Reports",
-   "status": "On Scene",
-   "status_at": "2026-12-19T17:46:59Z",
-   "created": "2026-12-19T17:16:46Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4101 JEROME AVE",
-   "cross": "E 39TH ST/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "B9",
-   "priority": "PRI 4",
-   "lat": 34.99695,
-   "lon": -85.301064,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9877896",
    "sequence": "2026-12-27940",
    "type": "Pursuit of Vehicle",
@@ -631,32 +527,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9877879",
-   "sequence": "2026-12-27931",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-19T17:46:22Z",
-   "created": "2026-12-19T17:01:36Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "10902 MEADOWVIEW RD",
-   "cross": "SMITH RD/THOMAS LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 01 HC",
-   "priority": "PRI 1",
-   "lat": 35.245676,
-   "lon": -85.004766,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9877837",
