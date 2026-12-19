@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-19T11:30:42+00:00",
+ "updated": "2026-12-19T11:35:58+00:00",
  "counts": {
   "year": 399585,
   "upstream_day": 155,
-  "day": 202,
+  "day": 204,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 16,
  "incidents": [
+  {
+   "id": "9877423",
+   "sequence": "2026-12-27607",
+   "type": "Domestic Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-19T11:30:32Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3725 FOUNTAIN AVE",
+   "cross": "JASON DR/MARLEY WAY",
+   "city": "EAST RIDGE",
+   "zone": "ERPD WEST",
+   "priority": "PRI 2",
+   "lat": 35.008014,
+   "lon": -85.249739,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9877422",
    "sequence": "2026-12-27605",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-19T11:35:37Z",
    "created": "2026-12-19T11:27:48Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -38,8 +64,8 @@
    "id": "9877421",
    "sequence": "2026-12-27604",
    "type": "Civil Matter",
-   "status": "Queued",
-   "status_at": "2026-12-19T11:27:35Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-19T11:27:04Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -87,12 +113,12 @@
    "notable": false
   },
   {
-   "id": "9877406",
-   "sequence": "2026-12-27596",
-   "type": "Disorder",
-   "status": "Queued",
-   "status_at": "2026-12-19T11:09:33Z",
-   "created": "2026-12-19T11:09:16Z",
+   "id": "9877405",
+   "sequence": "2026-12-27594",
+   "type": "Assault PD Only",
+   "status": "Enroute",
+   "status_at": "2026-12-19T11:16:11Z",
+   "created": "2026-12-19T11:08:15Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -110,7 +136,7 @@
    "lon": -85.290304,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9877402",
@@ -134,32 +160,6 @@
    "priority": "PRI 2",
    "lat": 35.09408,
    "lon": -85.18641,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9877397",
-   "sequence": "2026-12-27586",
-   "type": "Backup EMS Unit",
-   "status": "Enroute",
-   "status_at": "2026-12-19T11:07:02Z",
-   "created": "2026-12-19T11:01:12Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1910 WILSON ST",
-   "cross": "N ORCHARD KNOB AVE/ROANOKE AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B3",
-   "priority": "PRI 2",
-   "lat": 35.052028,
-   "lon": -85.265098,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -194,8 +194,8 @@
    "id": "9877396",
    "sequence": "2026-12-27585",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-19T11:26:55Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-19T11:31:18Z",
    "created": "2026-12-19T11:00:42Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -220,8 +220,8 @@
    "id": "9877394",
    "sequence": "2026-12-27583",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-19T11:08:01Z",
+   "status": "Transporting",
+   "status_at": "2026-12-19T11:35:52Z",
    "created": "2026-12-19T10:56:34Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -238,32 +238,6 @@
    "priority": "PRI 1",
    "lat": 35.098378,
    "lon": -85.181424,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9877390",
-   "sequence": "2026-12-27578",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-19T10:46:21Z",
-   "created": "2026-12-19T10:46:21Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2815 EBLEN DR",
-   "cross": "HICKORY VALLEY RD/PINE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.063722,
-   "lon": -85.156852,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -345,32 +319,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9877369",
-   "sequence": "2026-12-27559",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-19T10:59:00Z",
-   "created": "2026-12-19T09:57:49Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4901 VINCENT RD",
-   "cross": "HARBOR TER/SHAWTEE LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 03 HC B",
-   "priority": "PRI 1",
-   "lat": 35.128863,
-   "lon": -85.150531,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9877362",
