@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-20T14:25:57+00:00",
+ "updated": "2026-12-20T14:30:40+00:00",
  "counts": {
-  "year": 400743,
-  "upstream_day": 300,
-  "day": 398,
+  "year": 400763,
+  "upstream_day": 320,
+  "day": 399,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 34,
  "incidents": [
+  {
+   "id": "9879499",
+   "sequence": "2026-12-29154",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-20T14:28:01Z",
+   "created": "2026-12-20T14:26:35Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "11617 APISON PIKE",
+   "cross": "CLONTS RD/ALABAMA RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 3 B",
+   "priority": "PRI 3",
+   "lat": 35.016548,
+   "lon": -85.010288,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9879497",
    "sequence": "2026-12-29152",
@@ -64,8 +90,8 @@
    "id": "9879493",
    "sequence": "2026-12-29151",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-20T14:25:55Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-20T14:25:38Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -139,37 +165,11 @@
    "notable": false
   },
   {
-   "id": "9879494",
-   "sequence": "2026-12-29150",
-   "type": "Burglary",
-   "status": "Queued",
-   "status_at": "2026-12-20T14:25:53Z",
-   "created": "2026-12-20T14:25:25Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3508 CRABTREE DR",
-   "cross": "MELODY LN/REEVES AVE",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 4",
-   "lat": 34.995342,
-   "lon": -85.266697,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9879492",
    "sequence": "2026-12-29147",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-20T14:25:33Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-20T14:25:06Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -220,8 +220,8 @@
    "id": "9879490",
    "sequence": "2026-12-29145",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-20T14:24:44Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-20T14:24:44Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -324,8 +324,8 @@
    "id": "9879485",
    "sequence": "2026-12-29142",
    "type": "AFA Commercial",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-20T14:29:03Z",
    "created": "2026-12-20T14:23:50Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -373,58 +373,6 @@
    "notable": false
   },
   {
-   "id": "9879483",
-   "sequence": "2026-12-29138",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-20T14:23:29Z",
-   "created": "2026-12-20T14:22:24Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "958 CHARLOTTE AVE",
-   "cross": "DAVIDSON RD/DUDLEY RD",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 3",
-   "lat": 35.000563,
-   "lon": -85.155931,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9879482",
-   "sequence": "2026-12-29137",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-20T14:21:56Z",
-   "created": "2026-12-20T14:21:47Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "DAISY DALLAS RD / HARRISON LN",
-   "cross": "",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 13",
-   "priority": "PRI 2",
-   "lat": 35.231523,
-   "lon": -85.193542,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9879477",
    "sequence": "2026-12-29134",
    "type": "Missing Juv Not 21",
@@ -455,7 +403,7 @@
    "sequence": "2026-12-29130",
    "type": "EMS CALL",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-20T14:29:36Z",
    "created": "2026-12-20T14:14:23Z",
    "jurisdiction": "Highway 58 VFD",
    "agencies": [
@@ -480,8 +428,8 @@
    "id": "9879473",
    "sequence": "2026-12-29128",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-20T14:27:24Z",
    "created": "2026-12-20T14:13:46Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -532,8 +480,8 @@
    "id": "9879467",
    "sequence": "2026-12-29126",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-20T14:26:49Z",
    "created": "2026-12-20T14:12:17Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -766,8 +714,8 @@
    "id": "9879412",
    "sequence": "2026-12-29082",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-20T14:06:19Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-20T14:29:01Z",
    "created": "2026-12-20T13:38:38Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
