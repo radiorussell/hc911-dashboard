@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-20T05:40:40+00:00",
+ "updated": "2026-12-20T05:45:41+00:00",
  "counts": {
   "year": 400467,
   "upstream_day": 26,
-  "day": 35,
+  "day": 43,
   "day_basis": "midnight"
  },
- "raw_rows": 23,
+ "raw_rows": 22,
  "incidents": [
+  {
+   "id": "9879058",
+   "sequence": "2026-12-28798",
+   "type": "Disorder",
+   "status": "Stacked",
+   "status_at": "2026-12-20T05:43:05Z",
+   "created": "2026-12-20T05:42:35Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5250 OLD HIXSON PIKE",
+   "cross": "GOODEN LN/GADD RD",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 3",
+   "lat": 35.140626,
+   "lon": -85.235113,
+   "units": 1,
+   "stacked": true,
+   "notable": false
+  },
+  {
+   "id": "9879057",
+   "sequence": "2026-12-28797",
+   "type": "Assault EMS Needed",
+   "status": "Queued",
+   "status_at": "2026-12-20T05:42:20Z",
+   "created": "2026-12-20T05:42:20Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5000 BRUNSWICK LN",
+   "cross": "HIXSON PIKE/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "1901",
+   "priority": "PRI 1",
+   "lat": 35.136077,
+   "lon": -85.237288,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9879056",
+   "sequence": "2026-12-28796",
+   "type": "Assault EMS Needed",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-20T05:42:19Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5000 BRUNSWICK LN",
+   "cross": "HIXSON PIKE/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 04 CH A",
+   "priority": "PRI 1",
+   "lat": 35.136077,
+   "lon": -85.237288,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9879048",
    "sequence": "2026-12-28789",
@@ -167,7 +245,7 @@
   {
    "id": "9879041",
    "sequence": "2026-12-28782",
-   "type": "Assault PD Only",
+   "type": "Assault EMS Needed",
    "status": "On Scene",
    "status_at": "2026-12-20T05:35:53Z",
    "created": "2026-12-20T05:27:05Z",
@@ -183,7 +261,7 @@
    "cross": "HIXSON PIKE/No Cross Street",
    "city": "CHATTANOOGA",
    "zone": "A2",
-   "priority": "PRI 3",
+   "priority": "PRI 1",
    "lat": 35.136077,
    "lon": -85.237288,
    "units": 1,
@@ -243,63 +321,11 @@
    "notable": false
   },
   {
-   "id": "9879030",
-   "sequence": "2026-12-28772",
-   "type": "Property",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-20T05:18:01Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "MARKET ST / HOUSTON ST",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 4",
-   "lat": 35.04192,
-   "lon": -85.308779,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9879021",
-   "sequence": "2026-12-28766",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-20T05:08:00Z",
-   "created": "2026-12-20T05:08:00Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2626 WALKER RD",
-   "cross": "STANDIFER GAP RD/TYNER RD",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 1",
-   "lat": 35.056528,
-   "lon": -85.13274,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9879022",
    "sequence": "2026-12-28767",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-20T05:41:24Z",
    "created": "2026-12-20T05:08:00Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -324,8 +350,8 @@
    "id": "9879016",
    "sequence": "2026-12-28765",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-20T05:17:19Z",
+   "status": "Transporting",
+   "status_at": "2026-12-20T05:44:28Z",
    "created": "2026-12-20T05:07:09Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -371,58 +397,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9879002",
-   "sequence": "2026-12-28752",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-20T04:50:20Z",
-   "created": "2026-12-20T04:50:20Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5901 SNOW HILL RD",
-   "cross": "MOUNTAIN VIEW RD/MITCHELL MILL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 4 HC F",
-   "priority": "PRI 2",
-   "lat": 35.08874,
-   "lon": -85.065878,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9879000",
-   "sequence": "2026-12-28751",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-20T05:06:26Z",
-   "created": "2026-12-20T04:49:39Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5901 SNOW HILL RD",
-   "cross": "MOUNTAIN VIEW RD/MITCHELL MILL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 15 HC",
-   "priority": "PRI 1",
-   "lat": 35.08874,
-   "lon": -85.065878,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9878988",
