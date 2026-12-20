@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-20T03:35:41+00:00",
+ "updated": "2026-12-20T03:40:41+00:00",
  "counts": {
-  "year": 400362,
+  "year": 400375,
   "upstream_day": 0,
-  "day": 1270,
+  "day": 1273,
   "day_basis": "midnight"
  },
- "raw_rows": 25,
+ "raw_rows": 22,
  "incidents": [
+  {
+   "id": "9878903",
+   "sequence": "2026-12-28676",
+   "type": "AFA Residential",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-20T03:39:07Z",
+   "jurisdiction": "Dallas Bay VFD",
+   "agencies": [
+    "Dallas Bay VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "643 DEER VALLEY DR",
+   "cross": "BOULDER CREEK TRL/CLEAR CANYON DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "DALLAS BAY FD 3",
+   "priority": "PRI 1",
+   "lat": 35.187105,
+   "lon": -85.268019,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9878900",
    "sequence": "2026-12-28673",
@@ -64,8 +90,8 @@
    "id": "9878896",
    "sequence": "2026-12-28669",
    "type": "Animal Call",
-   "status": "Queued",
-   "status_at": "2026-12-20T03:30:17Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-20T03:29:49Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -91,7 +117,7 @@
    "sequence": "2026-12-28666",
    "type": "Property",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-20T03:39:17Z",
    "created": "2026-12-20T03:27:33Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -168,8 +194,8 @@
    "id": "9878890",
    "sequence": "2026-12-28662",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-20T03:38:10Z",
    "created": "2026-12-20T03:27:05Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -220,8 +246,8 @@
    "id": "9878888",
    "sequence": "2026-12-28661",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-20T03:39:29Z",
    "created": "2026-12-20T03:25:47Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -246,8 +272,8 @@
    "id": "9878881",
    "sequence": "2026-12-28653",
    "type": "Unknown Trouble",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-20T03:37:34Z",
    "created": "2026-12-20T03:18:10Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -295,32 +321,6 @@
    "notable": false
   },
   {
-   "id": "9878869",
-   "sequence": "2026-12-28643",
-   "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": "2026-12-20T03:32:54Z",
-   "created": "2026-12-20T03:10:03Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2009 MAPLE HILLS WAY",
-   "cross": "GILBERT ST/N CHAMBERLAIN AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 3",
-   "lat": 35.056813,
-   "lon": -85.253245,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9878866",
    "sequence": "2026-12-28642",
    "type": "Kidnapping",
@@ -345,58 +345,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9878863",
-   "sequence": "2026-12-28638",
-   "type": "Assault EMS Needed",
-   "status": "On Scene",
-   "status_at": "2026-12-20T03:26:56Z",
-   "created": "2026-12-20T03:07:27Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1881 CLEAR BROOK CT",
-   "cross": "No Cross Street/IGOU GAP RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.017382,
-   "lon": -85.132351,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9878864",
-   "sequence": "2026-12-28639",
-   "type": "Assault EMS Needed",
-   "status": "Queued",
-   "status_at": "2026-12-20T03:07:27Z",
-   "created": "2026-12-20T03:07:27Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1881 CLEAR BROOK CT",
-   "cross": "No Cross Street/IGOU GAP RD",
-   "city": "CHATTANOOGA",
-   "zone": "2101",
-   "priority": "PRI 1",
-   "lat": 35.017382,
-   "lon": -85.132351,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9878861",
@@ -477,37 +425,11 @@
    "notable": true
   },
   {
-   "id": "9878824",
-   "sequence": "2026-12-28608",
-   "type": "Abandoned Auto",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-20T02:38:55Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3312 BEECH ST",
-   "cross": "S TULIP AVE/WINTER LN",
-   "city": "CHATTANOOGA",
-   "zone": "A13 A",
-   "priority": "PRI 4",
-   "lat": 35.017797,
-   "lon": -85.373686,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9878823",
    "sequence": "2026-12-28609",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-20T03:08:38Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-20T03:40:05Z",
    "created": "2026-12-20T02:38:52Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
