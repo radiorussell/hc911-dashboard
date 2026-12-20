@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-20T23:10:42+00:00",
+ "updated": "2026-12-20T23:15:42+00:00",
  "counts": {
-  "year": 401185,
-  "upstream_day": 742,
-  "day": 949,
+  "year": 401195,
+  "upstream_day": 752,
+  "day": 954,
   "day_basis": "midnight"
  },
- "raw_rows": 28,
+ "raw_rows": 21,
  "incidents": [
   {
-   "id": "9880240",
-   "sequence": "2026-12-29704",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-20T23:08:26Z",
-   "created": "2026-12-20T23:08:26Z",
+   "id": "9880247",
+   "sequence": "2026-12-29709",
+   "type": "Theft",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-20T23:13:00Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "HIGHWAY 153 / GADD RD",
-   "cross": "",
+   "address": "1483 FAGAN ST",
+   "cross": "E 14TH ST/E MAIN ST",
    "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 2",
-   "lat": 35.141814,
-   "lon": -85.24873,
+   "zone": "B5",
+   "priority": "PRI 4",
+   "lat": 35.031574,
+   "lon": -85.294418,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +64,8 @@
    "id": "9880237",
    "sequence": "2026-12-29702",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-20T23:13:32Z",
    "created": "2026-12-20T23:06:31Z",
    "jurisdiction": "East Ridge FD",
    "agencies": [
@@ -90,8 +90,8 @@
    "id": "9880235",
    "sequence": "2026-12-29700",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-20T23:15:32Z",
    "created": "2026-12-20T23:06:09Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -194,8 +194,8 @@
    "id": "9880226",
    "sequence": "2026-12-29693",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-20T23:11:28Z",
    "created": "2026-12-20T23:01:01Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -246,8 +246,8 @@
    "id": "9880224",
    "sequence": "2026-12-29691",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-20T23:15:24Z",
    "created": "2026-12-20T23:00:50Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -295,84 +295,6 @@
    "notable": false
   },
   {
-   "id": "9880210",
-   "sequence": "2026-12-29680",
-   "type": "Deceptive Practice",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-20T22:50:37Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2314 QUAIL NEST CIR",
-   "cross": "DOVE LN/GROUSE LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 2 A",
-   "priority": "PRI 4",
-   "lat": 35.02497,
-   "lon": -85.094696,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9880198",
-   "sequence": "2026-12-29671",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-20T22:46:46Z",
-   "created": "2026-12-20T22:40:40Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "8800 - 8899 N HICKORY VALLEY RD",
-   "cross": "WACONDA LN/CHESAPEAKE DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 1",
-   "priority": "PRI 1",
-   "lat": 35.108913,
-   "lon": -85.158769,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9880197",
-   "sequence": "2026-12-29670",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-20T22:49:58Z",
-   "created": "2026-12-20T22:40:40Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "8800 - 8899 N HICKORY VALLEY RD",
-   "cross": "WACONDA LN/CHESAPEAKE DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 03 HC B",
-   "priority": "PRI 1",
-   "lat": 35.108913,
-   "lon": -85.158769,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9880194",
    "sequence": "2026-12-29669",
    "type": "MVC Injuries",
@@ -397,32 +319,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9880192",
-   "sequence": "2026-12-29668",
-   "type": "Civil Matter",
-   "status": "Enroute",
-   "status_at": "2026-12-20T23:07:20Z",
-   "created": "2026-12-20T22:40:23Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6758 PALMS CT",
-   "cross": "GREENWAY DR/N CONCORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 4",
-   "lat": 35.020278,
-   "lon": -85.173963,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9880189",
@@ -454,8 +350,8 @@
    "id": "9880185",
    "sequence": "2026-12-29661",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-20T22:56:46Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-20T23:15:16Z",
    "created": "2026-12-20T22:35:50Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -472,32 +368,6 @@
    "priority": "PRI 1",
    "lat": 35.059908,
    "lon": -85.291312,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9880183",
-   "sequence": "2026-12-29659",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-20T22:37:32Z",
-   "created": "2026-12-20T22:33:53Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2472 AMNICOLA HWY",
-   "cross": "LATTA ST/APPLING ST",
-   "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 3",
-   "lat": 35.072145,
-   "lon": -85.268567,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -550,58 +420,6 @@
    "priority": "PRI 1",
    "lat": 35.03686,
    "lon": -85.234339,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9880153",
-   "sequence": "2026-12-29635",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-20T22:53:03Z",
-   "created": "2026-12-20T22:01:17Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "579 ALEXIAN WAY",
-   "cross": "OHIO AVE/SIGNAL POINT RD",
-   "city": "SIGNAL MOUNTAIN",
-   "zone": "MEDIC 08 SM G",
-   "priority": "PRI 1",
-   "lat": 35.12353,
-   "lon": -85.36517,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9880129",
-   "sequence": "2026-12-29615",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-20T22:22:39Z",
-   "created": "2026-12-20T21:36:01Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "707 E 48TH ST",
-   "cross": "WILSON RD/JEFFERY LN",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 34.993183,
-   "lon": -85.306715,
    "units": 1,
    "stacked": false,
    "notable": false
