@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-20T21:15:51+00:00",
+ "updated": "2026-12-20T21:20:42+00:00",
  "counts": {
-  "year": 401108,
-  "upstream_day": 665,
-  "day": 844,
+  "year": 401121,
+  "upstream_day": 678,
+  "day": 847,
   "day_basis": "midnight"
  },
- "raw_rows": 35,
+ "raw_rows": 32,
  "incidents": [
+  {
+   "id": "9880106",
+   "sequence": "2026-12-29602",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-20T21:20:07Z",
+   "created": "2026-12-20T21:19:17Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7304 SHALLOWFORD RD",
+   "cross": "NAPIER DR/LIFESTYLE WAY",
+   "city": "CHATTANOOGA",
+   "zone": "C7",
+   "priority": "PRI 3",
+   "lat": 35.041218,
+   "lon": -85.153379,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9880105",
+   "sequence": "2026-12-29601",
+   "type": "Domestic Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-20T21:18:19Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1401 W 54TH ST",
+   "cross": "TENNESSEE AVE/FLORIDA AVE",
+   "city": "CHATTANOOGA",
+   "zone": "A12",
+   "priority": "PRI 2",
+   "lat": 34.98978,
+   "lon": -85.328671,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9880103",
    "sequence": "2026-12-29599",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-20T21:15:18Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-20T21:15:18Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -90,8 +142,8 @@
    "id": "9880094",
    "sequence": "2026-12-29593",
    "type": "Backup Fire Unit",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-20T21:17:52Z",
    "created": "2026-12-20T21:09:01Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -111,32 +163,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9880092",
-   "sequence": "2026-12-29592",
-   "type": "Unknown Trouble",
-   "status": "Queued",
-   "status_at": "2026-12-20T21:07:50Z",
-   "created": "2026-12-20T21:07:46Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3929 MANOR RD",
-   "cross": "BRAINERD RD/N TUXEDO AVE",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 1",
-   "lat": 35.020343,
-   "lon": -85.239587,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9880090",
@@ -373,63 +399,11 @@
    "notable": false
   },
   {
-   "id": "9880054",
-   "sequence": "2026-12-29561",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-20T20:44:02Z",
-   "created": "2026-12-20T20:44:02Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "114 EVENINGSIDE DR",
-   "cross": "DAYTON PIKE/No Cross Street",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 13",
-   "priority": "PRI 3",
-   "lat": 35.224977,
-   "lon": -85.214051,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9880055",
-   "sequence": "2026-12-29562",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-20T20:59:11Z",
-   "created": "2026-12-20T20:44:02Z",
-   "jurisdiction": "Soddy Daisy FD",
-   "agencies": [
-    "Soddy Daisy FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "114 EVENINGSIDE DR",
-   "cross": "DAYTON PIKE/No Cross Street",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY FD 3",
-   "priority": "PRI 3",
-   "lat": 35.224977,
-   "lon": -85.214051,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9880053",
    "sequence": "2026-12-29563",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-20T21:05:53Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-20T21:18:34Z",
    "created": "2026-12-20T20:43:50Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -454,8 +428,8 @@
    "id": "9880052",
    "sequence": "2026-12-29560",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-20T21:02:15Z",
+   "status": "Transporting",
+   "status_at": "2026-12-20T21:17:08Z",
    "created": "2026-12-20T20:43:47Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -480,8 +454,8 @@
    "id": "9880047",
    "sequence": "2026-12-29556",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-20T21:03:08Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-20T21:17:35Z",
    "created": "2026-12-20T20:40:05Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -555,37 +529,11 @@
    "notable": false
   },
   {
-   "id": "9880036",
-   "sequence": "2026-12-29545",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-20T20:33:02Z",
-   "created": "2026-12-20T20:33:02Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "8264 THOROUGHBRED DR",
-   "cross": "PALOMINO DR/APPOLOOSA WAY",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 5 F",
-   "priority": "PRI 2",
-   "lat": 35.056913,
-   "lon": -85.108606,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9880035",
    "sequence": "2026-12-29544",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-20T20:44:35Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-20T21:19:22Z",
    "created": "2026-12-20T20:32:51Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -680,32 +628,6 @@
    "priority": "PRI 1",
    "lat": 35.152422,
    "lon": -85.27434,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9879998",
-   "sequence": "2026-12-29519",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-20T20:46:47Z",
-   "created": "2026-12-20T20:12:01Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "69 FLASH WAY",
-   "cross": "DAYTON BLVD/DYNO LOOP",
-   "city": "RED BANK",
-   "zone": "MEDIC 04 RB C",
-   "priority": "PRI 1",
-   "lat": 35.143023,
-   "lon": -85.277702,
    "units": 1,
    "stacked": false,
    "notable": false
