@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-20T00:00:13+00:00",
+ "updated": "2026-12-20T00:05:41+00:00",
  "counts": {
   "year": 400216,
   "upstream_day": 784,
-  "day": 1030,
+  "day": 1034,
   "day_basis": "midnight"
  },
- "raw_rows": 20,
+ "raw_rows": 16,
  "incidents": [
+  {
+   "id": "9878590",
+   "sequence": "2026-12-28437",
+   "type": "Civil Matter",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-20T00:03:28Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "317 GUILD DR",
+   "cross": "ANDERSON DR/NICKLIN DR",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 4",
+   "lat": 35.015368,
+   "lon": -85.197065,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9878585",
    "sequence": "2026-12-28433",
@@ -35,89 +61,11 @@
    "notable": false
   },
   {
-   "id": "9878584",
-   "sequence": "2026-12-28432",
-   "type": "Wires Down",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-19T23:56:31Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2556 6TH AVE",
-   "cross": "E 25TH STREET CT/E 28TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "902",
-   "priority": "PRI 2",
-   "lat": 35.012576,
-   "lon": -85.2805,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9878580",
-   "sequence": "2026-12-28429",
-   "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-19T23:50:13Z",
-   "created": "2026-12-19T23:48:50Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "100 HIGHWAY 153 SB",
-   "cross": "EXIT LEE HWY ON RAMP SB/EXIT LEE HWY OFF RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 3",
-   "lat": 35.034703,
-   "lon": -85.183514,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9878574",
-   "sequence": "2026-12-28423",
-   "type": "Shoplifter",
-   "status": "Enroute",
-   "status_at": "2026-12-19T23:44:12Z",
-   "created": "2026-12-19T23:44:12Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9334 DAYTON PIKE",
-   "cross": "SPRINGFIELD RD/HARRISON LN",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 13",
-   "priority": "PRI 4",
-   "lat": 35.234297,
-   "lon": -85.199279,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9878566",
    "sequence": "2026-12-28421",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-20T00:01:35Z",
    "created": "2026-12-19T23:40:36Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -142,7 +90,7 @@
    "id": "9878564",
    "sequence": "2026-12-28416",
    "type": "Theft",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-19T23:39:10Z",
    "created": "2026-12-19T23:39:10Z",
    "jurisdiction": "Chattanooga PD",
@@ -161,33 +109,7 @@
    "lat": 35.049199,
    "lon": -85.275837,
    "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9878558",
-   "sequence": "2026-12-28410",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-19T23:42:06Z",
-   "created": "2026-12-19T23:30:02Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1914 GUNBARREL RD",
-   "cross": "IGOU GAP RD/JARNIGAN RD",
-   "city": "CHATTANOOGA",
-   "zone": "2101",
-   "priority": "PRI 2",
-   "lat": 35.027786,
-   "lon": -85.156328,
-   "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -215,32 +137,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9878542",
-   "sequence": "2026-12-28402",
-   "type": "Robbery Of Person",
-   "status": "On Scene",
-   "status_at": "2026-12-19T23:27:52Z",
-   "created": "2026-12-19T23:19:15Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3100 - 3149 DEE DR",
-   "cross": "EMMA KATE DR/GREENWOOD RD",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 1",
-   "lat": 35.055317,
-   "lon": -85.24285,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9878529",
@@ -298,8 +194,8 @@
    "id": "9878504",
    "sequence": "2026-12-28376",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-20T00:03:43Z",
    "created": "2026-12-19T22:59:36Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
