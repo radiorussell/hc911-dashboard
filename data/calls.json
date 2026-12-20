@@ -1,35 +1,61 @@
 {
- "updated": "2026-12-20T01:35:42+00:00",
+ "updated": "2026-12-20T01:40:41+00:00",
  "counts": {
-  "year": 400282,
+  "year": 400286,
   "upstream_day": 0,
-  "day": 1146,
+  "day": 1151,
   "day_basis": "midnight"
  },
- "raw_rows": 21,
+ "raw_rows": 19,
  "incidents": [
   {
-   "id": "9878740",
-   "sequence": "2026-12-28549",
-   "type": "Unknown 911",
+   "id": "9878745",
+   "sequence": "2026-12-28554",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-20T01:33:33Z",
-   "created": "2026-12-20T01:33:20Z",
-   "jurisdiction": "Chattanooga PD",
+   "status_at": "2026-12-20T01:39:19Z",
+   "created": "2026-12-20T01:39:19Z",
+   "jurisdiction": "Tri-Community FD",
    "agencies": [
-    "Chattanooga PD"
+    "Tri-Community FD"
    ],
-   "agency_type": "Law",
+   "agency_type": "Fire",
    "agency_types": [
-    "Law"
+    "Fire"
    ],
-   "address": "434 CHESTNUT ST",
-   "cross": "W 4TH ST/W 5TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 3",
-   "lat": 35.051138,
-   "lon": -85.311474,
+   "address": "9026 WILMA DR",
+   "cross": "No Cross Street/OAK CROSSING LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 5 F",
+   "priority": "PRI 2",
+   "lat": 35.027044,
+   "lon": -85.105702,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9878744",
+   "sequence": "2026-12-28553",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-20T01:38:15Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "9026 WILMA DR",
+   "cross": "No Cross Street/OAK CROSSING LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 05 HC C",
+   "priority": "PRI 1",
+   "lat": 35.027044,
+   "lon": -85.105702,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -39,7 +65,7 @@
    "sequence": "2026-12-28547",
    "type": "Well Being Check",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-20T01:36:58Z",
    "created": "2026-12-20T01:30:48Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -141,7 +167,7 @@
   {
    "id": "9878712",
    "sequence": "2026-12-28528",
-   "type": "MVC No Injuries",
+   "type": "Police Assist Citizen",
    "status": "On Scene",
    "status_at": "2026-12-20T01:21:38Z",
    "created": "2026-12-20T01:13:01Z",
@@ -165,63 +191,11 @@
    "notable": false
   },
   {
-   "id": "9878709",
-   "sequence": "2026-12-28522",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-20T01:10:40Z",
-   "created": "2026-12-20T01:10:40Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1164 MOUNTAIN CREEK RD",
-   "cross": "SOUTHWOOD DR/VALLEY BRIDGE RD",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 3",
-   "lat": 35.116873,
-   "lon": -85.316447,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9878710",
-   "sequence": "2026-12-28523",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-20T01:10:40Z",
-   "created": "2026-12-20T01:10:40Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1164 MOUNTAIN CREEK RD",
-   "cross": "SOUTHWOOD DR/VALLEY BRIDGE RD",
-   "city": "CHATTANOOGA",
-   "zone": "1702",
-   "priority": "PRI 1",
-   "lat": 35.116873,
-   "lon": -85.316447,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9878706",
    "sequence": "2026-12-28521",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Transporting",
+   "status_at": "2026-12-20T01:38:54Z",
    "created": "2026-12-20T01:09:44Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -243,32 +217,6 @@
    "notable": false
   },
   {
-   "id": "9878672",
-   "sequence": "2026-12-28497",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-20T00:56:45Z",
-   "created": "2026-12-20T00:50:48Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3000 - 3098 TALATHA TRL",
-   "cross": "BONNY OAKS DR/SAPULPA ST",
-   "city": "CHATTANOOGA",
-   "zone": "405",
-   "priority": "PRI 1",
-   "lat": 35.07559,
-   "lon": -85.23042,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9878667",
    "sequence": "2026-12-28493",
    "type": "MVC Injuries",
@@ -283,13 +231,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "3767 SAPULPA ST",
-   "cross": "SKIATOOK ST/TALATHA TRL",
+   "address": "3000 TALATHA TRL",
+   "cross": "BONNY OAKS DR/SAPULPA ST",
    "city": "CHATTANOOGA",
    "zone": "B1 A",
    "priority": "PRI 1",
-   "lat": 35.075256,
-   "lon": -85.230591,
+   "lat": 35.075839,
+   "lon": -85.231004,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -309,13 +257,13 @@
    "agency_types": [
     "EMS"
    ],
-   "address": "3002 TALATHA TRL",
-   "cross": "BONNY OAKS DR/SAPULPA ST",
+   "address": "3767 SAPULPA ST",
+   "cross": "SKIATOOK ST/TALATHA TRL",
    "city": "CHATTANOOGA",
    "zone": "MEDIC 14 CH",
    "priority": "PRI 1",
-   "lat": 35.075504,
-   "lon": -85.230751,
+   "lat": 35.075256,
+   "lon": -85.230591,
    "units": 1,
    "stacked": false,
    "notable": true
