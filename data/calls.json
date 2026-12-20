@@ -1,46 +1,98 @@
 {
- "updated": "2026-12-20T05:50:41+00:00",
+ "updated": "2026-12-20T05:55:41+00:00",
  "counts": {
   "year": 400472,
   "upstream_day": 31,
-  "day": 53,
+  "day": 58,
   "day_basis": "midnight"
  },
- "raw_rows": 28,
+ "raw_rows": 26,
  "incidents": [
   {
-   "id": "9879071",
-   "sequence": "2026-12-28808",
-   "type": "Residential Fire",
-   "status": "Queued",
-   "status_at": "2026-12-20T05:50:09Z",
-   "created": "2026-12-20T05:50:09Z",
-   "jurisdiction": "Signal Mountain PD",
+   "id": "9879076",
+   "sequence": "2026-12-28813",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-20T05:53:08Z",
+   "jurisdiction": "Chattanooga FD",
    "agencies": [
-    "Signal Mountain PD"
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5115 CENTRAL AVE",
+   "cross": "ARLINGTON TER/LYNCHBURG ST",
+   "city": "CHATTANOOGA",
+   "zone": "1402",
+   "priority": "PRI 1",
+   "lat": 34.992,
+   "lon": -85.318218,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9879075",
+   "sequence": "2026-12-28812",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-20T05:53:08Z",
+   "created": "2026-12-20T05:53:08Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "822 JAMES BLVD",
-   "cross": "TIMBERLINKS DR/N SPRUCE ST",
-   "city": "SIGNAL MOUNTAIN",
-   "zone": "SIGNAL MOUNTAIN 2 A",
-   "priority": "PRI 2",
-   "lat": 35.127847,
-   "lon": -85.342157,
+   "address": "5115 CENTRAL AVE",
+   "cross": "ARLINGTON TER/LYNCHBURG ST",
+   "city": "CHATTANOOGA",
+   "zone": "A12",
+   "priority": "PRI 3",
+   "lat": 34.992,
+   "lon": -85.318218,
    "units": 1,
    "stacked": false,
-   "notable": true
+   "notable": false
   },
   {
-   "id": "9879070",
-   "sequence": "2026-12-28807",
+   "id": "9879074",
+   "sequence": "2026-12-28811",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-20T05:52:46Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5115 CENTRAL AVE",
+   "cross": "ARLINGTON TER/LYNCHBURG ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 10 CH A",
+   "priority": "PRI 1",
+   "lat": 34.992,
+   "lon": -85.318218,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9879071",
+   "sequence": "2026-12-28808",
    "type": "Residential Fire",
-   "status": "Queued",
-   "status_at": "2026-12-20T05:50:08Z",
-   "created": "2026-12-20T05:50:08Z",
+   "status": "On Scene",
+   "status_at": "2026-12-20T05:53:40Z",
+   "created": "2026-12-20T05:50:09Z",
    "jurisdiction": "Signal Mountain PD",
    "agencies": [
     "Signal Mountain PD"
@@ -64,8 +116,8 @@
    "id": "9879068",
    "sequence": "2026-12-28806",
    "type": "Residential Fire",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-20T05:52:53Z",
    "created": "2026-12-20T05:48:51Z",
    "jurisdiction": "Signal Mountain FD",
    "agencies": [
@@ -87,12 +139,12 @@
    "notable": true
   },
   {
-   "id": "9879069",
-   "sequence": "2026-12-28805",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-20T05:48:51Z",
-   "created": "2026-12-20T05:48:51Z",
+   "id": "9879067",
+   "sequence": "2026-12-28804",
+   "type": "Police Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-20T05:48:28Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -101,39 +153,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1715 SKYLINE DR",
-   "cross": "VERONA DR/ESTRELLITA CIR",
+   "address": "5555 HIXSON PIKE",
+   "cross": "LONGVIEW DR/MIDDLE VALLEY RD",
    "city": "CHATTANOOGA",
-   "zone": "C8",
+   "zone": "A1",
    "priority": "PRI 3",
-   "lat": 35.024667,
-   "lon": -85.166042,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9879065",
-   "sequence": "2026-12-28803",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-20T05:47:17Z",
-   "created": "2026-12-20T05:47:17Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "413 SPRING ST",
-   "cross": "HARPER ST/DAVENPORT ST",
-   "city": "CHATTANOOGA",
-   "zone": "1202 A",
-   "priority": "PRI 1",
-   "lat": 35.067898,
-   "lon": -85.314482,
+   "lat": 35.146429,
+   "lon": -85.222744,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -165,11 +191,37 @@
    "notable": false
   },
   {
+   "id": "9879065",
+   "sequence": "2026-12-28803",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-20T05:47:17Z",
+   "created": "2026-12-20T05:47:17Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "413 SPRING ST",
+   "cross": "HARPER ST/DAVENPORT ST",
+   "city": "CHATTANOOGA",
+   "zone": "1202 A",
+   "priority": "PRI 1",
+   "lat": 35.067898,
+   "lon": -85.314482,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9879062",
    "sequence": "2026-12-28801",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-20T05:53:26Z",
    "created": "2026-12-20T05:47:10Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -267,58 +319,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9879056",
-   "sequence": "2026-12-28796",
-   "type": "Assault EMS Needed",
-   "status": "On Scene",
-   "status_at": "2026-12-20T05:48:56Z",
-   "created": "2026-12-20T05:42:19Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5000 BRUNSWICK LN",
-   "cross": "HIXSON PIKE/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.136077,
-   "lon": -85.237288,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9879049",
-   "sequence": "2026-12-28790",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-20T05:32:49Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1715 SKYLINE DR",
-   "cross": "VERONA DR/ESTRELLITA CIR",
-   "city": "CHATTANOOGA",
-   "zone": "2101",
-   "priority": "PRI 2",
-   "lat": 35.024667,
-   "lon": -85.166042,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9879048",
@@ -420,32 +420,6 @@
    "priority": "PRI 1",
    "lat": 35.024667,
    "lon": -85.166042,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9879042",
-   "sequence": "2026-12-28783",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-20T05:38:58Z",
-   "created": "2026-12-20T05:29:29Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "14706 STORMER RD",
-   "cross": "RUGGED WAY/MAYFLOWER RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 7",
-   "priority": "PRI 3",
-   "lat": 35.368808,
-   "lon": -85.101323,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -605,32 +579,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9878963",
-   "sequence": "2026-12-28725",
-   "type": "Assault PD Only",
-   "status": "Enroute",
-   "status_at": "2026-12-20T04:31:24Z",
-   "created": "2026-12-20T04:15:38Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7400 E BRAINERD RD",
-   "cross": "GUNBARREL RD/JOINER RD",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 3",
-   "lat": 35.014767,
-   "lon": -85.163566,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9878881",
