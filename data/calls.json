@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-20T07:00:41+00:00",
+ "updated": "2026-12-20T07:05:39+00:00",
  "counts": {
   "year": 400518,
   "upstream_day": 76,
-  "day": 105,
+  "day": 107,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 16,
  "incidents": [
+  {
+   "id": "9879135",
+   "sequence": "2026-12-28862",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-20T07:04:59Z",
+   "created": "2026-12-20T07:04:53Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "900 AIRPORT RD",
+   "cross": "HANCOCK RD/APPROACH PATH",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 3",
+   "lat": 35.029047,
+   "lon": -85.193798,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9879134",
+   "sequence": "2026-12-28861",
+   "type": "Noise Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-20T07:03:16Z",
+   "created": "2026-12-20T07:03:16Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "256 HAWKINS OAK LN",
+   "cross": "CENTRAL AVE/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "A12",
+   "priority": "PRI 3",
+   "lat": 34.996465,
+   "lon": -85.3179,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9879131",
    "sequence": "2026-12-28859",
    "type": "EMS CALL",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-20T07:02:49Z",
    "created": "2026-12-20T06:59:10Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -38,8 +90,8 @@
    "id": "9879132",
    "sequence": "2026-12-28860",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-20T07:05:02Z",
    "created": "2026-12-20T06:59:10Z",
    "jurisdiction": "East Ridge FD",
    "agencies": [
@@ -90,8 +142,8 @@
    "id": "9879128",
    "sequence": "2026-12-28856",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-20T07:00:08Z",
+   "status": "Transporting",
+   "status_at": "2026-12-20T07:03:57Z",
    "created": "2026-12-20T06:58:29Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -113,89 +165,11 @@
    "notable": false
   },
   {
-   "id": "9879129",
-   "sequence": "2026-12-28857",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-20T06:58:29Z",
-   "created": "2026-12-20T06:58:29Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "701 E MARTIN LUTHER KING BLVD",
-   "cross": "UNIVERSITY ST/PEEPLES ST",
-   "city": "CHATTANOOGA",
-   "zone": "203 UTC K",
-   "priority": "PRI 2",
-   "lat": 35.042731,
-   "lon": -85.299305,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9879110",
-   "sequence": "2026-12-28843",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-20T06:37:09Z",
-   "created": "2026-12-20T06:37:09Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3918 MCDOWELL ST",
-   "cross": "EAST AVE/N SYLVAN AVE",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 3",
-   "lat": 35.037358,
-   "lon": -85.230162,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9879111",
-   "sequence": "2026-12-28844",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-20T06:37:09Z",
-   "created": "2026-12-20T06:37:09Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3918 MCDOWELL ST",
-   "cross": "EAST AVE/N SYLVAN AVE",
-   "city": "CHATTANOOGA",
-   "zone": "1506",
-   "priority": "PRI 1",
-   "lat": 35.037358,
-   "lon": -85.230162,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9879109",
    "sequence": "2026-12-28842",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-20T06:51:21Z",
+   "status": "Transporting",
+   "status_at": "2026-12-20T07:04:27Z",
    "created": "2026-12-20T06:36:49Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -316,32 +290,6 @@
    "priority": "PRI 1",
    "lat": 34.988535,
    "lon": -85.109439,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9879079",
-   "sequence": "2026-12-28819",
-   "type": "Unknown Trouble",
-   "status": "On Scene",
-   "status_at": "2026-12-20T06:03:18Z",
-   "created": "2026-12-20T05:57:54Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "405 DUCKTOWN ST",
-   "cross": "OLD DAYTON PIKE/S OAK ST",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 12",
-   "priority": "PRI 1",
-   "lat": 35.287767,
-   "lon": -85.164171,
    "units": 1,
    "stacked": false,
    "notable": false
