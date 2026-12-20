@@ -1,19 +1,97 @@
 {
- "updated": "2026-12-20T14:35:55+00:00",
+ "updated": "2026-12-20T14:40:39+00:00",
  "counts": {
-  "year": 400763,
-  "upstream_day": 320,
-  "day": 410,
+  "year": 400772,
+  "upstream_day": 329,
+  "day": 415,
   "day_basis": "midnight"
  },
  "raw_rows": 37,
  "incidents": [
   {
+   "id": "9879515",
+   "sequence": "2026-12-29169",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-20T14:39:14Z",
+   "created": "2026-12-20T14:39:14Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2249 TRISTRAM RD",
+   "cross": "MERLIN DR/PETERSON DR",
+   "city": "CHATTANOOGA",
+   "zone": "C7",
+   "priority": "PRI 3",
+   "lat": 35.032167,
+   "lon": -85.138589,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9879516",
+   "sequence": "2026-12-29170",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-20T14:39:14Z",
+   "created": "2026-12-20T14:39:14Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2249 TRISTRAM RD",
+   "cross": "MERLIN DR/PETERSON DR",
+   "city": "CHATTANOOGA",
+   "zone": "2101",
+   "priority": "PRI 1",
+   "lat": 35.032167,
+   "lon": -85.138589,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9879514",
+   "sequence": "2026-12-29168",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-20T14:39:02Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2249 TRISTRAM RD",
+   "cross": "MERLIN DR/PETERSON DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.032167,
+   "lon": -85.138589,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9879511",
    "sequence": "2026-12-29165",
    "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2026-12-20T14:35:22Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-20T14:35:22Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -30,58 +108,6 @@
    "priority": "PRI 4",
    "lat": 35.075407,
    "lon": -85.287698,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9879508",
-   "sequence": "2026-12-29162",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-20T14:33:49Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3251 ROSSVILLE BLVD",
-   "cross": "E 32ND ST/E 34TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.00528,
-   "lon": -85.293784,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9879509",
-   "sequence": "2026-12-29163",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-20T14:33:49Z",
-   "created": "2026-12-20T14:33:49Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3251 ROSSVILLE BLVD",
-   "cross": "E 32ND ST/E 34TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "903",
-   "priority": "PRI 1",
-   "lat": 35.00528,
-   "lon": -85.293784,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -194,8 +220,8 @@
    "id": "9879499",
    "sequence": "2026-12-29154",
    "type": "Unknown 911",
-   "status": "Stacked",
-   "status_at": "2026-12-20T14:28:01Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-20T14:26:35Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -213,7 +239,7 @@
    "lat": 35.016548,
    "lon": -85.010288,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -376,8 +402,8 @@
    "id": "9879490",
    "sequence": "2026-12-29145",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-20T14:38:29Z",
    "created": "2026-12-20T14:24:44Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -480,8 +506,8 @@
    "id": "9879484",
    "sequence": "2026-12-29139",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-20T14:38:08Z",
    "created": "2026-12-20T14:23:15Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -740,8 +766,8 @@
    "id": "9879432",
    "sequence": "2026-12-29100",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-20T14:22:50Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-20T14:38:27Z",
    "created": "2026-12-20T13:46:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -810,32 +836,6 @@
    "priority": "PRI 1",
    "lat": 35.062438,
    "lon": -85.104686,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9879410",
-   "sequence": "2026-12-29079",
-   "type": "MVC Delayed",
-   "status": "On Scene",
-   "status_at": "2026-12-20T14:08:56Z",
-   "created": "2026-12-20T13:33:41Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "BRAINERD RD / ELMWOOD DR",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 4",
-   "lat": 35.027195,
-   "lon": -85.253967,
    "units": 1,
    "stacked": false,
    "notable": false
