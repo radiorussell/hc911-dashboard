@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-19T23:55:43+00:00",
+ "updated": "2026-12-20T00:00:13+00:00",
  "counts": {
-  "year": 400212,
-  "upstream_day": 781,
-  "day": 1026,
+  "year": 400216,
+  "upstream_day": 784,
+  "day": 1030,
   "day_basis": "midnight"
  },
  "raw_rows": 20,
  "incidents": [
+  {
+   "id": "9878585",
+   "sequence": "2026-12-28433",
+   "type": "Wires Down",
+   "status": "Queued",
+   "status_at": "2026-12-19T23:56:50Z",
+   "created": "2026-12-19T23:56:50Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2556 6TH AVE",
+   "cross": "E 25TH STREET CT/E 28TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "B8",
+   "priority": "PRI 2",
+   "lat": 35.012576,
+   "lon": -85.2805,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9878584",
+   "sequence": "2026-12-28432",
+   "type": "Wires Down",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-19T23:56:31Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2556 6TH AVE",
+   "cross": "E 25TH STREET CT/E 28TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "902",
+   "priority": "PRI 2",
+   "lat": 35.012576,
+   "lon": -85.2805,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9878580",
    "sequence": "2026-12-28429",
@@ -61,37 +113,11 @@
    "notable": false
   },
   {
-   "id": "9878568",
-   "sequence": "2026-12-28419",
-   "type": "Unknown 911",
-   "status": "On Scene",
-   "status_at": "2026-12-19T23:53:29Z",
-   "created": "2026-12-19T23:40:56Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3225 PLAZA CIR",
-   "cross": "No Cross Street/BROWNS FERRY RD",
-   "city": "CHATTANOOGA",
-   "zone": "A13 A",
-   "priority": "PRI 3",
-   "lat": 35.038998,
-   "lon": -85.356294,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9878566",
    "sequence": "2026-12-28421",
    "type": "MVC No Injuries",
-   "status": "Stacked",
-   "status_at": "2026-12-19T23:41:21Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-19T23:40:36Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -109,7 +135,7 @@
    "lat": 35.017746,
    "lon": -85.374533,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -134,32 +160,6 @@
    "priority": "PRI 4",
    "lat": 35.049199,
    "lon": -85.275837,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9878560",
-   "sequence": "2026-12-28413",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-19T23:45:46Z",
-   "created": "2026-12-19T23:35:17Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2220 HAMILTON PLACE BLVD",
-   "cross": "BAMS DR/PINE GROVE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 3",
-   "lat": 35.03851,
-   "lon": -85.15428,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -194,8 +194,8 @@
    "id": "9878555",
    "sequence": "2026-12-28408",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-19T23:54:15Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-19T23:59:16Z",
    "created": "2026-12-19T23:29:41Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -324,8 +324,8 @@
    "id": "9878480",
    "sequence": "2026-12-28363",
    "type": "Backup Police",
-   "status": "Stacked",
-   "status_at": "2026-12-19T22:46:41Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-19T22:46:41Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -343,7 +343,7 @@
    "lat": 35.033687,
    "lon": -85.23288,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -376,8 +376,8 @@
    "id": "9878437",
    "sequence": "2026-12-28334",
    "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-19T23:59:25Z",
    "created": "2026-12-19T22:28:47Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
