@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-20T17:30:40+00:00",
+ "updated": "2026-12-20T17:35:54+00:00",
  "counts": {
   "year": 400900,
   "upstream_day": 457,
-  "day": 576,
+  "day": 581,
   "day_basis": "midnight"
  },
- "raw_rows": 28,
+ "raw_rows": 29,
  "incidents": [
   {
-   "id": "9879739",
-   "sequence": "2026-12-29330",
-   "type": "Well Being Check",
+   "id": "9879747",
+   "sequence": "2026-12-29336",
+   "type": "Animal Call",
    "status": "Queued",
-   "status_at": "2026-12-20T17:27:48Z",
-   "created": "2026-12-20T17:27:44Z",
+   "status_at": "2026-12-20T17:32:00Z",
+   "created": "2026-12-20T17:31:23Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,91 @@
    "agency_types": [
     "Law"
    ],
-   "address": "940 BOY SCOUT RD",
-   "cross": "ECHO GLEN DR/SANDSWITCH RD",
+   "address": "455 MOCCASIN BEND RD",
+   "cross": "HAMM RD/PINEVILLE RD",
    "city": "CHATTANOOGA",
-   "zone": "A1",
+   "zone": "A5",
+   "priority": "PRI 4",
+   "lat": 35.053811,
+   "lon": -85.33446,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9879746",
+   "sequence": "2026-12-29335",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-20T17:31:08Z",
+   "jurisdiction": "Signal Mountain FD",
+   "agencies": [
+    "Signal Mountain FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "533 ALEXIAN WAY",
+   "cross": "OHIO AVE/SIGNAL POINT RD",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN FD 1",
+   "priority": "PRI 2",
+   "lat": 35.123729,
+   "lon": -85.365535,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9879745",
+   "sequence": "2026-12-29334",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-20T17:31:08Z",
+   "created": "2026-12-20T17:31:08Z",
+   "jurisdiction": "Signal Mountain PD",
+   "agencies": [
+    "Signal Mountain PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "533 ALEXIAN WAY",
+   "cross": "OHIO AVE/SIGNAL POINT RD",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN 1",
    "priority": "PRI 3",
-   "lat": 35.180517,
-   "lon": -85.239837,
+   "lat": 35.123729,
+   "lon": -85.365535,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9879744",
+   "sequence": "2026-12-29333",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-20T17:29:44Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "533 ALEXIAN WAY",
+   "cross": "OHIO AVE/SIGNAL POINT RD",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "MEDIC 08 SM G",
+   "priority": "PRI 1",
+   "lat": 35.123729,
+   "lon": -85.365535,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -117,7 +195,7 @@
    "sequence": "2026-12-29325",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-20T17:32:23Z",
    "created": "2026-12-20T17:22:09Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -243,32 +321,6 @@
    "notable": false
   },
   {
-   "id": "9879705",
-   "sequence": "2026-12-29311",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-20T17:00:08Z",
-   "created": "2026-12-20T17:00:08Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2508 CURTIS ST",
-   "cross": "DAISY ST/APPLING ST",
-   "city": "CHATTANOOGA",
-   "zone": "404",
-   "priority": "PRI 1",
-   "lat": 35.067224,
-   "lon": -85.254346,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9879704",
    "sequence": "2026-12-29310",
    "type": "EMS CALL",
@@ -298,8 +350,8 @@
    "id": "9879703",
    "sequence": "2026-12-29309",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-20T17:15:23Z",
+   "status": "Transporting",
+   "status_at": "2026-12-20T17:34:16Z",
    "created": "2026-12-20T16:59:38Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -480,8 +532,8 @@
    "id": "9879662",
    "sequence": "2026-12-29275",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-20T17:04:49Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-20T17:32:36Z",
    "created": "2026-12-20T16:24:35Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -550,32 +602,6 @@
    "priority": "PRI 1",
    "lat": 35.252197,
    "lon": -84.99839,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9879630",
-   "sequence": "2026-12-29255",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-20T17:04:29Z",
-   "created": "2026-12-20T16:02:08Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "390 W BROW RD",
-   "cross": "PROSPECT WAY/LINDEN WAY",
-   "city": "LOOKOUT MOUNTAIN",
-   "zone": "MEDIC 10 LM U",
-   "priority": "PRI 1",
-   "lat": 35.000346,
-   "lon": -85.354475,
    "units": 1,
    "stacked": false,
    "notable": false
