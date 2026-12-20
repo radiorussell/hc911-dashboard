@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-20T08:00:40+00:00",
+ "updated": "2026-12-20T08:05:42+00:00",
  "counts": {
   "year": 400542,
   "upstream_day": 99,
-  "day": 134,
+  "day": 137,
   "day_basis": "midnight"
  },
  "raw_rows": 12,
  "incidents": [
+  {
+   "id": "9879177",
+   "sequence": "2026-12-28892",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-20T08:02:19Z",
+   "created": "2026-12-20T08:02:19Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7969 BURGUNDY CIR",
+   "cross": "BROCK RD/BROCK RD",
+   "city": "CHATTANOOGA",
+   "zone": "701 B",
+   "priority": "PRI 3",
+   "lat": 35.052278,
+   "lon": -85.118743,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9879176",
+   "sequence": "2026-12-28891",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-20T08:01:34Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7969 BURGUNDY CIR",
+   "cross": "BROCK RD/BROCK RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.052278,
+   "lon": -85.118743,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9879175",
+   "sequence": "2026-12-28890",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-20T08:01:00Z",
+   "created": "2026-12-20T08:01:00Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5601 BELAIRE DR",
+   "cross": "ORLIN DR/BRAINERD RD",
+   "city": "CHATTANOOGA",
+   "zone": "C3 A",
+   "priority": "PRI 3",
+   "lat": 35.012275,
+   "lon": -85.216231,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9879174",
    "sequence": "2026-12-28889",
@@ -38,8 +116,8 @@
    "id": "9879173",
    "sequence": "2026-12-28888",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-20T08:00:17Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-20T07:59:11Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -64,8 +142,8 @@
    "id": "9879167",
    "sequence": "2026-12-28885",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-20T08:05:04Z",
    "created": "2026-12-20T07:50:17Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -82,58 +160,6 @@
    "priority": "PRI 3",
    "lat": 35.018999,
    "lon": -85.249628,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9879161",
-   "sequence": "2026-12-28882",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": "2026-12-20T07:55:26Z",
-   "created": "2026-12-20T07:46:08Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7710 E BRAINERD RD",
-   "cross": "RESERVE WAY/JENKINS RD",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 3",
-   "lat": 35.007948,
-   "lon": -85.15775,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9879160",
-   "sequence": "2026-12-28879",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-20T07:52:25Z",
-   "created": "2026-12-20T07:45:39Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1321 N MOORE RD",
-   "cross": "DRUMMOND DR/FELLOWSHIP DR",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 3",
-   "lat": 35.035042,
-   "lon": -85.221367,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -215,32 +241,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9879080",
-   "sequence": "2026-12-28816",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-20T07:17:30Z",
-   "created": "2026-12-20T05:58:07Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "9327 ANCIENT OAKS DR",
-   "cross": "WOODWAY DR/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 07 HC B",
-   "priority": "PRI 1",
-   "lat": 34.988535,
-   "lon": -85.109439,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9875563",
