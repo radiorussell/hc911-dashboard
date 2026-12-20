@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-20T20:15:41+00:00",
+ "updated": "2026-12-20T20:20:39+00:00",
  "counts": {
-  "year": 401045,
-  "upstream_day": 602,
-  "day": 767,
+  "year": 401054,
+  "upstream_day": 611,
+  "day": 769,
   "day_basis": "midnight"
  },
- "raw_rows": 29,
+ "raw_rows": 27,
  "incidents": [
   {
-   "id": "9880005",
-   "sequence": "2026-12-29522",
-   "type": "Repossessed Auto",
-   "status": "Queued",
-   "status_at": "2026-12-20T20:15:03Z",
-   "created": "2026-12-20T20:15:03Z",
+   "id": "9880009",
+   "sequence": "2026-12-29524",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-20T20:17:16Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "600 NORTHGATE MALL DR",
-   "cross": "MEADOW LN/TRINITY LN",
+   "address": "6933 LEE HWY",
+   "cross": "ROBINSON DR/PARK DR",
    "city": "CHATTANOOGA",
-   "zone": "A2",
-   "priority": "PRI 9",
-   "lat": 35.130217,
-   "lon": -85.242066,
+   "zone": "C6",
+   "priority": "PRI 3",
+   "lat": 35.044714,
+   "lon": -85.166393,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9880006",
+   "sequence": "2026-12-29523",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-20T20:16:16Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1201 BOYNTON DR",
+   "cross": "GATEWAY AVE/GROVE ST",
+   "city": "CHATTANOOGA",
+   "zone": "A6",
+   "priority": "PRI 3",
+   "lat": 35.045222,
+   "lon": -85.320215,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -61,37 +87,11 @@
    "notable": false
   },
   {
-   "id": "9880002",
-   "sequence": "2026-12-29518",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-20T20:13:00Z",
-   "created": "2026-12-20T20:13:00Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "SHALLOWFORD RD / OGLETREE AVE",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 2",
-   "lat": 35.038904,
-   "lon": -85.145981,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9880001",
    "sequence": "2026-12-29517",
    "type": "Shots Fired",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-20T20:17:55Z",
    "created": "2026-12-20T20:12:47Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -134,32 +134,6 @@
    "priority": "PRI 1",
    "lat": 35.143023,
    "lon": -85.277702,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9879997",
-   "sequence": "2026-12-29516",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-20T20:11:36Z",
-   "created": "2026-12-20T20:11:36Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7430 SHALLOWFORD RD",
-   "cross": "GUNBARREL RD/OGLETREE AVE",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 2",
-   "lat": 35.038,
-   "lon": -85.147349,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -217,32 +191,6 @@
    "notable": false
   },
   {
-   "id": "9879988",
-   "sequence": "2026-12-29509",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-20T20:00:14Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "216 MARLBORO AVE",
-   "cross": "ALBEMARLE AVE/MAYFAIR AVE",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 1",
-   "lat": 35.012394,
-   "lon": -85.236829,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9879983",
    "sequence": "2026-12-29505",
    "type": "Harassment",
@@ -272,8 +220,8 @@
    "id": "9879981",
    "sequence": "2026-12-29506",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-20T19:57:00Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-20T19:50:40Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -350,8 +298,8 @@
    "id": "9879969",
    "sequence": "2026-12-29500",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-20T19:56:18Z",
+   "status": "Transporting",
+   "status_at": "2026-12-20T20:19:36Z",
    "created": "2026-12-20T19:45:45Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -425,12 +373,12 @@
    "notable": false
   },
   {
-   "id": "9879930",
-   "sequence": "2026-12-29478",
-   "type": "MVC No Response",
-   "status": "Queued",
-   "status_at": "2026-12-20T19:36:08Z",
-   "created": "2026-12-20T19:35:45Z",
+   "id": "9879938",
+   "sequence": "2026-12-29483",
+   "type": "Harrassing Threats",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-20T19:37:33Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -439,13 +387,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "HAMILTON PLACE BLVD / PINE GROVE DR",
-   "cross": "",
+   "address": "5530 CLEAR CREEK RD",
+   "cross": "LONGVIEW DR/No Cross Street",
    "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 0",
-   "lat": 35.041019,
-   "lon": -85.154541,
+   "zone": "A2",
+   "priority": "PRI 3",
+   "lat": 35.143762,
+   "lon": -85.223539,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -584,8 +532,8 @@
    "id": "9879878",
    "sequence": "2026-12-29441",
    "type": "Property",
-   "status": "Enroute",
-   "status_at": "2026-12-20T19:35:34Z",
+   "status": "Queued",
+   "status_at": "2026-12-20T18:58:59Z",
    "created": "2026-12-20T18:58:59Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
