@@ -1,19 +1,123 @@
 {
- "updated": "2026-12-20T23:05:42+00:00",
+ "updated": "2026-12-20T23:10:42+00:00",
  "counts": {
   "year": 401185,
   "upstream_day": 742,
-  "day": 944,
+  "day": 949,
   "day_basis": "midnight"
  },
- "raw_rows": 25,
+ "raw_rows": 28,
  "incidents": [
+  {
+   "id": "9880240",
+   "sequence": "2026-12-29704",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2026-12-20T23:08:26Z",
+   "created": "2026-12-20T23:08:26Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "HIGHWAY 153 / GADD RD",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 2",
+   "lat": 35.141814,
+   "lon": -85.24873,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9880236",
+   "sequence": "2026-12-29701",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-20T23:06:31Z",
+   "created": "2026-12-20T23:06:31Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3608 INDIAN TRL",
+   "cross": "MIMBRO LN/MCHANN DR",
+   "city": "EAST RIDGE",
+   "zone": "ERPD WEST",
+   "priority": "PRI 3",
+   "lat": 35.003699,
+   "lon": -85.255085,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9880237",
+   "sequence": "2026-12-29702",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-20T23:06:31Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "3608 INDIAN TRL",
+   "cross": "MIMBRO LN/MCHANN DR",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 1",
+   "priority": "PRI 2",
+   "lat": 35.003699,
+   "lon": -85.255085,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9880235",
+   "sequence": "2026-12-29700",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-20T23:06:09Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "3608 INDIAN TRL",
+   "cross": "MIMBRO LN/MCHANN DR",
+   "city": "EAST RIDGE",
+   "zone": "MEDIC 16 ER",
+   "priority": "PRI 1",
+   "lat": 35.003699,
+   "lon": -85.255085,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9880234",
    "sequence": "2026-12-29699",
    "type": "Shoplifter",
-   "status": "Queued",
-   "status_at": "2026-12-20T23:04:52Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-20T23:04:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -165,37 +269,11 @@
    "notable": false
   },
   {
-   "id": "9880218",
-   "sequence": "2026-12-29686",
-   "type": "Theft",
-   "status": "On Scene",
-   "status_at": "2026-12-20T23:03:56Z",
-   "created": "2026-12-20T22:54:00Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "501 SIGNAL MOUNTAIN RD",
-   "cross": "RAIDER LN/MUNDY ST",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 4",
-   "lat": 35.094368,
-   "lon": -85.331318,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9880212",
    "sequence": "2026-12-29682",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-20T23:10:41Z",
    "created": "2026-12-20T22:51:14Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -325,7 +403,7 @@
    "sequence": "2026-12-29668",
    "type": "Civil Matter",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-20T23:07:20Z",
    "created": "2026-12-20T22:40:23Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -428,8 +506,8 @@
    "id": "9880180",
    "sequence": "2026-12-29656",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-20T23:01:10Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-20T23:07:52Z",
    "created": "2026-12-20T22:32:10Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
