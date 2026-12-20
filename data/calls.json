@@ -1,35 +1,139 @@
 {
- "updated": "2026-12-20T06:55:42+00:00",
+ "updated": "2026-12-20T07:00:41+00:00",
  "counts": {
-  "year": 400513,
-  "upstream_day": 71,
-  "day": 96,
+  "year": 400518,
+  "upstream_day": 76,
+  "day": 105,
   "day_basis": "midnight"
  },
- "raw_rows": 15,
+ "raw_rows": 18,
  "incidents": [
   {
-   "id": "9879118",
-   "sequence": "2026-12-28851",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-20T06:53:59Z",
-   "created": "2026-12-20T06:52:29Z",
-   "jurisdiction": "Chattanooga PD",
+   "id": "9879131",
+   "sequence": "2026-12-28859",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-20T06:59:10Z",
+   "jurisdiction": "East Ridge PD",
    "agencies": [
-    "Chattanooga PD"
+    "East Ridge PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "5944 QUINTUS LOOP",
-   "cross": "SHALLOWFORD RD/SHALLOWFORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
+   "address": "520 S MOORE RD",
+   "cross": "ANDERSON AVE/MADONNA AVE",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
    "priority": "PRI 3",
-   "lat": 35.054133,
-   "lon": -85.19676,
+   "lat": 35.003839,
+   "lon": -85.232881,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9879132",
+   "sequence": "2026-12-28860",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-20T06:59:10Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "520 S MOORE RD",
+   "cross": "ANDERSON AVE/MADONNA AVE",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 1",
+   "priority": "PRI 1",
+   "lat": 35.003839,
+   "lon": -85.232881,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9879130",
+   "sequence": "2026-12-28858",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-20T06:58:59Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "520 S MOORE RD",
+   "cross": "ANDERSON AVE/MADONNA AVE",
+   "city": "EAST RIDGE",
+   "zone": "MEDIC 16 ER",
+   "priority": "PRI 1",
+   "lat": 35.003839,
+   "lon": -85.232881,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9879128",
+   "sequence": "2026-12-28856",
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2026-12-20T07:00:08Z",
+   "created": "2026-12-20T06:58:29Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "701 E MARTIN LUTHER KING BLVD",
+   "cross": "UNIVERSITY ST/PEEPLES ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 UTC K",
+   "priority": "PRI 1",
+   "lat": 35.042731,
+   "lon": -85.299305,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9879129",
+   "sequence": "2026-12-28857",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-20T06:58:29Z",
+   "created": "2026-12-20T06:58:29Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "701 E MARTIN LUTHER KING BLVD",
+   "cross": "UNIVERSITY ST/PEEPLES ST",
+   "city": "CHATTANOOGA",
+   "zone": "203 UTC K",
+   "priority": "PRI 2",
+   "lat": 35.042731,
+   "lon": -85.299305,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -116,8 +220,8 @@
    "id": "9879102",
    "sequence": "2026-12-28835",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-20T06:47:25Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-20T06:55:45Z",
    "created": "2026-12-20T06:28:48Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -238,32 +342,6 @@
    "priority": "PRI 1",
    "lat": 35.287767,
    "lon": -85.164171,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9879074",
-   "sequence": "2026-12-28811",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-20T06:28:05Z",
-   "created": "2026-12-20T05:52:46Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5115 CENTRAL AVE",
-   "cross": "ARLINGTON TER/LYNCHBURG ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 10 CH A",
-   "priority": "PRI 1",
-   "lat": 34.992,
-   "lon": -85.318218,
    "units": 1,
    "stacked": false,
    "notable": false
