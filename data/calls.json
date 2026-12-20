@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-20T23:35:55+00:00",
+ "updated": "2026-12-20T23:40:43+00:00",
  "counts": {
   "year": 401209,
   "upstream_day": 766,
-  "day": 975,
+  "day": 992,
   "day_basis": "midnight"
  },
  "raw_rows": 21,
  "incidents": [
+  {
+   "id": "9880294",
+   "sequence": "2026-12-29744",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-20T23:39:07Z",
+   "created": "2026-12-20T23:39:07Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "3603 LARRY LN",
+   "cross": "JOHN SIMS RD/GLEASON DR",
+   "city": "EAST RIDGE",
+   "zone": "MEDIC 16 ER",
+   "priority": "PRI 1",
+   "lat": 35.011663,
+   "lon": -85.252717,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9880296",
+   "sequence": "2026-12-29746",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-20T23:39:07Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "3603 LARRY LN",
+   "cross": "JOHN SIMS RD/GLEASON DR",
+   "city": "EAST RIDGE",
+   "zone": "MEDIC 16 ER",
+   "priority": "PRI 1",
+   "lat": 35.011663,
+   "lon": -85.252717,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9880297",
+   "sequence": "2026-12-29747",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-20T23:39:07Z",
+   "created": "2026-12-20T23:39:07Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "3603 LARRY LN",
+   "cross": "JOHN SIMS RD/GLEASON DR",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 1",
+   "priority": "PRI 2",
+   "lat": 35.011663,
+   "lon": -85.252717,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9880278",
    "sequence": "2026-12-29730",
@@ -15,21 +93,21 @@
    "status": "Queued",
    "status_at": "2026-12-20T23:33:47Z",
    "created": "2026-12-20T23:33:30Z",
-   "jurisdiction": "East Ridge PD",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "East Ridge PD"
+    "Chattanooga PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "120 - 159 INTERSTATE 75 SB",
+   "address": "138 INTERSTATE 75 SB",
    "cross": "EXIT 185A OFF RAMP EB/EXIT 2 OFF RAMP SB",
    "city": "CHATTANOOGA",
-   "zone": "ERPD EAST",
+   "zone": "C4",
    "priority": "PRI 3",
-   "lat": 34.997013,
-   "lon": -85.208819,
+   "lat": 35.003377,
+   "lon": -85.211703,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -37,9 +115,9 @@
   {
    "id": "9880277",
    "sequence": "2026-12-29729",
-   "type": "Unknown Trouble",
-   "status": "Enroute",
-   "status_at": null,
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2026-12-20T23:38:02Z",
    "created": "2026-12-20T23:32:27Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -53,7 +131,7 @@
    "cross": "JOHN SIMS RD/GLEASON DR",
    "city": "EAST RIDGE",
    "zone": "ERPD WEST",
-   "priority": "PRI 1",
+   "priority": "PRI 3",
    "lat": 35.011663,
    "lon": -85.252717,
    "units": 1,
@@ -142,8 +220,8 @@
    "id": "9880267",
    "sequence": "2026-12-29722",
    "type": "Intoxicated Person",
-   "status": "Queued",
-   "status_at": "2026-12-20T23:26:15Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-20T23:25:23Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -186,32 +264,6 @@
    "priority": "PRI 3",
    "lat": 34.990531,
    "lon": -85.206105,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9880247",
-   "sequence": "2026-12-29709",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-20T23:13:00Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1483 FAGAN ST",
-   "cross": "E 14TH ST/E MAIN ST",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 4",
-   "lat": 35.031574,
-   "lon": -85.294418,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -269,37 +321,11 @@
    "notable": false
   },
   {
-   "id": "9880225",
-   "sequence": "2026-12-29692",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-20T23:01:01Z",
-   "created": "2026-12-20T23:01:01Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5611 MULBERRY ST",
-   "cross": "STATE ST/OCOEE ST",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 3 D",
-   "priority": "PRI 3",
-   "lat": 35.073302,
-   "lon": -85.060054,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9880224",
    "sequence": "2026-12-29691",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-20T23:15:24Z",
+   "status": "Transporting",
+   "status_at": "2026-12-20T23:38:24Z",
    "created": "2026-12-20T23:00:50Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -420,32 +446,6 @@
    "priority": "PRI 1",
    "lat": 35.03686,
    "lon": -85.234339,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9880112",
-   "sequence": "2026-12-29605",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-20T22:21:35Z",
-   "created": "2026-12-20T21:26:16Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "9058 OLD LEE HWY",
-   "cross": "OOLTEWAH CEMETERY RD/LITTLE DEBBIE PKWY",
-   "city": "COLLEGEDALE",
-   "zone": "MEDIC 05 CO B",
-   "priority": "PRI 1",
-   "lat": 35.083625,
-   "lon": -85.065249,
    "units": 1,
    "stacked": false,
    "notable": false
