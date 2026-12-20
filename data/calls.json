@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-20T00:30:40+00:00",
+ "updated": "2026-12-20T00:35:41+00:00",
  "counts": {
   "year": 400231,
   "upstream_day": 0,
-  "day": 1061,
+  "day": 1063,
   "day_basis": "midnight"
  },
- "raw_rows": 20,
+ "raw_rows": 17,
  "incidents": [
+  {
+   "id": "9878633",
+   "sequence": "2026-12-28466",
+   "type": "Harassment",
+   "status": "Queued",
+   "status_at": "2026-12-20T00:34:38Z",
+   "created": "2026-12-20T00:34:38Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "110 TIMBER KNOLL DR",
+   "cross": "PREMIER DR/PREMIER DR",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 4",
+   "lat": 35.017827,
+   "lon": -85.187962,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9878627",
    "sequence": "2026-12-28463",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-20T00:29:52Z",
+   "type": "Backup EMS Unit",
+   "status": "On Scene",
+   "status_at": "2026-12-20T00:35:31Z",
    "created": "2026-12-20T00:29:52Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -27,7 +53,7 @@
    "cross": "W MARTIN LUTHER KING BLVD/GATEWAY AVE",
    "city": "CHATTANOOGA",
    "zone": "A6",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 35.047388,
    "lon": -85.320715,
    "units": 1,
@@ -64,8 +90,8 @@
    "id": "9878626",
    "sequence": "2026-12-28462",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-20T00:29:52Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-20T00:29:35Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -82,32 +108,6 @@
    "priority": "PRI 1",
    "lat": 35.047388,
    "lon": -85.320715,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9878621",
-   "sequence": "2026-12-28460",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-20T00:26:18Z",
-   "created": "2026-12-20T00:23:56Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "APISON PIKE / E BRAINERD RD",
-   "cross": "",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 1",
-   "priority": "PRI 2",
-   "lat": 35.02201,
-   "lon": -85.022049,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -137,58 +137,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9878616",
-   "sequence": "2026-12-28454",
-   "type": "Brush Fire",
-   "status": "Enroute",
-   "status_at": "2026-12-20T00:26:45Z",
-   "created": "2026-12-20T00:21:16Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2 - 8 EXIT 180B N ON RAMP EB",
-   "cross": "ROSSVILLE BLVD/INTERSTATE 24 EB",
-   "city": "CHATTANOOGA",
-   "zone": "B7A",
-   "priority": "PRI 3",
-   "lat": 35.017332,
-   "lon": -85.293228,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9878614",
-   "sequence": "2026-12-28453",
-   "type": "Brush Fire",
-   "status": "On Scene",
-   "status_at": "2026-12-20T00:26:41Z",
-   "created": "2026-12-20T00:20:50Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2 - 8 EXIT 180B N ON RAMP EB",
-   "cross": "ROSSVILLE BLVD/INTERSTATE 24 EB",
-   "city": "CHATTANOOGA",
-   "zone": "905",
-   "priority": "PRI 2",
-   "lat": 35.017332,
-   "lon": -85.293228,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9878600",
@@ -345,32 +293,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9878480",
-   "sequence": "2026-12-28363",
-   "type": "Backup Police",
-   "status": "Enroute",
-   "status_at": "2026-12-20T00:12:02Z",
-   "created": "2026-12-19T22:46:41Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "725 MCGOWAN AVE",
-   "cross": "BELLE VISTA AVE/WILSONIA AVE",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 2",
-   "lat": 35.033687,
-   "lon": -85.23288,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9878445",
