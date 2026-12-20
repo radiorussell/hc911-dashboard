@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-20T02:00:42+00:00",
+ "updated": "2026-12-20T02:05:46+00:00",
  "counts": {
   "year": 400302,
   "upstream_day": 0,
   "day": 1170,
   "day_basis": "midnight"
  },
- "raw_rows": 19,
+ "raw_rows": 17,
  "incidents": [
   {
    "id": "9878766",
    "sequence": "2026-12-28573",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-20T02:00:00Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-20T01:58:57Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +38,8 @@
    "id": "9878764",
    "sequence": "2026-12-28572",
    "type": "Disorder",
-   "status": "Queued",
-   "status_at": "2026-12-20T01:58:18Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-20T01:57:49Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +90,8 @@
    "id": "9878761",
    "sequence": "2026-12-28568",
    "type": "AFA Commercial",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-20T02:01:11Z",
    "created": "2026-12-20T01:52:14Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -108,32 +108,6 @@
    "priority": "PRI 1",
    "lat": 35.130836,
    "lon": -85.264442,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9878757",
-   "sequence": "2026-12-28565",
-   "type": "Smoke Investigation",
-   "status": "On Scene",
-   "status_at": "2026-12-20T01:55:00Z",
-   "created": "2026-12-20T01:50:21Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2801 - 2899 4TH AVE",
-   "cross": "E 28TH ST/E 29TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "902",
-   "priority": "PRI 1",
-   "lat": 35.010662,
-   "lon": -85.283571,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -272,8 +246,8 @@
    "id": "9878706",
    "sequence": "2026-12-28521",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-20T01:38:54Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-20T02:03:47Z",
    "created": "2026-12-20T01:09:44Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -319,32 +293,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9878647",
-   "sequence": "2026-12-28478",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-20T01:28:16Z",
-   "created": "2026-12-20T00:44:39Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6268 AMBER BROOK DR",
-   "cross": "JACQ CT/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.146774,
-   "lon": -85.20193,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9878633",
