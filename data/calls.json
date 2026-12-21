@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-21T06:50:41+00:00",
+ "updated": "2026-12-21T06:55:42+00:00",
  "counts": {
-  "year": 401503,
-  "upstream_day": 43,
+  "year": 401506,
+  "upstream_day": 46,
   "day": 71,
   "day_basis": "midnight"
  },
- "raw_rows": 20,
+ "raw_rows": 19,
  "incidents": [
   {
    "id": "9880732",
@@ -38,8 +38,8 @@
    "id": "9880731",
    "sequence": "2026-12-30108",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-21T06:50:16Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-21T06:50:16Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -64,8 +64,8 @@
    "id": "9880730",
    "sequence": "2026-12-30110",
    "type": "Disorder",
-   "status": "Queued",
-   "status_at": "2026-12-21T06:50:29Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-21T06:49:54Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -89,9 +89,9 @@
   {
    "id": "9880729",
    "sequence": "2026-12-30106",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-21T06:49:20Z",
+   "type": "Backup EMS Unit",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-21T06:49:12Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -105,7 +105,7 @@
    "cross": "TREMONT PL/BOYLSTON ST",
    "city": "CHATTANOOGA",
    "zone": "A4 A",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 35.068181,
    "lon": -85.298615,
    "units": 1,
@@ -116,8 +116,8 @@
    "id": "9880728",
    "sequence": "2026-12-30107",
    "type": "Domestic Disorder",
-   "status": "Queued",
-   "status_at": "2026-12-21T06:49:24Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-21T06:49:03Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -194,8 +194,8 @@
    "id": "9880725",
    "sequence": "2026-12-30103",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T06:55:36Z",
    "created": "2026-12-21T06:46:39Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -290,32 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.050831,
    "lon": -85.133053,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9880683",
-   "sequence": "2026-12-30069",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-21T06:30:37Z",
-   "created": "2026-12-21T05:38:01Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5816 TYNER LN",
-   "cross": "EASTER DR/JACKSON DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 03 HC B",
-   "priority": "PRI 1",
-   "lat": 35.114008,
-   "lon": -85.138792,
    "units": 1,
    "stacked": false,
    "notable": false
