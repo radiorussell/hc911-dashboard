@@ -1,13 +1,143 @@
 {
- "updated": "2026-12-21T14:15:42+00:00",
+ "updated": "2026-12-21T14:20:54+00:00",
  "counts": {
   "year": 401706,
   "upstream_day": 246,
-  "day": 346,
+  "day": 357,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 40,
  "incidents": [
+  {
+   "id": "9881108",
+   "sequence": "2026-12-30395",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-21T14:20:51Z",
+   "created": "2026-12-21T14:20:51Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1332 VANESSA DR",
+   "cross": "ALETHEA DR/TABITHA DR",
+   "city": "CHATTANOOGA",
+   "zone": "A3 A",
+   "priority": "PRI 3",
+   "lat": 35.136005,
+   "lon": -85.258197,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9881109",
+   "sequence": "2026-12-30396",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-21T14:20:51Z",
+   "created": "2026-12-21T14:20:51Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1332 VANESSA DR",
+   "cross": "ALETHEA DR/TABITHA DR",
+   "city": "CHATTANOOGA",
+   "zone": "1903",
+   "priority": "PRI 1",
+   "lat": 35.136005,
+   "lon": -85.258197,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9881105",
+   "sequence": "2026-12-30394",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-21T14:20:51Z",
+   "created": "2026-12-21T14:20:13Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1332 VANESSA DR",
+   "cross": "ALETHEA DR/TABITHA DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 04 CH A",
+   "priority": "PRI 1",
+   "lat": 35.136005,
+   "lon": -85.258197,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9881099",
+   "sequence": "2026-12-30389",
+   "type": "Well Being Check",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-21T14:15:45Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4510 PONTIAC DR",
+   "cross": "LEE ST/No Cross Street",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 3",
+   "lat": 34.988371,
+   "lon": -85.241484,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9881097",
+   "sequence": "2026-12-30391",
+   "type": "Unknown 911",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-21T14:15:07Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "891 PONDEROSA DR",
+   "cross": "BIG PINE LN/LOVELL RD",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 11",
+   "priority": "PRI 3",
+   "lat": 35.245751,
+   "lon": -85.162846,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9881091",
    "sequence": "2026-12-30384",
@@ -38,8 +168,8 @@
    "id": "9881092",
    "sequence": "2026-12-30385",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-21T14:13:20Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-21T14:13:20Z",
    "jurisdiction": "Soddy Daisy FD",
    "agencies": [
@@ -194,8 +324,8 @@
    "id": "9881073",
    "sequence": "2026-12-30372",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T14:17:15Z",
    "created": "2026-12-21T14:04:11Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -324,8 +454,8 @@
    "id": "9881065",
    "sequence": "2026-12-30369",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T14:19:16Z",
    "created": "2026-12-21T14:03:04Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -680,32 +810,6 @@
    "priority": "PRI 1",
    "lat": 35.062053,
    "lon": -85.073704,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9881014",
-   "sequence": "2026-12-30327",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-21T13:50:23Z",
-   "created": "2026-12-21T13:24:51Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1000 E 3RD ST",
-   "cross": "WIEHL ST/CENTRAL AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.047259,
-   "lon": -85.290517,
    "units": 1,
    "stacked": false,
    "notable": false
