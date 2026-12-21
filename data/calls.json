@@ -1,20 +1,46 @@
 {
- "updated": "2026-12-21T21:25:41+00:00",
+ "updated": "2026-12-21T21:30:42+00:00",
  "counts": {
   "year": 402233,
   "upstream_day": 773,
-  "day": 1056,
+  "day": 1063,
   "day_basis": "midnight"
  },
  "raw_rows": 46,
  "incidents": [
   {
-   "id": "9882085",
-   "sequence": "2026-12-31094",
-   "type": "EMS CALL",
+   "id": "9882096",
+   "sequence": "2026-12-31102",
+   "type": "MVC Injuries",
    "status": "Enroute",
    "status_at": null,
-   "created": "2026-12-21T21:23:05Z",
+   "created": "2026-12-21T21:30:20Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "GLENWOOD DR / N CHAMBERLAIN AVE",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "407",
+   "priority": "PRI 1",
+   "lat": 35.049439,
+   "lon": -85.25775,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9882095",
+   "sequence": "2026-12-31101",
+   "type": "MVC Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-21T21:30:20Z",
+   "created": "2026-12-21T21:30:20Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
     "Hamilton Co EMS"
@@ -23,13 +49,39 @@
    "agency_types": [
     "EMS"
    ],
-   "address": "5302 STONE ST",
-   "cross": "MCBRIEN RD/No Cross Street",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
+   "address": "GLENWOOD DR / N CHAMBERLAIN AVE",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 14 CH",
    "priority": "PRI 1",
-   "lat": 34.993874,
-   "lon": -85.235257,
+   "lat": 35.049439,
+   "lon": -85.25775,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9882091",
+   "sequence": "2026-12-31099",
+   "type": "Unknown 911",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-21T21:28:22Z",
+   "jurisdiction": "Signal Mountain PD",
+   "agencies": [
+    "Signal Mountain PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3589 AMBLE WAY",
+   "cross": "No Cross Street/VIRGINIA PINE RD",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN 1",
+   "priority": "PRI 3",
+   "lat": 35.16485,
+   "lon": -85.3385,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -54,6 +106,32 @@
    "city": "EAST RIDGE",
    "zone": "EAST RIDGE FD 1",
    "priority": "PRI 2",
+   "lat": 34.993874,
+   "lon": -85.235257,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9882085",
+   "sequence": "2026-12-31094",
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2026-12-21T21:30:11Z",
+   "created": "2026-12-21T21:23:05Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5302 STONE ST",
+   "cross": "MCBRIEN RD/No Cross Street",
+   "city": "EAST RIDGE",
+   "zone": "MEDIC 16 ER",
+   "priority": "PRI 1",
    "lat": 34.993874,
    "lon": -85.235257,
    "units": 1,
@@ -113,37 +191,11 @@
    "notable": false
   },
   {
-   "id": "9882077",
-   "sequence": "2026-12-31089",
-   "type": "Noise Complaint",
-   "status": "On Scene",
-   "status_at": "2026-12-21T21:24:02Z",
-   "created": "2026-12-21T21:18:17Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8523 HIXSON PIKE",
-   "cross": "MCCONNELL SCHOOL LN/CAMP COLUMBUS RD",
-   "city": "LAKESITE",
-   "zone": "WEST 5 LAKESITE",
-   "priority": "PRI 3",
-   "lat": 35.200227,
-   "lon": -85.160819,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9882076",
    "sequence": "2026-12-31085",
-   "type": "MVC No Injuries",
+   "type": "MVC Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-21T21:26:13Z",
    "created": "2026-12-21T21:17:49Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -157,12 +209,12 @@
    "cross": "",
    "city": "CHATTANOOGA",
    "zone": "B3",
-   "priority": "PRI 3",
+   "priority": "PRI 1",
    "lat": 35.049439,
    "lon": -85.25775,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9882072",
@@ -481,7 +533,7 @@
    "sequence": "2026-12-31067",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-21T21:30:34Z",
    "created": "2026-12-21T21:11:11Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -662,8 +714,8 @@
    "id": "9882023",
    "sequence": "2026-12-31046",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-21T21:18:48Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-21T21:26:13Z",
    "created": "2026-12-21T20:57:35Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -740,8 +792,8 @@
    "id": "9882020",
    "sequence": "2026-12-31042",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-21T21:15:23Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-21T21:26:54Z",
    "created": "2026-12-21T20:56:46Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -836,32 +888,6 @@
    "priority": "PRI 4",
    "lat": 34.996398,
    "lon": -85.245409,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9881979",
-   "sequence": "2026-12-31012",
-   "type": "Property",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-21T20:47:30Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "400 WORKMAN RD",
-   "cross": "FAGAN ST/WILSON RD",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 4",
-   "lat": 34.996444,
-   "lon": -85.309655,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -1018,32 +1044,6 @@
    "priority": "PRI 4",
    "lat": 35.06561,
    "lon": -85.252416,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9881845",
-   "sequence": "2026-12-30915",
-   "type": "Burglary",
-   "status": "On Scene",
-   "status_at": "2026-12-21T19:51:37Z",
-   "created": "2026-12-21T19:33:09Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2923 NURICK DR",
-   "cross": "FOLTS CIR/ALEXANDER DR",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 4",
-   "lat": 35.097042,
-   "lon": -85.29242,
    "units": 1,
    "stacked": false,
    "notable": false
