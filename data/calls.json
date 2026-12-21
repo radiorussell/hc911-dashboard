@@ -1,18 +1,122 @@
 {
- "updated": "2026-12-21T18:30:42+00:00",
+ "updated": "2026-12-21T18:35:59+00:00",
  "counts": {
-  "year": 402010,
-  "upstream_day": 550,
-  "day": 753,
+  "year": 402027,
+  "upstream_day": 567,
+  "day": 760,
   "day_basis": "midnight"
  },
  "raw_rows": 47,
  "incidents": [
   {
+   "id": "9881675",
+   "sequence": "2026-12-30798",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-21T18:35:16Z",
+   "created": "2026-12-21T18:35:16Z",
+   "jurisdiction": "Signal Mountain PD",
+   "agencies": [
+    "Signal Mountain PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1238 TAFT HWY",
+   "cross": "HAMPTON RD/BROCKTON DR",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN 2 A",
+   "priority": "PRI 3",
+   "lat": 35.139891,
+   "lon": -85.327621,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9881676",
+   "sequence": "2026-12-30799",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-21T18:35:16Z",
+   "jurisdiction": "Signal Mountain FD",
+   "agencies": [
+    "Signal Mountain FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1238 TAFT HWY",
+   "cross": "HAMPTON RD/BROCKTON DR",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN FD 1",
+   "priority": "PRI 1",
+   "lat": 35.139891,
+   "lon": -85.327621,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9881671",
+   "sequence": "2026-12-30797",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-21T18:34:20Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1238 TAFT HWY",
+   "cross": "HAMPTON RD/BROCKTON DR",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "MEDIC 08 SM G",
+   "priority": "PRI 1",
+   "lat": 35.139891,
+   "lon": -85.327621,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9881667",
+   "sequence": "2026-12-30794",
+   "type": "Theft",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-21T18:31:51Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "9007 DAYTON PIKE",
+   "cross": "E WALDEN CIR/NALE RD",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 13",
+   "priority": "PRI 4",
+   "lat": 35.228691,
+   "lon": -85.211451,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9881659",
    "sequence": "2026-12-30792",
    "type": "Well Being Check",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-21T18:29:57Z",
    "created": "2026-12-21T18:29:52Z",
    "jurisdiction": "Chattanooga PD",
@@ -31,7 +135,7 @@
    "lat": 35.182165,
    "lon": -85.244988,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -64,8 +168,8 @@
    "id": "9881640",
    "sequence": "2026-12-30784",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T18:33:43Z",
    "created": "2026-12-21T18:22:50Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -116,8 +220,8 @@
    "id": "9881638",
    "sequence": "2026-12-30781",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T18:33:49Z",
    "created": "2026-12-21T18:22:26Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -194,8 +298,8 @@
    "id": "9881634",
    "sequence": "2026-12-30778",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T18:31:12Z",
    "created": "2026-12-21T18:21:12Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -247,7 +351,7 @@
    "sequence": "2026-12-30773",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-21T18:34:17Z",
    "created": "2026-12-21T18:19:39Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -316,32 +420,6 @@
    "priority": "PRI 3",
    "lat": 35.169585,
    "lon": -85.075715,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9881608",
-   "sequence": "2026-12-30760",
-   "type": "Theft From a Vehicle",
-   "status": "On Scene",
-   "status_at": "2026-12-21T18:19:40Z",
-   "created": "2026-12-21T18:09:26Z",
-   "jurisdiction": "Signal Mountain PD",
-   "agencies": [
-    "Signal Mountain PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "106 SIGNAL POINT RD",
-   "cross": "No Cross Street/SIGNAL POINT TRL",
-   "city": "SIGNAL MOUNTAIN",
-   "zone": "SIGNAL MOUNTAIN 1",
-   "priority": "PRI 4",
-   "lat": 35.120514,
-   "lon": -85.366404,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -477,32 +555,6 @@
    "notable": false
   },
   {
-   "id": "9881595",
-   "sequence": "2026-12-30747",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-21T18:03:57Z",
-   "created": "2026-12-21T18:03:57Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1227 FRANKLIN DR",
-   "cross": "DANBY DR/GREEN RD",
-   "city": "CHATTANOOGA",
-   "zone": "802 C",
-   "priority": "PRI 2",
-   "lat": 35.021163,
-   "lon": -85.186,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9881592",
    "sequence": "2026-12-30745",
    "type": "Supplemental Reports",
@@ -532,8 +584,8 @@
    "id": "9881590",
    "sequence": "2026-12-30746",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-21T18:18:20Z",
+   "status": "Transporting",
+   "status_at": "2026-12-21T18:30:57Z",
    "created": "2026-12-21T18:03:04Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -581,32 +633,6 @@
    "notable": false
   },
   {
-   "id": "9881582",
-   "sequence": "2026-12-30738",
-   "type": "Police Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-21T18:08:26Z",
-   "created": "2026-12-21T17:58:56Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "510 MANUFACTURERS RD",
-   "cross": "MIDDLE RIVER  RD/EXIT MANUFACTURERS RD ON RAMP NB",
-   "city": "CHATTANOOGA",
-   "zone": "",
-   "priority": "PRI 3",
-   "lat": 35.06147,
-   "lon": -85.316112,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9881575",
    "sequence": "2026-12-30734",
    "type": "EMS CALL",
@@ -626,32 +652,6 @@
    "city": "HAMILTON COUNTY",
    "zone": "SALE CREEK FD",
    "priority": "PRI 2",
-   "lat": 35.357911,
-   "lon": -85.134377,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9881574",
-   "sequence": "2026-12-30733",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-21T18:15:55Z",
-   "created": "2026-12-21T17:56:53Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "505 STANDING OAK LN",
-   "cross": "BACK VALLEY RD/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 02 HC A",
-   "priority": "PRI 1",
    "lat": 35.357911,
    "lon": -85.134377,
    "units": 1,
@@ -844,8 +844,8 @@
    "id": "9881517",
    "sequence": "2026-12-30695",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-21T18:07:27Z",
+   "status": "Transporting",
+   "status_at": "2026-12-21T18:35:15Z",
    "created": "2026-12-21T17:32:56Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
