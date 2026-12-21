@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-21T16:15:51+00:00",
+ "updated": "2026-12-21T16:20:44+00:00",
  "counts": {
   "year": 401833,
   "upstream_day": 373,
-  "day": 520,
+  "day": 525,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 27,
  "incidents": [
+  {
+   "id": "9881335",
+   "sequence": "2026-12-30564",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-21T16:19:56Z",
+   "created": "2026-12-21T16:19:39Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6917 MIDDLE VALLEY RD",
+   "cross": "BOY SCOUT RD/COURTLAND DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 3 B",
+   "priority": "PRI 3",
+   "lat": 35.173346,
+   "lon": -85.2062,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9881333",
+   "sequence": "2026-12-30563",
+   "type": "CON Transport",
+   "status": "Queued",
+   "status_at": "2026-12-21T16:19:33Z",
+   "created": "2026-12-21T16:18:15Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1333 MCCALLIE AVE",
+   "cross": "N HOLTZCLAW AVE/S GREENWOOD AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B5",
+   "priority": "PRI 3",
+   "lat": 35.038761,
+   "lon": -85.282407,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9881329",
    "sequence": "2026-12-30559",
@@ -38,8 +90,8 @@
    "id": "9881325",
    "sequence": "2026-12-30558",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-21T16:16:12Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-21T16:15:25Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -78,7 +130,7 @@
    "address": "1150 CARTER ST",
    "cross": "W 11TH ST/W 12TH ST",
    "city": "CHATTANOOGA",
-   "zone": "A9",
+   "zone": "",
    "priority": "PRI 4",
    "lat": 35.042947,
    "lon": -85.312144,
@@ -89,9 +141,9 @@
   {
    "id": "9881319",
    "sequence": "2026-12-30554",
-   "type": "MVC No Response",
-   "status": "Queued",
-   "status_at": "2026-12-21T16:12:29Z",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-21T16:11:58Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -105,7 +157,7 @@
    "cross": "OOLTEWAH CEMETERY RD/LITTLE DEBBIE PKWY",
    "city": "COLLEGEDALE",
    "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 0",
+   "priority": "PRI 3",
    "lat": 35.084124,
    "lon": -85.067511,
    "units": 1,
@@ -168,8 +220,8 @@
    "id": "9881311",
    "sequence": "2026-12-30548",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T16:17:22Z",
    "created": "2026-12-21T16:05:33Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -220,8 +272,8 @@
    "id": "9881304",
    "sequence": "2026-12-30540",
    "type": "Check For A Hazard",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T16:20:28Z",
    "created": "2026-12-21T15:59:00Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -238,32 +290,6 @@
    "priority": "PRI 2",
    "lat": 34.997513,
    "lon": -85.153912,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9881299",
-   "sequence": "2026-12-30538",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-21T15:56:54Z",
-   "created": "2026-12-21T15:56:54Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5642 CRESTVIEW DR",
-   "cross": "RANDALL ST/ETHYEYLIN LN",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 3",
-   "lat": 35.152802,
-   "lon": -85.262175,
    "units": 1,
    "stacked": false,
    "notable": false
