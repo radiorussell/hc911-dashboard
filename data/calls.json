@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-21T16:45:48+00:00",
+ "updated": "2026-12-21T16:50:44+00:00",
  "counts": {
   "year": 401878,
   "upstream_day": 418,
-  "day": 577,
+  "day": 580,
   "day_basis": "midnight"
  },
- "raw_rows": 42,
+ "raw_rows": 41,
  "incidents": [
+  {
+   "id": "9881411",
+   "sequence": "2026-12-30619",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-21T16:47:42Z",
+   "created": "2026-12-21T16:47:42Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5546 HIGHWAY 153",
+   "cross": "BEREAN LN/O HENRY DR",
+   "city": "CHATTANOOGA",
+   "zone": "1902",
+   "priority": "PRI 2",
+   "lat": 35.146638,
+   "lon": -85.248661,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9881410",
+   "sequence": "2026-12-30618",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-21T16:46:53Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5546 HIGHWAY 153",
+   "cross": "BEREAN LN/O HENRY DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 04 CH A",
+   "priority": "PRI 1",
+   "lat": 35.146638,
+   "lon": -85.248661,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9881406",
    "sequence": "2026-12-30616",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T16:47:35Z",
    "created": "2026-12-21T16:44:37Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -38,8 +90,8 @@
    "id": "9881405",
    "sequence": "2026-12-30615",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T16:48:07Z",
    "created": "2026-12-21T16:44:37Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -64,8 +116,8 @@
    "id": "9881403",
    "sequence": "2026-12-30614",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T16:49:52Z",
    "created": "2026-12-21T16:44:21Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -101,13 +153,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "DAYTON PIKE / HARRISON LN",
-   "cross": "",
+   "address": "101 - 137 HARRISON LN",
+   "cross": "DAYTON PIKE/RECO DR",
    "city": "SODDY DAISY",
    "zone": "SODDY DAISY 13",
    "priority": "PRI 4",
-   "lat": 35.237132,
-   "lon": -85.199116,
+   "lat": 35.236693,
+   "lon": -85.198661,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -191,63 +243,11 @@
    "notable": false
   },
   {
-   "id": "9881397",
-   "sequence": "2026-12-30608",
-   "type": "Animal Call",
-   "status": "Queued",
-   "status_at": "2026-12-21T16:42:32Z",
-   "created": "2026-12-21T16:42:26Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9211 PLEASANT LN",
-   "cross": "OOLTEWAH GEORGETOWN RD/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 3 A",
-   "priority": "PRI 4",
-   "lat": 35.106168,
-   "lon": -85.036584,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9881396",
-   "sequence": "2026-12-30609",
-   "type": "AFA Residential",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-21T16:42:20Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "603 OUTLOOK CIR",
-   "cross": "CUMMINGS COVE DR/OUTLOOK LN",
-   "city": "CHATTANOOGA",
-   "zone": "302",
-   "priority": "PRI 1",
-   "lat": 35.024187,
-   "lon": -85.399882,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9881392",
    "sequence": "2026-12-30603",
    "type": "Theft",
-   "status": "Queued",
-   "status_at": "2026-12-21T16:38:47Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-21T16:38:47Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -555,32 +555,6 @@
    "notable": false
   },
   {
-   "id": "9881356",
-   "sequence": "2026-12-30579",
-   "type": "Trash Fire",
-   "status": "On Scene",
-   "status_at": "2026-12-21T16:35:46Z",
-   "created": "2026-12-21T16:26:09Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1 STADIUM WAY",
-   "cross": "No Cross Street/N MACK SMITH RD",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 2",
-   "priority": "PRI 3",
-   "lat": 34.997057,
-   "lon": -85.210693,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9881355",
    "sequence": "2026-12-30578",
    "type": "MVC Injuries",
@@ -636,8 +610,8 @@
    "id": "9881350",
    "sequence": "2026-12-30574",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-21T16:34:21Z",
+   "status": "Transporting",
+   "status_at": "2026-12-21T16:50:31Z",
    "created": "2026-12-21T16:24:36Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
