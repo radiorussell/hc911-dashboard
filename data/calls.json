@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-21T20:00:51+00:00",
+ "updated": "2026-12-21T20:05:58+00:00",
  "counts": {
-  "year": 402126,
-  "upstream_day": 666,
+  "year": 402137,
+  "upstream_day": 677,
   "day": 916,
   "day_basis": "midnight"
  },
- "raw_rows": 39,
+ "raw_rows": 37,
  "incidents": [
   {
    "id": "9881898",
    "sequence": "2026-12-30955",
    "type": "Deceptive Practice",
-   "status": "Queued",
-   "status_at": "2026-12-21T20:00:02Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-21T20:00:02Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -90,8 +90,8 @@
    "id": "9881889",
    "sequence": "2026-12-30947",
    "type": "Brush Fire",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T20:03:44Z",
    "created": "2026-12-21T19:55:22Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -111,32 +111,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9881888",
-   "sequence": "2026-12-30945",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-21T19:55:14Z",
-   "created": "2026-12-21T19:55:14Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5873 LAKE RESORT TER",
-   "cross": "LAKE RESORT DR/LAKESHORE LN",
-   "city": "CHATTANOOGA",
-   "zone": "1101",
-   "priority": "PRI 1",
-   "lat": 35.111891,
-   "lon": -85.214413,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9881887",
@@ -165,11 +139,37 @@
    "notable": false
   },
   {
+   "id": "9881888",
+   "sequence": "2026-12-30945",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-21T19:55:14Z",
+   "created": "2026-12-21T19:55:14Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5873 LAKE RESORT TER",
+   "cross": "LAKE RESORT DR/LAKESHORE LN",
+   "city": "CHATTANOOGA",
+   "zone": "1101",
+   "priority": "PRI 1",
+   "lat": 35.111891,
+   "lon": -85.214413,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9881885",
    "sequence": "2026-12-30943",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T20:05:14Z",
    "created": "2026-12-21T19:54:43Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -220,8 +220,8 @@
    "id": "9881873",
    "sequence": "2026-12-30933",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T20:03:55Z",
    "created": "2026-12-21T19:46:17Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -480,8 +480,8 @@
    "id": "9881776",
    "sequence": "2026-12-30872",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-21T19:31:20Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-21T20:05:23Z",
    "created": "2026-12-21T19:08:14Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -506,8 +506,8 @@
    "id": "9881769",
    "sequence": "2026-12-30867",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-21T19:55:22Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-21T20:04:09Z",
    "created": "2026-12-21T19:06:15Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -584,8 +584,8 @@
    "id": "9881744",
    "sequence": "2026-12-30845",
    "type": "Property",
-   "status": "Queued",
-   "status_at": "2026-12-21T18:58:35Z",
+   "status": "Enroute",
+   "status_at": "2026-12-21T19:50:16Z",
    "created": "2026-12-21T18:58:35Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -602,32 +602,6 @@
    "priority": "PRI 4",
    "lat": 35.008382,
    "lon": -85.269098,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9881731",
-   "sequence": "2026-12-30841",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-21T19:33:53Z",
-   "created": "2026-12-21T18:55:29Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5310 CLEMONS RD",
-   "cross": "MCBRIEN RD/No Cross Street",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 34.992296,
-   "lon": -85.235072,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -839,32 +813,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9881517",
-   "sequence": "2026-12-30695",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-21T19:12:35Z",
-   "created": "2026-12-21T17:32:56Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "122 GOTHARD ST",
-   "cross": "DAYTON PIKE/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 02 HC A",
-   "priority": "PRI 1",
-   "lat": 35.37686,
-   "lon": -85.10975,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9881273",
