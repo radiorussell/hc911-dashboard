@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-21T23:15:43+00:00",
+ "updated": "2026-12-21T23:20:40+00:00",
  "counts": {
   "year": 402357,
   "upstream_day": 897,
-  "day": 1211,
+  "day": 1216,
   "day_basis": "midnight"
  },
- "raw_rows": 24,
+ "raw_rows": 23,
  "incidents": [
+  {
+   "id": "9882303",
+   "sequence": "2026-12-31255",
+   "type": "Shots Fired",
+   "status": "Enroute",
+   "status_at": "2026-12-21T23:16:38Z",
+   "created": "2026-12-21T23:16:38Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3442 HUGHES AVE",
+   "cross": "CANARY CIR/W 35TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A11",
+   "priority": "PRI 1",
+   "lat": 35.009117,
+   "lon": -85.310342,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9882293",
    "sequence": "2026-12-31250",
@@ -194,8 +220,8 @@
    "id": "9882275",
    "sequence": "2026-12-31238",
    "type": "Harassment",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-21T22:50:01Z",
    "created": "2026-12-21T22:48:18Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -213,7 +239,7 @@
    "lat": 35.033258,
    "lon": -85.38754,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -246,8 +272,8 @@
    "id": "9882251",
    "sequence": "2026-12-31216",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-21T23:07:18Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-21T23:15:45Z",
    "created": "2026-12-21T22:33:48Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -342,32 +368,6 @@
    "priority": "PRI 2",
    "lat": 35.08082,
    "lon": -85.06329,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9882195",
-   "sequence": "2026-12-31177",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-21T22:11:37Z",
-   "created": "2026-12-21T22:07:36Z",
-   "jurisdiction": "Red Bank PD",
-   "agencies": [
-    "Red Bank PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "OAKLAND TER / MORRISON SPRINGS RD",
-   "cross": "",
-   "city": "RED BANK",
-   "zone": "RED BANK 1",
-   "priority": "PRI 3",
-   "lat": 35.120593,
-   "lon": -85.291644,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -472,32 +472,6 @@
    "priority": "PRI 2",
    "lat": 35.193404,
    "lon": -85.224328,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9882121",
-   "sequence": "2026-12-31124",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-21T22:20:21Z",
-   "created": "2026-12-21T21:43:43Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "8249 STANDIFER GAP RD",
-   "cross": "CLIPPER DR/BANKS RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 05 HC C",
-   "priority": "PRI 1",
-   "lat": 35.03636,
-   "lon": -85.107885,
    "units": 1,
    "stacked": false,
    "notable": false
