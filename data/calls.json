@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T04:10:41+00:00",
+ "updated": "2026-12-21T04:15:55+00:00",
  "counts": {
-  "year": 401412,
+  "year": 401422,
   "upstream_day": 0,
-  "day": 1244,
+  "day": 1246,
   "day_basis": "midnight"
  },
- "raw_rows": 34,
+ "raw_rows": 33,
  "incidents": [
   {
-   "id": "9880601",
-   "sequence": "2026-12-29999",
-   "type": "MVC Delayed",
+   "id": "9880602",
+   "sequence": "2026-12-30001",
+   "type": "Auto Theft",
    "status": "Queued",
-   "status_at": "2026-12-21T04:10:04Z",
-   "created": "2026-12-21T04:10:04Z",
+   "status_at": "2026-12-21T04:14:32Z",
+   "created": "2026-12-21T04:13:16Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "HIGHWAY 153 / GADD RD",
-   "cross": "",
+   "address": "100 W MARTIN LUTHER KING BLVD",
+   "cross": "BROAD ST/CHESTNUT ST",
    "city": "CHATTANOOGA",
-   "zone": "A1",
+   "zone": "A9",
    "priority": "PRI 4",
-   "lat": 35.141814,
-   "lon": -85.24873,
+   "lat": 35.045346,
+   "lon": -85.310834,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9880603",
+   "sequence": "2026-12-30000",
+   "type": "Noise Complaint",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-21T04:11:03Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6561 PRICKLY LOOP",
+   "cross": "No Cross Street/RASPBERRY WAY",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 8 A",
+   "priority": "PRI 3",
+   "lat": 35.107682,
+   "lon": -85.065736,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +64,8 @@
    "id": "9880599",
    "sequence": "2026-12-29998",
    "type": "Auto Broken Down Road",
-   "status": "Queued",
-   "status_at": "2026-12-21T04:10:03Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-21T04:08:47Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -139,37 +165,11 @@
    "notable": false
   },
   {
-   "id": "9880592",
-   "sequence": "2026-12-29992",
-   "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": "2026-12-21T04:08:49Z",
-   "created": "2026-12-21T04:02:28Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1711 ARLINGTON AVE",
-   "cross": "OCOEE ST/OLIVE ST",
-   "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 3",
-   "lat": 35.054834,
-   "lon": -85.257185,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9880589",
    "sequence": "2026-12-29990",
    "type": "Backup Other Agency",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-21T04:15:47Z",
    "created": "2026-12-21T04:01:11Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -295,37 +295,11 @@
    "notable": false
   },
   {
-   "id": "9880579",
-   "sequence": "2026-12-29982",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-21T03:56:21Z",
-   "created": "2026-12-21T03:56:21Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2312 E 14TH ST",
-   "cross": "S LYERLY ST/S WATKINS ST",
-   "city": "CHATTANOOGA",
-   "zone": "502 A",
-   "priority": "PRI 2",
-   "lat": 35.024331,
-   "lon": -85.272966,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9880577",
    "sequence": "2026-12-29981",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-21T04:07:59Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-21T04:13:20Z",
    "created": "2026-12-21T03:55:54Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -479,7 +453,7 @@
   {
    "id": "9880536",
    "sequence": "2026-12-29954",
-   "type": "Unknown 911",
+   "type": "Domestic Disorder",
    "status": "On Scene",
    "status_at": "2026-12-21T03:32:43Z",
    "created": "2026-12-21T03:25:40Z",
@@ -495,7 +469,7 @@
    "cross": "W 35TH ST/W 37TH ST",
    "city": "CHATTANOOGA",
    "zone": "A11",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 35.009624,
    "lon": -85.314096,
    "units": 1,
@@ -532,8 +506,8 @@
    "id": "9880518",
    "sequence": "2026-12-29940",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-21T03:47:20Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-21T04:15:02Z",
    "created": "2026-12-21T03:08:38Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
