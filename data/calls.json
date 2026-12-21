@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-21T18:25:44+00:00",
+ "updated": "2026-12-21T18:30:42+00:00",
  "counts": {
   "year": 402010,
   "upstream_day": 550,
-  "day": 746,
+  "day": 753,
   "day_basis": "midnight"
  },
- "raw_rows": 52,
+ "raw_rows": 47,
  "incidents": [
+  {
+   "id": "9881659",
+   "sequence": "2026-12-30792",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-21T18:29:57Z",
+   "created": "2026-12-21T18:29:52Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "622 - 999 BOY SCOUT RD",
+   "cross": "ECHO GLEN DR/SANDSWITCH RD",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 3",
+   "lat": 35.182165,
+   "lon": -85.244988,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9881643",
    "sequence": "2026-12-30785",
@@ -64,8 +90,8 @@
    "id": "9881639",
    "sequence": "2026-12-30782",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T18:28:28Z",
    "created": "2026-12-21T18:22:26Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -116,8 +142,8 @@
    "id": "9881637",
    "sequence": "2026-12-30780",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T18:29:16Z",
    "created": "2026-12-21T18:21:40Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -191,37 +217,11 @@
    "notable": false
   },
   {
-   "id": "9881635",
-   "sequence": "2026-12-30779",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-21T18:21:12Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "621 W 13TH STREET CT",
-   "cross": "POPLAR ST/CYPRESS STREET CT",
-   "city": "CHATTANOOGA",
-   "zone": "101 A",
-   "priority": "PRI 1",
-   "lat": 35.042218,
-   "lon": -85.316819,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9881630",
    "sequence": "2026-12-30777",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T18:26:50Z",
    "created": "2026-12-21T18:20:37Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -454,8 +454,8 @@
    "id": "9881596",
    "sequence": "2026-12-30750",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T18:29:00Z",
    "created": "2026-12-21T18:04:42Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -558,8 +558,8 @@
    "id": "9881587",
    "sequence": "2026-12-30741",
    "type": "MVC No Injuries",
-   "status": "Stacked",
-   "status_at": "2026-12-21T18:02:16Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-21T18:01:52Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -577,7 +577,7 @@
    "lat": 35.05646,
    "lon": -85.27182,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -659,32 +659,6 @@
    "notable": false
   },
   {
-   "id": "9881573",
-   "sequence": "2026-12-30731",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-21T17:56:46Z",
-   "created": "2026-12-21T17:56:46Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5806 BUNCH ST",
-   "cross": "PATRICK PL/TALLADEGA DR",
-   "city": "CHATTANOOGA",
-   "zone": "801 B",
-   "priority": "PRI 2",
-   "lat": 35.042586,
-   "lon": -85.193217,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9881572",
    "sequence": "2026-12-30729",
    "type": "EMS CALL",
@@ -737,37 +711,11 @@
    "notable": false
   },
   {
-   "id": "9881566",
-   "sequence": "2026-12-30725",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-21T17:53:50Z",
-   "created": "2026-12-21T17:53:50Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7031 GLOVER RD",
-   "cross": "SHOALS LN/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 1",
-   "priority": "PRI 2",
-   "lat": 35.139072,
-   "lon": -85.147078,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9881563",
    "sequence": "2026-12-30724",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-21T18:11:13Z",
+   "status": "Transporting",
+   "status_at": "2026-12-21T18:25:46Z",
    "created": "2026-12-21T17:53:39Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -815,37 +763,11 @@
    "notable": false
   },
   {
-   "id": "9881552",
-   "sequence": "2026-12-30715",
-   "type": "Supplemental Reports",
-   "status": "Enroute",
-   "status_at": "2026-12-21T17:47:18Z",
-   "created": "2026-12-21T17:47:18Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5923 PORTVIEW CIR",
-   "cross": "PINELAWN DR/PINELAWN DR",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 4",
-   "lat": 35.025758,
-   "lon": -85.200026,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9881549",
    "sequence": "2026-12-30714",
    "type": "MVC Delayed",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-21T17:46:32Z",
    "created": "2026-12-21T17:45:59Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -863,7 +785,7 @@
    "lat": 35.062637,
    "lon": -85.308522,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -1000,8 +922,8 @@
    "id": "9881511",
    "sequence": "2026-12-30685",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-21T18:02:35Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-21T18:26:35Z",
    "created": "2026-12-21T17:31:04Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -1018,32 +940,6 @@
    "priority": "PRI 1",
    "lat": 35.010059,
    "lon": -85.377491,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9881505",
-   "sequence": "2026-12-30681",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": "2026-12-21T18:15:48Z",
-   "created": "2026-12-21T17:28:15Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1375 BROAD ST",
-   "cross": "W 13TH ST/W MAIN ST",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 4",
-   "lat": 35.039418,
-   "lon": -85.311018,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -1153,32 +1049,6 @@
    "notable": false
   },
   {
-   "id": "9881371",
-   "sequence": "2026-12-30588",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-21T17:27:42Z",
-   "created": "2026-12-21T16:31:36Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6845 STANDIFER GAP RD",
-   "cross": "HICKORY VALLEY RD/STANDIFER OAKS RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 03 CH A",
-   "priority": "PRI 1",
-   "lat": 35.056066,
-   "lon": -85.156713,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9881273",
    "sequence": "2026-12-30524",
    "type": "Child Found",
@@ -1208,8 +1078,8 @@
    "id": "9881224",
    "sequence": "2026-12-30490",
    "type": "Missing Endangered",
-   "status": "Queued",
-   "status_at": "2026-12-21T15:25:09Z",
+   "status": "On Scene",
+   "status_at": "2026-12-21T15:30:52Z",
    "created": "2026-12-21T15:23:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
