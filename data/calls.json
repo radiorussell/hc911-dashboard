@@ -1,20 +1,46 @@
 {
- "updated": "2026-12-21T09:40:39+00:00",
+ "updated": "2026-12-21T09:45:48+00:00",
  "counts": {
-  "year": 401563,
-  "upstream_day": 103,
-  "day": 136,
+  "year": 401564,
+  "upstream_day": 104,
+  "day": 143,
   "day_basis": "midnight"
  },
- "raw_rows": 12,
+ "raw_rows": 14,
  "incidents": [
   {
-   "id": "9880809",
-   "sequence": "2026-12-30175",
-   "type": "AFA Residential",
-   "status": "On Scene",
-   "status_at": "2026-12-21T09:36:46Z",
-   "created": "2026-12-21T09:29:17Z",
+   "id": "9880815",
+   "sequence": "2026-12-30181",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-21T09:41:14Z",
+   "created": "2026-12-21T09:41:14Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3819 MEMPHIS DR",
+   "cross": "ELM ST/N ACCESS RD",
+   "city": "CHATTANOOGA",
+   "zone": "A3 A",
+   "priority": "PRI 3",
+   "lat": 35.108713,
+   "lon": -85.254165,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9880816",
+   "sequence": "2026-12-30182",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-21T09:41:14Z",
+   "created": "2026-12-21T09:41:14Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
     "Chattanooga FD"
@@ -23,13 +49,39 @@
    "agency_types": [
     "Fire"
    ],
-   "address": "959 GATEWAY AVE",
-   "cross": "W MARTIN LUTHER KING BLVD/BOYNTON DR",
+   "address": "3819 MEMPHIS DR",
+   "cross": "ELM ST/N ACCESS RD",
    "city": "CHATTANOOGA",
-   "zone": "101 A",
+   "zone": "1602 A",
+   "priority": "PRI 2",
+   "lat": 35.108713,
+   "lon": -85.254165,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9880814",
+   "sequence": "2026-12-30180",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-21T09:40:45Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "3819 MEMPHIS DR",
+   "cross": "ELM ST/N ACCESS RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 04 CH A",
    "priority": "PRI 1",
-   "lat": 35.046567,
-   "lon": -85.319531,
+   "lat": 35.108713,
+   "lon": -85.254165,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +142,8 @@
    "id": "9880782",
    "sequence": "2026-12-30153",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-21T09:24:46Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-21T09:41:32Z",
    "created": "2026-12-21T08:48:41Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
