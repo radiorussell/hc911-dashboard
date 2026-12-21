@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-21T11:50:56+00:00",
+ "updated": "2026-12-21T11:55:42+00:00",
  "counts": {
-  "year": 401610,
-  "upstream_day": 150,
-  "day": 220,
+  "year": 401616,
+  "upstream_day": 156,
+  "day": 222,
   "day_basis": "midnight"
  },
- "raw_rows": 12,
+ "raw_rows": 11,
  "incidents": [
+  {
+   "id": "9880928",
+   "sequence": "2026-12-30261",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-21T11:54:01Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "10200 - 10299 HIXSON PIKE",
+   "cross": "IGOU FERRY RD/SEQUOYAH ACCESS RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 5 D",
+   "priority": "PRI 3",
+   "lat": 35.225389,
+   "lon": -85.112453,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9880926",
    "sequence": "2026-12-30259",
    "type": "AFA Commercial",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T11:54:32Z",
    "created": "2026-12-21T11:47:04Z",
    "jurisdiction": "East Ridge FD",
    "agencies": [
@@ -30,32 +56,6 @@
    "priority": "PRI 1",
    "lat": 35.009134,
    "lon": -85.265454,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9880922",
-   "sequence": "2026-12-30255",
-   "type": "MVC Unknown Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-21T11:42:32Z",
-   "created": "2026-12-21T11:42:17Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "18310 - 18398 INTERSTATE 24 EB",
-   "cross": "EXIT 183 OFF RAMP EB/EXIT 184 OFF RAMP EB",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 1",
-   "lat": 35.01126,
-   "lon": -85.24485,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -142,8 +142,8 @@
    "id": "9880879",
    "sequence": "2026-12-30230",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-21T11:36:45Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-21T11:53:53Z",
    "created": "2026-12-21T11:00:33Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -167,7 +167,7 @@
   {
    "id": "9880866",
    "sequence": "2026-12-30221",
-   "type": "MVC Unknown Injuries",
+   "type": "Check For A Hazard",
    "status": "On Scene",
    "status_at": "2026-12-21T11:00:39Z",
    "created": "2026-12-21T10:54:05Z",
@@ -179,39 +179,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "SPOOKY LN / SIMS HARRIS RD",
-   "cross": "",
+   "address": "10300 SIMS HARRIS RD",
+   "cross": "SPOOKY LN/QUARTER HORSE LN",
    "city": "HAMILTON COUNTY",
    "zone": "EAST 6",
-   "priority": "PRI 1",
-   "lat": 35.21262,
-   "lon": -85.049382,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9880820",
-   "sequence": "2026-12-30186",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-21T10:59:39Z",
-   "created": "2026-12-21T09:50:04Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2346 SMITH CREEK WAY",
-   "cross": "SHALLOWMEADE LN/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 07 HC B",
-   "priority": "PRI 1",
-   "lat": 35.037481,
-   "lon": -85.129633,
+   "priority": "PRI 2",
+   "lat": 35.22572,
+   "lon": -85.036104,
    "units": 1,
    "stacked": false,
    "notable": false
