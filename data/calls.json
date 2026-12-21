@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-21T13:40:53+00:00",
+ "updated": "2026-12-21T13:45:55+00:00",
  "counts": {
-  "year": 401665,
-  "upstream_day": 205,
-  "day": 300,
+  "year": 401674,
+  "upstream_day": 214,
+  "day": 304,
   "day_basis": "midnight"
  },
  "raw_rows": 25,
  "incidents": [
+  {
+   "id": "9881036",
+   "sequence": "2026-12-30343",
+   "type": "Theft",
+   "status": "Queued",
+   "status_at": "2026-12-21T13:42:52Z",
+   "created": "2026-12-21T13:41:52Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1257 LITTLE SORREL RD",
+   "cross": "TURNER ASHBY DR/GAINES MILL  WAY",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 4",
+   "lat": 35.171315,
+   "lon": -85.188659,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9881031",
    "sequence": "2026-12-30339",
@@ -142,8 +168,8 @@
    "id": "9881026",
    "sequence": "2026-12-30334",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T13:43:12Z",
    "created": "2026-12-21T13:31:39Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -347,32 +373,6 @@
    "notable": true
   },
   {
-   "id": "9881001",
-   "sequence": "2026-12-30316",
-   "type": "Brush Fire",
-   "status": "On Scene",
-   "status_at": "2026-12-21T13:22:33Z",
-   "created": "2026-12-21T13:17:43Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "BRAINERD RD / TALLEY RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "1304 A",
-   "priority": "PRI 2",
-   "lat": 35.021811,
-   "lon": -85.241541,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9880999",
    "sequence": "2026-12-30313",
    "type": "Auto Broken Down",
@@ -427,7 +427,7 @@
   {
    "id": "9880992",
    "sequence": "2026-12-30315",
-   "type": "Domestic Disorder",
+   "type": "Sex Offense",
    "status": "Enroute",
    "status_at": "2026-12-21T13:24:06Z",
    "created": "2026-12-21T13:12:12Z",
@@ -443,7 +443,7 @@
    "cross": "SNOW HILL RD/No Cross Street",
    "city": "HAMILTON COUNTY",
    "zone": "EAST 8 A",
-   "priority": "PRI 2",
+   "priority": "PRI 3",
    "lat": 35.140549,
    "lon": -85.06851,
    "units": 1,
