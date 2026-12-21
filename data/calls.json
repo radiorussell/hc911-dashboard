@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-21T08:20:40+00:00",
+ "updated": "2026-12-21T08:25:40+00:00",
  "counts": {
-  "year": 401530,
-  "upstream_day": 70,
-  "day": 104,
+  "year": 401538,
+  "upstream_day": 78,
+  "day": 107,
   "day_basis": "midnight"
  },
- "raw_rows": 20,
+ "raw_rows": 19,
  "incidents": [
+  {
+   "id": "9880773",
+   "sequence": "2026-12-30146",
+   "type": "Gas Leak",
+   "status": "Queued",
+   "status_at": "2026-12-21T08:21:36Z",
+   "created": "2026-12-21T08:21:36Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1609 WINTON WAY",
+   "cross": "No Cross Street/SAWYER PIKE",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 2 A",
+   "priority": "PRI 2",
+   "lat": 35.203985,
+   "lon": -85.301077,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9880771",
+   "sequence": "2026-12-30144",
+   "type": "Gas Leak",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-21T08:20:16Z",
+   "jurisdiction": "Waldens Ridge Emergency Srv",
+   "agencies": [
+    "Waldens Ridge Emergency Srv"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1609 WINTON WAY",
+   "cross": "No Cross Street/SAWYER PIKE",
+   "city": "HAMILTON COUNTY",
+   "zone": "WALDEN FD HC B",
+   "priority": "PRI 2",
+   "lat": 35.203985,
+   "lon": -85.301077,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9880769",
    "sequence": "2026-12-30142",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T08:21:44Z",
    "created": "2026-12-21T08:18:16Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +90,8 @@
    "id": "9880770",
    "sequence": "2026-12-30143",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T08:24:34Z",
    "created": "2026-12-21T08:18:16Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -90,8 +142,8 @@
    "id": "9880766",
    "sequence": "2026-12-30139",
    "type": "Backup EMS Unit",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T08:21:44Z",
    "created": "2026-12-21T08:12:13Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -238,84 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.323255,
    "lon": -85.106256,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9880755",
-   "sequence": "2026-12-30130",
-   "type": "AFA Commercial",
-   "status": "On Scene",
-   "status_at": "2026-12-21T08:12:44Z",
-   "created": "2026-12-21T08:05:01Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "915 S SEMINOLE DR",
-   "cross": "DUNLAP AVE/OLD RINGGOLD RD",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 1",
-   "priority": "PRI 1",
-   "lat": 35.009134,
-   "lon": -85.265454,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9880754",
-   "sequence": "2026-12-30129",
-   "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-21T08:03:34Z",
-   "created": "2026-12-21T08:02:26Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "302 NORTHGATE MALL DR",
-   "cross": "EXECUTIVE DR/MEADOW LN",
-   "city": "CHATTANOOGA",
-   "zone": "A2",
-   "priority": "PRI 3",
-   "lat": 35.130372,
-   "lon": -85.236698,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9880753",
-   "sequence": "2026-12-30128",
-   "type": "Noise Complaint",
-   "status": "On Scene",
-   "status_at": "2026-12-21T08:20:23Z",
-   "created": "2026-12-21T08:00:53Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "ARLINGTON TER / CENTRAL AVE",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 3",
-   "lat": 34.992529,
-   "lon": -85.31765,
    "units": 1,
    "stacked": false,
    "notable": false
