@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-21T15:00:43+00:00",
+ "updated": "2026-12-21T15:05:42+00:00",
  "counts": {
-  "year": 401761,
-  "upstream_day": 301,
-  "day": 407,
+  "year": 401773,
+  "upstream_day": 313,
+  "day": 423,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 31,
  "incidents": [
+  {
+   "id": "9881188",
+   "sequence": "2026-12-30462",
+   "type": "Civil Matter",
+   "status": "Stacked",
+   "status_at": "2026-12-21T15:01:21Z",
+   "created": "2026-12-21T15:01:07Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4214 RINGGOLD RD",
+   "cross": "MARLBORO AVE/TOMBRAS AVE",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 4",
+   "lat": 34.996637,
+   "lon": -85.242414,
+   "units": 1,
+   "stacked": true,
+   "notable": false
+  },
+  {
+   "id": "9881184",
+   "sequence": "2026-12-30460",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-21T15:00:50Z",
+   "created": "2026-12-21T15:00:41Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "316 MCBRIEN RD",
+   "cross": "LYNNLAND TER/N TERRACE",
+   "city": "CHATTANOOGA",
+   "zone": "C3 A",
+   "priority": "PRI 3",
+   "lat": 35.005491,
+   "lon": -85.225921,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9881168",
    "sequence": "2026-12-30445",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T15:02:07Z",
    "created": "2026-12-21T14:49:02Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -82,58 +134,6 @@
    "priority": "PRI 4",
    "lat": 35.032317,
    "lon": -85.281809,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9881165",
-   "sequence": "2026-12-30442",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-21T14:48:25Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1216 POPLAR ST",
-   "cross": "POPLAR STREET CT/W 13TH STREET CT",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.041705,
-   "lon": -85.315479,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9881166",
-   "sequence": "2026-12-30443",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-21T14:53:52Z",
-   "created": "2026-12-21T14:48:25Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1216 POPLAR ST",
-   "cross": "POPLAR STREET CT/W 13TH STREET CT",
-   "city": "CHATTANOOGA",
-   "zone": "101 A",
-   "priority": "PRI 2",
-   "lat": 35.041705,
-   "lon": -85.315479,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -246,8 +246,8 @@
    "id": "9881149",
    "sequence": "2026-12-30433",
    "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T15:02:24Z",
    "created": "2026-12-21T14:43:39Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -264,32 +264,6 @@
    "priority": "PRI 3",
    "lat": 35.005173,
    "lon": -85.297488,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9881153",
-   "sequence": "2026-12-30428",
-   "type": "AFA Commercial",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-21T14:43:22Z",
-   "jurisdiction": "Waldens Ridge Emergency Srv",
-   "agencies": [
-    "Waldens Ridge Emergency Srv"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2130 SUCK CREEK RD",
-   "cross": "SIGNAL MOUNTAIN RD/SUCK CREEK LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "WALDEN FD HC H",
-   "priority": "PRI 1",
-   "lat": 35.113869,
-   "lon": -85.37018,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -394,32 +368,6 @@
    "priority": "PRI 3",
    "lat": 35.018893,
    "lon": -85.160642,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9881126",
-   "sequence": "2026-12-30414",
-   "type": "Backup EMS Unit",
-   "status": "On Scene",
-   "status_at": "2026-12-21T14:43:09Z",
-   "created": "2026-12-21T14:31:56Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1216 POPLAR ST",
-   "cross": "POPLAR STREET CT/W 13TH STREET CT",
-   "city": "CHATTANOOGA",
-   "zone": "A6",
-   "priority": "PRI 2",
-   "lat": 35.041705,
-   "lon": -85.315479,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -633,32 +581,6 @@
    "notable": false
   },
   {
-   "id": "9881072",
-   "sequence": "2026-12-30370",
-   "type": "Deceptive Practice",
-   "status": "On Scene",
-   "status_at": "2026-12-21T14:26:59Z",
-   "created": "2026-12-21T14:04:03Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3568 TIFTONIA DR",
-   "cross": "TIFTONIA VIEW RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "",
-   "priority": "PRI 4",
-   "lat": 35.050771,
-   "lon": -85.356371,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9881070",
    "sequence": "2026-12-30371",
    "type": "EMS CALL",
@@ -732,32 +654,6 @@
    "priority": "PRI 3",
    "lat": 35.048459,
    "lon": -85.271181,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9881026",
-   "sequence": "2026-12-30334",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-21T14:38:26Z",
-   "created": "2026-12-21T13:31:39Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "9210 APISON PIKE",
-   "cross": "LITTLE DEBBIE PKWY/SWINYAR DR",
-   "city": "COLLEGEDALE",
-   "zone": "MEDIC 05 CO B",
-   "priority": "PRI 1",
-   "lat": 35.062053,
-   "lon": -85.073704,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -865,32 +761,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9873541",
-   "sequence": "2026-12-24768",
-   "type": "Deceptive Practice",
-   "status": "Queued",
-   "status_at": "2026-12-21T15:00:14Z",
-   "created": "2026-12-17T15:07:19Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "11816 PRISM TRL",
-   "cross": "GAMBLE RD/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 7",
-   "priority": "PRI 4",
-   "lat": 35.273086,
-   "lon": -85.050497,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9869279",
