@@ -1,20 +1,72 @@
 {
- "updated": "2026-12-21T19:55:41+00:00",
+ "updated": "2026-12-21T20:00:51+00:00",
  "counts": {
   "year": 402126,
   "upstream_day": 666,
-  "day": 906,
+  "day": 916,
   "day_basis": "midnight"
  },
- "raw_rows": 37,
+ "raw_rows": 39,
  "incidents": [
   {
-   "id": "9881887",
-   "sequence": "2026-12-30944",
-   "type": "EMS CALL",
+   "id": "9881898",
+   "sequence": "2026-12-30955",
+   "type": "Deceptive Practice",
    "status": "Queued",
-   "status_at": "2026-12-21T19:55:14Z",
-   "created": "2026-12-21T19:55:14Z",
+   "status_at": "2026-12-21T20:00:02Z",
+   "created": "2026-12-21T20:00:02Z",
+   "jurisdiction": "Collegedale PD",
+   "agencies": [
+    "Collegedale PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5075 OOLTEWAH RINGGOLD RD",
+   "cross": "APISON PIKE/DAVID SMITH LN",
+   "city": "COLLEGEDALE",
+   "zone": "COLLEGEDALE WEST",
+   "priority": "PRI 4",
+   "lat": 35.062954,
+   "lon": -85.06738,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9881892",
+   "sequence": "2026-12-30950",
+   "type": "Police Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-21T19:57:56Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4214 RINGGOLD RD",
+   "cross": "MARLBORO AVE/TOMBRAS AVE",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 3",
+   "lat": 34.996637,
+   "lon": -85.242414,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9881891",
+   "sequence": "2026-12-30948",
+   "type": "Brush Fire",
+   "status": "Queued",
+   "status_at": "2026-12-21T19:56:06Z",
+   "created": "2026-12-21T19:56:06Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,16 +75,42 @@
    "agency_types": [
     "Law"
    ],
-   "address": "5873 LAKE RESORT TER",
-   "cross": "LAKE RESORT DR/LAKESHORE LN",
+   "address": "3551 TIFTONIA DR",
+   "cross": "TIFTONIA VIEW RD/No Cross Street",
    "city": "CHATTANOOGA",
-   "zone": "A2",
+   "zone": "A13 A",
    "priority": "PRI 3",
-   "lat": 35.111891,
-   "lon": -85.214413,
+   "lat": 35.051069,
+   "lon": -85.355724,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
+  },
+  {
+   "id": "9881889",
+   "sequence": "2026-12-30947",
+   "type": "Brush Fire",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-21T19:55:22Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "3551 TIFTONIA DR",
+   "cross": "TIFTONIA VIEW RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "301",
+   "priority": "PRI 2",
+   "lat": 35.051069,
+   "lon": -85.355724,
+   "units": 1,
+   "stacked": false,
+   "notable": true
   },
   {
    "id": "9881888",
@@ -61,11 +139,37 @@
    "notable": false
   },
   {
-   "id": "9881885",
-   "sequence": "2026-12-30943",
+   "id": "9881887",
+   "sequence": "2026-12-30944",
    "type": "EMS CALL",
    "status": "Queued",
    "status_at": "2026-12-21T19:55:14Z",
+   "created": "2026-12-21T19:55:14Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5873 LAKE RESORT TER",
+   "cross": "LAKE RESORT DR/LAKESHORE LN",
+   "city": "CHATTANOOGA",
+   "zone": "A2",
+   "priority": "PRI 3",
+   "lat": 35.111891,
+   "lon": -85.214413,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9881885",
+   "sequence": "2026-12-30943",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-21T19:54:43Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -168,8 +272,8 @@
    "id": "9881869",
    "sequence": "2026-12-30928",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-21T19:45:00Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-21T19:44:48Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -266,32 +370,6 @@
    "lon": -85.29242,
    "units": 1,
    "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9881835",
-   "sequence": "2026-12-30909",
-   "type": "Police Assist Citizen",
-   "status": "Stacked",
-   "status_at": "2026-12-21T19:31:39Z",
-   "created": "2026-12-21T19:31:28Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "914 POLO PL",
-   "cross": "No Cross Street/WINTHROP ST",
-   "city": "CHATTANOOGA",
-   "zone": "A4 A",
-   "priority": "PRI 3",
-   "lat": 35.069555,
-   "lon": -85.293493,
-   "units": 1,
-   "stacked": true,
    "notable": false
   },
   {
@@ -454,8 +532,8 @@
    "id": "9881753",
    "sequence": "2026-12-30856",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-21T19:11:40Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-21T19:56:50Z",
    "created": "2026-12-21T19:03:08Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -506,8 +584,8 @@
    "id": "9881744",
    "sequence": "2026-12-30845",
    "type": "Property",
-   "status": "Enroute",
-   "status_at": "2026-12-21T19:50:16Z",
+   "status": "Queued",
+   "status_at": "2026-12-21T18:58:35Z",
    "created": "2026-12-21T18:58:35Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -520,7 +598,7 @@
    "address": "360 S CREST RD",
    "cross": "OLD RINGGOLD RD/E VIEW DR",
    "city": "CHATTANOOGA",
-   "zone": "",
+   "zone": "B8",
    "priority": "PRI 4",
    "lat": 35.008382,
    "lon": -85.269098,
@@ -585,7 +663,7 @@
    "sequence": "2026-12-30825",
    "type": "MVC Delayed",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-21T19:57:08Z",
    "created": "2026-12-21T18:49:04Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -761,32 +839,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9881592",
-   "sequence": "2026-12-30745",
-   "type": "Supplemental Reports",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-21T18:03:31Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "HIXSON PIKE / HAYWOOD AVE",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 4",
-   "lat": 35.091402,
-   "lon": -85.286514,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9881517",
