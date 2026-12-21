@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-21T02:15:41+00:00",
+ "updated": "2026-12-21T02:20:41+00:00",
  "counts": {
   "year": 401336,
   "upstream_day": 0,
-  "day": 1141,
+  "day": 1143,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 21,
  "incidents": [
+  {
+   "id": "9880471",
+   "sequence": "2026-12-29898",
+   "type": "Unknown Trouble",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-21T02:17:58Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "119 HOLLYBERRY LN",
+   "cross": "N TUXEDO AVE/CHERRYTON DR",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
+   "priority": "PRI 1",
+   "lat": 35.020046,
+   "lon": -85.23742,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9880468",
    "sequence": "2026-12-29895",
@@ -142,8 +168,8 @@
    "id": "9880461",
    "sequence": "2026-12-29887",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T02:18:27Z",
    "created": "2026-12-21T02:10:16Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -163,32 +189,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9880460",
-   "sequence": "2026-12-29890",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-21T02:10:44Z",
-   "created": "2026-12-21T02:10:15Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1017 LANSDELL RD",
-   "cross": "MCCALL RD/HOLIDAY DR",
-   "city": "EAST RIDGE",
-   "zone": "ERPD EAST",
-   "priority": "PRI 3",
-   "lat": 34.994044,
-   "lon": -85.210146,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9880457",
@@ -243,27 +243,27 @@
    "notable": false
   },
   {
-   "id": "9880451",
-   "sequence": "2026-12-29880",
-   "type": "Odor Investigation",
-   "status": "On Scene",
-   "status_at": "2026-12-21T02:10:02Z",
-   "created": "2026-12-21T02:04:18Z",
-   "jurisdiction": "Chattanooga FD",
+   "id": "9880449",
+   "sequence": "2026-12-29877",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-21T02:01:12Z",
+   "created": "2026-12-21T02:01:12Z",
+   "jurisdiction": "Tri-Community FD",
    "agencies": [
-    "Chattanooga FD"
+    "Tri-Community FD"
    ],
    "agency_type": "Fire",
    "agency_types": [
     "Fire"
    ],
-   "address": "BRAINERD RD / TALLEY RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "1304 A",
-   "priority": "PRI 2",
-   "lat": 35.021811,
-   "lon": -85.241541,
+   "address": "9210 APISON PIKE",
+   "cross": "LITTLE DEBBIE PKWY/SWINYAR DR",
+   "city": "COLLEGEDALE",
+   "zone": "TRI-COMM FD 1-4 CO B",
+   "priority": "PRI 3",
+   "lat": 35.062053,
+   "lon": -85.073704,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -287,32 +287,6 @@
    "cross": "LITTLE DEBBIE PKWY/SWINYAR DR",
    "city": "COLLEGEDALE",
    "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 3",
-   "lat": 35.062053,
-   "lon": -85.073704,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9880449",
-   "sequence": "2026-12-29877",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-21T02:01:12Z",
-   "created": "2026-12-21T02:01:12Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "9210 APISON PIKE",
-   "cross": "LITTLE DEBBIE PKWY/SWINYAR DR",
-   "city": "COLLEGEDALE",
-   "zone": "TRI-COMM FD 1-4 CO B",
    "priority": "PRI 3",
    "lat": 35.062053,
    "lon": -85.073704,
@@ -399,32 +373,6 @@
    "notable": false
   },
   {
-   "id": "9880435",
-   "sequence": "2026-12-29864",
-   "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-21T01:49:27Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5311 KELLYS PT",
-   "cross": "No Cross Street/FLAGSTONE DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 8 A",
-   "priority": "PRI 3",
-   "lat": 35.100395,
-   "lon": -85.091514,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9880414",
    "sequence": "2026-12-29852",
    "type": "EMS CALL",
@@ -446,32 +394,6 @@
    "priority": "PRI 1",
    "lat": 34.997396,
    "lon": -85.290893,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9880380",
-   "sequence": "2026-12-29820",
-   "type": "Deceptive Practice",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-21T00:58:03Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5293 ROTARY DR",
-   "cross": "WEBB RD/WEBB RD",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 4",
-   "lat": 35.104083,
-   "lon": -85.174763,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -501,58 +423,6 @@
    "units": 1,
    "stacked": true,
    "notable": true
-  },
-  {
-   "id": "9880335",
-   "sequence": "2026-12-29783",
-   "type": "Robbery Of Person",
-   "status": "Enroute",
-   "status_at": "2026-12-21T00:22:32Z",
-   "created": "2026-12-21T00:19:05Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "HAMILL RD / HIGHWAY 153",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 1",
-   "lat": 35.123068,
-   "lon": -85.239486,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9880310",
-   "sequence": "2026-12-29758",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-20T23:54:08Z",
-   "created": "2026-12-20T23:51:38Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1900 E 18TH ST",
-   "cross": "S ORCHARD KNOB AVE/S BEECH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 3",
-   "lat": 35.023188,
-   "lon": -85.281477,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9880178",
