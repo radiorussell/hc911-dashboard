@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-21T14:50:41+00:00",
+ "updated": "2026-12-21T14:55:41+00:00",
  "counts": {
-  "year": 401745,
-  "upstream_day": 285,
+  "year": 401761,
+  "upstream_day": 301,
   "day": 407,
   "day_basis": "midnight"
  },
- "raw_rows": 46,
+ "raw_rows": 39,
  "incidents": [
   {
    "id": "9881168",
@@ -64,8 +64,8 @@
    "id": "9881165",
    "sequence": "2026-12-30442",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-21T14:48:25Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-21T14:48:25Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -90,8 +90,8 @@
    "id": "9881166",
    "sequence": "2026-12-30443",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T14:53:52Z",
    "created": "2026-12-21T14:48:25Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -116,8 +116,8 @@
    "id": "9881164",
    "sequence": "2026-12-30441",
    "type": "Abandoned Auto",
-   "status": "Queued",
-   "status_at": "2026-12-21T14:48:25Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-21T14:48:25Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -217,37 +217,11 @@
    "notable": false
   },
   {
-   "id": "9881158",
-   "sequence": "2026-12-30437",
-   "type": "Alarm Holdup",
-   "status": "Enroute",
-   "status_at": "2026-12-21T14:49:32Z",
-   "created": "2026-12-21T14:45:02Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2115 GUNBARREL RD",
-   "cross": "GOODWIN RD/LANDRESS DR",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 1",
-   "lat": 35.034834,
-   "lon": -85.153526,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9881157",
    "sequence": "2026-12-30436",
    "type": "Theft",
-   "status": "Queued",
-   "status_at": "2026-12-21T14:45:26Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-21T14:44:30Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -402,8 +376,8 @@
    "id": "9881151",
    "sequence": "2026-12-30429",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T14:55:31Z",
    "created": "2026-12-21T14:43:13Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -420,32 +394,6 @@
    "priority": "PRI 1",
    "lat": 35.08074,
    "lon": -85.070095,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9881150",
-   "sequence": "2026-12-30434",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-21T14:45:09Z",
-   "created": "2026-12-21T14:42:52Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7601 CECELIA DR",
-   "cross": "BONNY OAKS DR/HADLEY DR",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 3",
-   "lat": 35.074403,
-   "lon": -85.18174,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -531,7 +479,7 @@
   {
    "id": "9881126",
    "sequence": "2026-12-30414",
-   "type": "EMS CALL",
+   "type": "Backup EMS Unit",
    "status": "On Scene",
    "status_at": "2026-12-21T14:43:09Z",
    "created": "2026-12-21T14:31:56Z",
@@ -547,35 +495,9 @@
    "cross": "POPLAR STREET CT/W 13TH STREET CT",
    "city": "CHATTANOOGA",
    "zone": "A6",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 35.041705,
    "lon": -85.315479,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9881127",
-   "sequence": "2026-12-30410",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-21T14:31:44Z",
-   "created": "2026-12-21T14:31:44Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6523 MOUNTAIN VIEW RD",
-   "cross": "AMOS RD/PRODUCTION LN",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.101203,
-   "lon": -85.055774,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -584,8 +506,8 @@
    "id": "9881125",
    "sequence": "2026-12-30409",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-21T14:42:20Z",
+   "status": "Transporting",
+   "status_at": "2026-12-21T14:54:13Z",
    "created": "2026-12-21T14:30:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -662,8 +584,8 @@
    "id": "9881110",
    "sequence": "2026-12-30399",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-21T14:43:27Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-21T14:52:34Z",
    "created": "2026-12-21T14:21:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -711,84 +633,6 @@
    "notable": false
   },
   {
-   "id": "9881099",
-   "sequence": "2026-12-30389",
-   "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": "2026-12-21T14:23:40Z",
-   "created": "2026-12-21T14:15:45Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4510 PONTIAC DR",
-   "cross": "LEE ST/No Cross Street",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
-   "lat": 34.988371,
-   "lon": -85.241484,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9881089",
-   "sequence": "2026-12-30381",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-21T14:12:09Z",
-   "created": "2026-12-21T14:12:09Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1502 MCDONALD RD",
-   "cross": "RINGGOLD RD/GARNER ST",
-   "city": "EAST RIDGE",
-   "zone": "ERPD EAST",
-   "priority": "PRI 3",
-   "lat": 34.988101,
-   "lon": -85.205348,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9881090",
-   "sequence": "2026-12-30382",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-21T14:12:09Z",
-   "created": "2026-12-21T14:12:09Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1502 MCDONALD RD",
-   "cross": "RINGGOLD RD/GARNER ST",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 2",
-   "priority": "PRI 1",
-   "lat": 34.988101,
-   "lon": -85.205348,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9881087",
    "sequence": "2026-12-30383",
    "type": "EMS CALL",
@@ -818,8 +662,8 @@
    "id": "9881085",
    "sequence": "2026-12-30380",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-21T14:34:48Z",
+   "status": "Transporting",
+   "status_at": "2026-12-21T14:53:36Z",
    "created": "2026-12-21T14:11:30Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -940,32 +784,6 @@
    "priority": "PRI 1",
    "lat": 35.223506,
    "lon": -85.18294,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9881052",
-   "sequence": "2026-12-30356",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-21T14:35:49Z",
-   "created": "2026-12-21T14:00:10Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "201 W MAIN ST",
-   "cross": "WILLIAMS ST/COWART ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.037256,
-   "lon": -85.309271,
    "units": 1,
    "stacked": false,
    "notable": false
