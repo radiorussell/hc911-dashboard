@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-21T17:16:56+00:00",
+ "updated": "2026-12-21T17:20:52+00:00",
  "counts": {
   "year": 401922,
   "upstream_day": 462,
-  "day": 631,
+  "day": 633,
   "day_basis": "midnight"
  },
- "raw_rows": 42,
+ "raw_rows": 43,
  "incidents": [
   {
    "id": "9881486",
@@ -30,6 +30,32 @@
    "priority": "PRI 3",
    "lat": 35.13965,
    "lon": -85.23688,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9881476",
+   "sequence": "2026-12-30672",
+   "type": "Deceptive Practice",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-21T17:14:00Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "9656 WHITE DR",
+   "cross": "BURNS ST/No Cross Street",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 11",
+   "priority": "PRI 4",
+   "lat": 35.242324,
+   "lon": -85.19038,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +116,8 @@
    "id": "9881462",
    "sequence": "2026-12-30659",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T17:17:10Z",
    "created": "2026-12-21T17:08:34Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -194,8 +220,8 @@
    "id": "9881455",
    "sequence": "2026-12-30651",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T17:17:45Z",
    "created": "2026-12-21T17:05:50Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -269,32 +295,6 @@
    "notable": false
   },
   {
-   "id": "9881440",
-   "sequence": "2026-12-30639",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-21T17:02:57Z",
-   "created": "2026-12-21T17:02:57Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2626 WALKER RD",
-   "cross": "STANDIFER GAP RD/TYNER RD",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.056528,
-   "lon": -85.13274,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9881441",
    "sequence": "2026-12-30640",
    "type": "EMS CALL",
@@ -314,6 +314,32 @@
    "city": "CHATTANOOGA",
    "zone": "701 B",
    "priority": "PRI 2",
+   "lat": 35.056528,
+   "lon": -85.13274,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9881440",
+   "sequence": "2026-12-30639",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-21T17:02:57Z",
+   "created": "2026-12-21T17:02:57Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2626 WALKER RD",
+   "cross": "STANDIFER GAP RD/TYNER RD",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
    "lat": 35.056528,
    "lon": -85.13274,
    "units": 1,
@@ -558,8 +584,8 @@
    "id": "9881410",
    "sequence": "2026-12-30618",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-21T17:03:08Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-21T17:17:35Z",
    "created": "2026-12-21T16:46:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -579,32 +605,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9881405",
-   "sequence": "2026-12-30615",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-21T16:48:07Z",
-   "created": "2026-12-21T16:44:37Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "BRAINERD RD / EASTGATE LOOP",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.010637,
-   "lon": -85.217437,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9881403",
@@ -943,6 +943,32 @@
    "units": 1,
    "stacked": false,
    "notable": false
+  },
+  {
+   "id": "9881224",
+   "sequence": "2026-12-30490",
+   "type": "Missing Endangered",
+   "status": "On Scene",
+   "status_at": "2026-12-21T15:30:52Z",
+   "created": "2026-12-21T15:23:13Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "812 W 13TH STREET CT",
+   "cross": "CYPRESS STREET CT/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "A6",
+   "priority": "PRI 1",
+   "lat": 35.042465,
+   "lon": -85.31828,
+   "units": 1,
+   "stacked": false,
+   "notable": true
   },
   {
    "id": "9881201",
