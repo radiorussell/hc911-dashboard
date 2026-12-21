@@ -1,20 +1,46 @@
 {
- "updated": "2026-12-21T15:35:41+00:00",
+ "updated": "2026-12-21T15:40:57+00:00",
  "counts": {
   "year": 401804,
   "upstream_day": 344,
-  "day": 467,
+  "day": 477,
   "day_basis": "midnight"
  },
- "raw_rows": 27,
+ "raw_rows": 25,
  "incidents": [
   {
-   "id": "9881247",
-   "sequence": "2026-12-30506",
-   "type": "CON Transport",
+   "id": "9881261",
+   "sequence": "2026-12-30516",
+   "type": "Police Assist Citizen",
    "status": "Queued",
-   "status_at": "2026-12-21T15:35:07Z",
-   "created": "2026-12-21T15:34:54Z",
+   "status_at": "2026-12-21T15:38:02Z",
+   "created": "2026-12-21T15:37:50Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4214 RINGGOLD RD",
+   "cross": "MARLBORO AVE/TOMBRAS AVE",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 3",
+   "lat": 34.996637,
+   "lon": -85.242414,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9881258",
+   "sequence": "2026-12-30514",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-21T15:36:56Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +49,91 @@
    "agency_types": [
     "Law"
    ],
-   "address": "975 E 3RD ST",
-   "cross": "HAMPTON ST/WIEHL ST",
+   "address": "2717 ROSSVILLE BLVD",
+   "cross": "EXIT 180B OFF RAMP EB/E 27TH ST",
    "city": "CHATTANOOGA",
-   "zone": "A8",
+   "zone": "B7A",
    "priority": "PRI 3",
-   "lat": 35.048719,
-   "lon": -85.290431,
+   "lat": 35.016648,
+   "lon": -85.29402,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9881254",
+   "sequence": "2026-12-30510",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-21T15:36:03Z",
+   "created": "2026-12-21T15:36:03Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8540 BROOKPLACE DR",
+   "cross": "BROOKRUN DR/ROCKY BROOK LN",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 13",
+   "priority": "PRI 3",
+   "lat": 35.210407,
+   "lon": -85.194262,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9881255",
+   "sequence": "2026-12-30511",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-21T15:36:03Z",
+   "created": "2026-12-21T15:36:03Z",
+   "jurisdiction": "Soddy Daisy FD",
+   "agencies": [
+    "Soddy Daisy FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "8540 BROOKPLACE DR",
+   "cross": "BROOKRUN DR/ROCKY BROOK LN",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY FD 3",
+   "priority": "PRI 2",
+   "lat": 35.210407,
+   "lon": -85.194262,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9881251",
+   "sequence": "2026-12-30509",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-21T15:35:24Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "8540 BROOKPLACE DR",
+   "cross": "BROOKRUN DR/ROCKY BROOK LN",
+   "city": "SODDY DAISY",
+   "zone": "MEDIC 12 SD F",
+   "priority": "PRI 1",
+   "lat": 35.210407,
+   "lon": -85.194262,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +142,8 @@
    "id": "9881243",
    "sequence": "2026-12-30504",
    "type": "Property",
-   "status": "Queued",
-   "status_at": "2026-12-21T15:34:36Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-21T15:34:27Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -56,32 +160,6 @@
    "priority": "PRI 4",
    "lat": 35.220844,
    "lon": -85.135103,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9881232",
-   "sequence": "2026-12-30493",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-21T15:26:03Z",
-   "created": "2026-12-21T15:26:03Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9328 APISON PIKE",
-   "cross": "SWINYAR DR/OOLTEWAH RINGGOLD RD",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 3",
-   "lat": 35.060249,
-   "lon": -85.069663,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -269,32 +347,6 @@
    "notable": false
   },
   {
-   "id": "9881162",
-   "sequence": "2026-12-30444",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-21T15:07:20Z",
-   "created": "2026-12-21T14:48:16Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5106 TAFT HWY",
-   "cross": "ANDERSON PIKE/CORRAL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 08 HC B",
-   "priority": "PRI 1",
-   "lat": 35.187376,
-   "lon": -85.348903,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9881161",
    "sequence": "2026-12-30438",
    "type": "Theft From a Vehicle",
@@ -347,32 +399,6 @@
    "notable": false
   },
   {
-   "id": "9881149",
-   "sequence": "2026-12-30433",
-   "type": "Police Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-21T15:02:24Z",
-   "created": "2026-12-21T14:43:39Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1209 E 34TH ST",
-   "cross": "BRANNON AVE/JEROME AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B7A",
-   "priority": "PRI 3",
-   "lat": 35.005173,
-   "lon": -85.297488,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9881151",
    "sequence": "2026-12-30429",
    "type": "EMS CALL",
@@ -394,58 +420,6 @@
    "priority": "PRI 1",
    "lat": 35.08074,
    "lon": -85.070095,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9881143",
-   "sequence": "2026-12-30421",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-21T15:13:29Z",
-   "created": "2026-12-21T14:38:59Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "709 WALNUT ST",
-   "cross": "E 7TH ST/GEORGIA AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.047563,
-   "lon": -85.307678,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9881125",
-   "sequence": "2026-12-30409",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-21T15:18:57Z",
-   "created": "2026-12-21T14:30:53Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6523 MOUNTAIN VIEW RD",
-   "cross": "AMOS RD/PRODUCTION LN",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 15 HC",
-   "priority": "PRI 1",
-   "lat": 35.101203,
-   "lon": -85.055774,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -524,32 +498,6 @@
    "priority": "PRI 4",
    "lat": 35.017746,
    "lon": -85.374533,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9881070",
-   "sequence": "2026-12-30371",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-21T14:45:50Z",
-   "created": "2026-12-21T14:03:33Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4726 JERSEY PIKE",
-   "cross": "DUMAC RD/OAKWOOD DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 03 CH A",
-   "priority": "PRI 1",
-   "lat": 35.087236,
-   "lon": -85.182629,
    "units": 1,
    "stacked": false,
    "notable": false
