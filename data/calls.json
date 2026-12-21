@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T18:45:57+00:00",
+ "updated": "2026-12-21T18:50:40+00:00",
  "counts": {
   "year": 402038,
   "upstream_day": 578,
-  "day": 780,
+  "day": 789,
   "day_basis": "midnight"
  },
- "raw_rows": 53,
+ "raw_rows": 51,
  "incidents": [
   {
-   "id": "9881704",
-   "sequence": "2026-12-30818",
-   "type": "EMS CALL",
+   "id": "9881718",
+   "sequence": "2026-12-30828",
+   "type": "Deceptive Practice",
    "status": "Queued",
-   "status_at": "2026-12-21T18:44:03Z",
-   "created": "2026-12-21T18:44:03Z",
+   "status_at": "2026-12-21T18:50:24Z",
+   "created": "2026-12-21T18:49:33Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,91 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1323 ROANOKE AVE",
-   "cross": "WILSON ST/WILCOX BLVD",
+   "address": "2220 HAMILTON PLACE BLVD",
+   "cross": "BAMS DR/PINE GROVE DR",
    "city": "CHATTANOOGA",
-   "zone": "B3",
+   "zone": "C7",
+   "priority": "PRI 4",
+   "lat": 35.039496,
+   "lon": -85.15396,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9881720",
+   "sequence": "2026-12-30825",
+   "type": "MVC Delayed",
+   "status": "Queued",
+   "status_at": "2026-12-21T18:49:04Z",
+   "created": "2026-12-21T18:49:04Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5109 SKILLERN DR",
+   "cross": "HIXSON PIKE/OLD HIXSON PIKE",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 4",
+   "lat": 35.143267,
+   "lon": -85.22983,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9881719",
+   "sequence": "2026-12-30824",
+   "type": "MVC Delayed",
+   "status": "Queued",
+   "status_at": "2026-12-21T18:48:34Z",
+   "created": "2026-12-21T18:48:34Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7551 - 7599 BONNY OAKS DR",
+   "cross": "EXIT 7 ON RAMP SB/EXIT 7B OFF RAMP NB",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 4",
+   "lat": 35.059412,
+   "lon": -85.1312,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9881716",
+   "sequence": "2026-12-30826",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-21T18:47:42Z",
+   "jurisdiction": "Red Bank PD",
+   "agencies": [
+    "Red Bank PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3317 DAYTON BLVD",
+   "cross": "KINGSTON ST/SELMA ST",
+   "city": "RED BANK",
+   "zone": "RED BANK 1",
    "priority": "PRI 3",
-   "lat": 35.053657,
-   "lon": -85.264076,
+   "lat": 35.110296,
+   "lon": -85.295416,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +142,8 @@
    "id": "9881702",
    "sequence": "2026-12-30815",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-21T18:44:01Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-21T18:44:01Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +194,8 @@
    "id": "9881701",
    "sequence": "2026-12-30817",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-21T18:44:03Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-21T18:43:46Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -194,7 +272,7 @@
    "id": "9881693",
    "sequence": "2026-12-30811",
    "type": "Police Assist Citizen",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-21T18:42:46Z",
    "created": "2026-12-21T18:42:23Z",
    "jurisdiction": "East Ridge PD",
@@ -213,7 +291,7 @@
    "lat": 34.996637,
    "lon": -85.242414,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -246,7 +324,7 @@
    "id": "9881685",
    "sequence": "2026-12-30809",
    "type": "MVC No Injuries",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-21T18:40:51Z",
    "created": "2026-12-21T18:40:36Z",
    "jurisdiction": "Chattanooga PD",
@@ -265,7 +343,7 @@
    "lat": 35.018125,
    "lon": -85.321971,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -350,8 +428,8 @@
    "id": "9881680",
    "sequence": "2026-12-30805",
    "type": "Burglary",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-21T18:47:11Z",
    "created": "2026-12-21T18:37:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -376,8 +454,8 @@
    "id": "9881679",
    "sequence": "2026-12-30804",
    "type": "Property",
-   "status": "Queued",
-   "status_at": "2026-12-21T18:36:34Z",
+   "status": "Enroute",
+   "status_at": "2026-12-21T18:48:22Z",
    "created": "2026-12-21T18:36:34Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -555,37 +633,11 @@
    "notable": false
   },
   {
-   "id": "9881643",
-   "sequence": "2026-12-30785",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-21T18:23:37Z",
-   "created": "2026-12-21T18:23:37Z",
-   "jurisdiction": "Red Bank FD",
-   "agencies": [
-    "Red Bank FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "205 CALIFORNIA AVE",
-   "cross": "DEFUE ST/SIMS DR",
-   "city": "RED BANK",
-   "zone": "RED BANK FD 1",
-   "priority": "PRI 2",
-   "lat": 35.095122,
-   "lon": -85.310378,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9881640",
    "sequence": "2026-12-30784",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-21T18:33:43Z",
+   "status": "Transporting",
+   "status_at": "2026-12-21T18:48:37Z",
    "created": "2026-12-21T18:22:50Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -625,32 +677,6 @@
    "cross": "",
    "city": "CHATTANOOGA",
    "zone": "503",
-   "priority": "PRI 1",
-   "lat": 35.044382,
-   "lon": -85.279578,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9881638",
-   "sequence": "2026-12-30781",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-21T18:33:49Z",
-   "created": "2026-12-21T18:22:26Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "N HOLTZCLAW AVE / CUMBERLAND ST",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 14 CH",
    "priority": "PRI 1",
    "lat": 35.044382,
    "lon": -85.279578,
@@ -763,58 +789,6 @@
    "notable": true
   },
   {
-   "id": "9881623",
-   "sequence": "2026-12-30770",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-21T18:23:35Z",
-   "created": "2026-12-21T18:17:23Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8634 HIGHWAY 58",
-   "cross": "BRAMLETT RD/GOLDEN POND LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 4",
-   "priority": "PRI 3",
-   "lat": 35.169585,
-   "lon": -85.075715,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9881607",
-   "sequence": "2026-12-30758",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-21T18:11:55Z",
-   "created": "2026-12-21T18:09:04Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "UNIVERSITY DR / TAYLOR CIR",
-   "cross": "",
-   "city": "COLLEGEDALE",
-   "zone": "TRI-COMM FD 1-3 CO A",
-   "priority": "PRI 1",
-   "lat": 35.047902,
-   "lon": -85.049779,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9881606",
    "sequence": "2026-12-30757",
    "type": "MVC Injuries",
@@ -910,7 +884,7 @@
    "address": "HIXSON PIKE / HAYWOOD AVE",
    "cross": "",
    "city": "CHATTANOOGA",
-   "zone": "",
+   "zone": "A3 A",
    "priority": "PRI 4",
    "lat": 35.091402,
    "lon": -85.286514,
@@ -922,8 +896,8 @@
    "id": "9881590",
    "sequence": "2026-12-30746",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-21T18:30:57Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-21T18:46:29Z",
    "created": "2026-12-21T18:03:04Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -1078,8 +1052,8 @@
    "id": "9881515",
    "sequence": "2026-12-30690",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-21T18:15:26Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-21T18:50:34Z",
    "created": "2026-12-21T17:32:31Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -1124,32 +1098,6 @@
    "lon": -85.377491,
    "units": 1,
    "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9881504",
-   "sequence": "2026-12-30680",
-   "type": "Theft",
-   "status": "Stacked",
-   "status_at": "2026-12-21T17:27:11Z",
-   "created": "2026-12-21T17:27:11Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6231 PERIMETER DR",
-   "cross": "LEE HWY/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 4",
-   "lat": 35.029927,
-   "lon": -85.184085,
-   "units": 1,
-   "stacked": true,
    "notable": false
   },
   {
