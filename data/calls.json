@@ -1,18 +1,122 @@
 {
- "updated": "2026-12-22T00:40:58+00:00",
+ "updated": "2026-12-22T00:46:01+00:00",
  "counts": {
-  "year": 402428,
+  "year": 402438,
   "upstream_day": 0,
-  "day": 1314,
+  "day": 1323,
   "day_basis": "midnight"
  },
- "raw_rows": 28,
+ "raw_rows": 31,
  "incidents": [
+  {
+   "id": "9882458",
+   "sequence": "2026-12-31362",
+   "type": "Theft",
+   "status": "Queued",
+   "status_at": "2026-12-22T00:45:33Z",
+   "created": "2026-12-22T00:45:33Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4483 PALOMINO DR",
+   "cross": "THOROUGHBRED DR/MUSTANG DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 2 A",
+   "priority": "PRI 4",
+   "lat": 35.057871,
+   "lon": -85.109815,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9882456",
+   "sequence": "2026-12-31361",
+   "type": "Backup Fire Unit",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-22T00:43:36Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2600 4TH AVE",
+   "cross": "E 26TH ST/E 26TH STREET CT",
+   "city": "CHATTANOOGA",
+   "zone": "B8",
+   "priority": "PRI 2",
+   "lat": 35.012762,
+   "lon": -85.282092,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9882454",
+   "sequence": "2026-12-31360",
+   "type": "Unknown Fire",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-22T00:42:56Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2600 4TH AVE",
+   "cross": "E 26TH ST/E 26TH STREET CT",
+   "city": "CHATTANOOGA",
+   "zone": "902",
+   "priority": "PRI 2",
+   "lat": 35.012762,
+   "lon": -85.282092,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9882450",
+   "sequence": "2026-12-31355",
+   "type": "Odor Investigation",
+   "status": "On Scene",
+   "status_at": "2026-12-22T00:44:30Z",
+   "created": "2026-12-22T00:40:54Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5210 BRAINERD RD",
+   "cross": "N HOWELL AVE/TACOA AVE",
+   "city": "CHATTANOOGA",
+   "zone": "1302 A",
+   "priority": "PRI 2",
+   "lat": 35.010833,
+   "lon": -85.224047,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9882445",
    "sequence": "2026-12-31353",
-   "type": "Unknown 911",
-   "status": "Queued",
+   "type": "MVC No Injuries",
+   "status": "Stacked",
    "status_at": "2026-12-22T00:39:47Z",
    "created": "2026-12-22T00:39:44Z",
    "jurisdiction": "Chattanooga PD",
@@ -31,13 +135,13 @@
    "lat": 35.017455,
    "lon": -85.279457,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
    "id": "9882433",
    "sequence": "2026-12-31352",
-   "type": "Interpreter Call",
+   "type": "Supplemental Reports",
    "status": "Queued",
    "status_at": "2026-12-22T00:34:31Z",
    "created": "2026-12-22T00:33:49Z",
@@ -53,9 +157,35 @@
    "cross": "No Cross Street/BRANNON AVE",
    "city": "CHATTANOOGA",
    "zone": "B7A",
-   "priority": "PRI 9",
+   "priority": "PRI 4",
    "lat": 35.003872,
    "lon": -85.299446,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9882435",
+   "sequence": "2026-12-31357",
+   "type": "Miscellaneous Complaint",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-22T00:33:32Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1510 WASHINGTON ST",
+   "cross": "E MAIN ST/E 16TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
+   "priority": "PRI 4",
+   "lat": 35.033723,
+   "lon": -85.302724,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +220,8 @@
    "id": "9882434",
    "sequence": "2026-12-31348",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-22T00:42:08Z",
    "created": "2026-12-22T00:33:04Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -160,32 +290,6 @@
    "priority": "PRI 4",
    "lat": 35.082345,
    "lon": -85.084054,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9882417",
-   "sequence": "2026-12-31340",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-22T00:32:06Z",
-   "created": "2026-12-22T00:24:27Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "10 W MARTIN LUTHER KING BLVD",
-   "cross": "E MARTIN LUTHER KING BLVD/BROAD ST",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 3",
-   "lat": 35.045504,
-   "lon": -85.309815,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -290,32 +394,6 @@
    "priority": "PRI 4",
    "lat": 35.053876,
    "lon": -85.310387,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9882389",
-   "sequence": "2026-12-31319",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-22T00:04:56Z",
-   "created": "2026-12-22T00:04:56Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1505 E BROW RD",
-   "cross": "GARDENHIRE ST/MILES RD",
-   "city": "WALDEN",
-   "zone": "WEST 1 WALDEN",
-   "priority": "PRI 1",
-   "lat": 35.141122,
-   "lon": -85.316366,
    "units": 1,
    "stacked": false,
    "notable": false
