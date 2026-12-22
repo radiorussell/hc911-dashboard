@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-22T17:00:42+00:00",
+ "updated": "2026-12-22T17:05:42+00:00",
  "counts": {
-  "year": 403046,
-  "upstream_day": 438,
-  "day": 639,
+  "year": 403056,
+  "upstream_day": 448,
+  "day": 642,
   "day_basis": "midnight"
  },
- "raw_rows": 40,
+ "raw_rows": 39,
  "incidents": [
+  {
+   "id": "9883624",
+   "sequence": "2026-12-32211",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-22T17:04:10Z",
+   "created": "2026-12-22T17:03:06Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2524 GUNBARREL RD",
+   "cross": "POPULUS LOOP/PINEWOOD DR",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.047079,
+   "lon": -85.145607,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9883620",
    "sequence": "2026-12-32208",
    "type": "Deceptive Practice",
-   "status": "Queued",
-   "status_at": "2026-12-22T17:00:04Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-22T16:59:40Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -58,6 +84,32 @@
    "lon": -85.182238,
    "units": 1,
    "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9883613",
+   "sequence": "2026-12-32203",
+   "type": "Miscellaneous Complaint",
+   "status": "Stacked",
+   "status_at": "2026-12-22T16:57:40Z",
+   "created": "2026-12-22T16:57:35Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2302 OCOEE ST",
+   "cross": "TAYLOR ST/ARLINGTON AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B2",
+   "priority": "PRI 4",
+   "lat": 35.05453,
+   "lon": -85.258074,
+   "units": 1,
+   "stacked": true,
    "notable": false
   },
   {
@@ -116,8 +168,8 @@
    "id": "9883599",
    "sequence": "2026-12-32195",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-22T17:02:42Z",
    "created": "2026-12-22T16:49:55Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -529,37 +581,11 @@
    "notable": false
   },
   {
-   "id": "9883544",
-   "sequence": "2026-12-32155",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-22T16:54:19Z",
-   "created": "2026-12-22T16:28:04Z",
-   "jurisdiction": "Dallas Bay VFD",
-   "agencies": [
-    "Dallas Bay VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "727 GODSEY LN",
-   "cross": "UNION SPRINGS RD/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "DALLAS BAY FD 3",
-   "priority": "PRI 2",
-   "lat": 35.171032,
-   "lon": -85.282031,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9883541",
    "sequence": "2026-12-32154",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-22T16:52:35Z",
+   "status": "Transporting",
+   "status_at": "2026-12-22T17:05:07Z",
    "created": "2026-12-22T16:27:35Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -766,8 +792,8 @@
    "id": "9883454",
    "sequence": "2026-12-32087",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-22T16:24:46Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-22T17:02:14Z",
    "created": "2026-12-22T15:43:54Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -841,32 +867,6 @@
    "notable": false
   },
   {
-   "id": "9883393",
-   "sequence": "2026-12-32037",
-   "type": "Gas Leak",
-   "status": "On Scene",
-   "status_at": "2026-12-22T15:19:42Z",
-   "created": "2026-12-22T15:14:10Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "CALHOUN AVE / E 42ND ST",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "903",
-   "priority": "PRI 2",
-   "lat": 34.99498,
-   "lon": -85.292165,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9883321",
    "sequence": "2026-12-31982",
    "type": "Property",
@@ -890,32 +890,6 @@
    "lon": -85.260185,
    "units": 1,
    "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9883314",
-   "sequence": "2026-12-31978",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-22T15:26:11Z",
-   "created": "2026-12-22T14:33:11Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5075 OOLTEWAH RINGGOLD RD",
-   "cross": "APISON PIKE/DAVID SMITH LN",
-   "city": "COLLEGEDALE",
-   "zone": "MEDIC 05 CO B",
-   "priority": "PRI 1",
-   "lat": 35.0631,
-   "lon": -85.066316,
-   "units": 1,
-   "stacked": false,
    "notable": false
   },
   {
