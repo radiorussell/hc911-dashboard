@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-22T17:50:42+00:00",
+ "updated": "2026-12-22T17:55:53+00:00",
  "counts": {
   "year": null,
   "upstream_day": null,
-  "day": 707,
+  "day": 712,
   "day_basis": "midnight"
  },
- "raw_rows": 32,
+ "raw_rows": 27,
  "incidents": [
+  {
+   "id": "9883718",
+   "sequence": "2026-12-32281",
+   "type": "Harassment",
+   "status": "Queued",
+   "status_at": "2026-12-22T17:55:03Z",
+   "created": "2026-12-22T17:55:03Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1051 HICKORY AVE",
+   "cross": "HARTWELL LN/WALNUT RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 4",
+   "priority": "PRI 4",
+   "lat": 35.207551,
+   "lon": -85.174608,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9883717",
+   "sequence": "2026-12-32280",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-22T17:52:59Z",
+   "created": "2026-12-22T17:52:59Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "900 AIRPORT RD",
+   "cross": "HANCOCK RD/APPROACH PATH",
+   "city": "CHATTANOOGA",
+   "zone": "1303",
+   "priority": "PRI 1",
+   "lat": 35.02968,
+   "lon": -85.19473,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9883716",
+   "sequence": "2026-12-32279",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-22T17:52:15Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "900 AIRPORT RD",
+   "cross": "HANCOCK RD/APPROACH PATH",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 11 CH",
+   "priority": "PRI 1",
+   "lat": 35.02968,
+   "lon": -85.19473,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9883713",
    "sequence": "2026-12-32276",
@@ -90,8 +168,8 @@
    "id": "9883710",
    "sequence": "2026-12-32273",
    "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-22T17:47:51Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-22T17:47:48Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -108,32 +186,6 @@
    "priority": "PRI 3",
    "lat": 35.055833,
    "lon": -85.35665,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9883705",
-   "sequence": "2026-12-32268",
-   "type": "Alarm Distress",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-22T17:42:49Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4409 BYRD AVE",
-   "cross": "No Cross Street/PEACH ST",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 2",
-   "lat": 35.076544,
-   "lon": -85.207295,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -160,58 +212,6 @@
    "priority": "PRI 3",
    "lat": 35.125757,
    "lon": -85.247046,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9883690",
-   "sequence": "2026-12-32259",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-22T17:39:38Z",
-   "created": "2026-12-22T17:31:52Z",
-   "jurisdiction": "Dallas Bay VFD",
-   "agencies": [
-    "Dallas Bay VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7828 MIDDLE VALLEY RD",
-   "cross": "LISA LYNN DR/CRABTREE RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "DALLAS BAY FD 1",
-   "priority": "PRI 1",
-   "lat": 35.194926,
-   "lon": -85.185094,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9883689",
-   "sequence": "2026-12-32258",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-22T17:31:52Z",
-   "created": "2026-12-22T17:31:52Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7828 MIDDLE VALLEY RD",
-   "cross": "LISA LYNN DR/CRABTREE RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 4",
-   "priority": "PRI 3",
-   "lat": 35.194926,
-   "lon": -85.185094,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -321,37 +321,11 @@
    "notable": false
   },
   {
-   "id": "9883671",
-   "sequence": "2026-12-32245",
-   "type": "Backup EMS Unit",
-   "status": "On Scene",
-   "status_at": "2026-12-22T17:26:48Z",
-   "created": "2026-12-22T17:21:55Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4813 BRIGHTON LN",
-   "cross": "No Cross Street/WATERFORD DR",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 2",
-   "lat": 35.132899,
-   "lon": -85.265076,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9883662",
    "sequence": "2026-12-32236",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-22T17:21:08Z",
+   "status": "Transporting",
+   "status_at": "2026-12-22T17:52:11Z",
    "created": "2026-12-22T17:16:25Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -368,32 +342,6 @@
    "priority": "PRI 1",
    "lat": 35.022397,
    "lon": -85.173573,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9883645",
-   "sequence": "2026-12-32222",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-22T17:17:20Z",
-   "created": "2026-12-22T17:08:18Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3224 6TH AVE",
-   "cross": "E 32ND ST/E 34TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "902",
-   "priority": "PRI 3",
-   "lat": 35.004452,
-   "lon": -85.284143,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -428,8 +376,8 @@
    "id": "9883639",
    "sequence": "2026-12-32218",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-22T17:44:03Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-22T17:51:38Z",
    "created": "2026-12-22T17:06:35Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -472,32 +420,6 @@
    "priority": "PRI 3",
    "lat": 35.04612,
    "lon": -85.14684,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9883620",
-   "sequence": "2026-12-32208",
-   "type": "Deceptive Practice",
-   "status": "Queued",
-   "status_at": "2026-12-22T17:00:04Z",
-   "created": "2026-12-22T16:59:40Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1718 JACKSON ST",
-   "cross": "N HICKORY ST/N HAWTHORNE ST",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 4",
-   "lat": 35.045046,
-   "lon": -85.271771,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -628,58 +550,6 @@
    "priority": "PRI 1",
    "lat": 35.171032,
    "lon": -85.282031,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9883534",
-   "sequence": "2026-12-32146",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-22T16:57:48Z",
-   "created": "2026-12-22T16:22:34Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "500 WALNUT ST",
-   "cross": "E 5TH ST/E 6TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.050391,
-   "lon": -85.306948,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9883501",
-   "sequence": "2026-12-32126",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-22T16:13:47Z",
-   "created": "2026-12-22T16:09:40Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1911 GARFIELD ST",
-   "cross": "N ORCHARD KNOB AVE/ROANOKE AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 1",
-   "lat": 35.041602,
-   "lon": -85.270658,
    "units": 1,
    "stacked": false,
    "notable": false
