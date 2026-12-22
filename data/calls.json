@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-22T01:55:55+00:00",
+ "updated": "2026-12-22T02:00:55+00:00",
  "counts": {
   "year": 402488,
   "upstream_day": 0,
-  "day": 1389,
+  "day": 1393,
   "day_basis": "midnight"
  },
- "raw_rows": 23,
+ "raw_rows": 19,
  "incidents": [
+  {
+   "id": "9882547",
+   "sequence": "2026-12-31432",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-22T02:00:04Z",
+   "created": "2026-12-22T01:59:53Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8690 ARBUTUS DR",
+   "cross": "UNITUS LN/DANBRIDGE DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 3 B",
+   "priority": "PRI 3",
+   "lat": 35.188721,
+   "lon": -85.210483,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9882546",
+   "sequence": "2026-12-31431",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-22T01:59:57Z",
+   "created": "2026-12-22T01:59:50Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "231 HAWKINS OAK LN",
+   "cross": "CENTRAL AVE/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "A12",
+   "priority": "PRI 3",
+   "lat": 34.995883,
+   "lon": -85.317679,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9882538",
    "sequence": "2026-12-31428",
    "type": "Auto Improperly Parked",
-   "status": "Queued",
-   "status_at": "2026-12-22T01:53:31Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-22T01:53:10Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -64,8 +116,8 @@
    "id": "9882535",
    "sequence": "2026-12-31425",
    "type": "AFA Commercial",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-22T01:56:46Z",
    "created": "2026-12-22T01:51:29Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -90,8 +142,8 @@
    "id": "9882533",
    "sequence": "2026-12-31423",
    "type": "Child Found",
-   "status": "Queued",
-   "status_at": "2026-12-22T01:51:14Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-22T01:50:55Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -142,8 +194,8 @@
    "id": "9882529",
    "sequence": "2026-12-31421",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-22T01:57:43Z",
    "created": "2026-12-22T01:48:17Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -160,32 +212,6 @@
    "priority": "PRI 1",
    "lat": 35.047563,
    "lon": -85.307678,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9882517",
-   "sequence": "2026-12-31414",
-   "type": "Unknown 911",
-   "status": "On Scene",
-   "status_at": "2026-12-22T01:52:36Z",
-   "created": "2026-12-22T01:39:05Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6726 MOSS LAKE DR",
-   "cross": "RIDGE LAKE RD/LAKEMONT DR",
-   "city": "CHATTANOOGA",
-   "zone": "A2",
-   "priority": "PRI 3",
-   "lat": 35.140385,
-   "lon": -85.187974,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -295,58 +321,6 @@
    "notable": false
   },
   {
-   "id": "9882488",
-   "sequence": "2026-12-31391",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-22T01:25:35Z",
-   "created": "2026-12-22T01:19:38Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5707 ALABAMA AVE",
-   "cross": "W 57TH ST/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "1402",
-   "priority": "PRI 1",
-   "lat": 34.985086,
-   "lon": -85.334005,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9882487",
-   "sequence": "2026-12-31390",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-22T01:28:00Z",
-   "created": "2026-12-22T01:19:38Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5707 ALABAMA AVE",
-   "cross": "W 57TH ST/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 1",
-   "lat": 34.985086,
-   "lon": -85.334005,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9882486",
    "sequence": "2026-12-31389",
    "type": "EMS CALL",
@@ -368,84 +342,6 @@
    "priority": "PRI 1",
    "lat": 34.985086,
    "lon": -85.334005,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9882445",
-   "sequence": "2026-12-31353",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-22T00:47:52Z",
-   "created": "2026-12-22T00:39:44Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "100 INTERSTATE 75 NB",
-   "cross": "EXIT 2 OFF RAMP NB/EXIT 185B OFF RAMP EB",
-   "city": "CHATTANOOGA",
-   "zone": "ERPD EAST",
-   "priority": "PRI 3",
-   "lat": 34.99867,
-   "lon": -85.209633,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9882433",
-   "sequence": "2026-12-31352",
-   "type": "Supplemental Reports",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-22T00:33:49Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1117 E 35TH STREET PL",
-   "cross": "No Cross Street/BRANNON AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B7A",
-   "priority": "PRI 4",
-   "lat": 35.003872,
-   "lon": -85.299446,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9882434",
-   "sequence": "2026-12-31348",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-22T01:21:28Z",
-   "created": "2026-12-22T00:33:04Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2626 WALKER RD",
-   "cross": "STANDIFER GAP RD/TYNER RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.056528,
-   "lon": -85.13274,
    "units": 1,
    "stacked": false,
    "notable": false
