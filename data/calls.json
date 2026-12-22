@@ -1,46 +1,20 @@
 {
- "updated": "2026-12-22T07:00:41+00:00",
+ "updated": "2026-12-22T07:05:42+00:00",
  "counts": {
-  "year": 402647,
-  "upstream_day": 41,
-  "day": 57,
+  "year": 402651,
+  "upstream_day": 45,
+  "day": 65,
   "day_basis": "midnight"
  },
- "raw_rows": 12,
+ "raw_rows": 11,
  "incidents": [
   {
-   "id": "9882842",
-   "sequence": "2026-12-31626",
-   "type": "Alarm Distress",
-   "status": "On Scene",
-   "status_at": "2026-12-22T07:00:11Z",
-   "created": "2026-12-22T06:52:41Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "137 HARRISON LN",
-   "cross": "DAYTON PIKE/RECO DR",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 2",
-   "lat": 35.236628,
-   "lon": -85.197958,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9882836",
-   "sequence": "2026-12-31619",
-   "type": "Check For A Hazard",
-   "status": "On Scene",
-   "status_at": "2026-12-22T06:57:51Z",
-   "created": "2026-12-22T06:39:46Z",
+   "id": "9882853",
+   "sequence": "2026-12-31634",
+   "type": "Noise Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-22T07:02:35Z",
+   "created": "2026-12-22T07:02:35Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -49,13 +23,65 @@
    "agency_types": [
     "Law"
    ],
-   "address": "601 - 799 OCHS HWY",
-   "cross": "SANDERS RD/OCHS HWY EXT",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
+   "address": "BRENTLY WOODS DR / E BRAINERD RD",
+   "cross": "",
+   "city": "HAMILTON COUNTY",
+   "zone": "C8",
+   "priority": "PRI 3",
+   "lat": 35.002374,
+   "lon": -85.126989,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9882852",
+   "sequence": "2026-12-31633",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-22T07:02:13Z",
+   "jurisdiction": "Dallas Bay VFD",
+   "agencies": [
+    "Dallas Bay VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "6779 DOVE FIELD RD",
+   "cross": "JACKSON MILL DR/MANASSAS GAP LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "DALLAS BAY FD 1",
+   "priority": "PRI 3",
+   "lat": 35.173103,
+   "lon": -85.184729,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9882849",
+   "sequence": "2026-12-31632",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-22T07:01:21Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "6779 DOVE FIELD RD",
+   "cross": "JACKSON MILL DR/MANASSAS GAP LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 12 HC C",
    "priority": "PRI 2",
-   "lat": 34.988492,
-   "lon": -85.34435,
+   "lat": 35.173103,
+   "lon": -85.184729,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -113,37 +139,11 @@
    "notable": false
   },
   {
-   "id": "9882828",
-   "sequence": "2026-12-31614",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-22T06:32:50Z",
-   "created": "2026-12-22T06:32:50Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "110 ASBURY DR",
-   "cross": "HANEY DR/CONNER ST",
-   "city": "CHATTANOOGA",
-   "zone": "1301 A",
-   "priority": "PRI 2",
-   "lat": 35.012597,
-   "lon": -85.232356,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9882827",
    "sequence": "2026-12-31613",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-22T06:58:31Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-22T07:04:39Z",
    "created": "2026-12-22T06:31:58Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -186,32 +186,6 @@
    "priority": "PRI 1",
    "lat": 35.048685,
    "lon": -85.180545,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9882791",
-   "sequence": "2026-12-31595",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-22T06:31:16Z",
-   "created": "2026-12-22T05:52:49Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2805 E 37TH ST",
-   "cross": "DODDS AVE/12TH AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 34.999075,
-   "lon": -85.282068,
    "units": 1,
    "stacked": false,
    "notable": false
