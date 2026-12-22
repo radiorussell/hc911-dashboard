@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-22T08:40:43+00:00",
+ "updated": "2026-12-22T08:45:42+00:00",
  "counts": {
   "year": 402684,
   "upstream_day": 78,
-  "day": 107,
+  "day": 110,
   "day_basis": "midnight"
  },
- "raw_rows": 12,
+ "raw_rows": 15,
  "incidents": [
+  {
+   "id": "9882923",
+   "sequence": "2026-12-31678",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-22T08:42:55Z",
+   "created": "2026-12-22T08:42:55Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3313 DELONG AVE",
+   "cross": "W 33RD ST/W 34TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A11",
+   "priority": "PRI 3",
+   "lat": 35.014946,
+   "lon": -85.317564,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9882924",
+   "sequence": "2026-12-31679",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-22T08:42:55Z",
+   "created": "2026-12-22T08:42:55Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "3313 DELONG AVE",
+   "cross": "W 33RD ST/W 34TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "1402",
+   "priority": "PRI 1",
+   "lat": 35.014946,
+   "lon": -85.317564,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9882922",
+   "sequence": "2026-12-31677",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-22T08:42:12Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "3313 DELONG AVE",
+   "cross": "W 33RD ST/W 34TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 10 CH A",
+   "priority": "PRI 1",
+   "lat": 35.014946,
+   "lon": -85.317564,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9882920",
    "sequence": "2026-12-31675",
@@ -37,9 +115,9 @@
   {
    "id": "9882921",
    "sequence": "2026-12-31676",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-22T08:37:13Z",
+   "type": "Fire Assist EMS",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-22T08:37:13Z",
    "jurisdiction": "Highway 58 VFD",
    "agencies": [
@@ -53,12 +131,12 @@
    "cross": "KENNERLY CT/DENISON LN",
    "city": "HAMILTON COUNTY",
    "zone": "HIGHWAY 58 FD 2",
-   "priority": "PRI 2",
+   "priority": "PRI 3",
    "lat": 35.147248,
    "lon": -85.047726,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9882919",
