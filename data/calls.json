@@ -1,20 +1,46 @@
 {
- "updated": "2026-12-22T20:20:41+00:00",
+ "updated": "2026-12-22T20:25:40+00:00",
  "counts": {
-  "year": 403265,
-  "upstream_day": 657,
-  "day": 921,
+  "year": 403278,
+  "upstream_day": 670,
+  "day": 926,
   "day_basis": "midnight"
  },
- "raw_rows": 57,
+ "raw_rows": 53,
  "incidents": [
   {
-   "id": "9884038",
-   "sequence": "2026-12-32489",
-   "type": "EMS CALL",
+   "id": "9884047",
+   "sequence": "2026-12-32495",
+   "type": "Repossessed Auto",
    "status": "Queued",
-   "status_at": "2026-12-22T20:19:42Z",
-   "created": "2026-12-22T20:19:42Z",
+   "status_at": "2026-12-22T20:24:36Z",
+   "created": "2026-12-22T20:24:36Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7452 RABBIT LN",
+   "cross": "DOLLY POND RD/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 7",
+   "priority": "PRI 9",
+   "lat": 35.280336,
+   "lon": -85.004946,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9884045",
+   "sequence": "2026-12-32492",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-22T20:23:36Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,65 +49,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "951 BOYNTON DR",
-   "cross": "W MARTIN LUTHER KING BLVD/GATEWAY AVE",
+   "address": "6025 INTERNATIONAL DR",
+   "cross": "No Cross Street/TEST DR",
    "city": "CHATTANOOGA",
-   "zone": "A6",
+   "zone": "C6",
    "priority": "PRI 3",
-   "lat": 35.047825,
-   "lon": -85.320645,
+   "lat": 35.061017,
+   "lon": -85.192321,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9884039",
-   "sequence": "2026-12-32490",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-22T20:19:42Z",
-   "created": "2026-12-22T20:19:42Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "951 BOYNTON DR",
-   "cross": "W MARTIN LUTHER KING BLVD/GATEWAY AVE",
-   "city": "CHATTANOOGA",
-   "zone": "101 A",
-   "priority": "PRI 1",
-   "lat": 35.047825,
-   "lon": -85.320645,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9884037",
-   "sequence": "2026-12-32488",
-   "type": "EMS CALL",
+   "id": "9884042",
+   "sequence": "2026-12-32491",
+   "type": "Theft",
    "status": "Enroute",
    "status_at": null,
-   "created": "2026-12-22T20:19:09Z",
-   "jurisdiction": "Hamilton Co EMS",
+   "created": "2026-12-22T20:22:40Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Hamilton Co EMS"
+    "Chattanooga PD"
    ],
-   "agency_type": "EMS",
+   "agency_type": "Law",
    "agency_types": [
-    "EMS"
+    "Law"
    ],
-   "address": "951 BOYNTON DR",
-   "cross": "W MARTIN LUTHER KING BLVD/GATEWAY AVE",
+   "address": "5600 BRAINERD RD",
+   "cross": "EASTGATE LOOP/BELAIRE DR",
    "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.047825,
-   "lon": -85.320645,
+   "zone": "C3 A",
+   "priority": "PRI 4",
+   "lat": 35.006571,
+   "lon": -85.213298,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +90,8 @@
    "id": "9884032",
    "sequence": "2026-12-32486",
    "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2026-12-22T20:16:38Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-22T20:16:27Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -142,8 +142,8 @@
    "id": "9884021",
    "sequence": "2026-12-32480",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-22T20:14:32Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-22T20:14:32Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -194,8 +194,8 @@
    "id": "9884020",
    "sequence": "2026-12-32483",
    "type": "Theft",
-   "status": "Queued",
-   "status_at": "2026-12-22T20:15:41Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-22T20:14:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -243,32 +243,6 @@
    "notable": false
   },
   {
-   "id": "9884018",
-   "sequence": "2026-12-32478",
-   "type": "Unknown Trouble",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-22T20:12:43Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5899 RILEY RD",
-   "cross": "SAWTOOTH DR/WHITE TAIL DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 8 A",
-   "priority": "PRI 1",
-   "lat": 35.114035,
-   "lon": -85.096394,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9884016",
    "sequence": "2026-12-32477",
    "type": "EMS CALL",
@@ -298,8 +272,8 @@
    "id": "9884014",
    "sequence": "2026-12-32476",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-22T20:22:11Z",
    "created": "2026-12-22T20:11:10Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -350,8 +324,8 @@
    "id": "9884009",
    "sequence": "2026-12-32472",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-22T20:23:24Z",
    "created": "2026-12-22T20:08:05Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -444,32 +418,6 @@
    "city": "CHATTANOOGA",
    "zone": "A10",
    "priority": "PRI 3",
-   "lat": 35.036372,
-   "lon": -85.315552,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9883990",
-   "sequence": "2026-12-32462",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-22T20:02:27Z",
-   "created": "2026-12-22T19:56:07Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1826 REGGIE WHITE BLVD",
-   "cross": "W MAIN ST/W 19TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "103 B",
-   "priority": "PRI 2",
    "lat": 35.036372,
    "lon": -85.315552,
    "units": 1,
@@ -636,8 +584,8 @@
    "id": "9883971",
    "sequence": "2026-12-32449",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-22T19:55:35Z",
+   "status": "Transporting",
+   "status_at": "2026-12-22T20:24:03Z",
    "created": "2026-12-22T19:51:47Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -709,32 +657,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9883966",
-   "sequence": "2026-12-32442",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-22T19:56:35Z",
-   "created": "2026-12-22T19:49:51Z",
-   "jurisdiction": "Signal Mountain FD",
-   "agencies": [
-    "Signal Mountain FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "208 MARRCREST LN",
-   "cross": "No Cross Street/ST CHARLES ST",
-   "city": "SIGNAL MOUNTAIN",
-   "zone": "SIGNAL MOUNTAIN FD 1",
-   "priority": "PRI 3",
-   "lat": 35.120261,
-   "lon": -85.364483,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9883964",
@@ -1330,32 +1252,6 @@
    "priority": "PRI 4",
    "lat": 35.207551,
    "lon": -85.174608,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9883679",
-   "sequence": "2026-12-32250",
-   "type": "Rehab Truck Response",
-   "status": "On Scene",
-   "status_at": "2026-12-22T19:05:17Z",
-   "created": "2026-12-22T17:29:30Z",
-   "jurisdiction": "Chattanooga Hamilton Co Rescue",
-   "agencies": [
-    "Chattanooga Hamilton Co Rescue"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1247 TOWNE HILLS DR",
-   "cross": "THORNHILL LN/HILLBROOK LN",
-   "city": "CHATTANOOGA",
-   "zone": "",
-   "priority": "PRI 3",
-   "lat": 35.147867,
-   "lon": -85.244926,
    "units": 1,
    "stacked": false,
    "notable": false
