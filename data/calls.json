@@ -1,20 +1,46 @@
 {
- "updated": "2026-12-22T07:20:50+00:00",
+ "updated": "2026-12-22T07:25:42+00:00",
  "counts": {
-  "year": 402657,
-  "upstream_day": 51,
-  "day": 73,
+  "year": 402663,
+  "upstream_day": 57,
+  "day": 81,
   "day_basis": "midnight"
  },
- "raw_rows": 14,
+ "raw_rows": 13,
  "incidents": [
   {
-   "id": "9882862",
-   "sequence": "2026-12-31642",
-   "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-22T07:14:34Z",
+   "id": "9882873",
+   "sequence": "2026-12-31650",
+   "type": "Fire Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-22T07:25:11Z",
+   "created": "2026-12-22T07:23:23Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2983 CLIFTON TER",
+   "cross": "CLIFTON TERRACE ALY/E 30TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "904",
+   "priority": "PRI 3",
+   "lat": 35.009288,
+   "lon": -85.298804,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9882872",
+   "sequence": "2026-12-31647",
+   "type": "Shots Fired",
+   "status": "On Scene",
+   "status_at": "2026-12-22T07:24:11Z",
+   "created": "2026-12-22T07:20:23Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,23 +49,49 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1615 S ORCHARD KNOB AVE",
-   "cross": "E 16TH ST/E 17TH ST",
+   "address": "1607 ANDERSON AVE",
+   "cross": "S HOLLY ST/S HICKORY ST",
    "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 3",
-   "lat": 35.024575,
-   "lon": -85.281122,
+   "zone": "B5",
+   "priority": "PRI 1",
+   "lat": 35.031665,
+   "lon": -85.281349,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
+  },
+  {
+   "id": "9882871",
+   "sequence": "2026-12-31649",
+   "type": "Not Endangered",
+   "status": "Queued",
+   "status_at": "2026-12-22T07:24:31Z",
+   "created": "2026-12-22T07:19:40Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6920 NORTHSIDE DR",
+   "cross": "No Cross Street/N CONCORD RD",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 2",
+   "lat": 35.024319,
+   "lon": -85.172224,
+   "units": 1,
+   "stacked": false,
+   "notable": true
   },
   {
    "id": "9882860",
    "sequence": "2026-12-31640",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-22T07:22:54Z",
    "created": "2026-12-22T07:09:09Z",
    "jurisdiction": "Highway 58 VFD",
    "agencies": [
@@ -56,84 +108,6 @@
    "priority": "PRI 2",
    "lat": 35.175604,
    "lon": -85.079064,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9882859",
-   "sequence": "2026-12-31639",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-22T07:09:09Z",
-   "created": "2026-12-22T07:09:09Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8678 BRAMLETT RD",
-   "cross": "WATKINS LN/MAPLE LEAF LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 6",
-   "priority": "PRI 3",
-   "lat": 35.175604,
-   "lon": -85.079064,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9882857",
-   "sequence": "2026-12-31638",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-22T07:08:46Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "8678 BRAMLETT RD",
-   "cross": "WATKINS LN/MAPLE LEAF LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 01 HC",
-   "priority": "PRI 1",
-   "lat": 35.175604,
-   "lon": -85.079064,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9882853",
-   "sequence": "2026-12-31634",
-   "type": "Noise Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-22T07:02:35Z",
-   "created": "2026-12-22T07:02:35Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "BRENTLY WOODS DR / E BRAINERD RD",
-   "cross": "",
-   "city": "HAMILTON COUNTY",
-   "zone": "C8",
-   "priority": "PRI 3",
-   "lat": 35.002374,
-   "lon": -85.126989,
    "units": 1,
    "stacked": false,
    "notable": false
