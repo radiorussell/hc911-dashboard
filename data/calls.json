@@ -1,18 +1,70 @@
 {
- "updated": "2026-12-22T13:55:42+00:00",
+ "updated": "2026-12-22T14:00:44+00:00",
  "counts": {
   "year": 402829,
   "upstream_day": 222,
-  "day": 323,
+  "day": 328,
   "day_basis": "midnight"
  },
- "raw_rows": 22,
+ "raw_rows": 23,
  "incidents": [
+  {
+   "id": "9883218",
+   "sequence": "2026-12-31897",
+   "type": "Backup Fire Unit",
+   "status": "Queued",
+   "status_at": "2026-12-22T13:59:56Z",
+   "created": "2026-12-22T13:59:56Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1 STADIUM WAY",
+   "cross": "No Cross Street/N MACK SMITH RD",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
+   "priority": "PRI 2",
+   "lat": 34.997057,
+   "lon": -85.210693,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9883215",
+   "sequence": "2026-12-31896",
+   "type": "Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-22T13:58:49Z",
+   "created": "2026-12-22T13:57:47Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2120 CITICO AVE",
+   "cross": "N KELLEY ST/DODSON AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B4",
+   "priority": "PRI 3",
+   "lat": 35.044158,
+   "lon": -85.265113,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9883211",
    "sequence": "2026-12-31892",
    "type": "Disorder",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-22T13:55:42Z",
    "created": "2026-12-22T13:55:31Z",
    "jurisdiction": "Chattanooga PD",
@@ -31,7 +83,7 @@
    "lat": 35.044158,
    "lon": -85.265113,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -64,8 +116,8 @@
    "id": "9883199",
    "sequence": "2026-12-31883",
    "type": "AFA Commercial",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-22T13:58:56Z",
    "created": "2026-12-22T13:51:42Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -119,50 +171,24 @@
    "status": "Enroute",
    "status_at": null,
    "created": "2026-12-22T13:49:26Z",
-   "jurisdiction": "Chattanooga FD",
+   "jurisdiction": "East Ridge FD",
    "agencies": [
-    "Chattanooga FD"
+    "East Ridge FD"
    ],
    "agency_type": "Fire",
    "agency_types": [
     "Fire"
    ],
-   "address": "18310 - 18399 INTERSTATE 24 WB",
-   "cross": "EXIT 183 ON RAMP WB/EXIT 183A OFF RAMP WB",
-   "city": "CHATTANOOGA",
-   "zone": "1305 B",
+   "address": "1 STADIUM WAY",
+   "cross": "No Cross Street/N MACK SMITH RD",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 2",
    "priority": "PRI 1",
-   "lat": 35.014509,
-   "lon": -85.252055,
+   "lat": 34.997057,
+   "lon": -85.210693,
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9883180",
-   "sequence": "2026-12-31874",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-22T13:51:33Z",
-   "created": "2026-12-22T13:44:27Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5555 HIXSON PIKE",
-   "cross": "LONGVIEW DR/MIDDLE VALLEY RD",
-   "city": "CHATTANOOGA",
-   "zone": "1902",
-   "priority": "PRI 3",
-   "lat": 35.147041,
-   "lon": -85.223341,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9883176",
