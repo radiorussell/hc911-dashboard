@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-22T14:25:41+00:00",
+ "updated": "2026-12-22T14:30:42+00:00",
  "counts": {
   "year": 402865,
   "upstream_day": 258,
-  "day": 385,
+  "day": 396,
   "day_basis": "midnight"
  },
- "raw_rows": 32,
+ "raw_rows": 31,
  "incidents": [
+  {
+   "id": "9883301",
+   "sequence": "2026-12-31964",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-22T14:29:49Z",
+   "created": "2026-12-22T14:29:49Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "565 CLIFT RD",
+   "cross": "No Cross Street/TSATI TER",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 12",
+   "priority": "PRI 1",
+   "lat": 35.278271,
+   "lon": -85.153128,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9883302",
+   "sequence": "2026-12-31965",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-22T14:29:49Z",
+   "created": "2026-12-22T14:29:49Z",
+   "jurisdiction": "Soddy Daisy FD",
+   "agencies": [
+    "Soddy Daisy FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "565 CLIFT RD",
+   "cross": "No Cross Street/TSATI TER",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY FD 2",
+   "priority": "PRI 1",
+   "lat": 35.278271,
+   "lon": -85.153128,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9883299",
+   "sequence": "2026-12-31963",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-22T14:29:10Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "565 CLIFT RD",
+   "cross": "No Cross Street/TSATI TER",
+   "city": "SODDY DAISY",
+   "zone": "MEDIC 02 SD B",
+   "priority": "PRI 1",
+   "lat": 35.278271,
+   "lon": -85.153128,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9883288",
    "sequence": "2026-12-31953",
@@ -64,8 +142,8 @@
    "id": "9883284",
    "sequence": "2026-12-31950",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-22T14:25:52Z",
    "created": "2026-12-22T14:20:34Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -139,32 +217,6 @@
    "notable": false
   },
   {
-   "id": "9883272",
-   "sequence": "2026-12-31940",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-22T14:16:58Z",
-   "created": "2026-12-22T14:16:58Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4723 BEVERLY KAY DR",
-   "cross": "CARR TER/TRICIA DR",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 3",
-   "lat": 35.088071,
-   "lon": -85.186139,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9883271",
    "sequence": "2026-12-31939",
    "type": "EMS CALL",
@@ -191,11 +243,37 @@
    "notable": false
   },
   {
+   "id": "9883272",
+   "sequence": "2026-12-31940",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-22T14:16:58Z",
+   "created": "2026-12-22T14:16:58Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4723 BEVERLY KAY DR",
+   "cross": "CARR TER/TRICIA DR",
+   "city": "CHATTANOOGA",
+   "zone": "C5",
+   "priority": "PRI 3",
+   "lat": 35.088071,
+   "lon": -85.186139,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9883270",
    "sequence": "2026-12-31938",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-22T14:29:45Z",
    "created": "2026-12-22T14:16:55Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -212,32 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.088071,
    "lon": -85.186139,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9883263",
-   "sequence": "2026-12-31932",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-22T14:14:33Z",
-   "created": "2026-12-22T14:14:33Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2230 POLYMER DR",
-   "cross": "W POLYMER DR/SHALLOWFORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "801 B",
-   "priority": "PRI 1",
-   "lat": 35.053323,
-   "lon": -85.192758,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -262,6 +314,32 @@
    "city": "CHATTANOOGA",
    "zone": "C4",
    "priority": "PRI 3",
+   "lat": 35.053323,
+   "lon": -85.192758,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9883263",
+   "sequence": "2026-12-31932",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-22T14:14:33Z",
+   "created": "2026-12-22T14:14:33Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2230 POLYMER DR",
+   "cross": "W POLYMER DR/SHALLOWFORD RD",
+   "city": "CHATTANOOGA",
+   "zone": "801 B",
+   "priority": "PRI 1",
    "lat": 35.053323,
    "lon": -85.192758,
    "units": 1,
@@ -298,8 +376,8 @@
    "id": "9883256",
    "sequence": "2026-12-31942",
    "type": "Harassment",
-   "status": "Queued",
-   "status_at": "2026-12-22T14:18:35Z",
+   "status": "Enroute",
+   "status_at": "2026-12-22T14:27:02Z",
    "created": "2026-12-22T14:13:04Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -324,8 +402,8 @@
    "id": "9883250",
    "sequence": "2026-12-31920",
    "type": "Supplemental Reports",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-22T14:08:03Z",
    "created": "2026-12-22T14:08:03Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -343,33 +421,7 @@
    "lat": 35.003343,
    "lon": -85.239701,
    "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9883247",
-   "sequence": "2026-12-31918",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-22T14:07:13Z",
-   "created": "2026-12-22T14:07:13Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "961 SPRING CREEK RD",
-   "cross": "N MACK SMITH RD/PECK DR",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 1",
-   "priority": "PRI 2",
-   "lat": 34.99816,
-   "lon": -85.221096,
-   "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -402,8 +454,8 @@
    "id": "9883241",
    "sequence": "2026-12-31917",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-22T14:14:41Z",
+   "status": "Transporting",
+   "status_at": "2026-12-22T14:29:03Z",
    "created": "2026-12-22T14:05:16Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -503,32 +555,6 @@
    "notable": false
   },
   {
-   "id": "9883192",
-   "sequence": "2026-12-31879",
-   "type": "Smoke Investigation",
-   "status": "On Scene",
-   "status_at": "2026-12-22T14:11:46Z",
-   "created": "2026-12-22T13:49:26Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1 STADIUM WAY",
-   "cross": "No Cross Street/N MACK SMITH RD",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 2",
-   "priority": "PRI 1",
-   "lat": 34.997057,
-   "lon": -85.210693,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9883169",
    "sequence": "2026-12-31862",
    "type": "EMS CALL",
@@ -581,32 +607,6 @@
    "notable": false
   },
   {
-   "id": "9883156",
-   "sequence": "2026-12-31855",
-   "type": "MVC Delayed",
-   "status": "On Scene",
-   "status_at": "2026-12-22T13:51:51Z",
-   "created": "2026-12-22T13:33:26Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4907 14TH AVE",
-   "cross": "E 49TH ST/E 50TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B9",
-   "priority": "PRI 4",
-   "lat": 34.986159,
-   "lon": -85.28486,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9883144",
    "sequence": "2026-12-31846",
    "type": "EMS CALL",
@@ -654,32 +654,6 @@
    "priority": "PRI 4",
    "lat": 34.996444,
    "lon": -85.309655,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9883089",
-   "sequence": "2026-12-31810",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-22T13:33:51Z",
-   "created": "2026-12-22T12:40:30Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1790 STONES REST CIR",
-   "cross": "PETTY RD/PETTY RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.013229,
-   "lon": -85.128234,
    "units": 1,
    "stacked": false,
    "notable": false
