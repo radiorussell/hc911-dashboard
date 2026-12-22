@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T23:40:41+00:00",
+ "updated": "2026-12-22T23:45:46+00:00",
  "counts": {
-  "year": 403498,
-  "upstream_day": 890,
-  "day": 1200,
+  "year": 403507,
+  "upstream_day": 899,
+  "day": 1216,
   "day_basis": "midnight"
  },
- "raw_rows": 38,
+ "raw_rows": 39,
  "incidents": [
   {
-   "id": "9884411",
-   "sequence": "2026-12-32769",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-22T23:31:00Z",
+   "id": "9884429",
+   "sequence": "2026-12-32785",
+   "type": "Brush Fire",
+   "status": "Queued",
+   "status_at": "2026-12-22T23:45:16Z",
+   "created": "2026-12-22T23:45:16Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,24 +23,128 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1804 GUNBARREL RD",
-   "cross": "CRANE RD/IGOU GAP RD",
+   "address": "1722 JENKINS RD",
+   "cross": "ROSTIS LN/KRIJEN CT",
    "city": "CHATTANOOGA",
    "zone": "C8",
    "priority": "PRI 3",
-   "lat": 35.023735,
-   "lon": -85.158512,
+   "lat": 35.016353,
+   "lon": -85.143173,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9884428",
+   "sequence": "2026-12-32784",
+   "type": "Brush Fire",
+   "status": "Enroute",
+   "status_at": "2026-12-22T23:44:40Z",
+   "created": "2026-12-22T23:44:40Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1722 JENKINS RD",
+   "cross": "ROSTIS LN/KRIJEN CT",
+   "city": "CHATTANOOGA",
+   "zone": "2101",
+   "priority": "PRI 2",
+   "lat": 35.016353,
+   "lon": -85.143173,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9884426",
+   "sequence": "2026-12-32782",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-22T23:44:19Z",
+   "created": "2026-12-22T23:44:19Z",
+   "jurisdiction": "Red Bank PD",
+   "agencies": [
+    "Red Bank PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3525 KNOLLWOOD HILL DR",
+   "cross": "E EUCLID AVE/SEMI CIRCLE DR",
+   "city": "RED BANK",
+   "zone": "RED BANK 1",
+   "priority": "PRI 3",
+   "lat": 35.110202,
+   "lon": -85.288735,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9884407",
-   "sequence": "2026-12-32765",
+   "id": "9884427",
+   "sequence": "2026-12-32783",
    "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-22T23:28:00Z",
-   "created": "2026-12-22T23:28:00Z",
+   "status_at": "2026-12-22T23:44:19Z",
+   "created": "2026-12-22T23:44:19Z",
+   "jurisdiction": "Red Bank FD",
+   "agencies": [
+    "Red Bank FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "3525 KNOLLWOOD HILL DR",
+   "cross": "E EUCLID AVE/SEMI CIRCLE DR",
+   "city": "RED BANK",
+   "zone": "RED BANK FD 1",
+   "priority": "PRI 1",
+   "lat": 35.110202,
+   "lon": -85.288735,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9884425",
+   "sequence": "2026-12-32781",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-22T23:43:40Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "3525 KNOLLWOOD HILL DR",
+   "cross": "E EUCLID AVE/SEMI CIRCLE DR",
+   "city": "RED BANK",
+   "zone": "MEDIC 06 RB C",
+   "priority": "PRI 1",
+   "lat": 35.110202,
+   "lon": -85.288735,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9884424",
+   "sequence": "2026-12-32780",
+   "type": "Gas Leak",
+   "status": "Queued",
+   "status_at": "2026-12-22T23:41:56Z",
+   "created": "2026-12-22T23:41:56Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -49,13 +153,65 @@
    "agency_types": [
     "Law"
    ],
-   "address": "100 MOCCASIN BEND RD",
-   "cross": "No Cross Street/HAMM RD",
+   "address": "4805 EDINGBURG DR",
+   "cross": "E 48TH ST/E 49TH ST",
    "city": "CHATTANOOGA",
-   "zone": "A5",
+   "zone": "A12",
+   "priority": "PRI 2",
+   "lat": 34.991423,
+   "lon": -85.304123,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9884423",
+   "sequence": "2026-12-32779",
+   "type": "Gas Leak",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-22T23:41:15Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4805 EDINGBURG DR",
+   "cross": "E 48TH ST/E 49TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "903",
+   "priority": "PRI 2",
+   "lat": 34.991423,
+   "lon": -85.304123,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9884421",
+   "sequence": "2026-12-32777",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-22T23:41:03Z",
+   "created": "2026-12-22T23:40:32Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8307 OLD LEE HWY",
+   "cross": "WOODARD FAMILY PL/ROSE GLEN CT",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
    "priority": "PRI 3",
-   "lat": 35.025713,
-   "lon": -85.335435,
+   "lat": 35.073781,
+   "lon": -85.093092,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -116,8 +272,8 @@
    "id": "9884399",
    "sequence": "2026-12-32757",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-22T23:37:31Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-22T23:43:45Z",
    "created": "2026-12-22T23:20:31Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -160,32 +316,6 @@
    "priority": "PRI 4",
    "lat": 35.178079,
    "lon": -85.236589,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9884394",
-   "sequence": "2026-12-32753",
-   "type": "Pedestrian Struck",
-   "status": "On Scene",
-   "status_at": "2026-12-22T23:21:12Z",
-   "created": "2026-12-22T23:17:22Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "GUNBARREL RD / IGOU GAP RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.026882,
-   "lon": -85.157355,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -425,58 +555,6 @@
    "notable": false
   },
   {
-   "id": "9884348",
-   "sequence": "2026-12-32718",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-22T22:59:03Z",
-   "created": "2026-12-22T22:53:05Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1609 GUNSTON HALL RD",
-   "cross": "No Cross Street/CAPTAINS WAY",
-   "city": "CHATTANOOGA",
-   "zone": "1102",
-   "priority": "PRI 2",
-   "lat": 35.169305,
-   "lon": -85.194247,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9884347",
-   "sequence": "2026-12-32717",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-22T22:53:05Z",
-   "created": "2026-12-22T22:53:05Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1609 GUNSTON HALL RD",
-   "cross": "No Cross Street/CAPTAINS WAY",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 3",
-   "lat": 35.169305,
-   "lon": -85.194247,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9884343",
    "sequence": "2026-12-32716",
    "type": "EMS CALL",
@@ -685,32 +763,6 @@
    "notable": false
   },
   {
-   "id": "9884281",
-   "sequence": "2026-12-32672",
-   "type": "Auto Broken Down",
-   "status": "On Scene",
-   "status_at": "2026-12-22T22:41:46Z",
-   "created": "2026-12-22T22:18:06Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2 - 8 EXIT THRASHER PIKE OFF RAMP SB",
-   "cross": "HIGHWAY 27 SB/THRASHER PIKE",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 13",
-   "priority": "PRI 4",
-   "lat": 35.213433,
-   "lon": -85.217604,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9884267",
    "sequence": "2026-12-32661",
    "type": "EMS CALL",
@@ -758,32 +810,6 @@
    "priority": "PRI 1",
    "lat": 35.288799,
    "lon": -85.16404,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9884257",
-   "sequence": "2026-12-32651",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-22T23:11:47Z",
-   "created": "2026-12-22T22:08:02Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7831 CELESTE LN",
-   "cross": "GANN RD/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 12 HC C",
-   "priority": "PRI 1",
-   "lat": 35.197376,
-   "lon": -85.20532,
    "units": 1,
    "stacked": false,
    "notable": false
