@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T06:35:41+00:00",
+ "updated": "2026-12-22T06:40:55+00:00",
  "counts": {
   "year": 402636,
   "upstream_day": 30,
-  "day": 46,
+  "day": 50,
   "day_basis": "midnight"
  },
- "raw_rows": 12,
+ "raw_rows": 13,
  "incidents": [
   {
-   "id": "9882830",
-   "sequence": "2026-12-31615",
-   "type": "Private Property Tow",
+   "id": "9882836",
+   "sequence": "2026-12-31619",
+   "type": "Check For A Hazard",
    "status": "Queued",
-   "status_at": "2026-12-22T06:34:31Z",
-   "created": "2026-12-22T06:34:31Z",
+   "status_at": "2026-12-22T06:40:16Z",
+   "created": "2026-12-22T06:39:46Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,91 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1201 BOYNTON DR",
-   "cross": "GATEWAY AVE/GROVE ST",
+   "address": "600 - 798 OCHS HWY",
+   "cross": "SANDERS RD/OCHS HWY EXT",
    "city": "CHATTANOOGA",
-   "zone": "A6",
-   "priority": "PRI 9",
-   "lat": 35.045229,
-   "lon": -85.32022,
+   "zone": "A12",
+   "priority": "PRI 2",
+   "lat": 34.988435,
+   "lon": -85.344425,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9882834",
+   "sequence": "2026-12-31617",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-22T06:37:49Z",
+   "created": "2026-12-22T06:37:49Z",
+   "jurisdiction": "Signal Mountain PD",
+   "agencies": [
+    "Signal Mountain PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "622 SIGNAL MOUNTAIN BLVD",
+   "cross": "FAIRVIEW ST/OAK ST",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN 1",
+   "priority": "PRI 3",
+   "lat": 35.122396,
+   "lon": -85.351087,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9882835",
+   "sequence": "2026-12-31618",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-22T06:37:49Z",
+   "jurisdiction": "Signal Mountain FD",
+   "agencies": [
+    "Signal Mountain FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "622 SIGNAL MOUNTAIN BLVD",
+   "cross": "FAIRVIEW ST/OAK ST",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN FD 1",
+   "priority": "PRI 2",
+   "lat": 35.122396,
+   "lon": -85.351087,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9882833",
+   "sequence": "2026-12-31616",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-22T06:37:30Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "622 SIGNAL MOUNTAIN BLVD",
+   "cross": "FAIRVIEW ST/OAK ST",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "MEDIC 08 SM G",
+   "priority": "PRI 1",
+   "lat": 35.122396,
+   "lon": -85.351087,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -113,32 +191,6 @@
    "notable": false
   },
   {
-   "id": "9882817",
-   "sequence": "2026-12-31606",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-22T06:24:59Z",
-   "created": "2026-12-22T06:15:55Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6220 SHALLOWFORD RD",
-   "cross": "STANDIFER GAP RD/TETON TRL",
-   "city": "CHATTANOOGA",
-   "zone": "801 A",
-   "priority": "PRI 1",
-   "lat": 35.048685,
-   "lon": -85.180545,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9882815",
    "sequence": "2026-12-31604",
    "type": "EMS CALL",
@@ -186,32 +238,6 @@
    "priority": "PRI 1",
    "lat": 34.999075,
    "lon": -85.282068,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9882777",
-   "sequence": "2026-12-31588",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-22T06:09:08Z",
-   "created": "2026-12-22T05:31:56Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2320 GREEN FOREST LN",
-   "cross": "GREEN FOREST DR/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.059789,
-   "lon": -85.23315,
    "units": 1,
    "stacked": false,
    "notable": false
