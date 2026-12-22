@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-22T19:35:41+00:00",
+ "updated": "2026-12-22T19:40:41+00:00",
  "counts": {
   "year": 403212,
   "upstream_day": 604,
-  "day": 852,
+  "day": 858,
   "day_basis": "midnight"
  },
  "raw_rows": 42,
  "incidents": [
+  {
+   "id": "9883947",
+   "sequence": "2026-12-32427",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-22T19:40:12Z",
+   "created": "2026-12-22T19:40:03Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2220 HAMILTON PLACE BLVD",
+   "cross": "BAMS DR/PINE GROVE DR",
+   "city": "CHATTANOOGA",
+   "zone": "C7",
+   "priority": "PRI 3",
+   "lat": 35.03851,
+   "lon": -85.15428,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9883945",
+   "sequence": "2026-12-32425",
+   "type": "MVC Injuries",
+   "status": "On Scene",
+   "status_at": "2026-12-22T19:39:07Z",
+   "created": "2026-12-22T19:36:33Z",
+   "jurisdiction": "Dallas Bay VFD",
+   "agencies": [
+    "Dallas Bay VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "CRABTREE RD / MIDDLE VALLEY RD",
+   "cross": "",
+   "city": "HAMILTON COUNTY",
+   "zone": "DALLAS BAY FD 1",
+   "priority": "PRI 1",
+   "lat": 35.195774,
+   "lon": -85.184285,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9883944",
+   "sequence": "2026-12-32424",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-22T19:36:33Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "CRABTREE RD / MIDDLE VALLEY RD",
+   "cross": "",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 12 HC C",
+   "priority": "PRI 1",
+   "lat": 35.195774,
+   "lon": -85.184285,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9883941",
+   "sequence": "2026-12-32422",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-22T19:35:38Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3251 ROSSVILLE BLVD",
+   "cross": "E 32ND ST/E 34TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "B7A",
+   "priority": "PRI 3",
+   "lat": 35.005273,
+   "lon": -85.29378,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9883940",
    "sequence": "2026-12-32421",
@@ -30,32 +134,6 @@
    "priority": "PRI 4",
    "lat": 35.295357,
    "lon": -85.106262,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9883939",
-   "sequence": "2026-12-32420",
-   "type": "Street Status",
-   "status": "Queued",
-   "status_at": "2026-12-22T19:33:06Z",
-   "created": "2026-12-22T19:33:06Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "8307 OLD LEE HWY",
-   "cross": "WOODARD FAMILY PL/ROSE GLEN CT",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 05 CH A",
-   "priority": "PRI 9",
-   "lat": 35.073781,
-   "lon": -85.093092,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -105,6 +183,32 @@
    "cross": "WOODARD FAMILY PL/ROSE GLEN CT",
    "city": "CHATTANOOGA",
    "zone": "TRI-COMM FD 23-4 CH",
+   "priority": "PRI 9",
+   "lat": 35.073781,
+   "lon": -85.093092,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9883939",
+   "sequence": "2026-12-32420",
+   "type": "Street Status",
+   "status": "Queued",
+   "status_at": "2026-12-22T19:33:06Z",
+   "created": "2026-12-22T19:33:06Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "8307 OLD LEE HWY",
+   "cross": "WOODARD FAMILY PL/ROSE GLEN CT",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 05 CH A",
    "priority": "PRI 9",
    "lat": 35.073781,
    "lon": -85.093092,
@@ -167,7 +271,7 @@
   {
    "id": "9883931",
    "sequence": "2026-12-32411",
-   "type": "MVC Unknown Injuries",
+   "type": "MVC Injuries",
    "status": "On Scene",
    "status_at": "2026-12-22T19:35:34Z",
    "created": "2026-12-22T19:29:25Z",
@@ -188,7 +292,7 @@
    "lon": -85.184285,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9883930",
@@ -347,37 +451,11 @@
    "notable": false
   },
   {
-   "id": "9883917",
-   "sequence": "2026-12-32400",
-   "type": "Auto Broken Down",
-   "status": "Enroute",
-   "status_at": "2026-12-22T19:23:36Z",
-   "created": "2026-12-22T19:23:36Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "BRAINERD RD / N GERMANTOWN RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 4",
-   "lat": 35.024151,
-   "lon": -85.246464,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9883912",
    "sequence": "2026-12-32398",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-22T19:36:31Z",
    "created": "2026-12-22T19:20:48Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -439,13 +517,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "STRAWBERRY LN / HIXSON PIKE",
-   "cross": "",
+   "address": "4600 HIXSON PIKE",
+   "cross": "BAGWELL AVE/STRAWBERRY LN",
    "city": "CHATTANOOGA",
    "zone": "A3 A",
    "priority": "PRI 3",
-   "lat": 35.122436,
-   "lon": -85.248389,
+   "lat": 35.12173,
+   "lon": -85.248046,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -453,9 +531,9 @@
   {
    "id": "9883876",
    "sequence": "2026-12-32370",
-   "type": "Harrassing Threats",
-   "status": "Queued",
-   "status_at": "2026-12-22T19:02:50Z",
+   "type": "Harassment",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-22T19:02:38Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -469,61 +547,9 @@
    "cross": "PIN OAK DR/DALEWOOD DR",
    "city": "CHATTANOOGA",
    "zone": "C1",
-   "priority": "PRI 3",
+   "priority": "PRI 4",
    "lat": 35.044426,
    "lon": -85.231103,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9883872",
-   "sequence": "2026-12-32369",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": "2026-12-22T19:23:21Z",
-   "created": "2026-12-22T18:59:00Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5611 MULBERRY ST",
-   "cross": "STATE ST/OCOEE ST",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 3 D",
-   "priority": "PRI 3",
-   "lat": 35.073302,
-   "lon": -85.060054,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9883863",
-   "sequence": "2026-12-32368",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-22T19:11:37Z",
-   "created": "2026-12-22T18:57:35Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8959 OLD LEE HWY",
-   "cross": "OOLTEWAH CEMETERY RD/LITTLE DEBBIE PKWY",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 3",
-   "lat": 35.084925,
-   "lon": -85.066319,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -584,7 +610,7 @@
    "id": "9883815",
    "sequence": "2026-12-32340",
    "type": "Civil Matter",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-22T19:12:21Z",
    "created": "2026-12-22T18:37:53Z",
    "jurisdiction": "Chattanooga PD",
@@ -603,7 +629,7 @@
    "lat": 35.031947,
    "lon": -85.296326,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -680,32 +706,6 @@
    "priority": "PRI 3",
    "lat": 35.063944,
    "lon": -85.309655,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9883778",
-   "sequence": "2026-12-32321",
-   "type": "Civil Matter",
-   "status": "On Scene",
-   "status_at": "2026-12-22T18:53:39Z",
-   "created": "2026-12-22T18:25:30Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1944 E 31ST STREET PL",
-   "cross": "S ORCHARD KNOB AVE/2ND AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B7A",
-   "priority": "PRI 4",
-   "lat": 35.007867,
-   "lon": -85.287832,
    "units": 1,
    "stacked": false,
    "notable": false
