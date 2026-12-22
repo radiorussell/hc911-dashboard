@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-22T12:50:42+00:00",
+ "updated": "2026-12-22T12:55:41+00:00",
  "counts": {
-  "year": 402777,
-  "upstream_day": 171,
-  "day": 242,
+  "year": 402782,
+  "upstream_day": 176,
+  "day": 247,
   "day_basis": "midnight"
  },
- "raw_rows": 25,
+ "raw_rows": 26,
  "incidents": [
+  {
+   "id": "9883103",
+   "sequence": "2026-12-31815",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-22T12:52:33Z",
+   "created": "2026-12-22T12:52:33Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5806 BUNCH ST",
+   "cross": "PATRICK PL/TALLADEGA DR",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 3",
+   "lat": 35.042586,
+   "lon": -85.193217,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9883104",
+   "sequence": "2026-12-31816",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-22T12:52:33Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5806 BUNCH ST",
+   "cross": "PATRICK PL/TALLADEGA DR",
+   "city": "CHATTANOOGA",
+   "zone": "801 B",
+   "priority": "PRI 1",
+   "lat": 35.042586,
+   "lon": -85.193217,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9883102",
+   "sequence": "2026-12-31813",
+   "type": "Animal Call",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-22T12:52:15Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "HUNTER RD / FLAGSTONE DR",
+   "cross": "",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 8 A",
+   "priority": "PRI 4",
+   "lat": 35.092455,
+   "lon": -85.078728,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9883097",
+   "sequence": "2026-12-31814",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-22T12:49:04Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5806 BUNCH ST",
+   "cross": "PATRICK PL/TALLADEGA DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.042586,
+   "lon": -85.193217,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9883091",
    "sequence": "2026-12-31811",
@@ -116,8 +220,8 @@
    "id": "9883079",
    "sequence": "2026-12-31800",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-22T12:52:40Z",
    "created": "2026-12-22T12:35:48Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -142,8 +246,8 @@
    "id": "9883077",
    "sequence": "2026-12-31799",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-22T12:52:04Z",
    "created": "2026-12-22T12:33:32Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -189,32 +293,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9883072",
-   "sequence": "2026-12-31795",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-22T12:35:21Z",
-   "created": "2026-12-22T12:29:41Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "500 W MARTIN LUTHER KING BLVD",
-   "cross": "GATEWAY AVE/BOYNTON DR",
-   "city": "CHATTANOOGA",
-   "zone": "101 A",
-   "priority": "PRI 1",
-   "lat": 35.047866,
-   "lon": -85.319039,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9883071",
@@ -347,32 +425,6 @@
    "notable": false
   },
   {
-   "id": "9883060",
-   "sequence": "2026-12-31786",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-22T12:24:18Z",
-   "created": "2026-12-22T12:24:18Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1154 STORMY RIDGE DR",
-   "cross": "LIGHTNING DR/THUNDER DR",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 3",
-   "lat": 35.235522,
-   "lon": -85.151145,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9883061",
    "sequence": "2026-12-31787",
    "type": "EMS CALL",
@@ -402,8 +454,8 @@
    "id": "9883059",
    "sequence": "2026-12-31785",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-22T12:36:13Z",
+   "status": "Transporting",
+   "status_at": "2026-12-22T12:53:51Z",
    "created": "2026-12-22T12:23:49Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -454,8 +506,8 @@
    "id": "9883036",
    "sequence": "2026-12-31764",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-22T12:34:33Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-22T12:55:10Z",
    "created": "2026-12-22T11:56:44Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -524,32 +576,6 @@
    "priority": "PRI 1",
    "lat": 35.038986,
    "lon": -85.138984,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9882979",
-   "sequence": "2026-12-31722",
-   "type": "Disorder Weapon Involve",
-   "status": "On Scene",
-   "status_at": "2026-12-22T10:50:08Z",
-   "created": "2026-12-22T10:43:45Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2204 ROBBINS ST",
-   "cross": "N WILLOW ST/DODSON AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B3",
-   "priority": "PRI 1",
-   "lat": 35.04507,
-   "lon": -85.264784,
    "units": 1,
    "stacked": false,
    "notable": false
