@@ -1,38 +1,64 @@
 {
- "updated": "2026-12-22T07:25:42+00:00",
+ "updated": "2026-12-22T07:30:59+00:00",
  "counts": {
   "year": 402663,
   "upstream_day": 57,
-  "day": 81,
+  "day": 83,
   "day_basis": "midnight"
  },
- "raw_rows": 13,
+ "raw_rows": 12,
  "incidents": [
   {
-   "id": "9882873",
-   "sequence": "2026-12-31650",
-   "type": "Fire Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-22T07:25:11Z",
-   "created": "2026-12-22T07:23:23Z",
-   "jurisdiction": "Chattanooga FD",
+   "id": "9882876",
+   "sequence": "2026-12-31652",
+   "type": "Backup Police",
+   "status": "Enroute",
+   "status_at": "2026-12-22T07:29:54Z",
+   "created": "2026-12-22T07:28:07Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Chattanooga FD"
+    "Chattanooga PD"
    ],
-   "agency_type": "Fire",
+   "agency_type": "Law",
    "agency_types": [
-    "Fire"
+    "Law"
    ],
-   "address": "2983 CLIFTON TER",
-   "cross": "CLIFTON TERRACE ALY/E 30TH ST",
+   "address": "1602 E 48TH ST",
+   "cross": "CALHOUN AVE/COVINGTON ST",
    "city": "CHATTANOOGA",
-   "zone": "904",
-   "priority": "PRI 3",
-   "lat": 35.009288,
-   "lon": -85.298804,
+   "zone": "B9",
+   "priority": "PRI 2",
+   "lat": 34.987454,
+   "lon": -85.290985,
    "units": 1,
    "stacked": false,
-   "notable": true
+   "notable": false
+  },
+  {
+   "id": "9882875",
+   "sequence": "2026-12-31651",
+   "type": "Property",
+   "status": "Queued",
+   "status_at": "2026-12-22T07:27:32Z",
+   "created": "2026-12-22T07:27:01Z",
+   "jurisdiction": "Collegedale PD",
+   "agencies": [
+    "Collegedale PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5201 APISON VILLAS CIR",
+   "cross": "APISON PIKE/APISON PIKE",
+   "city": "COLLEGEDALE",
+   "zone": "COLLEGEDALE WEST",
+   "priority": "PRI 4",
+   "lat": 35.065645,
+   "lon": -85.078737,
+   "units": 1,
+   "stacked": false,
+   "notable": false
   },
   {
    "id": "9882872",
@@ -56,32 +82,6 @@
    "priority": "PRI 1",
    "lat": 35.031665,
    "lon": -85.281349,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9882871",
-   "sequence": "2026-12-31649",
-   "type": "Not Endangered",
-   "status": "Queued",
-   "status_at": "2026-12-22T07:24:31Z",
-   "created": "2026-12-22T07:19:40Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6920 NORTHSIDE DR",
-   "cross": "No Cross Street/N CONCORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 2",
-   "lat": 35.024319,
-   "lon": -85.172224,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -186,32 +186,6 @@
    "priority": "PRI 1",
    "lat": 35.122396,
    "lon": -85.351087,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9882827",
-   "sequence": "2026-12-31613",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-22T07:04:39Z",
-   "created": "2026-12-22T06:31:58Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "110 ASBURY DR",
-   "cross": "HANEY DR/CONNER ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.012597,
-   "lon": -85.232356,
    "units": 1,
    "stacked": false,
    "notable": false
