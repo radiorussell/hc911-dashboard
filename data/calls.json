@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-22T01:06:00+00:00",
+ "updated": "2026-12-22T01:10:45+00:00",
  "counts": {
   "year": 402450,
   "upstream_day": 0,
-  "day": 1336,
+  "day": 1338,
   "day_basis": "midnight"
  },
- "raw_rows": 24,
+ "raw_rows": 23,
  "incidents": [
+  {
+   "id": "9882472",
+   "sequence": "2026-12-31377",
+   "type": "Well Being Check",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-22T01:04:57Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "20 CHEROKEE BLVD",
+   "cross": "N MARKET ST/VELMA ST",
+   "city": "CHATTANOOGA",
+   "zone": "A7",
+   "priority": "PRI 3",
+   "lat": 35.063057,
+   "lon": -85.309725,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9882470",
    "sequence": "2026-12-31375",
@@ -38,8 +64,8 @@
    "id": "9882465",
    "sequence": "2026-12-31371",
    "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-22T01:08:15Z",
    "created": "2026-12-22T00:52:07Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -82,32 +108,6 @@
    "priority": "PRI 4",
    "lat": 34.996967,
    "lon": -85.277928,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9882459",
-   "sequence": "2026-12-31364",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-22T00:51:35Z",
-   "created": "2026-12-22T00:46:17Z",
-   "jurisdiction": "Red Bank FD",
-   "agencies": [
-    "Red Bank FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2207 ASHMORE AVE",
-   "cross": "KILDARE ST/MEMORIAL DR",
-   "city": "RED BANK",
-   "zone": "RED BANK FD 1",
-   "priority": "PRI 2",
-   "lat": 35.091822,
-   "lon": -85.306874,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -168,7 +168,7 @@
    "id": "9882433",
    "sequence": "2026-12-31352",
    "type": "Supplemental Reports",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-22T00:34:31Z",
    "created": "2026-12-22T00:33:49Z",
    "jurisdiction": "Chattanooga PD",
@@ -187,7 +187,7 @@
    "lat": 35.003872,
    "lon": -85.299446,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -246,8 +246,8 @@
    "id": "9882424",
    "sequence": "2026-12-31347",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-22T01:07:01Z",
    "created": "2026-12-22T00:30:46Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -350,8 +350,8 @@
    "id": "9882373",
    "sequence": "2026-12-31309",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-22T00:37:44Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-22T01:06:12Z",
    "created": "2026-12-22T00:01:03Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -498,32 +498,6 @@
    "priority": "PRI 3",
    "lat": 35.330757,
    "lon": -84.984674,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9882318",
-   "sequence": "2026-12-31267",
-   "type": "Backup EMS Unit",
-   "status": "On Scene",
-   "status_at": "2026-12-21T23:31:01Z",
-   "created": "2026-12-21T23:27:27Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8719 SPRINGFIELD RD",
-   "cross": "GRAVITT RD/SPRINGFIELD ST",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 13",
-   "priority": "PRI 2",
-   "lat": 35.227769,
-   "lon": -85.219382,
    "units": 1,
    "stacked": false,
    "notable": false
