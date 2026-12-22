@@ -1,46 +1,20 @@
 {
- "updated": "2026-12-22T16:55:43+00:00",
+ "updated": "2026-12-22T17:00:42+00:00",
  "counts": {
   "year": 403046,
   "upstream_day": 438,
-  "day": 631,
+  "day": 639,
   "day_basis": "midnight"
  },
- "raw_rows": 43,
+ "raw_rows": 40,
  "incidents": [
   {
-   "id": "9883607",
-   "sequence": "2026-12-32200",
-   "type": "Auto Broken Down",
-   "status": "Enroute",
-   "status_at": "2026-12-22T16:55:24Z",
-   "created": "2026-12-22T16:55:24Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "DAYTON PIKE / EXIT HIGHWAY 27 OFF RAMP SB",
-   "cross": "",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 12",
-   "priority": "PRI 4",
-   "lat": 35.306478,
-   "lon": -85.145647,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9883605",
-   "sequence": "2026-12-32199",
-   "type": "Private Property Tow",
+   "id": "9883620",
+   "sequence": "2026-12-32208",
+   "type": "Deceptive Practice",
    "status": "Queued",
-   "status_at": "2026-12-22T16:55:05Z",
-   "created": "2026-12-22T16:55:05Z",
+   "status_at": "2026-12-22T17:00:04Z",
+   "created": "2026-12-22T16:59:40Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -49,13 +23,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1201 BOYNTON DR",
-   "cross": "GATEWAY AVE/GROVE ST",
+   "address": "1718 JACKSON ST",
+   "cross": "N HICKORY ST/N HAWTHORNE ST",
    "city": "CHATTANOOGA",
-   "zone": "A6",
-   "priority": "PRI 9",
-   "lat": 35.045229,
-   "lon": -85.32022,
+   "zone": "B4",
+   "priority": "PRI 4",
+   "lat": 35.045046,
+   "lon": -85.271771,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9883615",
+   "sequence": "2026-12-32207",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-22T16:59:29Z",
+   "created": "2026-12-22T16:58:20Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6112 SHALLOWFORD RD",
+   "cross": "OLAN MILLS DR/NOAH REID RD",
+   "city": "CHATTANOOGA",
+   "zone": "C6",
+   "priority": "PRI 3",
+   "lat": 35.052013,
+   "lon": -85.182238,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -65,7 +65,7 @@
    "sequence": "2026-12-32196",
    "type": "EMS CALL",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-22T16:59:34Z",
    "created": "2026-12-22T16:50:22Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -90,8 +90,8 @@
    "id": "9883601",
    "sequence": "2026-12-32197",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-22T16:58:47Z",
    "created": "2026-12-22T16:50:22Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -246,8 +246,8 @@
    "id": "9883589",
    "sequence": "2026-12-32186",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-22T16:59:21Z",
    "created": "2026-12-22T16:45:18Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -350,8 +350,8 @@
    "id": "9883579",
    "sequence": "2026-12-32178",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-22T16:58:06Z",
    "created": "2026-12-22T16:43:01Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -506,8 +506,8 @@
    "id": "9883566",
    "sequence": "2026-12-32167",
    "type": "Property",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-22T16:58:01Z",
    "created": "2026-12-22T16:38:09Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -524,32 +524,6 @@
    "priority": "PRI 4",
    "lat": 35.045138,
    "lon": -85.239942,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9883547",
-   "sequence": "2026-12-32166",
-   "type": "Well Being Check",
-   "status": "On Scene",
-   "status_at": "2026-12-22T16:46:40Z",
-   "created": "2026-12-22T16:31:42Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9260 LAWFORD WAY",
-   "cross": "OOLTEWAH GEORGETOWN RD/OOLTEWAH GEORGETOWN RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 3 A",
-   "priority": "PRI 3",
-   "lat": 35.087226,
-   "lon": -85.059414,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -610,8 +584,8 @@
    "id": "9883534",
    "sequence": "2026-12-32146",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-22T16:52:06Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-22T16:57:48Z",
    "created": "2026-12-22T16:22:34Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -631,32 +605,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9883525",
-   "sequence": "2026-12-32141",
-   "type": "Residential Fire",
-   "status": "Queued",
-   "status_at": "2026-12-22T16:40:58Z",
-   "created": "2026-12-22T16:19:50Z",
-   "jurisdiction": "Signal Mountain PD",
-   "agencies": [
-    "Signal Mountain PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "451 TIMBERLINKS DR",
-   "cross": "BEE BRANCH BLVD/SHORT CREEK RD",
-   "city": "SIGNAL MOUNTAIN",
-   "zone": "SIGNAL MOUNTAIN 1",
-   "priority": "PRI 2",
-   "lat": 35.135081,
-   "lon": -85.352129,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9883509",
@@ -810,32 +758,6 @@
    "priority": "",
    "lat": 35.017273,
    "lon": -85.326743,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9883463",
-   "sequence": "2026-12-32093",
-   "type": "Residential Fire",
-   "status": "On Scene",
-   "status_at": "2026-12-22T16:00:23Z",
-   "created": "2026-12-22T15:48:38Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "8215 MILL RACE DR",
-   "cross": "MITCHELL MILL RD/WOODBRIDGE DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 4 HC F",
-   "priority": "PRI 1",
-   "lat": 35.094063,
-   "lon": -85.074299,
    "units": 1,
    "stacked": false,
    "notable": true
