@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-22T17:20:46+00:00",
+ "updated": "2026-12-22T17:25:58+00:00",
  "counts": {
-  "year": 403066,
-  "upstream_day": 458,
-  "day": 674,
+  "year": 403082,
+  "upstream_day": 474,
+  "day": 676,
   "day_basis": "midnight"
  },
- "raw_rows": 38,
+ "raw_rows": 37,
  "incidents": [
+  {
+   "id": "9883671",
+   "sequence": "2026-12-32245",
+   "type": "Backup EMS Unit",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-22T17:21:55Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4813 BRIGHTON LN",
+   "cross": "No Cross Street/WATERFORD DR",
+   "city": "CHATTANOOGA",
+   "zone": "A3 A",
+   "priority": "PRI 2",
+   "lat": 35.132899,
+   "lon": -85.265076,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9883667",
    "sequence": "2026-12-32243",
@@ -30,32 +56,6 @@
    "priority": "PRI 3",
    "lat": 35.02994,
    "lon": -85.15567,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9883664",
-   "sequence": "2026-12-32238",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-22T17:16:37Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6653 PALMS CT",
-   "cross": "GREENWAY DR/N CONCORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "2101",
-   "priority": "PRI 1",
-   "lat": 35.022397,
-   "lon": -85.173573,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +90,8 @@
    "id": "9883662",
    "sequence": "2026-12-32236",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-22T17:21:08Z",
    "created": "2026-12-22T17:16:25Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -116,8 +116,8 @@
    "id": "9883657",
    "sequence": "2026-12-32232",
    "type": "Odor Investigation",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-22T17:24:05Z",
    "created": "2026-12-22T17:14:53Z",
    "jurisdiction": "Lookout Mountain FD",
    "agencies": [
@@ -376,8 +376,8 @@
    "id": "9883613",
    "sequence": "2026-12-32203",
    "type": "Miscellaneous Complaint",
-   "status": "Stacked",
-   "status_at": "2026-12-22T16:57:40Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-22T16:57:35Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -395,7 +395,7 @@
    "lat": 35.05453,
    "lon": -85.258074,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -524,32 +524,6 @@
    "priority": "PRI 1",
    "lat": 35.132899,
    "lon": -85.265076,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9883582",
-   "sequence": "2026-12-32180",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-22T16:43:47Z",
-   "created": "2026-12-22T16:43:47Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4586 FORSYTHIA WAY",
-   "cross": "ILENE CT/SWINYAR DR",
-   "city": "COLLEGEDALE",
-   "zone": "TRI-COMM FD 1-4 CO B",
-   "priority": "PRI 1",
-   "lat": 35.055393,
-   "lon": -85.073061,
    "units": 1,
    "stacked": false,
    "notable": false
