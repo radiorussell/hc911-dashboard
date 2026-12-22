@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-22T01:30:43+00:00",
+ "updated": "2026-12-22T01:35:41+00:00",
  "counts": {
-  "year": 402460,
+  "year": 402472,
   "upstream_day": 0,
-  "day": 1365,
+  "day": 1370,
   "day_basis": "midnight"
  },
- "raw_rows": 23,
+ "raw_rows": 20,
  "incidents": [
+  {
+   "id": "9882511",
+   "sequence": "2026-12-31409",
+   "type": "Fire Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-22T01:35:28Z",
+   "created": "2026-12-22T01:34:56Z",
+   "jurisdiction": "Dallas Bay VFD",
+   "agencies": [
+    "Dallas Bay VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1019 OLDE MILL LN",
+   "cross": "No Cross Street/LOWER MILL RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "DALLAS BAY FD 1",
+   "priority": "PRI 3",
+   "lat": 35.167515,
+   "lon": -85.227353,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9882508",
+   "sequence": "2026-12-31407",
+   "type": "Domestic Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-22T01:32:31Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2102 RAWLINGS ST",
+   "cross": "N WILLOW ST/DODSON AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B3",
+   "priority": "PRI 2",
+   "lat": 35.046244,
+   "lon": -85.265596,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9882503",
    "sequence": "2026-12-31404",
    "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-22T01:32:26Z",
    "created": "2026-12-22T01:27:43Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -139,38 +191,12 @@
    "notable": false
   },
   {
-   "id": "9882493",
-   "sequence": "2026-12-31395",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-22T01:21:02Z",
-   "created": "2026-12-22T01:21:02Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7414 GOODWIN RD",
-   "cross": "GUNBARREL RD/ADDI LN",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 3",
-   "lat": 35.028942,
-   "lon": -85.15348,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9882494",
-   "sequence": "2026-12-31396",
+   "id": "9882488",
+   "sequence": "2026-12-31391",
    "type": "EMS CALL",
    "status": "On Scene",
-   "status_at": "2026-12-22T01:29:40Z",
-   "created": "2026-12-22T01:21:02Z",
+   "status_at": "2026-12-22T01:25:35Z",
+   "created": "2026-12-22T01:19:38Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
     "Chattanooga FD"
@@ -179,13 +205,13 @@
    "agency_types": [
     "Fire"
    ],
-   "address": "7414 GOODWIN RD",
-   "cross": "GUNBARREL RD/ADDI LN",
+   "address": "5707 ALABAMA AVE",
+   "cross": "W 57TH ST/No Cross Street",
    "city": "CHATTANOOGA",
-   "zone": "2101",
+   "zone": "1402",
    "priority": "PRI 1",
-   "lat": 35.028942,
-   "lon": -85.15348,
+   "lat": 34.985086,
+   "lon": -85.334005,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -217,37 +243,11 @@
    "notable": false
   },
   {
-   "id": "9882488",
-   "sequence": "2026-12-31391",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-22T01:25:35Z",
-   "created": "2026-12-22T01:19:38Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5707 ALABAMA AVE",
-   "cross": "W 57TH ST/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "1402",
-   "priority": "PRI 1",
-   "lat": 34.985086,
-   "lon": -85.334005,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9882486",
    "sequence": "2026-12-31389",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-22T01:33:52Z",
    "created": "2026-12-22T01:18:54Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -264,58 +264,6 @@
    "priority": "PRI 1",
    "lat": 34.985086,
    "lon": -85.334005,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9882481",
-   "sequence": "2026-12-31386",
-   "type": "Police Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-22T01:24:00Z",
-   "created": "2026-12-22T01:15:23Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4214 RINGGOLD RD",
-   "cross": "MARLBORO AVE/TOMBRAS AVE",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
-   "lat": 34.996637,
-   "lon": -85.242414,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9882470",
-   "sequence": "2026-12-31375",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": "2026-12-22T01:20:44Z",
-   "created": "2026-12-22T01:01:08Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4706 RANGER LN",
-   "cross": "No Cross Street/WINNIESPAN RD",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 4",
-   "lat": 35.084601,
-   "lon": -85.170281,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -472,32 +420,6 @@
    "priority": "PRI 1",
    "lat": 35.016987,
    "lon": -85.162166,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9882348",
-   "sequence": "2026-12-31288",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-22T00:34:20Z",
-   "created": "2026-12-21T23:46:50Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "8264 ELLIE PLAZA PL",
-   "cross": "No Cross Street/HIXSON PIKE",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 12 HC C",
-   "priority": "PRI 1",
-   "lat": 35.189898,
-   "lon": -85.169178,
    "units": 1,
    "stacked": false,
    "notable": false
