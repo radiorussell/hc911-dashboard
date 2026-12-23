@@ -1,19 +1,97 @@
 {
- "updated": "2026-12-23T22:10:42+00:00",
+ "updated": "2026-12-23T22:15:40+00:00",
  "counts": {
   "year": 404469,
   "upstream_day": 739,
-  "day": 995,
+  "day": 1000,
   "day_basis": "midnight"
  },
- "raw_rows": 44,
+ "raw_rows": 41,
  "incidents": [
+  {
+   "id": "9886235",
+   "sequence": "2026-12-34055",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-23T22:15:23Z",
+   "created": "2026-12-23T22:15:12Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2100 DODSON AVE",
+   "cross": "INFANTRY RD/CHEEK ST",
+   "city": "CHATTANOOGA",
+   "zone": "B2",
+   "priority": "PRI 3",
+   "lat": 35.060981,
+   "lon": -85.255974,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9886234",
+   "sequence": "2026-12-34056",
+   "type": "Theft From a Vehicle",
+   "status": "Queued",
+   "status_at": "2026-12-23T22:15:23Z",
+   "created": "2026-12-23T22:15:04Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3814 ROSSVILLE BLVD",
+   "cross": "E 38TH ST/E 39TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "B9",
+   "priority": "PRI 4",
+   "lat": 34.999171,
+   "lon": -85.291309,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9886227",
+   "sequence": "2026-12-34054",
+   "type": "Deceptive Practice",
+   "status": "Queued",
+   "status_at": "2026-12-23T22:14:29Z",
+   "created": "2026-12-23T22:13:44Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2841 KIRKMAN RD",
+   "cross": "ARBOR LEAF LN/ROBINROOST TRL",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 4",
+   "lat": 35.06159,
+   "lon": -85.145385,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9886222",
    "sequence": "2026-12-34051",
    "type": "Harrassing Threats",
-   "status": "Queued",
-   "status_at": "2026-12-23T22:10:10Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-23T22:10:10Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -64,7 +142,7 @@
    "id": "9886216",
    "sequence": "2026-12-34047",
    "type": "Well Being Check",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-23T22:07:02Z",
    "created": "2026-12-23T22:05:47Z",
    "jurisdiction": "Chattanooga PD",
@@ -83,7 +161,7 @@
    "lat": 35.062227,
    "lon": -85.125807,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -246,8 +324,8 @@
    "id": "9886188",
    "sequence": "2026-12-34028",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T22:12:32Z",
    "created": "2026-12-23T21:52:39Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -377,7 +455,7 @@
    "sequence": "2026-12-34016",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-23T22:15:19Z",
    "created": "2026-12-23T21:44:26Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -498,32 +576,6 @@
    "priority": "PRI 3",
    "lat": 35.019812,
    "lon": -85.176925,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9886154",
-   "sequence": "2026-12-34009",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-23T22:00:29Z",
-   "created": "2026-12-23T21:41:02Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "IGOU GAP RD / JENKINS RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 3",
-   "lat": 35.020936,
-   "lon": -85.141252,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -763,32 +815,6 @@
    "notable": false
   },
   {
-   "id": "9886110",
-   "sequence": "2026-12-33972",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": "2026-12-23T21:41:56Z",
-   "created": "2026-12-23T21:21:29Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5380 HIGHWAY 153",
-   "cross": "EXIT HIXSON PIKE S OFF RAMP SB/NORTHPOINT BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 4",
-   "lat": 35.136057,
-   "lon": -85.24458,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9886105",
    "sequence": "2026-12-33969",
    "type": " Confined Space Entry",
@@ -867,58 +893,6 @@
    "notable": false
   },
   {
-   "id": "9886005",
-   "sequence": "2026-12-33903",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-23T21:23:21Z",
-   "created": "2026-12-23T20:25:28Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2626 WALKER RD",
-   "cross": "STANDIFER GAP RD/TYNER RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.056528,
-   "lon": -85.13274,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9885973",
-   "sequence": "2026-12-33874",
-   "type": "Auto Theft",
-   "status": "Stacked",
-   "status_at": "2026-12-23T20:09:43Z",
-   "created": "2026-12-23T20:09:18Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1808 E 27TH ST",
-   "cross": "S HAWTHORNE ST/S ORCHARD KNOB AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B7A",
-   "priority": "PRI 4",
-   "lat": 35.013755,
-   "lon": -85.287632,
-   "units": 1,
-   "stacked": true,
-   "notable": false
-  },
-  {
    "id": "9885948",
    "sequence": "2026-12-33859",
    "type": "Harassment",
@@ -966,58 +940,6 @@
    "priority": "PRI 4",
    "lat": 34.995851,
    "lon": -85.239328,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9885843",
-   "sequence": "2026-12-33791",
-   "type": "Disorder Weapon Involve",
-   "status": "Enroute",
-   "status_at": "2026-12-23T19:22:11Z",
-   "created": "2026-12-23T19:11:23Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8651 FREELING VARNER RD",
-   "cross": "SEQUOYAH TER/CAMP COLUMBUS RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 5 B",
-   "priority": "PRI 1",
-   "lat": 35.198307,
-   "lon": -85.156992,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9885827",
-   "sequence": "2026-12-33772",
-   "type": "Pursuit On Foot",
-   "status": "Enroute",
-   "status_at": "2026-12-23T19:02:35Z",
-   "created": "2026-12-23T19:02:35Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1695 FINEOUT DR",
-   "cross": "EICKHOFF LN/LILLARD RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 6",
-   "priority": "PRI 1",
-   "lat": 35.326804,
-   "lon": -85.087805,
    "units": 1,
    "stacked": false,
    "notable": false
