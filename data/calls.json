@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-23T20:05:42+00:00",
+ "updated": "2026-12-23T20:10:41+00:00",
  "counts": {
-  "year": 404321,
-  "upstream_day": 591,
-  "day": 813,
+  "year": 404334,
+  "upstream_day": 604,
+  "day": 819,
   "day_basis": "midnight"
  },
- "raw_rows": 43,
+ "raw_rows": 37,
  "incidents": [
   {
-   "id": "9885962",
-   "sequence": "2026-12-33869",
-   "type": "Unknown 911",
+   "id": "9885975",
+   "sequence": "2026-12-33875",
+   "type": "MVC No Injuries",
    "status": "Queued",
-   "status_at": "2026-12-23T20:04:40Z",
-   "created": "2026-12-23T20:04:37Z",
+   "status_at": "2026-12-23T20:10:27Z",
+   "created": "2026-12-23T20:09:51Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
     "East Ridge PD"
@@ -23,24 +23,24 @@
    "agency_types": [
     "Law"
    ],
-   "address": "490 CAMP JORDAN PKWY",
-   "cross": "CAMP JORDAN RD/BASS PRO DR",
+   "address": "3940 RINGGOLD RD",
+   "cross": "WELDON DR/JOHN ROSS RD",
    "city": "EAST RIDGE",
-   "zone": "ERPD EAST",
+   "zone": "ERPD WEST",
    "priority": "PRI 3",
-   "lat": 34.994951,
-   "lon": -85.203458,
+   "lat": 34.997273,
+   "lon": -85.251372,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9885960",
-   "sequence": "2026-12-33868",
-   "type": "Vehicle Fire",
+   "id": "9885973",
+   "sequence": "2026-12-33874",
+   "type": "Auto Theft",
    "status": "Queued",
-   "status_at": "2026-12-23T20:04:21Z",
-   "created": "2026-12-23T20:04:21Z",
+   "status_at": "2026-12-23T20:09:43Z",
+   "created": "2026-12-23T20:09:18Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -49,16 +49,42 @@
    "agency_types": [
     "Law"
    ],
-   "address": "5401 HIGHWAY 153",
-   "cross": "HWY 153 SB @ HIXSON PK SB - OFF RAMP/NORTHPOINT BLVD",
+   "address": "1808 E 27TH ST",
+   "cross": "S HAWTHORNE ST/S ORCHARD KNOB AVE",
    "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 2",
-   "lat": 35.13688,
-   "lon": -85.248225,
+   "zone": "B7A",
+   "priority": "PRI 4",
+   "lat": 35.013755,
+   "lon": -85.287632,
    "units": 1,
    "stacked": false,
-   "notable": true
+   "notable": false
+  },
+  {
+   "id": "9885965",
+   "sequence": "2026-12-33873",
+   "type": "Police Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-23T20:05:31Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3550 CUMMINGS HWY",
+   "cross": "HEMLOCK CIR/STARVIEW LN",
+   "city": "CHATTANOOGA",
+   "zone": "A13 A",
+   "priority": "PRI 3",
+   "lat": 35.015591,
+   "lon": -85.376588,
+   "units": 1,
+   "stacked": false,
+   "notable": false
   },
   {
    "id": "9885959",
@@ -90,8 +116,8 @@
    "id": "9885954",
    "sequence": "2026-12-33865",
    "type": "Vehicle Fire",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T20:09:01Z",
    "created": "2026-12-23T20:04:08Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -108,32 +134,6 @@
    "priority": "PRI 1",
    "lat": 35.137652,
    "lon": -85.245876,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9885956",
-   "sequence": "2026-12-33867",
-   "type": "Vehicle Fire",
-   "status": "Queued",
-   "status_at": "2026-12-23T20:04:21Z",
-   "created": "2026-12-23T20:03:54Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5401 HIGHWAY 153",
-   "cross": "HWY 153 SB @ HIXSON PK SB - OFF RAMP/NORTHPOINT BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "1903",
-   "priority": "PRI 1",
-   "lat": 35.13688,
-   "lon": -85.248225,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -165,32 +165,6 @@
    "notable": false
   },
   {
-   "id": "9885950",
-   "sequence": "2026-12-33861",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-23T20:02:23Z",
-   "created": "2026-12-23T20:02:19Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2000 E 23RD ST",
-   "cross": "S ORCHARD KNOB AVE/S WILLOW ST",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 3",
-   "lat": 35.01856,
-   "lon": -85.28253,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9885948",
    "sequence": "2026-12-33859",
    "type": "Harassment",
@@ -212,32 +186,6 @@
    "priority": "PRI 4",
    "lat": 35.024664,
    "lon": -85.181215,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9885946",
-   "sequence": "2026-12-33858",
-   "type": "Disorder Weapon Involve",
-   "status": "Enroute",
-   "status_at": "2026-12-23T20:02:37Z",
-   "created": "2026-12-23T19:58:37Z",
-   "jurisdiction": "Red Bank PD",
-   "agencies": [
-    "Red Bank PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "ASHLAND TER / DAYTON BLVD",
-   "cross": "",
-   "city": "RED BANK",
-   "zone": "RED BANK 1",
-   "priority": "PRI 1",
-   "lat": 35.121586,
-   "lon": -85.287906,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -376,8 +324,8 @@
    "id": "9885931",
    "sequence": "2026-12-33845",
    "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-23T20:00:39Z",
+   "status": "Transporting",
+   "status_at": "2026-12-23T20:09:38Z",
    "created": "2026-12-23T19:52:48Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -391,32 +339,6 @@
    "cross": "MCCALLIE AVE/DUNCAN AVE",
    "city": "CHATTANOOGA",
    "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.038928,
-   "lon": -85.282858,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9885932",
-   "sequence": "2026-12-33846",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-23T19:58:34Z",
-   "created": "2026-12-23T19:52:48Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "300 - 399 S HOLTZCLAW AVE",
-   "cross": "MCCALLIE AVE/DUNCAN AVE",
-   "city": "CHATTANOOGA",
-   "zone": "501",
    "priority": "PRI 1",
    "lat": 35.038928,
    "lon": -85.282858,
@@ -454,8 +376,8 @@
    "id": "9885919",
    "sequence": "2026-12-33838",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-23T19:58:03Z",
+   "status": "Transporting",
+   "status_at": "2026-12-23T20:10:28Z",
    "created": "2026-12-23T19:51:27Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -472,32 +394,6 @@
    "priority": "PRI 1",
    "lat": 35.040477,
    "lon": -85.299892,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9885920",
-   "sequence": "2026-12-33841",
-   "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-23T19:51:27Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7218 SHALLOWFORD RD",
-   "cross": "EXIT 5 ON RAMP NB/NAPIER DR",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 3",
-   "lat": 35.042063,
-   "lon": -85.154707,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -711,32 +607,6 @@
    "notable": false
   },
   {
-   "id": "9885882",
-   "sequence": "2026-12-33813",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-23T19:52:31Z",
-   "created": "2026-12-23T19:30:45Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "11600 HIGHWAY 111 SB",
-   "cross": "EXIT BACK VALLEY RD OFF RAMP SB/EXIT JONES GAP RD ON RAMP SB",
-   "city": "SODDY DAISY",
-   "zone": "MEDIC 02 SD B",
-   "priority": "PRI 1",
-   "lat": 35.304783,
-   "lon": -85.163128,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9885883",
    "sequence": "2026-12-33814",
    "type": "MVC Injuries",
@@ -862,32 +732,6 @@
    "priority": "PRI 1",
    "lat": 35.198307,
    "lon": -85.156992,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9885833",
-   "sequence": "2026-12-33780",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-23T19:21:45Z",
-   "created": "2026-12-23T19:05:00Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5440 HIGHWAY 153",
-   "cross": "NORTHPOINT BLVD/HELENA DR",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 3",
-   "lat": 35.138778,
-   "lon": -85.247194,
    "units": 1,
    "stacked": false,
    "notable": false
