@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-23T15:15:42+00:00",
+ "updated": "2026-12-23T15:20:41+00:00",
  "counts": {
-  "year": 404007,
-  "upstream_day": 278,
-  "day": 391,
+  "year": 404015,
+  "upstream_day": 286,
+  "day": 396,
   "day_basis": "midnight"
  },
- "raw_rows": 33,
+ "raw_rows": 32,
  "incidents": [
+  {
+   "id": "9885365",
+   "sequence": "2026-12-33452",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-23T15:20:32Z",
+   "created": "2026-12-23T15:19:48Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2111 GUNBARREL RD",
+   "cross": "GOODWIN RD/LANDRESS DR",
+   "city": "CHATTANOOGA",
+   "zone": "C7",
+   "priority": "PRI 3",
+   "lat": 35.032843,
+   "lon": -85.154691,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9885358",
    "sequence": "2026-12-33446",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-23T15:14:39Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-23T15:14:39Z",
    "jurisdiction": "Signal Mountain PD",
    "agencies": [
@@ -78,7 +104,7 @@
    "address": "923 ENDICOTT ST",
    "cross": "FEDERAL ST/SUMMER ST",
    "city": "CHATTANOOGA",
-   "zone": "A4 A",
+   "zone": "",
    "priority": "PRI 4",
    "lat": 35.072544,
    "lon": -85.295328,
@@ -90,8 +116,8 @@
    "id": "9885354",
    "sequence": "2026-12-33443",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T15:20:21Z",
    "created": "2026-12-23T15:12:47Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -165,37 +191,11 @@
    "notable": false
   },
   {
-   "id": "9885349",
-   "sequence": "2026-12-33440",
-   "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-23T15:08:52Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3654 CHATEAU LN",
-   "cross": "S GERMANTOWN RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 3",
-   "lat": 35.022386,
-   "lon": -85.246216,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9885345",
    "sequence": "2026-12-33438",
    "type": "Burglary",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T15:18:25Z",
    "created": "2026-12-23T15:05:34Z",
    "jurisdiction": "Red Bank PD",
    "agencies": [
@@ -269,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9885341",
-   "sequence": "2026-12-33433",
-   "type": "Street Status",
-   "status": "Queued",
-   "status_at": "2026-12-23T15:01:43Z",
-   "created": "2026-12-23T15:01:43Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "BELVOIR AVE / CEMETERY RD",
-   "cross": "",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 1",
-   "priority": "PRI 9",
-   "lat": 35.000988,
-   "lon": -85.246877,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9885342",
    "sequence": "2026-12-33434",
    "type": "Street Status",
@@ -313,6 +287,32 @@
    "cross": "",
    "city": "EAST RIDGE",
    "zone": "MEDIC 16 ER",
+   "priority": "PRI 9",
+   "lat": 35.000988,
+   "lon": -85.246877,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9885341",
+   "sequence": "2026-12-33433",
+   "type": "Street Status",
+   "status": "Queued",
+   "status_at": "2026-12-23T15:01:43Z",
+   "created": "2026-12-23T15:01:43Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "BELVOIR AVE / CEMETERY RD",
+   "cross": "",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 1",
    "priority": "PRI 9",
    "lat": 35.000988,
    "lon": -85.246877,
@@ -350,8 +350,8 @@
    "id": "9885336",
    "sequence": "2026-12-33435",
    "type": "Alarm Distress",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T15:19:24Z",
    "created": "2026-12-23T15:00:04Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -480,8 +480,8 @@
    "id": "9885315",
    "sequence": "2026-12-33414",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-23T14:56:11Z",
+   "status": "Transporting",
+   "status_at": "2026-12-23T15:17:24Z",
    "created": "2026-12-23T14:46:38Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -524,32 +524,6 @@
    "priority": "PRI 4",
    "lat": 34.9935,
    "lon": -85.251218,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9885284",
-   "sequence": "2026-12-33405",
-   "type": "Miscellaneous Complaint",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-23T14:36:05Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "12112 MARE CT",
-   "cross": "EQUESTRIAN DR/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 6",
-   "priority": "PRI 4",
-   "lat": 35.300015,
-   "lon": -85.115774,
    "units": 1,
    "stacked": false,
    "notable": false
