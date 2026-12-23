@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-23T11:10:43+00:00",
+ "updated": "2026-12-23T11:15:40+00:00",
  "counts": {
   "year": 403842,
   "upstream_day": 113,
-  "day": 185,
+  "day": 189,
   "day_basis": "midnight"
  },
  "raw_rows": 10,
  "incidents": [
   {
-   "id": "9885058",
-   "sequence": "2026-12-33241",
-   "type": "Unknown 911",
+   "id": "9885061",
+   "sequence": "2026-12-33244",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-23T11:09:42Z",
-   "created": "2026-12-23T11:09:34Z",
+   "status_at": "2026-12-23T11:13:41Z",
+   "created": "2026-12-23T11:13:41Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,65 @@
    "agency_types": [
     "Law"
    ],
-   "address": "959 BOYNTON DR",
-   "cross": "W MARTIN LUTHER KING BLVD/GATEWAY AVE",
+   "address": "3606 HIGHLAND TERRACE DR",
+   "cross": "ASHLAND TER/CHUMLEY LN",
    "city": "CHATTANOOGA",
-   "zone": "A6",
+   "zone": "A3 A",
    "priority": "PRI 3",
-   "lat": 35.046528,
-   "lon": -85.320609,
+   "lat": 35.115326,
+   "lon": -85.27332,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9885062",
+   "sequence": "2026-12-33245",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-23T11:13:41Z",
+   "created": "2026-12-23T11:13:41Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "3606 HIGHLAND TERRACE DR",
+   "cross": "ASHLAND TER/CHUMLEY LN",
+   "city": "CHATTANOOGA",
+   "zone": "1602 A",
+   "priority": "PRI 1",
+   "lat": 35.115326,
+   "lon": -85.27332,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9885060",
+   "sequence": "2026-12-33243",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-23T11:13:05Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "3606 HIGHLAND TERRACE DR",
+   "cross": "ASHLAND TER/CHUMLEY LN",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 04 CH A",
+   "priority": "PRI 1",
+   "lat": 35.115326,
+   "lon": -85.27332,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +116,8 @@
    "id": "9885049",
    "sequence": "2026-12-33235",
    "type": "Miscellaneous Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-23T10:59:50Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-23T10:58:59Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -87,63 +139,11 @@
    "notable": false
   },
   {
-   "id": "9885043",
-   "sequence": "2026-12-33230",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-23T10:54:33Z",
-   "created": "2026-12-23T10:54:33Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "45 SCRUGGS ST",
-   "cross": "JACKSON AVE/LINCOLN PARK LN",
-   "city": "CHATTANOOGA",
-   "zone": "204",
-   "priority": "PRI 2",
-   "lat": 35.048885,
-   "lon": -85.284028,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9885041",
-   "sequence": "2026-12-33229",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-23T11:03:22Z",
-   "created": "2026-12-23T10:53:42Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "45 SCRUGGS ST",
-   "cross": "JACKSON AVE/LINCOLN PARK LN",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 14 CH",
-   "priority": "PRI 1",
-   "lat": 35.048885,
-   "lon": -85.284028,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9885025",
    "sequence": "2026-12-33218",
    "type": "Check For A Hazard",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-23T11:11:34Z",
    "created": "2026-12-23T10:49:36Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
