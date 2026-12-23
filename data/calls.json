@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-23T00:20:42+00:00",
+ "updated": "2026-12-23T00:25:41+00:00",
  "counts": {
   "year": 403535,
   "upstream_day": 0,
-  "day": 1250,
+  "day": 1252,
   "day_basis": "midnight"
  },
- "raw_rows": 34,
+ "raw_rows": 29,
  "incidents": [
+  {
+   "id": "9884476",
+   "sequence": "2026-12-32821",
+   "type": "Deceptive Practice",
+   "status": "Queued",
+   "status_at": "2026-12-23T00:22:07Z",
+   "created": "2026-12-23T00:22:07Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2020 GUNBARREL RD",
+   "cross": "GOODWIN RD/LANDRESS DR",
+   "city": "CHATTANOOGA",
+   "zone": "C7",
+   "priority": "PRI 4",
+   "lat": 35.030081,
+   "lon": -85.153146,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9884475",
    "sequence": "2026-12-32819",
@@ -38,8 +64,8 @@
    "id": "9884473",
    "sequence": "2026-12-32818",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-23T00:20:19Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-23T00:19:16Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -116,8 +142,8 @@
    "id": "9884459",
    "sequence": "2026-12-32809",
    "type": "Miscellaneous Complaint",
-   "status": "Stacked",
-   "status_at": "2026-12-23T00:10:22Z",
+   "status": "Enroute",
+   "status_at": "2026-12-23T00:21:05Z",
    "created": "2026-12-23T00:08:23Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -135,7 +161,7 @@
    "lat": 35.317246,
    "lon": -85.137058,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -246,8 +272,8 @@
    "id": "9884444",
    "sequence": "2026-12-32798",
    "type": "MVC Delayed",
-   "status": "Queued",
-   "status_at": "2026-12-22T23:58:33Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-22T23:58:33Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -321,84 +347,6 @@
    "notable": false
   },
   {
-   "id": "9884432",
-   "sequence": "2026-12-32787",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-23T00:01:04Z",
-   "created": "2026-12-22T23:49:48Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5918 HIXSON PIKE",
-   "cross": "VALLEYBROOK CIR/CASSANDRA SMITH RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.149115,
-   "lon": -85.207144,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9884426",
-   "sequence": "2026-12-32782",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-22T23:44:19Z",
-   "created": "2026-12-22T23:44:19Z",
-   "jurisdiction": "Red Bank PD",
-   "agencies": [
-    "Red Bank PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3525 KNOLLWOOD HILL DR",
-   "cross": "E EUCLID AVE/SEMI CIRCLE DR",
-   "city": "RED BANK",
-   "zone": "RED BANK 1",
-   "priority": "PRI 3",
-   "lat": 35.110202,
-   "lon": -85.288735,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9884427",
-   "sequence": "2026-12-32783",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-22T23:44:19Z",
-   "created": "2026-12-22T23:44:19Z",
-   "jurisdiction": "Red Bank FD",
-   "agencies": [
-    "Red Bank FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3525 KNOLLWOOD HILL DR",
-   "cross": "E EUCLID AVE/SEMI CIRCLE DR",
-   "city": "RED BANK",
-   "zone": "RED BANK FD 1",
-   "priority": "PRI 1",
-   "lat": 35.110202,
-   "lon": -85.288735,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9884425",
    "sequence": "2026-12-32781",
    "type": "EMS CALL",
@@ -420,32 +368,6 @@
    "priority": "PRI 1",
    "lat": 35.110202,
    "lon": -85.288735,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9884421",
-   "sequence": "2026-12-32777",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-23T00:03:47Z",
-   "created": "2026-12-22T23:40:32Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8307 OLD LEE HWY",
-   "cross": "WOODARD FAMILY PL/ROSE GLEN CT",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.073781,
-   "lon": -85.093092,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -477,32 +399,6 @@
    "notable": false
   },
   {
-   "id": "9884399",
-   "sequence": "2026-12-32757",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-22T23:43:45Z",
-   "created": "2026-12-22T23:20:31Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "604 TUNNEL BLVD",
-   "cross": "MAY ST/SHALLOWFORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.036883,
-   "lon": -85.240393,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9884397",
    "sequence": "2026-12-32756",
    "type": "Auto Broken Down",
@@ -524,32 +420,6 @@
    "priority": "PRI 4",
    "lat": 35.178079,
    "lon": -85.236589,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9884390",
-   "sequence": "2026-12-32748",
-   "type": "EMS Standby With FD",
-   "status": "On Scene",
-   "status_at": "2026-12-22T23:18:20Z",
-   "created": "2026-12-22T23:12:25Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2704 N ORCHARD KNOB AVE",
-   "cross": "FAIRLEIGH ST/BACHMAN ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 14 CH",
-   "priority": "PRI 1",
-   "lat": 35.070254,
-   "lon": -85.255873,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -636,8 +506,8 @@
    "id": "9884343",
    "sequence": "2026-12-32716",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-22T23:51:46Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-23T00:21:00Z",
    "created": "2026-12-22T22:52:25Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
