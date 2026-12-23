@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-23T03:00:41+00:00",
+ "updated": "2026-12-23T03:06:01+00:00",
  "counts": {
   "year": 403644,
   "upstream_day": 0,
-  "day": 1393,
+  "day": 1397,
   "day_basis": "midnight"
  },
- "raw_rows": 21,
+ "raw_rows": 23,
  "incidents": [
+  {
+   "id": "9884663",
+   "sequence": "2026-12-32965",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-23T03:03:57Z",
+   "created": "2026-12-23T03:03:49Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "766 WILDFLOWER LN",
+   "cross": "WILDFLOWER CIR/OUTLOOK CIR",
+   "city": "CHATTANOOGA",
+   "zone": "A13 A",
+   "priority": "PRI 3",
+   "lat": 35.023426,
+   "lon": -85.398647,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9884662",
+   "sequence": "2026-12-32964",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-23T03:03:24Z",
+   "created": "2026-12-23T03:03:18Z",
+   "jurisdiction": "Red Bank PD",
+   "agencies": [
+    "Red Bank PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3718 LAMAR AVE",
+   "cross": "CRISMAN ST/MORRISON SPRINGS RD",
+   "city": "RED BANK",
+   "zone": "RED BANK 1",
+   "priority": "PRI 3",
+   "lat": 35.119931,
+   "lon": -85.296096,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9884660",
+   "sequence": "2026-12-32966",
+   "type": "Not Endangered",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-23T03:02:42Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6559 FAIRVIEW RD",
+   "cross": "HIDDEN HARBOR RD/ROCK BLUFF RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 4",
+   "priority": "PRI 2",
+   "lat": 35.16216,
+   "lon": -85.184924,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9884658",
    "sequence": "2026-12-32962",
@@ -38,8 +116,8 @@
    "id": "9884653",
    "sequence": "2026-12-32959",
    "type": "Elevator Emergency",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T03:01:01Z",
    "created": "2026-12-23T02:55:42Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -64,8 +142,8 @@
    "id": "9884649",
    "sequence": "2026-12-32955",
    "type": "Auto Theft",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T03:05:56Z",
    "created": "2026-12-23T02:52:09Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -82,32 +160,6 @@
    "priority": "PRI 4",
    "lat": 35.070034,
    "lon": -85.23443,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9884647",
-   "sequence": "2026-12-32954",
-   "type": "Unknown Trouble",
-   "status": "Enroute",
-   "status_at": "2026-12-23T02:57:40Z",
-   "created": "2026-12-23T02:50:37Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4115 CROMWELL RD",
-   "cross": "TURNTABLE RD/PRYOR DR",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 1",
-   "lat": 35.067883,
-   "lon": -85.206125,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -194,8 +246,8 @@
    "id": "9884627",
    "sequence": "2026-12-32940",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-23T02:54:49Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-23T03:01:08Z",
    "created": "2026-12-23T02:35:44Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -350,8 +402,8 @@
    "id": "9884598",
    "sequence": "2026-12-32912",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-23T02:42:52Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-23T03:03:26Z",
    "created": "2026-12-23T02:08:35Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -428,8 +480,8 @@
    "id": "9884185",
    "sequence": "2026-12-32593",
    "type": "Theft",
-   "status": "Queued",
-   "status_at": "2026-12-22T21:27:15Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-22T21:26:56Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -442,7 +494,7 @@
    "address": "6025 E BRAINERD RD",
    "cross": "LEE HWY/OLD BIRDS MILL RD",
    "city": "CHATTANOOGA",
-   "zone": "",
+   "zone": "C4",
    "priority": "PRI 4",
    "lat": 35.017526,
    "lon": -85.204443,
@@ -454,8 +506,8 @@
    "id": "9883978",
    "sequence": "2026-12-32454",
    "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2026-12-22T19:54:28Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-22T19:53:03Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -468,7 +520,7 @@
    "address": "2100 HAMILTON PLACE BLVD",
    "cross": "I-75 SB @ HAMILTON PLACE BLVD - ON RAMP/BAMS DR",
    "city": "CHATTANOOGA",
-   "zone": "",
+   "zone": "C7",
    "priority": "PRI 4",
    "lat": 35.035252,
    "lon": -85.159779,
