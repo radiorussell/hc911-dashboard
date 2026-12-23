@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-23T20:35:41+00:00",
+ "updated": "2026-12-23T20:40:40+00:00",
  "counts": {
-  "year": 404357,
-  "upstream_day": 627,
-  "day": 857,
+  "year": 404368,
+  "upstream_day": 638,
+  "day": 863,
   "day_basis": "midnight"
  },
- "raw_rows": 51,
+ "raw_rows": 47,
  "incidents": [
+  {
+   "id": "9886037",
+   "sequence": "2026-12-33919",
+   "type": "Fire Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-23T20:40:25Z",
+   "created": "2026-12-23T20:40:11Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1421 CLOVERDALE CIR",
+   "cross": "CLEARPOINT DR/CLOVERDALE DR",
+   "city": "CHATTANOOGA",
+   "zone": "1903",
+   "priority": "PRI 3",
+   "lat": 35.129761,
+   "lon": -85.246702,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9886035",
+   "sequence": "2026-12-33918",
+   "type": "Unknown Trouble",
+   "status": "Queued",
+   "status_at": "2026-12-23T20:38:41Z",
+   "created": "2026-12-23T20:37:43Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8783 DAYTON PIKE",
+   "cross": "MIMOSA DR/SHEARER ST",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 13",
+   "priority": "PRI 1",
+   "lat": 35.225587,
+   "lon": -85.21733,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9886024",
    "sequence": "2026-12-33913",
@@ -35,37 +87,11 @@
    "notable": false
   },
   {
-   "id": "9886020",
-   "sequence": "2026-12-33909",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-23T20:28:44Z",
-   "created": "2026-12-23T20:28:44Z",
-   "jurisdiction": "Signal Mountain PD",
-   "agencies": [
-    "Signal Mountain PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "533 ALEXIAN WAY",
-   "cross": "OHIO AVE/SIGNAL POINT RD",
-   "city": "SIGNAL MOUNTAIN",
-   "zone": "SIGNAL MOUNTAIN 1",
-   "priority": "PRI 3",
-   "lat": 35.12374,
-   "lon": -85.365553,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9886021",
    "sequence": "2026-12-33910",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T20:38:19Z",
    "created": "2026-12-23T20:28:44Z",
    "jurisdiction": "Signal Mountain FD",
    "agencies": [
@@ -90,8 +116,8 @@
    "id": "9886017",
    "sequence": "2026-12-33908",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T20:37:39Z",
    "created": "2026-12-23T20:28:05Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -116,8 +142,8 @@
    "id": "9886016",
    "sequence": "2026-12-33906",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T20:39:18Z",
    "created": "2026-12-23T20:27:32Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -217,32 +243,6 @@
    "notable": false
   },
   {
-   "id": "9886007",
-   "sequence": "2026-12-33899",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-23T20:25:45Z",
-   "created": "2026-12-23T20:25:45Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1039 EXECUTIVE DR",
-   "cross": "NORTHGATE MALL DR/NORTHPOINT BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "A2",
-   "priority": "PRI 3",
-   "lat": 35.131402,
-   "lon": -85.234743,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9886008",
    "sequence": "2026-12-33900",
    "type": "EMS CALL",
@@ -269,11 +269,37 @@
    "notable": false
   },
   {
+   "id": "9886007",
+   "sequence": "2026-12-33899",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-23T20:25:45Z",
+   "created": "2026-12-23T20:25:45Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1039 EXECUTIVE DR",
+   "cross": "NORTHGATE MALL DR/NORTHPOINT BLVD",
+   "city": "CHATTANOOGA",
+   "zone": "A2",
+   "priority": "PRI 3",
+   "lat": 35.131402,
+   "lon": -85.234743,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9886005",
    "sequence": "2026-12-33903",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T20:36:12Z",
    "created": "2026-12-23T20:25:28Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -350,8 +376,8 @@
    "id": "9886003",
    "sequence": "2026-12-33896",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T20:35:45Z",
    "created": "2026-12-23T20:25:16Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -428,8 +454,8 @@
    "id": "9885994",
    "sequence": "2026-12-33890",
    "type": "Unknown Trouble",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T20:37:44Z",
    "created": "2026-12-23T20:21:19Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -529,58 +555,6 @@
    "notable": false
   },
   {
-   "id": "9885979",
-   "sequence": "2026-12-33877",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-23T20:24:08Z",
-   "created": "2026-12-23T20:12:19Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "490 GREENWAY VIEW DR",
-   "cross": "SKURLOCK RD/CORNELISON RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "",
-   "lat": 35.008709,
-   "lon": -85.205213,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9885975",
-   "sequence": "2026-12-33875",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-23T20:18:57Z",
-   "created": "2026-12-23T20:09:51Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3940 RINGGOLD RD",
-   "cross": "WELDON DR/JOHN ROSS RD",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 3",
-   "lat": 34.997273,
-   "lon": -85.251372,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9885973",
    "sequence": "2026-12-33874",
    "type": "Auto Theft",
@@ -631,32 +605,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9885959",
-   "sequence": "2026-12-33866",
-   "type": "Vehicle Fire",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-23T20:04:12Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5428 HIGHWAY 153",
-   "cross": "HWY 153 SB @ HIXSON PK SB - OFF RAMP/NORTHPOINT BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 2",
-   "lat": 35.137652,
-   "lon": -85.245876,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9885951",
@@ -766,8 +714,8 @@
    "id": "9885938",
    "sequence": "2026-12-33852",
    "type": "MVC Injuries",
-   "status": "Transporting",
-   "status_at": "2026-12-23T20:12:46Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-23T20:37:03Z",
    "created": "2026-12-23T19:54:32Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -864,58 +812,6 @@
    "lon": -85.299892,
    "units": 1,
    "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9885912",
-   "sequence": "2026-12-33836",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-23T19:51:26Z",
-   "created": "2026-12-23T19:49:35Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "300 - 399 S HOLTZCLAW AVE",
-   "cross": "MCCALLIE AVE/DUNCAN AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 1",
-   "lat": 35.038928,
-   "lon": -85.282858,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9885911",
-   "sequence": "2026-12-33834",
-   "type": "Miscellaneous Complaint",
-   "status": "Stacked",
-   "status_at": "2026-12-23T19:49:08Z",
-   "created": "2026-12-23T19:49:04Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4800 - 4849 HIXSON PIKE",
-   "cross": "WILLIAMS RD/GREENDALE WAY",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 4",
-   "lat": 35.125215,
-   "lon": -85.24753,
-   "units": 1,
-   "stacked": true,
    "notable": false
   },
   {
