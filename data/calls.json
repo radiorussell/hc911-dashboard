@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-23T00:55:44+00:00",
+ "updated": "2026-12-23T01:00:40+00:00",
  "counts": {
-  "year": 403557,
+  "year": 403567,
   "upstream_day": 0,
-  "day": 1284,
+  "day": 1288,
   "day_basis": "midnight"
  },
- "raw_rows": 34,
+ "raw_rows": 30,
  "incidents": [
   {
-   "id": "9884525",
-   "sequence": "2026-12-32853",
-   "type": "CON Transport",
+   "id": "9884532",
+   "sequence": "2026-12-32857",
+   "type": "MVC Unknown Injuries",
    "status": "Queued",
-   "status_at": "2026-12-23T00:53:13Z",
-   "created": "2026-12-23T00:53:03Z",
+   "status_at": "2026-12-23T01:00:39Z",
+   "created": "2026-12-23T01:00:32Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "975 E 3RD ST",
-   "cross": "HAMPTON ST/WIEHL ST",
+   "address": "480 GREENWAY VIEW DR",
+   "cross": "MARLIN RD/SKURLOCK RD",
    "city": "CHATTANOOGA",
-   "zone": "A8",
-   "priority": "PRI 3",
-   "lat": 35.048719,
-   "lon": -85.290431,
+   "zone": "C3 A",
+   "priority": "PRI 1",
+   "lat": 35.010412,
+   "lon": -85.204342,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9884528",
+   "sequence": "2026-12-32856",
+   "type": "Miscellaneous Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-23T00:59:57Z",
+   "created": "2026-12-23T00:59:54Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4214 RINGGOLD RD",
+   "cross": "MARLBORO AVE/TOMBRAS AVE",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 4",
+   "lat": 34.996637,
+   "lon": -85.242414,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +64,8 @@
    "id": "9884523",
    "sequence": "2026-12-32852",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T00:56:41Z",
    "created": "2026-12-23T00:52:15Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -165,32 +191,6 @@
    "notable": false
   },
   {
-   "id": "9884512",
-   "sequence": "2026-12-32842",
-   "type": "Check For A Hazard",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-23T00:40:58Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "800 BELVOIR AVE",
-   "cross": "FOUNTAIN AVE/BELVOIR CREST DR",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 2",
-   "lat": 35.003891,
-   "lon": -85.24446,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9884511",
    "sequence": "2026-12-32841",
    "type": "EMS CALL",
@@ -293,32 +293,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9884501",
-   "sequence": "2026-12-32833",
-   "type": "Animal Call",
-   "status": "On Scene",
-   "status_at": "2026-12-23T00:51:18Z",
-   "created": "2026-12-23T00:35:33Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6116 BERMUDA AVE",
-   "cross": "No Cross Street/HURST ST",
-   "city": "EAST RIDGE",
-   "zone": "ERPD EAST",
-   "priority": "PRI 4",
-   "lat": 34.992966,
-   "lon": -85.214151,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9884499",
@@ -503,58 +477,6 @@
    "notable": false
   },
   {
-   "id": "9884444",
-   "sequence": "2026-12-32798",
-   "type": "MVC Delayed",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-22T23:58:33Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1100 MOUNTAIN CREEK RD",
-   "cross": "N RUNYAN DR/WELLSTONE DR",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 4",
-   "lat": 35.110778,
-   "lon": -85.321604,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9884425",
-   "sequence": "2026-12-32781",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-23T00:29:46Z",
-   "created": "2026-12-22T23:43:40Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3525 KNOLLWOOD HILL DR",
-   "cross": "E EUCLID AVE/SEMI CIRCLE DR",
-   "city": "RED BANK",
-   "zone": "MEDIC 06 RB C",
-   "priority": "PRI 1",
-   "lat": 35.110202,
-   "lon": -85.288735,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9884406",
    "sequence": "2026-12-32764",
    "type": "EMS CALL",
@@ -605,32 +527,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9884384",
-   "sequence": "2026-12-32745",
-   "type": "Residential Fire",
-   "status": "On Scene",
-   "status_at": "2026-12-22T23:11:39Z",
-   "created": "2026-12-22T23:10:23Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2704 N ORCHARD KNOB AVE",
-   "cross": "FAIRLEIGH ST/BACHMAN ST",
-   "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 2",
-   "lat": 35.070254,
-   "lon": -85.255873,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9884383",
