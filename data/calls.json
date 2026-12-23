@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-23T11:30:42+00:00",
+ "updated": "2026-12-23T11:35:58+00:00",
  "counts": {
   "year": 403852,
   "upstream_day": 123,
-  "day": 200,
+  "day": 202,
   "day_basis": "midnight"
  },
  "raw_rows": 14,
  "incidents": [
+  {
+   "id": "9885080",
+   "sequence": "2026-12-33258",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-23T11:35:26Z",
+   "created": "2026-12-23T11:35:00Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "400 HIGHWAY 153 SB",
+   "cross": "EXIT BONNY OAKS DR ON RAMP SB/EXIT BONNY OAKS DR E OFF RAMP SB",
+   "city": "CHATTANOOGA",
+   "zone": "C5",
+   "priority": "PRI 3",
+   "lat": 35.075078,
+   "lon": -85.199157,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9885077",
    "sequence": "2026-12-33256",
@@ -65,7 +91,7 @@
    "sequence": "2026-12-33253",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-23T11:31:28Z",
    "created": "2026-12-23T11:23:53Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -165,37 +191,11 @@
    "notable": false
   },
   {
-   "id": "9885062",
-   "sequence": "2026-12-33245",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-23T11:13:41Z",
-   "created": "2026-12-23T11:13:41Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3606 HIGHLAND TERRACE DR",
-   "cross": "ASHLAND TER/CHUMLEY LN",
-   "city": "CHATTANOOGA",
-   "zone": "1602 A",
-   "priority": "PRI 1",
-   "lat": 35.115326,
-   "lon": -85.27332,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9885060",
    "sequence": "2026-12-33243",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-23T11:26:18Z",
+   "status": "Transporting",
+   "status_at": "2026-12-23T11:30:52Z",
    "created": "2026-12-23T11:13:05Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -246,8 +246,8 @@
    "id": "9885049",
    "sequence": "2026-12-33235",
    "type": "Miscellaneous Complaint",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-23T10:59:50Z",
    "created": "2026-12-23T10:58:59Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -265,7 +265,7 @@
    "lat": 35.15347,
    "lon": -85.203538,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
