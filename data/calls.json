@@ -1,17 +1,173 @@
 {
- "updated": "2026-12-23T02:10:41+00:00",
+ "updated": "2026-12-23T02:16:00+00:00",
  "counts": {
   "year": 403608,
   "upstream_day": 0,
-  "day": 1347,
+  "day": 1354,
   "day_basis": "midnight"
  },
- "raw_rows": 24,
+ "raw_rows": 27,
  "incidents": [
+  {
+   "id": "9884609",
+   "sequence": "2026-12-32923",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-23T02:13:29Z",
+   "created": "2026-12-23T02:13:29Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7025 JARNIGAN RD",
+   "cross": "No Cross Street/SKYLINE DR",
+   "city": "CHATTANOOGA",
+   "zone": "802 B",
+   "priority": "PRI 2",
+   "lat": 35.031722,
+   "lon": -85.163983,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9884607",
+   "sequence": "2026-12-32922",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-23T02:13:03Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7025 JARNIGAN RD",
+   "cross": "No Cross Street/SKYLINE DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.031722,
+   "lon": -85.163983,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9884606",
+   "sequence": "2026-12-32920",
+   "type": "AFA Apartment",
+   "status": "On Scene",
+   "status_at": "2026-12-23T02:15:31Z",
+   "created": "2026-12-23T02:11:42Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1351 PASSENGER ST",
+   "cross": "E 14TH ST/JOHNSON ST",
+   "city": "CHATTANOOGA",
+   "zone": "201 A",
+   "priority": "PRI 1",
+   "lat": 35.03632,
+   "lon": -85.304205,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9884604",
+   "sequence": "2026-12-32918",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-23T02:11:20Z",
+   "created": "2026-12-23T02:11:20Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "11804 DOLLY POND RD",
+   "cross": "GAMBLE RD/TALDON TRL",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 7",
+   "priority": "PRI 3",
+   "lat": 35.267498,
+   "lon": -85.018423,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9884605",
+   "sequence": "2026-12-32919",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-23T02:11:20Z",
+   "created": "2026-12-23T02:11:20Z",
+   "jurisdiction": "Highway 58 VFD",
+   "agencies": [
+    "Highway 58 VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "11804 DOLLY POND RD",
+   "cross": "GAMBLE RD/TALDON TRL",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 4",
+   "priority": "PRI 1",
+   "lat": 35.267498,
+   "lon": -85.018423,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9884603",
+   "sequence": "2026-12-32917",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-23T02:10:43Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "11804 DOLLY POND RD",
+   "cross": "GAMBLE RD/TALDON TRL",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 01 HC",
+   "priority": "PRI 1",
+   "lat": 35.267498,
+   "lon": -85.018423,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9884600",
    "sequence": "2026-12-32913",
-   "type": "EMS CALL",
+   "type": "Backup EMS Unit",
    "status": "Queued",
    "status_at": "2026-12-23T02:09:19Z",
    "created": "2026-12-23T02:09:19Z",
@@ -27,7 +183,7 @@
    "cross": "PRUETT RD/AMBROSE LN",
    "city": "HAMILTON COUNTY",
    "zone": "WEST 4",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 35.191883,
    "lon": -85.169917,
    "units": 1,
@@ -38,8 +194,8 @@
    "id": "9884601",
    "sequence": "2026-12-32914",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T02:15:07Z",
    "created": "2026-12-23T02:09:19Z",
    "jurisdiction": "Dallas Bay VFD",
    "agencies": [
@@ -64,8 +220,8 @@
    "id": "9884597",
    "sequence": "2026-12-32915",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-23T02:10:09Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-23T02:08:56Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +272,8 @@
    "id": "9884596",
    "sequence": "2026-12-32916",
    "type": "Disorder",
-   "status": "Queued",
-   "status_at": "2026-12-23T02:10:16Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-23T02:07:45Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -142,8 +298,8 @@
    "id": "9884591",
    "sequence": "2026-12-32909",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T02:13:15Z",
    "created": "2026-12-23T02:03:16Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -186,58 +342,6 @@
    "priority": "PRI 3",
    "lat": 35.015374,
    "lon": -85.27694,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9884589",
-   "sequence": "2026-12-32907",
-   "type": "Wires Down",
-   "status": "Queued",
-   "status_at": "2026-12-23T01:57:41Z",
-   "created": "2026-12-23T01:57:41Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4532 TOMBEN LN",
-   "cross": "No Cross Street/HEISKELL DR",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 2",
-   "lat": 35.08116,
-   "lon": -85.182067,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9884586",
-   "sequence": "2026-12-32905",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-23T01:56:49Z",
-   "created": "2026-12-23T01:56:37Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3401 CAMPBELL ST",
-   "cross": "GROVE ST/BIRCHWOOD DR",
-   "city": "CHATTANOOGA",
-   "zone": "B1 A",
-   "priority": "PRI 3",
-   "lat": 35.074091,
-   "lon": -85.241278,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -420,32 +524,6 @@
    "priority": "PRI 3",
    "lat": 35.049911,
    "lon": -85.263548,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9884539",
-   "sequence": "2026-12-32864",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-23T01:06:38Z",
-   "created": "2026-12-23T01:06:38Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3834 S QUAIL LN",
-   "cross": "N QUAIL LN/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "1702",
-   "priority": "PRI 2",
-   "lat": 35.124729,
-   "lon": -85.30974,
    "units": 1,
    "stacked": false,
    "notable": false
