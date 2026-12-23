@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-23T21:30:41+00:00",
+ "updated": "2026-12-23T21:35:53+00:00",
  "counts": {
   "year": 404419,
   "upstream_day": 689,
-  "day": 935,
+  "day": 941,
   "day_basis": "midnight"
  },
- "raw_rows": 44,
+ "raw_rows": 38,
  "incidents": [
+  {
+   "id": "9886141",
+   "sequence": "2026-12-33997",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-23T21:35:20Z",
+   "created": "2026-12-23T21:34:46Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "410 GLENWOOD DR",
+   "cross": "E 3RD ST/HEALTHY ST",
+   "city": "CHATTANOOGA",
+   "zone": "B4",
+   "priority": "PRI 3",
+   "lat": 35.038007,
+   "lon": -85.260809,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9886135",
+   "sequence": "2026-12-33995",
+   "type": "Assault Delayed",
+   "status": "Queued",
+   "status_at": "2026-12-23T21:33:00Z",
+   "created": "2026-12-23T21:32:36Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "601 JUSTICE WAY",
+   "cross": "STANDIFER GAP RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 4",
+   "lat": 35.050831,
+   "lon": -85.133053,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9886139",
+   "sequence": "2026-12-33994",
+   "type": "Animal Call",
+   "status": "Queued",
+   "status_at": "2026-12-23T21:32:56Z",
+   "created": "2026-12-23T21:32:19Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "CAMP JORDAN PKWY / RINGGOLD RD",
+   "cross": "",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
+   "priority": "PRI 4",
+   "lat": 34.990115,
+   "lon": -85.20144,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9886132",
    "sequence": "2026-12-33988",
@@ -142,8 +220,8 @@
    "id": "9886125",
    "sequence": "2026-12-33983",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T21:34:30Z",
    "created": "2026-12-23T21:27:44Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -168,7 +246,7 @@
    "id": "9886122",
    "sequence": "2026-12-33990",
    "type": "Assault PD Only",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-23T21:29:18Z",
    "created": "2026-12-23T21:27:23Z",
    "jurisdiction": "Chattanooga PD",
@@ -187,15 +265,15 @@
    "lat": 35.042877,
    "lon": -85.160385,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": true
   },
   {
    "id": "9886124",
    "sequence": "2026-12-33985",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-23T21:28:09Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-23T21:27:11Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -241,58 +319,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9886119",
-   "sequence": "2026-12-33978",
-   "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": "2026-12-23T21:27:16Z",
-   "created": "2026-12-23T21:24:15Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9295 LODGE LN",
-   "cross": "JAC CATE RD/RAILROAD AVE",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 3",
-   "lat": 35.076764,
-   "lon": -85.06299,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9886115",
-   "sequence": "2026-12-33977",
-   "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-23T21:23:54Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "9295 LODGE LN",
-   "cross": "JAC CATE RD/RAILROAD AVE",
-   "city": "COLLEGEDALE",
-   "zone": "TRI-COMM FD 4 CO C",
-   "priority": "PRI 3",
-   "lat": 35.076764,
-   "lon": -85.06299,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9886116",
@@ -420,32 +446,6 @@
    "priority": "PRI 1",
    "lat": 35.045955,
    "lon": -85.192359,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9886101",
-   "sequence": "2026-12-33968",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-23T21:19:45Z",
-   "created": "2026-12-23T21:16:37Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4111 HIXSON PIKE",
-   "cross": "AZALEAN DR/HIGHWOOD DR",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 3",
-   "lat": 35.114671,
-   "lon": -85.255863,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -633,104 +633,6 @@
    "notable": false
   },
   {
-   "id": "9886074",
-   "sequence": "2026-12-33946",
-   "type": "Fire Mutual Aid",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-23T21:01:24Z",
-   "jurisdiction": "",
-   "agencies": [],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "813 hwy 64",
-   "cross": "",
-   "city": "",
-   "zone": "",
-   "priority": "PRI 1",
-   "lat": 0,
-   "lon": 0,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9886071",
-   "sequence": "2026-12-33944",
-   "type": "Fire Mutual Aid",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-23T21:00:29Z",
-   "jurisdiction": "",
-   "agencies": [],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "813 hwy 64",
-   "cross": "",
-   "city": "",
-   "zone": "",
-   "priority": "PRI 1",
-   "lat": 0,
-   "lon": 0,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9886065",
-   "sequence": "2026-12-33943",
-   "type": "Fire Mutual Aid",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-23T20:56:35Z",
-   "jurisdiction": "",
-   "agencies": [],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "813 hwy 64",
-   "cross": "",
-   "city": "",
-   "zone": "",
-   "priority": "PRI 1",
-   "lat": 0,
-   "lon": 0,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9886060",
-   "sequence": "2026-12-33937",
-   "type": "AFA School",
-   "status": "On Scene",
-   "status_at": "2026-12-23T20:57:40Z",
-   "created": "2026-12-23T20:54:44Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4302 BONNY OAKS DR",
-   "cross": "HIGHWAY 58/BENTON DR",
-   "city": "CHATTANOOGA",
-   "zone": "605",
-   "priority": "PRI 1",
-   "lat": 35.080535,
-   "lon": -85.210121,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9886053",
    "sequence": "2026-12-33931",
    "type": "Deceptive Practice",
@@ -835,32 +737,6 @@
    "notable": false
   },
   {
-   "id": "9886000",
-   "sequence": "2026-12-33898",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-23T21:06:08Z",
-   "created": "2026-12-23T20:24:30Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1039 EXECUTIVE DR",
-   "cross": "NORTHGATE MALL DR/NORTHPOINT BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.131402,
-   "lon": -85.234743,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9885973",
    "sequence": "2026-12-33874",
    "type": "Auto Theft",
@@ -908,32 +784,6 @@
    "priority": "PRI 4",
    "lat": 35.024664,
    "lon": -85.181215,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9885936",
-   "sequence": "2026-12-33850",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-23T21:06:03Z",
-   "created": "2026-12-23T19:53:41Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "8022 SQUIRREL WOOD CT",
-   "cross": "STILLWATER CIR/WITHEROW WAY",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 05 HC H",
-   "priority": "PRI 1",
-   "lat": 35.078105,
-   "lon": -85.087248,
    "units": 1,
    "stacked": false,
    "notable": false
