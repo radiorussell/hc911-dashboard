@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-23T05:25:47+00:00",
+ "updated": "2026-12-23T05:30:43+00:00",
  "counts": {
-  "year": 403735,
-  "upstream_day": 8,
-  "day": 29,
+  "year": 403742,
+  "upstream_day": 15,
+  "day": 35,
   "day_basis": "midnight"
  },
  "raw_rows": 17,
  "incidents": [
   {
+   "id": "9884840",
+   "sequence": "2026-12-33090",
+   "type": "Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-23T05:26:30Z",
+   "created": "2026-12-23T05:26:22Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "13TH AVE / E 40TH ST",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "B9",
+   "priority": "PRI 3",
+   "lat": 34.995611,
+   "lon": -85.281561,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9884839",
+   "sequence": "2026-12-33091",
+   "type": "Open Door or Window",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-23T05:25:39Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1643 MOSSY OAKS DR",
+   "cross": "No Cross Street/CAMDEN OAKS DR",
+   "city": "CHATTANOOGA",
+   "zone": "B2",
+   "priority": "PRI 1",
+   "lat": 35.05536,
+   "lon": -85.260796,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9884835",
    "sequence": "2026-12-33085",
    "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T05:28:33Z",
    "created": "2026-12-23T05:21:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +90,8 @@
    "id": "9884833",
    "sequence": "2026-12-33083",
    "type": "Backup Other Agency",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T05:26:26Z",
    "created": "2026-12-23T05:20:39Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -65,7 +117,7 @@
    "sequence": "2026-12-33081",
    "type": "Disorder",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-23T05:26:20Z",
    "created": "2026-12-23T05:19:16Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +142,8 @@
    "id": "9884817",
    "sequence": "2026-12-33076",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T05:27:24Z",
    "created": "2026-12-23T05:16:30Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -168,8 +220,8 @@
    "id": "9884802",
    "sequence": "2026-12-33064",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T05:29:26Z",
    "created": "2026-12-23T05:04:45Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -243,32 +295,6 @@
    "notable": false
   },
   {
-   "id": "9884773",
-   "sequence": "2026-12-33044",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-23T04:54:36Z",
-   "created": "2026-12-23T04:40:40Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7832 SLATERMILL DR",
-   "cross": "STILLWATER CIR/STILLWATER CIR",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 05 HC H",
-   "priority": "PRI 1",
-   "lat": 35.07665,
-   "lon": -85.08944,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9884769",
    "sequence": "2026-12-33040",
    "type": "Unknown Trouble",
@@ -316,32 +342,6 @@
    "priority": "PRI 4",
    "lat": 35.018926,
    "lon": -85.246324,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9884740",
-   "sequence": "2026-12-33017",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-23T05:08:59Z",
-   "created": "2026-12-23T04:06:06Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7182 CRESTFIELD CIR",
-   "cross": "S CRESTFIELD LN/SCOUT LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 12 HC C",
-   "priority": "PRI 1",
-   "lat": 35.174648,
-   "lon": -85.217809,
    "units": 1,
    "stacked": false,
    "notable": false
