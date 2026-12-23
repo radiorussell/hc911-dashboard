@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-23T01:00:40+00:00",
+ "updated": "2026-12-23T01:05:55+00:00",
  "counts": {
   "year": 403567,
   "upstream_day": 0,
-  "day": 1288,
+  "day": 1289,
   "day_basis": "midnight"
  },
- "raw_rows": 30,
+ "raw_rows": 26,
  "incidents": [
   {
    "id": "9884532",
    "sequence": "2026-12-32857",
-   "type": "MVC Unknown Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-23T01:00:39Z",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": "2026-12-23T01:02:43Z",
    "created": "2026-12-23T01:00:32Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -27,7 +27,7 @@
    "cross": "MARLIN RD/SKURLOCK RD",
    "city": "CHATTANOOGA",
    "zone": "C3 A",
-   "priority": "PRI 1",
+   "priority": "PRI 3",
    "lat": 35.010412,
    "lon": -85.204342,
    "units": 1,
@@ -38,8 +38,8 @@
    "id": "9884528",
    "sequence": "2026-12-32856",
    "type": "Miscellaneous Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-23T00:59:57Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-23T00:59:54Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -56,6 +56,32 @@
    "priority": "PRI 4",
    "lat": 34.996637,
    "lon": -85.242414,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9884530",
+   "sequence": "2026-12-32858",
+   "type": "Well Being Check",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-23T00:59:44Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "17100 - 17378 INTERSTATE 24 WB",
+   "cross": "EXIT 169 OFF RAMP WB/EXIT 174 ON RAMP WB",
+   "city": "CHATTANOOGA",
+   "zone": "A13 A",
+   "priority": "PRI 3",
+   "lat": 34.983449,
+   "lon": -85.409091,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -116,8 +142,8 @@
    "id": "9884519",
    "sequence": "2026-12-32850",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T01:01:56Z",
    "created": "2026-12-23T00:50:29Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -160,32 +186,6 @@
    "priority": "PRI 3",
    "lat": 35.046391,
    "lon": -85.305927,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9884514",
-   "sequence": "2026-12-32845",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-23T00:44:06Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4582 RUBY RED DR",
-   "cross": "OLD LEE HWY/OLD LEE HWY",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.06781,
-   "lon": -85.102796,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -246,8 +246,8 @@
    "id": "9884507",
    "sequence": "2026-12-32839",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T01:00:41Z",
    "created": "2026-12-23T00:38:35Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -267,32 +267,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9884506",
-   "sequence": "2026-12-32836",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-23T00:45:02Z",
-   "created": "2026-12-23T00:38:21Z",
-   "jurisdiction": "Signal Mountain FD",
-   "agencies": [
-    "Signal Mountain FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2308 WOOD SORRELL LN",
-   "cross": "FOX RUN DR/WOODLAIR WAY",
-   "city": "SIGNAL MOUNTAIN",
-   "zone": "SIGNAL MOUNTAIN FD 2",
-   "priority": "PRI 3",
-   "lat": 35.165083,
-   "lon": -85.327889,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9884499",
@@ -376,8 +350,8 @@
    "id": "9884473",
    "sequence": "2026-12-32818",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T01:03:56Z",
    "created": "2026-12-23T00:19:16Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -394,32 +368,6 @@
    "priority": "PRI 1",
    "lat": 35.356805,
    "lon": -85.001035,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9884449",
-   "sequence": "2026-12-32804",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-23T00:05:48Z",
-   "created": "2026-12-22T23:59:44Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "FRAZIER AVE / BARTON AVE",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "101 B",
-   "priority": "PRI 1",
-   "lat": 35.060954,
-   "lon": -85.301484,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -524,58 +472,6 @@
    "priority": "PRI 4",
    "lat": 35.178079,
    "lon": -85.236589,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9884383",
-   "sequence": "2026-12-32744",
-   "type": "Residential Fire",
-   "status": "On Scene",
-   "status_at": "2026-12-22T23:11:40Z",
-   "created": "2026-12-22T23:10:02Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2704 N ORCHARD KNOB AVE",
-   "cross": "FAIRLEIGH ST/BACHMAN ST",
-   "city": "CHATTANOOGA",
-   "zone": "404",
-   "priority": "PRI 1",
-   "lat": 35.070254,
-   "lon": -85.255873,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9884343",
-   "sequence": "2026-12-32716",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-23T00:21:00Z",
-   "created": "2026-12-22T22:52:25Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1609 GUNSTON HALL RD",
-   "cross": "No Cross Street/CAPTAINS WAY",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 12 CH A",
-   "priority": "PRI 1",
-   "lat": 35.169305,
-   "lon": -85.194247,
    "units": 1,
    "stacked": false,
    "notable": false
