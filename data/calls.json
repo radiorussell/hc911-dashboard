@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-23T15:05:40+00:00",
+ "updated": "2026-12-23T15:10:41+00:00",
  "counts": {
-  "year": 403997,
-  "upstream_day": 268,
-  "day": 382,
+  "year": 404007,
+  "upstream_day": 278,
+  "day": 384,
   "day_basis": "midnight"
  },
- "raw_rows": 31,
+ "raw_rows": 29,
  "incidents": [
+  {
+   "id": "9885349",
+   "sequence": "2026-12-33440",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-23T15:09:07Z",
+   "created": "2026-12-23T15:08:52Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3654 CHATEAU LN",
+   "cross": "S GERMANTOWN RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
+   "priority": "PRI 3",
+   "lat": 35.022386,
+   "lon": -85.246216,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9885345",
    "sequence": "2026-12-33438",
@@ -38,8 +64,8 @@
    "id": "9885343",
    "sequence": "2026-12-33437",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-23T15:05:27Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-23T15:04:30Z",
    "jurisdiction": "Red Bank PD",
    "agencies": [
@@ -64,8 +90,8 @@
    "id": "9885344",
    "sequence": "2026-12-33436",
    "type": "Theft",
-   "status": "Queued",
-   "status_at": "2026-12-23T15:04:44Z",
+   "status": "On Scene",
+   "status_at": "2026-12-23T15:09:10Z",
    "created": "2026-12-23T15:04:10Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -168,8 +194,8 @@
    "id": "9885336",
    "sequence": "2026-12-33435",
    "type": "Alarm Distress",
-   "status": "Queued",
-   "status_at": "2026-12-23T15:03:51Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-23T15:00:04Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -193,9 +219,9 @@
   {
    "id": "9885335",
    "sequence": "2026-12-33430",
-   "type": "MVC No Response",
-   "status": "Queued",
-   "status_at": "2026-12-23T14:59:08Z",
+   "type": "MVC No Injuries",
+   "status": "On Scene",
+   "status_at": "2026-12-23T15:10:26Z",
    "created": "2026-12-23T14:58:12Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -209,7 +235,7 @@
    "cross": "EXIT 181A OFF RAMP EB/EXIT 183 OFF RAMP EB",
    "city": "CHATTANOOGA",
    "zone": "B6A",
-   "priority": "PRI 0",
+   "priority": "PRI 3",
    "lat": 35.015018,
    "lon": -85.270854,
    "units": 1,
@@ -290,32 +316,6 @@
    "priority": "PRI 1",
    "lat": 35.004859,
    "lon": -85.238362,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9885319",
-   "sequence": "2026-12-33418",
-   "type": "Carbon Monoxide Alarm",
-   "status": "On Scene",
-   "status_at": "2026-12-23T14:57:45Z",
-   "created": "2026-12-23T14:50:06Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1625 EDGEWOOD LN",
-   "cross": "EDGEWOOD CIR/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "1201",
-   "priority": "PRI 1",
-   "lat": 35.075122,
-   "lon": -85.282145,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -607,58 +607,6 @@
    "notable": false
   },
   {
-   "id": "9885205",
-   "sequence": "2026-12-33335",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-23T14:06:03Z",
-   "created": "2026-12-23T13:53:14Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "905 BELVOIR AVE",
-   "cross": "CEMETERY RD/WOODMONT DR",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 3",
-   "lat": 35.000544,
-   "lon": -85.247549,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9885202",
-   "sequence": "2026-12-33334",
-   "type": "Property",
-   "status": "On Scene",
-   "status_at": "2026-12-23T14:46:41Z",
-   "created": "2026-12-23T13:49:21Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8707 HIXSON SPRINGS RD",
-   "cross": "STANDING ROCK RD/BOSTON BRANCH CIR",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 2 A",
-   "priority": "PRI 4",
-   "lat": 35.236865,
-   "lon": -85.276506,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9885187",
    "sequence": "2026-12-33322",
    "type": "Well Being Check",
@@ -673,13 +621,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "HARBOUR CHASE LOOP / TELLURIDE WAY",
-   "cross": "",
+   "address": "8199 HARBOUR CHASE LOOP",
+   "cross": "TELLURIDE WAY/No Cross Street",
    "city": "HAMILTON COUNTY",
    "zone": "EAST 8 A",
    "priority": "PRI 3",
-   "lat": 35.13176,
-   "lon": -85.065852,
+   "lat": 35.131295,
+   "lon": -85.064826,
    "units": 1,
    "stacked": false,
    "notable": false
