@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-23T11:00:45+00:00",
+ "updated": "2026-12-23T11:05:41+00:00",
  "counts": {
   "year": 403837,
   "upstream_day": 108,
-  "day": 179,
+  "day": 182,
   "day_basis": "midnight"
  },
  "raw_rows": 11,
  "incidents": [
   {
-   "id": "9885049",
-   "sequence": "2026-12-33235",
-   "type": "Miscellaneous Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-23T10:59:50Z",
-   "created": "2026-12-23T10:58:59Z",
+   "id": "9885054",
+   "sequence": "2026-12-33238",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-23T11:03:55Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
     "Hamilton Co SO"
@@ -23,13 +23,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "4201 BILL JONES RD",
-   "cross": "MCGHEE RD/E BRAINERD RD",
+   "address": "POE RD / MONTLAKE RD",
+   "cross": "",
    "city": "HAMILTON COUNTY",
-   "zone": "EAST 1",
+   "zone": "WEST 8",
+   "priority": "PRI 3",
+   "lat": 35.258155,
+   "lon": -85.2138,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9885049",
+   "sequence": "2026-12-33235",
+   "type": "Miscellaneous Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-23T10:59:50Z",
+   "created": "2026-12-23T10:58:59Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6305 HOGAN CT",
+   "cross": "No Cross Street/WINDBROOK LN",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
    "priority": "PRI 4",
-   "lat": 35.012811,
-   "lon": -85.030672,
+   "lat": 35.15347,
+   "lon": -85.203538,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +116,8 @@
    "id": "9885041",
    "sequence": "2026-12-33229",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T11:03:22Z",
    "created": "2026-12-23T10:53:42Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -163,32 +189,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9884995",
-   "sequence": "2026-12-33206",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-23T10:08:35Z",
-   "created": "2026-12-23T09:59:05Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5707 LEE HWY",
-   "cross": "BRAINERD RD/AIKEN RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.018784,
-   "lon": -85.205024,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9884991",
