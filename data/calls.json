@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-23T19:35:46+00:00",
+ "updated": "2026-12-23T19:40:45+00:00",
  "counts": {
-  "year": 404285,
-  "upstream_day": 555,
-  "day": 766,
+  "year": 404296,
+  "upstream_day": 566,
+  "day": 771,
   "day_basis": "midnight"
  },
- "raw_rows": 34,
+ "raw_rows": 30,
  "incidents": [
   {
-   "id": "9885890",
-   "sequence": "2026-12-33822",
-   "type": "Animal Call",
+   "id": "9885896",
+   "sequence": "2026-12-33827",
+   "type": "Harassment",
    "status": "Queued",
-   "status_at": "2026-12-23T19:34:57Z",
-   "created": "2026-12-23T19:34:36Z",
+   "status_at": "2026-12-23T19:38:44Z",
+   "created": "2026-12-23T19:37:49Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,65 @@
    "agency_types": [
     "Law"
    ],
-   "address": "2100 HAMILTON PLACE BLVD",
-   "cross": "I-75 SB @ HAMILTON PLACE BLVD - ON RAMP/BAMS DR",
+   "address": "5904 PINEHURST AVE",
+   "cross": "No Cross Street/WATTS AVE",
    "city": "CHATTANOOGA",
-   "zone": "C7",
+   "zone": "C4",
    "priority": "PRI 4",
-   "lat": 35.034528,
-   "lon": -85.158706,
+   "lat": 35.028965,
+   "lon": -85.202103,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9885893",
+   "sequence": "2026-12-33824",
+   "type": "Odor Investigate",
+   "status": "Queued",
+   "status_at": "2026-12-23T19:36:51Z",
+   "created": "2026-12-23T19:36:51Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2303 BAILEY AVE",
+   "cross": "S LYERLY ST/S WATKINS ST",
+   "city": "CHATTANOOGA",
+   "zone": "B5",
+   "priority": "PRI 3",
+   "lat": 35.031316,
+   "lon": -85.269783,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9885892",
+   "sequence": "2026-12-33823",
+   "type": "Odor Investigation",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-23T19:36:39Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2303 BAILEY AVE",
+   "cross": "S LYERLY ST/S WATKINS ST",
+   "city": "CHATTANOOGA",
+   "zone": "502 A",
+   "priority": "PRI 2",
+   "lat": 35.031316,
+   "lon": -85.269783,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -61,58 +113,6 @@
    "notable": false
   },
   {
-   "id": "9885889",
-   "sequence": "2026-12-33820",
-   "type": "Traffic Control",
-   "status": "Enroute",
-   "status_at": "2026-12-23T19:33:17Z",
-   "created": "2026-12-23T19:33:17Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5215 - 5499 LITTLE DEBBIE PKWY",
-   "cross": "INTEGRA HILLS LN/JAC CATE RD",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 4",
-   "lat": 35.079511,
-   "lon": -85.070106,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9885888",
-   "sequence": "2026-12-33819",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-23T19:33:06Z",
-   "created": "2026-12-23T19:32:53Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5584 BRAINERD RD",
-   "cross": "SPRING CREEK RD/EASTGATE LOOP",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 3",
-   "lat": 35.010525,
-   "lon": -85.217832,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9885886",
    "sequence": "2026-12-33817",
    "type": "Deceptive Practice",
@@ -137,32 +137,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9885884",
-   "sequence": "2026-12-33815",
-   "type": "MVC Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-23T19:30:45Z",
-   "created": "2026-12-23T19:30:45Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "11600 HIGHWAY 111 SB",
-   "cross": "EXIT BACK VALLEY RD OFF RAMP SB/EXIT JONES GAP RD ON RAMP SB",
-   "city": "SODDY DAISY",
-   "zone": "MEDIC 02 SD B",
-   "priority": "PRI 1",
-   "lat": 35.304783,
-   "lon": -85.163128,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9885882",
@@ -194,8 +168,8 @@
    "id": "9885883",
    "sequence": "2026-12-33814",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T19:40:02Z",
    "created": "2026-12-23T19:30:45Z",
    "jurisdiction": "Soddy Daisy FD",
    "agencies": [
@@ -272,8 +246,8 @@
    "id": "9885870",
    "sequence": "2026-12-33805",
    "type": "Check For A Hazard",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T19:40:13Z",
    "created": "2026-12-23T19:27:15Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -324,8 +298,8 @@
    "id": "9885860",
    "sequence": "2026-12-33800",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-23T19:29:54Z",
+   "status": "Transporting",
+   "status_at": "2026-12-23T19:40:17Z",
    "created": "2026-12-23T19:21:46Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -368,58 +342,6 @@
    "priority": "PRI 4",
    "lat": 35.147298,
    "lon": -85.251651,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9885845",
-   "sequence": "2026-12-33787",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-23T19:12:02Z",
-   "created": "2026-12-23T19:12:02Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8783 DAYTON PIKE",
-   "cross": "MIMOSA DR/SHEARER ST",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 13",
-   "priority": "PRI 3",
-   "lat": 35.22507,
-   "lon": -85.21715,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9885846",
-   "sequence": "2026-12-33788",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-23T19:12:02Z",
-   "created": "2026-12-23T19:12:02Z",
-   "jurisdiction": "Soddy Daisy FD",
-   "agencies": [
-    "Soddy Daisy FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "8783 DAYTON PIKE",
-   "cross": "MIMOSA DR/SHEARER ST",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY FD 3",
-   "priority": "PRI 3",
-   "lat": 35.22507,
-   "lon": -85.21715,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -581,32 +503,6 @@
    "notable": false
   },
   {
-   "id": "9885808",
-   "sequence": "2026-12-33764",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-23T19:15:05Z",
-   "created": "2026-12-23T18:54:45Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1800 REPUBLIC LN",
-   "cross": "DECLARATION DR/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.141021,
-   "lon": -85.195661,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9885801",
    "sequence": "2026-12-33762",
    "type": "Assault Delayed",
@@ -711,32 +607,6 @@
    "notable": false
   },
   {
-   "id": "9885341",
-   "sequence": "2026-12-33433",
-   "type": "Street Status",
-   "status": "Queued",
-   "status_at": "2026-12-23T15:01:43Z",
-   "created": "2026-12-23T15:01:43Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "BELVOIR AVE / CEMETERY RD",
-   "cross": "",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 1",
-   "priority": "PRI 9",
-   "lat": 35.000988,
-   "lon": -85.246877,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9885342",
    "sequence": "2026-12-33434",
    "type": "Street Status",
@@ -755,6 +625,32 @@
    "cross": "",
    "city": "EAST RIDGE",
    "zone": "MEDIC 16 ER",
+   "priority": "PRI 9",
+   "lat": 35.000988,
+   "lon": -85.246877,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9885341",
+   "sequence": "2026-12-33433",
+   "type": "Street Status",
+   "status": "Queued",
+   "status_at": "2026-12-23T15:01:43Z",
+   "created": "2026-12-23T15:01:43Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "BELVOIR AVE / CEMETERY RD",
+   "cross": "",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 1",
    "priority": "PRI 9",
    "lat": 35.000988,
    "lon": -85.246877,
