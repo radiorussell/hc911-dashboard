@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-23T20:30:52+00:00",
+ "updated": "2026-12-23T20:35:41+00:00",
  "counts": {
   "year": 404357,
   "upstream_day": 627,
-  "day": 854,
+  "day": 857,
   "day_basis": "midnight"
  },
- "raw_rows": 54,
+ "raw_rows": 51,
  "incidents": [
+  {
+   "id": "9886024",
+   "sequence": "2026-12-33913",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-23T20:33:52Z",
+   "created": "2026-12-23T20:33:32Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6990 E BRAINERD RD",
+   "cross": "EXIT 3B ON RAMP NB/PHILS DR",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 3",
+   "lat": 35.017376,
+   "lon": -85.174005,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9886020",
    "sequence": "2026-12-33909",
@@ -350,8 +376,8 @@
    "id": "9886000",
    "sequence": "2026-12-33898",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T20:31:39Z",
    "created": "2026-12-23T20:24:30Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -420,32 +446,6 @@
    "priority": "PRI 1",
    "lat": 35.01646,
    "lon": -85.16524,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9885990",
-   "sequence": "2026-12-33887",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": "2026-12-23T20:21:53Z",
-   "created": "2026-12-23T20:17:00Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3410 AMNICOLA HWY",
-   "cross": "RIVERPORT RD/JUDD RD",
-   "city": "CHATTANOOGA",
-   "zone": "B1 A",
-   "priority": "PRI 3",
-   "lat": 35.081783,
-   "lon": -85.26321,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -584,8 +584,8 @@
    "id": "9885973",
    "sequence": "2026-12-33874",
    "type": "Auto Theft",
-   "status": "Queued",
-   "status_at": "2026-12-23T20:09:43Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-23T20:09:18Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -789,37 +789,11 @@
    "notable": true
   },
   {
-   "id": "9885937",
-   "sequence": "2026-12-33851",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-23T19:54:13Z",
-   "created": "2026-12-23T19:54:13Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "8022 SQUIRREL WOOD CT",
-   "cross": "STILLWATER CIR/WITHEROW WAY",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 4 HC E",
-   "priority": "PRI 2",
-   "lat": 35.078105,
-   "lon": -85.087248,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9885936",
    "sequence": "2026-12-33850",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-23T20:05:20Z",
+   "status": "Transporting",
+   "status_at": "2026-12-23T20:31:29Z",
    "created": "2026-12-23T19:53:41Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -839,32 +813,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9885931",
-   "sequence": "2026-12-33845",
-   "type": "MVC Injuries",
-   "status": "At Hospital",
-   "status_at": "2026-12-23T20:14:12Z",
-   "created": "2026-12-23T19:52:48Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "300 - 399 S HOLTZCLAW AVE",
-   "cross": "MCCALLIE AVE/DUNCAN AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.038928,
-   "lon": -85.282858,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9885927",
@@ -1249,32 +1197,6 @@
    "cross": "",
    "city": "EAST RIDGE",
    "zone": "EAST RIDGE FD 1",
-   "priority": "PRI 9",
-   "lat": 35.000988,
-   "lon": -85.246877,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9885342",
-   "sequence": "2026-12-33434",
-   "type": "Street Status",
-   "status": "Queued",
-   "status_at": "2026-12-23T15:01:43Z",
-   "created": "2026-12-23T15:01:43Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "BELVOIR AVE / CEMETERY RD",
-   "cross": "",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
    "priority": "PRI 9",
    "lat": 35.000988,
    "lon": -85.246877,
