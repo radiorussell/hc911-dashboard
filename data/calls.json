@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-23T05:20:54+00:00",
+ "updated": "2026-12-23T05:25:47+00:00",
  "counts": {
   "year": 403735,
   "upstream_day": 8,
-  "day": 27,
+  "day": 29,
   "day_basis": "midnight"
  },
- "raw_rows": 19,
+ "raw_rows": 17,
  "incidents": [
+  {
+   "id": "9884835",
+   "sequence": "2026-12-33085",
+   "type": "Unknown 911",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-23T05:21:13Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1810 RICHMOND LN",
+   "cross": "No Cross Street/IGOU GAP RD",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 3",
+   "lat": 35.020514,
+   "lon": -85.143113,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9884833",
    "sequence": "2026-12-33083",
-   "type": "Miscellaneous Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-23T05:20:51Z",
+   "type": "Backup Other Agency",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-23T05:20:39Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -27,7 +53,7 @@
    "cross": "No Cross Street/MIDDLE VALLEY RD",
    "city": "HAMILTON COUNTY",
    "zone": "WEST 3 B",
-   "priority": "PRI 4",
+   "priority": "PRI 2",
    "lat": 35.179819,
    "lon": -85.200508,
    "units": 1,
@@ -63,9 +89,9 @@
   {
    "id": "9884817",
    "sequence": "2026-12-33076",
-   "type": "Interpreter Call",
-   "status": "Queued",
-   "status_at": "2026-12-23T05:16:34Z",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-23T05:16:30Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -79,35 +105,9 @@
    "cross": "LYNNLAND TER/N TERRACE",
    "city": "CHATTANOOGA",
    "zone": "C3 A",
-   "priority": "PRI 9",
+   "priority": "PRI 3",
    "lat": 35.00588,
    "lon": -85.22396,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9884808",
-   "sequence": "2026-12-33069",
-   "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-23T05:10:42Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1211 E 34TH ST",
-   "cross": "BRANNON AVE/JEROME AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B7A",
-   "priority": "PRI 3",
-   "lat": 35.005064,
-   "lon": -85.297339,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -217,32 +217,6 @@
    "notable": true
   },
   {
-   "id": "9884792",
-   "sequence": "2026-12-33056",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-23T04:54:52Z",
-   "created": "2026-12-23T04:54:52Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7301 E BRAINERD RD",
-   "cross": "KENMOOR DR/GUNBARREL RD",
-   "city": "CHATTANOOGA",
-   "zone": "2101",
-   "priority": "PRI 1",
-   "lat": 35.016271,
-   "lon": -85.163561,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9884790",
    "sequence": "2026-12-33054",
    "type": "EMS CALL",
@@ -264,32 +238,6 @@
    "priority": "PRI 1",
    "lat": 35.016271,
    "lon": -85.163561,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9884779",
-   "sequence": "2026-12-33050",
-   "type": "Property",
-   "status": "On Scene",
-   "status_at": "2026-12-23T05:13:13Z",
-   "created": "2026-12-23T04:47:13Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8167 MUSTANG DR",
-   "cross": "PALOMINO DR/THOROUGHBRED DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 2 A",
-   "priority": "PRI 4",
-   "lat": 35.058151,
-   "lon": -85.108719,
    "units": 1,
    "stacked": false,
    "notable": false
