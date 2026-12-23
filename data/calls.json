@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-23T00:05:42+00:00",
+ "updated": "2026-12-23T00:10:42+00:00",
  "counts": {
-  "year": 403516,
-  "upstream_day": 908,
-  "day": 1238,
+  "year": 403524,
+  "upstream_day": 0,
+  "day": 1240,
   "day_basis": "midnight"
  },
- "raw_rows": 41,
+ "raw_rows": 36,
  "incidents": [
+  {
+   "id": "9884459",
+   "sequence": "2026-12-32809",
+   "type": "Miscellaneous Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-23T00:10:22Z",
+   "created": "2026-12-23T00:08:23Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "181 E HIGHWATER RD",
+   "cross": "HIGHWATER RD/BAPTIST VIEW DR",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 12",
+   "priority": "PRI 4",
+   "lat": 35.317246,
+   "lon": -85.137058,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9884455",
    "sequence": "2026-12-32807",
@@ -30,32 +56,6 @@
    "priority": "PRI 9",
    "lat": 35.212641,
    "lon": -85.12754,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9884453",
-   "sequence": "2026-12-32806",
-   "type": "Repossessed Auto",
-   "status": "Queued",
-   "status_at": "2026-12-23T00:03:58Z",
-   "created": "2026-12-23T00:03:58Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8358 OLD LEE HWY",
-   "cross": "SATELITE CT/STILLWATER CIR",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 9",
-   "lat": 35.074342,
-   "lon": -85.087956,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +90,8 @@
    "id": "9884449",
    "sequence": "2026-12-32804",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T00:05:48Z",
    "created": "2026-12-22T23:59:44Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -116,8 +116,8 @@
    "id": "9884448",
    "sequence": "2026-12-32803",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T00:05:43Z",
    "created": "2026-12-22T23:59:43Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -158,32 +158,6 @@
    "city": "CHATTANOOGA",
    "zone": "C9",
    "priority": "PRI 3",
-   "lat": 35.052918,
-   "lon": -85.147882,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9884447",
-   "sequence": "2026-12-32802",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-22T23:59:03Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7300 LEE HWY",
-   "cross": "STANDIFER GAP RD/COURAGE WAY",
-   "city": "CHATTANOOGA",
-   "zone": "802 A",
-   "priority": "PRI 1",
    "lat": 35.052918,
    "lon": -85.147882,
    "units": 1,
@@ -246,8 +220,8 @@
    "id": "9884440",
    "sequence": "2026-12-32800",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-23T00:02:34Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-23T00:08:35Z",
    "created": "2026-12-22T23:58:04Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -313,32 +287,6 @@
    "cross": "VALLEYBROOK CIR/CASSANDRA SMITH RD",
    "city": "CHATTANOOGA",
    "zone": "A2",
-   "priority": "PRI 1",
-   "lat": 35.149115,
-   "lon": -85.207144,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9884434",
-   "sequence": "2026-12-32789",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-22T23:53:13Z",
-   "created": "2026-12-22T23:50:09Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5918 HIXSON PIKE",
-   "cross": "VALLEYBROOK CIR/CASSANDRA SMITH RD",
-   "city": "CHATTANOOGA",
-   "zone": "1101",
    "priority": "PRI 1",
    "lat": 35.149115,
    "lon": -85.207144,
@@ -841,58 +789,6 @@
    "notable": false
   },
   {
-   "id": "9884286",
-   "sequence": "2026-12-32674",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": "2026-12-22T23:34:41Z",
-   "created": "2026-12-22T22:21:11Z",
-   "jurisdiction": "Red Bank PD",
-   "agencies": [
-    "Red Bank PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4707 DAYTON BLVD",
-   "cross": "BARKER RD/BROWNTOWN RD",
-   "city": "RED BANK",
-   "zone": "RED BANK 1",
-   "priority": "PRI 4",
-   "lat": 35.135956,
-   "lon": -85.281791,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9884255",
-   "sequence": "2026-12-32649",
-   "type": "Assault PD Only",
-   "status": "On Scene",
-   "status_at": "2026-12-22T22:12:37Z",
-   "created": "2026-12-22T22:06:49Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1785 REGGIE WHITE BLVD",
-   "cross": "W MAIN ST/W 19TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 3",
-   "lat": 35.037798,
-   "lon": -85.318167,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9884247",
    "sequence": "2026-12-32642",
    "type": "EMS CALL",
@@ -914,32 +810,6 @@
    "priority": "PRI 1",
    "lat": 35.116312,
    "lon": -85.341676,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9884211",
-   "sequence": "2026-12-32612",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-22T23:13:43Z",
-   "created": "2026-12-22T21:37:49Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "8615 OLD CLEVELAND PIKE",
-   "cross": "HAILEYS POND DR/OLD LEE HWY",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 05 HC H",
-   "priority": "PRI 1",
-   "lat": 35.080476,
-   "lon": -85.079494,
    "units": 1,
    "stacked": false,
    "notable": false
