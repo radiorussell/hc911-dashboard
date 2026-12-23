@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-23T05:05:42+00:00",
+ "updated": "2026-12-23T05:10:42+00:00",
  "counts": {
-  "year": 403726,
-  "upstream_day": 0,
+  "year": 403732,
+  "upstream_day": 5,
   "day": 10,
   "day_basis": "midnight"
  },
- "raw_rows": 23,
+ "raw_rows": 18,
  "incidents": [
   {
    "id": "9884804",
    "sequence": "2026-12-33066",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-23T05:05:06Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-23T05:05:06Z",
    "jurisdiction": "Highway 58 VFD",
    "agencies": [
@@ -37,9 +37,9 @@
   {
    "id": "9884803",
    "sequence": "2026-12-33065",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-23T05:05:06Z",
+   "type": "Backup EMS Unit",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-23T05:05:06Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -53,7 +53,7 @@
    "cross": "No Cross Street/RAMSEY RD",
    "city": "HAMILTON COUNTY",
    "zone": "EAST 5",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 35.167904,
    "lon": -85.107727,
    "units": 1,
@@ -64,8 +64,8 @@
    "id": "9884802",
    "sequence": "2026-12-33064",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-23T05:05:06Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-23T05:04:45Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -269,84 +269,6 @@
    "notable": false
   },
   {
-   "id": "9884771",
-   "sequence": "2026-12-33042",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-23T04:45:26Z",
-   "created": "2026-12-23T04:40:00Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "10451 DALLAS HOLLOW RD",
-   "cross": "LOVELADY RD/OLD THATCHER RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 12",
-   "priority": "PRI 1",
-   "lat": 35.2501,
-   "lon": -85.153095,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9884772",
-   "sequence": "2026-12-33043",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-23T04:46:32Z",
-   "created": "2026-12-23T04:40:00Z",
-   "jurisdiction": "Soddy Daisy FD",
-   "agencies": [
-    "Soddy Daisy FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "10451 DALLAS HOLLOW RD",
-   "cross": "LOVELADY RD/OLD THATCHER RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY FD 2",
-   "priority": "PRI 1",
-   "lat": 35.2501,
-   "lon": -85.153095,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9884770",
-   "sequence": "2026-12-33041",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-23T04:52:46Z",
-   "created": "2026-12-23T04:39:51Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "10451 DALLAS HOLLOW RD",
-   "cross": "LOVELADY RD/OLD THATCHER RD",
-   "city": "SODDY DAISY",
-   "zone": "MEDIC 12 SD F",
-   "priority": "PRI 1",
-   "lat": 35.2501,
-   "lon": -85.153095,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9884769",
    "sequence": "2026-12-33040",
    "type": "Unknown Trouble",
@@ -368,32 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.07665,
    "lon": -85.08944,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9884761",
-   "sequence": "2026-12-33035",
-   "type": "MVC Delayed",
-   "status": "Enroute",
-   "status_at": "2026-12-23T04:57:52Z",
-   "created": "2026-12-23T04:28:36Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2111 GUNBARREL RD",
-   "cross": "GOODWIN RD/LANDRESS DR",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 4",
-   "lat": 35.032843,
-   "lon": -85.154691,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -425,37 +321,11 @@
    "notable": false
   },
   {
-   "id": "9884759",
-   "sequence": "2026-12-33033",
-   "type": "Miscellaneous Complaint",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-23T04:26:49Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2206 SPENCER AVE",
-   "cross": "No Cross Street/GARY LN",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 4",
-   "lat": 35.04484,
-   "lon": -85.172467,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9884740",
    "sequence": "2026-12-33017",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-23T04:52:43Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-23T05:08:59Z",
    "created": "2026-12-23T04:06:06Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
