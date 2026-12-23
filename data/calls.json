@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-23T22:30:44+00:00",
+ "updated": "2026-12-23T22:35:42+00:00",
  "counts": {
   "year": 404493,
   "upstream_day": 763,
-  "day": 1038,
+  "day": 1039,
   "day_basis": "midnight"
  },
- "raw_rows": 51,
+ "raw_rows": 48,
  "incidents": [
+  {
+   "id": "9886252",
+   "sequence": "2026-12-34095",
+   "type": "Not Endangered",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-23T22:31:05Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1924 E 32ND ST",
+   "cross": "S ORCHARD KNOB AVE/2ND AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B7A",
+   "priority": "PRI 2",
+   "lat": 35.007094,
+   "lon": -85.288372,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9886283",
    "sequence": "2026-12-34094",
@@ -38,8 +64,8 @@
    "id": "9886280",
    "sequence": "2026-12-34089",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-23T22:28:50Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-23T22:28:50Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -139,32 +165,6 @@
    "notable": false
   },
   {
-   "id": "9886272",
-   "sequence": "2026-12-34083",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-23T22:27:47Z",
-   "created": "2026-12-23T22:27:37Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "934 HICKORY AVE",
-   "cross": "HARTWELL LN/WALNUT RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 4",
-   "priority": "PRI 3",
-   "lat": 35.211383,
-   "lon": -85.181024,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9886273",
    "sequence": "2026-12-34087",
    "type": "EMS CALL",
@@ -246,8 +246,8 @@
    "id": "9886267",
    "sequence": "2026-12-34079",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T22:33:47Z",
    "created": "2026-12-23T22:26:33Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -272,8 +272,8 @@
    "id": "9886263",
    "sequence": "2026-12-34078",
    "type": "Auto Improperly Parked",
-   "status": "Queued",
-   "status_at": "2026-12-23T22:26:26Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-23T22:25:58Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -299,7 +299,7 @@
    "sequence": "2026-12-34077",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-23T22:31:20Z",
    "created": "2026-12-23T22:25:34Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -324,8 +324,8 @@
    "id": "9886260",
    "sequence": "2026-12-34071",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T22:31:03Z",
    "created": "2026-12-23T22:25:19Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -376,8 +376,8 @@
    "id": "9886255",
    "sequence": "2026-12-34069",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T22:32:57Z",
    "created": "2026-12-23T22:24:53Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -428,8 +428,8 @@
    "id": "9886250",
    "sequence": "2026-12-34067",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-23T22:33:16Z",
    "created": "2026-12-23T22:23:52Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -841,32 +841,6 @@
    "notable": true
   },
   {
-   "id": "9886165",
-   "sequence": "2026-12-34016",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-23T22:15:19Z",
-   "created": "2026-12-23T21:44:26Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5301 RINGGOLD RD",
-   "cross": "MCBRIEN RD/REBECCA DR",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
-   "lat": 34.995937,
-   "lon": -85.234637,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9886164",
    "sequence": "2026-12-34015",
    "type": "MVC No Injuries",
@@ -923,7 +897,7 @@
    "sequence": "2026-12-34008",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-23T22:31:44Z",
    "created": "2026-12-23T21:41:28Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -1075,32 +1049,6 @@
    "notable": false
   },
   {
-   "id": "9886125",
-   "sequence": "2026-12-33983",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-23T22:03:28Z",
-   "created": "2026-12-23T21:27:44Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "609 W 13TH STREET CT",
-   "cross": "POPLAR ST/CYPRESS STREET CT",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.042119,
-   "lon": -85.316569,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9886116",
    "sequence": "2026-12-33980",
    "type": "EMS CALL",
@@ -1174,32 +1122,6 @@
    "priority": "PRI 1",
    "lat": 35.045955,
    "lon": -85.192359,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9886090",
-   "sequence": "2026-12-33960",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-23T21:48:40Z",
-   "created": "2026-12-23T21:10:54Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7620 SHALLOWFORD RD",
-   "cross": "ASHFORD DR/BASKETTE WAY",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.03625,
-   "lon": -85.140302,
    "units": 1,
    "stacked": false,
    "notable": false
