@@ -1,18 +1,174 @@
 {
- "updated": "2026-12-24T22:15:42+00:00",
+ "updated": "2026-12-24T22:20:41+00:00",
  "counts": {
-  "year": 405398,
-  "upstream_day": 564,
-  "day": 773,
+  "year": 405413,
+  "upstream_day": 579,
+  "day": 781,
   "day_basis": "midnight"
  },
- "raw_rows": 33,
+ "raw_rows": 34,
  "incidents": [
+  {
+   "id": "9888024",
+   "sequence": "2026-12-35304",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-24T22:20:24Z",
+   "created": "2026-12-24T22:20:20Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "10435 MAGNOLIA FARM DR",
+   "cross": "WEATHERVANE LOOP/HAYSTACK LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 1",
+   "priority": "PRI 3",
+   "lat": 34.995751,
+   "lon": -85.065919,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888023",
+   "sequence": "2026-12-35303",
+   "type": "Harrassing Threats",
+   "status": "Queued",
+   "status_at": "2026-12-24T22:19:07Z",
+   "created": "2026-12-24T22:19:07Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1521 HICKORY VALLEY RD",
+   "cross": "NAKWISA DR/HICKORY TRACE CIR",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 3",
+   "lat": 35.024883,
+   "lon": -85.178406,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888017",
+   "sequence": "2026-12-35301",
+   "type": "MVC Delayed",
+   "status": "Queued",
+   "status_at": "2026-12-24T22:16:45Z",
+   "created": "2026-12-24T22:16:12Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "107 W MARTIN LUTHER KING BLVD",
+   "cross": "BROAD ST/CHESTNUT ST",
+   "city": "CHATTANOOGA",
+   "zone": "A7",
+   "priority": "PRI 4",
+   "lat": 35.045972,
+   "lon": -85.311054,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888020",
+   "sequence": "2026-12-35299",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-24T22:16:12Z",
+   "created": "2026-12-24T22:16:12Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4340 RINGGOLD RD",
+   "cross": "S MOORE RD/CHOATE RD",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 3",
+   "lat": 34.994151,
+   "lon": -85.236662,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888021",
+   "sequence": "2026-12-35300",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-24T22:16:12Z",
+   "created": "2026-12-24T22:16:12Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4340 RINGGOLD RD",
+   "cross": "S MOORE RD/CHOATE RD",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 1",
+   "priority": "PRI 2",
+   "lat": 34.994151,
+   "lon": -85.236662,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888016",
+   "sequence": "2026-12-35298",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-24T22:15:44Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "4340 RINGGOLD RD",
+   "cross": "S MOORE RD/CHOATE RD",
+   "city": "EAST RIDGE",
+   "zone": "MEDIC 16 ER",
+   "priority": "PRI 1",
+   "lat": 34.994151,
+   "lon": -85.236662,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9888014",
    "sequence": "2026-12-35296",
    "type": "Police Assist Citizen",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-24T22:15:25Z",
    "created": "2026-12-24T22:15:21Z",
    "jurisdiction": "Chattanooga PD",
@@ -31,41 +187,15 @@
    "lat": 35.094368,
    "lon": -85.331318,
    "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9888006",
-   "sequence": "2026-12-35293",
-   "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-24T22:12:52Z",
-   "created": "2026-12-24T22:12:36Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4214 RINGGOLD RD",
-   "cross": "MARLBORO AVE/TOMBRAS AVE",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
-   "lat": 34.996637,
-   "lon": -85.242414,
-   "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
    "id": "9888003",
    "sequence": "2026-12-35290",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T22:18:00Z",
    "created": "2026-12-24T22:10:35Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -194,8 +324,8 @@
    "id": "9887995",
    "sequence": "2026-12-35284",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T22:19:35Z",
    "created": "2026-12-24T22:09:25Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -399,32 +529,6 @@
    "notable": false
   },
   {
-   "id": "9887974",
-   "sequence": "2026-12-35272",
-   "type": "AFA Commercial",
-   "status": "On Scene",
-   "status_at": "2026-12-24T22:07:41Z",
-   "created": "2026-12-24T22:01:55Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "953 BOYNTON DR",
-   "cross": "W MARTIN LUTHER KING BLVD/GATEWAY AVE",
-   "city": "CHATTANOOGA",
-   "zone": "101 A",
-   "priority": "PRI 1",
-   "lat": 35.047388,
-   "lon": -85.320715,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9887973",
    "sequence": "2026-12-35270",
    "type": "Harrassing Threats",
@@ -498,32 +602,6 @@
    "priority": "PRI 3",
    "lat": 35.14241,
    "lon": -85.243654,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887955",
-   "sequence": "2026-12-35262",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-24T22:00:54Z",
-   "created": "2026-12-24T21:54:08Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "17941 - 18029 INTERSTATE 24 WB",
-   "cross": "EXIT 178 OFF RAMP WB/EXIT 180B ON RAMP WB",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 3",
-   "lat": 35.020101,
-   "lon": -85.296114,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -605,58 +683,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9887917",
-   "sequence": "2026-12-35234",
-   "type": "Well Being Check",
-   "status": "On Scene",
-   "status_at": "2026-12-24T21:31:00Z",
-   "created": "2026-12-24T21:24:51Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6101 LEE HWY",
-   "cross": "VAN NESS RD/VANCE RD",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 3",
-   "lat": 35.030545,
-   "lon": -85.189874,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887904",
-   "sequence": "2026-12-35228",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-24T21:26:47Z",
-   "created": "2026-12-24T21:19:35Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3616 RINGGOLD RD",
-   "cross": "S GERMANTOWN RD/BALES AVE",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 3",
-   "lat": 35.002253,
-   "lon": -85.25948,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9887888",
