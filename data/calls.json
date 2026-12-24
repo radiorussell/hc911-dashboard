@@ -1,20 +1,72 @@
 {
- "updated": "2026-12-24T12:55:41+00:00",
+ "updated": "2026-12-24T13:00:43+00:00",
  "counts": {
-  "year": 404999,
-  "upstream_day": 165,
-  "day": 238,
+  "year": 405005,
+  "upstream_day": 171,
+  "day": 243,
   "day_basis": "midnight"
  },
- "raw_rows": 21,
+ "raw_rows": 19,
  "incidents": [
   {
-   "id": "9887229",
-   "sequence": "2026-12-34761",
-   "type": "Unknown 911",
+   "id": "9887236",
+   "sequence": "2026-12-34765",
+   "type": "Shooting/Person Shot",
    "status": "Queued",
-   "status_at": "2026-12-24T12:51:17Z",
-   "created": "2026-12-24T12:50:03Z",
+   "status_at": "2026-12-24T13:00:23Z",
+   "created": "2026-12-24T13:00:23Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "3442 HUGHES AVE",
+   "cross": "CANARY CIR/W 35TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.009117,
+   "lon": -85.310342,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9887237",
+   "sequence": "2026-12-34766",
+   "type": "Shooting/Person Shot",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-24T13:00:23Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "3442 HUGHES AVE",
+   "cross": "CANARY CIR/W 35TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "1402",
+   "priority": "PRI 1",
+   "lat": 35.009117,
+   "lon": -85.310342,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9887235",
+   "sequence": "2026-12-34764",
+   "type": "Shooting/Person Shot",
+   "status": "Queued",
+   "status_at": "2026-12-24T13:00:04Z",
+   "created": "2026-12-24T12:59:56Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,23 +75,23 @@
    "agency_types": [
     "Law"
    ],
-   "address": "50 BIRMINGHAM HWY",
-   "cross": "CUMMINGS HWY/MODERN INDUSTRIES PKWY",
+   "address": "3442 HUGHES AVE",
+   "cross": "CANARY CIR/W 35TH ST",
    "city": "CHATTANOOGA",
-   "zone": "A13 A",
-   "priority": "PRI 3",
-   "lat": 35.016171,
-   "lon": -85.38372,
+   "zone": "A11",
+   "priority": "PRI 1",
+   "lat": 35.009117,
+   "lon": -85.310342,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9887226",
    "sequence": "2026-12-34757",
    "type": "Auto Broken Down Road",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-24T12:59:08Z",
    "created": "2026-12-24T12:46:17Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -82,32 +134,6 @@
    "priority": "PRI 4",
    "lat": 0,
    "lon": 0,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887222",
-   "sequence": "2026-12-34754",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-24T12:37:51Z",
-   "created": "2026-12-24T12:37:51Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3957 RINGGOLD RD",
-   "cross": "WELDON DR/JOHN ROSS RD",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 3",
-   "lat": 34.997932,
-   "lon": -85.250762,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -165,32 +191,6 @@
    "notable": false
   },
   {
-   "id": "9887218",
-   "sequence": "2026-12-34752",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-24T12:48:05Z",
-   "created": "2026-12-24T12:36:46Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2813 TAYLOR ST",
-   "cross": "BACHMAN ST/CUSHMAN ST",
-   "city": "CHATTANOOGA",
-   "zone": "404",
-   "priority": "PRI 2",
-   "lat": 35.070105,
-   "lon": -85.249954,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9887217",
    "sequence": "2026-12-34751",
    "type": "EMS CALL",
@@ -212,32 +212,6 @@
    "priority": "PRI 1",
    "lat": 35.070105,
    "lon": -85.249954,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887209",
-   "sequence": "2026-12-34744",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-24T12:21:37Z",
-   "created": "2026-12-24T12:14:28Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3300 RINGGOLD RD",
-   "cross": "WYNNWOOD RD/OLD RINGGOLD RD",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 3",
-   "lat": 35.00822,
-   "lon": -85.264704,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -290,32 +264,6 @@
    "priority": "PRI 3",
    "lat": 34.986029,
    "lon": -85.292588,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887198",
-   "sequence": "2026-12-34736",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-24T12:30:34Z",
-   "created": "2026-12-24T11:51:14Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "104 ARLINGTON TER",
-   "cross": "CENTRAL AVE/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 10 CH A",
-   "priority": "PRI 1",
-   "lat": 34.9926,
-   "lon": -85.318395,
    "units": 1,
    "stacked": false,
    "notable": false
