@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-24T15:05:55+00:00",
+ "updated": "2026-12-24T15:10:41+00:00",
  "counts": {
-  "year": 405091,
-  "upstream_day": 257,
-  "day": 361,
+  "year": 405099,
+  "upstream_day": 265,
+  "day": 365,
   "day_basis": "midnight"
  },
- "raw_rows": 32,
+ "raw_rows": 30,
  "incidents": [
   {
-   "id": "9887397",
-   "sequence": "2026-12-34884",
-   "type": "Check For A Hazard",
+   "id": "9887418",
+   "sequence": "2026-12-34888",
+   "type": "MVC Delayed",
    "status": "Queued",
-   "status_at": "2026-12-24T15:04:38Z",
-   "created": "2026-12-24T15:02:57Z",
+   "status_at": "2026-12-24T15:07:53Z",
+   "created": "2026-12-24T15:07:44Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,24 +23,24 @@
    "agency_types": [
     "Law"
    ],
-   "address": "3500 LIGHTFOOT MILL RD",
-   "cross": "HIGGS ST/YOUNGSTOWN RD",
+   "address": "4758 HIGHWAY 58",
+   "cross": "HAL DR/OAKWOOD DR",
    "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 2",
-   "lat": 35.068499,
-   "lon": -85.220828,
+   "zone": "C5",
+   "priority": "PRI 4",
+   "lat": 35.087065,
+   "lon": -85.18844,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9887412",
-   "sequence": "2026-12-34882",
-   "type": "EMS CALL",
+   "id": "9887416",
+   "sequence": "2026-12-34885",
+   "type": "Street Status",
    "status": "Queued",
-   "status_at": "2026-12-24T15:02:51Z",
-   "created": "2026-12-24T15:02:51Z",
+   "status_at": "2026-12-24T15:06:02Z",
+   "created": "2026-12-24T15:06:02Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
     "Chattanooga FD"
@@ -49,13 +49,39 @@
    "agency_types": [
     "Fire"
    ],
-   "address": "2339 DAVID LN",
-   "cross": "SHALLOWFORD RD/DAVID CIR",
+   "address": "3500 LIGHTFOOT MILL RD",
+   "cross": "HIGGS ST/YOUNGSTOWN RD",
    "city": "CHATTANOOGA",
-   "zone": "801 A",
-   "priority": "PRI 2",
-   "lat": 35.051256,
-   "lon": -85.170484,
+   "zone": "1503",
+   "priority": "PRI 9",
+   "lat": 35.068499,
+   "lon": -85.220828,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9887417",
+   "sequence": "2026-12-34886",
+   "type": "Street Status",
+   "status": "Queued",
+   "status_at": "2026-12-24T15:06:02Z",
+   "created": "2026-12-24T15:06:02Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "3500 LIGHTFOOT MILL RD",
+   "cross": "HIGGS ST/YOUNGSTOWN RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 11 CH",
+   "priority": "PRI 9",
+   "lat": 35.068499,
+   "lon": -85.220828,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +116,8 @@
    "id": "9887405",
    "sequence": "2026-12-34883",
    "type": "AFA Residential",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T15:06:40Z",
    "created": "2026-12-24T15:01:06Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -290,58 +316,6 @@
    "priority": "PRI 3",
    "lat": 35.013575,
    "lon": -85.268978,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887359",
-   "sequence": "2026-12-34858",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-24T14:30:14Z",
-   "created": "2026-12-24T14:30:14Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4416 JERSEY PIKE",
-   "cross": "BONNY OAKS DR/PRESERVATION DR",
-   "city": "CHATTANOOGA",
-   "zone": "601 A",
-   "priority": "PRI 2",
-   "lat": 35.075551,
-   "lon": -85.189002,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887358",
-   "sequence": "2026-12-34857",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-24T14:30:13Z",
-   "created": "2026-12-24T14:30:13Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4416 JERSEY PIKE",
-   "cross": "BONNY OAKS DR/PRESERVATION DR",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 3",
-   "lat": 35.075551,
-   "lon": -85.189002,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -604,32 +578,6 @@
    "lon": -85.307547,
    "units": 1,
    "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887280",
-   "sequence": "2026-12-34795",
-   "type": "Well Being Check",
-   "status": "Stacked",
-   "status_at": "2026-12-24T13:34:39Z",
-   "created": "2026-12-24T13:34:32Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8306 ROY LN",
-   "cross": "RIVER BIRCH LOOP/MEADOWVALE CT",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 4",
-   "priority": "PRI 3",
-   "lat": 35.142218,
-   "lon": -85.050644,
-   "units": 1,
-   "stacked": true,
    "notable": false
   },
   {
