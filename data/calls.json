@@ -1,19 +1,97 @@
 {
- "updated": "2026-12-24T01:20:40+00:00",
+ "updated": "2026-12-24T01:25:42+00:00",
  "counts": {
   "year": 404683,
   "upstream_day": 0,
-  "day": 1273,
+  "day": 1278,
   "day_basis": "midnight"
  },
- "raw_rows": 39,
+ "raw_rows": 38,
  "incidents": [
+  {
+   "id": "9886641",
+   "sequence": "2026-12-34334",
+   "type": "Auto Broken Down",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-24T01:22:48Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "HIXSON PIKE / THRASHER PIKE",
+   "cross": "",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 4",
+   "priority": "PRI 4",
+   "lat": 35.171133,
+   "lon": -85.176409,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9886636",
+   "sequence": "2026-12-34332",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-24T01:21:03Z",
+   "created": "2026-12-24T01:21:03Z",
+   "jurisdiction": "Highway 58 VFD",
+   "agencies": [
+    "Highway 58 VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7158 WILL DR",
+   "cross": "No Cross Street/SIR CHARLES CT",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 2",
+   "priority": "PRI 2",
+   "lat": 35.188014,
+   "lon": -85.060365,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9886631",
+   "sequence": "2026-12-34331",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-24T01:20:31Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7158 WILL DR",
+   "cross": "No Cross Street/SIR CHARLES CT",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 01 HC",
+   "priority": "PRI 1",
+   "lat": 35.188014,
+   "lon": -85.060365,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9886629",
    "sequence": "2026-12-34329",
    "type": "Domestic Disorder",
-   "status": "Queued",
-   "status_at": "2026-12-24T01:19:58Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-24T01:19:19Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -91,7 +169,7 @@
    "sequence": "2026-12-34323",
    "type": "Shots Fired",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-24T01:21:13Z",
    "created": "2026-12-24T01:13:00Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -111,32 +189,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9886620",
-   "sequence": "2026-12-34321",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-24T01:17:25Z",
-   "created": "2026-12-24T01:11:42Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1508 S SMITH ST",
-   "cross": "RINGGOLD RD/MARIETTA ST",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 2",
-   "priority": "PRI 1",
-   "lat": 34.988362,
-   "lon": -85.211004,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9886619",
@@ -165,11 +217,37 @@
    "notable": false
   },
   {
+   "id": "9886620",
+   "sequence": "2026-12-34321",
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2026-12-24T01:17:25Z",
+   "created": "2026-12-24T01:11:42Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1508 S SMITH ST",
+   "cross": "RINGGOLD RD/MARIETTA ST",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 2",
+   "priority": "PRI 1",
+   "lat": 34.988362,
+   "lon": -85.211004,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9886618",
    "sequence": "2026-12-34319",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T01:22:38Z",
    "created": "2026-12-24T01:11:16Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -186,32 +264,6 @@
    "priority": "PRI 1",
    "lat": 34.988362,
    "lon": -85.211004,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9886614",
-   "sequence": "2026-12-34315",
-   "type": "Backup EMS Unit",
-   "status": "Enroute",
-   "status_at": "2026-12-24T01:11:53Z",
-   "created": "2026-12-24T01:08:12Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1905 HUFF PL",
-   "cross": "E 19TH ST/E 21ST ST",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 2",
-   "lat": 35.022933,
-   "lon": -85.28632,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -425,37 +477,11 @@
    "notable": false
   },
   {
-   "id": "9886585",
-   "sequence": "2026-12-34297",
-   "type": "Deceptive Practice",
-   "status": "Enroute",
-   "status_at": "2026-12-24T01:17:45Z",
-   "created": "2026-12-24T00:56:31Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9300 LEE HWY",
-   "cross": "OOLTEWAH GEORGETOWN RD/ARBURY WAY",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 4",
-   "lat": 35.082076,
-   "lon": -85.058449,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9886575",
    "sequence": "2026-12-34293",
    "type": "Property",
-   "status": "Stacked",
-   "status_at": "2026-12-24T00:53:57Z",
+   "status": "On Scene",
+   "status_at": "2026-12-24T01:21:17Z",
    "created": "2026-12-24T00:52:54Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -473,7 +499,7 @@
    "lat": 35.018312,
    "lon": -85.142934,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -662,8 +688,8 @@
    "id": "9886529",
    "sequence": "2026-12-34261",
    "type": "MVC Delayed",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-24T00:30:13Z",
    "created": "2026-12-24T00:30:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -681,7 +707,7 @@
    "lat": 35.087992,
    "lon": -85.065018,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -818,8 +844,8 @@
    "id": "9886389",
    "sequence": "2026-12-34168",
    "type": "Deceptive Practice",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-23T23:19:13Z",
    "created": "2026-12-23T23:19:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -837,7 +863,7 @@
    "lat": 35.165667,
    "lon": -85.255351,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -888,58 +914,6 @@
    "priority": "PRI 4",
    "lat": 35.049518,
    "lon": -85.289863,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9886160",
-   "sequence": "2026-12-34013",
-   "type": "Assault Delayed",
-   "status": "On Scene",
-   "status_at": "2026-12-23T22:16:24Z",
-   "created": "2026-12-23T21:43:00Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5611 RINGGOLD RD",
-   "cross": "SWOPE DR/E END AVE",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 4",
-   "lat": 34.992382,
-   "lon": -85.226123,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9886105",
-   "sequence": "2026-12-33969",
-   "type": " Confined Space Entry",
-   "status": "Queued",
-   "status_at": "2026-12-23T21:17:07Z",
-   "created": "2026-12-23T21:17:07Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2120 POLYMER DR",
-   "cross": "W POLYMER DR/SHALLOWFORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "801 B",
-   "priority": "PRI 1",
-   "lat": 35.045955,
-   "lon": -85.192359,
    "units": 1,
    "stacked": false,
    "notable": false
