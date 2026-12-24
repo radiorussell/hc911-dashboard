@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-24T18:15:41+00:00",
+ "updated": "2026-12-24T18:20:43+00:00",
  "counts": {
-  "year": 405222,
-  "upstream_day": 388,
-  "day": 533,
+  "year": 405228,
+  "upstream_day": 394,
+  "day": 534,
   "day_basis": "midnight"
  },
- "raw_rows": 29,
+ "raw_rows": 24,
  "incidents": [
   {
-   "id": "9887667",
-   "sequence": "2026-12-35056",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-24T18:15:04Z",
-   "created": "2026-12-24T18:14:58Z",
+   "id": "9887668",
+   "sequence": "2026-12-35057",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-24T18:15:14Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "280 - 309 HIGHWAY 153 SB",
-   "cross": "EXIT SHALLOWFORD RD OFF RAMP SB/EXIT JERSEY PIKE ON RAMP SB",
+   "address": "6012 HIXSON PIKE",
+   "cross": "CASSANDRA SMITH RD/RIVOLI DR",
    "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 1",
-   "lat": 35.058626,
-   "lon": -85.192592,
+   "zone": "A2",
+   "priority": "PRI 3",
+   "lat": 35.148663,
+   "lon": -85.204644,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +38,8 @@
    "id": "9887664",
    "sequence": "2026-12-35055",
    "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-24T18:13:58Z",
    "created": "2026-12-24T18:13:47Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -57,33 +57,7 @@
    "lat": 35.149677,
    "lon": -85.200329,
    "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887665",
-   "sequence": "2026-12-35054",
-   "type": "Miscellaneous Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-24T18:13:48Z",
-   "created": "2026-12-24T18:13:38Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8443 DAYTON PIKE",
-   "cross": "SUMMERS DR/MONTLAKE RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 13",
-   "priority": "PRI 4",
-   "lat": 35.221833,
-   "lon": -85.223183,
-   "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -243,32 +217,6 @@
    "notable": false
   },
   {
-   "id": "9887634",
-   "sequence": "2026-12-35035",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-24T17:40:13Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7492 AUSTIN DR",
-   "cross": "PLANTATION DR/MIDDLE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 4",
-   "lat": 35.067604,
-   "lon": -85.171946,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9887620",
    "sequence": "2026-12-35025",
    "type": "EMS CALL",
@@ -290,32 +238,6 @@
    "priority": "PRI 1",
    "lat": 35.042483,
    "lon": -85.243678,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887618",
-   "sequence": "2026-12-35023",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-24T17:36:33Z",
-   "created": "2026-12-24T17:30:46Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "635 CAMP JORDAN PKWY",
-   "cross": "CAMP JORDAN RD/BASS PRO DR",
-   "city": "EAST RIDGE",
-   "zone": "ERPD EAST",
-   "priority": "PRI 3",
-   "lat": 34.991447,
-   "lon": -85.20114,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -420,58 +342,6 @@
    "priority": "PRI 3",
    "lat": 35.018581,
    "lon": -85.376404,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887580",
-   "sequence": "2026-12-34999",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-24T17:34:45Z",
-   "created": "2026-12-24T16:52:57Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "111 S SEMINOLE DR",
-   "cross": "ROSEMONT DR/CRESTVIEW CIR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.026166,
-   "lon": -85.25612,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887562",
-   "sequence": "2026-12-34989",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-24T17:22:16Z",
-   "created": "2026-12-24T16:43:43Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "614 W 12TH STREET CT",
-   "cross": "No Cross Street/GROVE ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.04335,
-   "lon": -85.316517,
    "units": 1,
    "stacked": false,
    "notable": false
