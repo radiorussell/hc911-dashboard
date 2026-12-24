@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-24T22:10:40+00:00",
+ "updated": "2026-12-24T22:15:42+00:00",
  "counts": {
   "year": 405398,
   "upstream_day": 564,
-  "day": 767,
+  "day": 773,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 33,
  "incidents": [
+  {
+   "id": "9888014",
+   "sequence": "2026-12-35296",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-24T22:15:25Z",
+   "created": "2026-12-24T22:15:21Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "501 SIGNAL MOUNTAIN RD",
+   "cross": "RAIDER LN/MUNDY ST",
+   "city": "CHATTANOOGA",
+   "zone": "A5",
+   "priority": "PRI 3",
+   "lat": 35.094368,
+   "lon": -85.331318,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888006",
+   "sequence": "2026-12-35293",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-24T22:12:52Z",
+   "created": "2026-12-24T22:12:36Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4214 RINGGOLD RD",
+   "cross": "MARLBORO AVE/TOMBRAS AVE",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 3",
+   "lat": 34.996637,
+   "lon": -85.242414,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9888003",
    "sequence": "2026-12-35290",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-24T22:10:35Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-24T22:10:35Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -41,9 +93,9 @@
    "status": "Queued",
    "status_at": "2026-12-24T22:10:35Z",
    "created": "2026-12-24T22:10:35Z",
-   "jurisdiction": "Collegedale PD",
+   "jurisdiction": "Hamilton Co SO",
    "agencies": [
-    "Collegedale PD"
+    "Hamilton Co SO"
    ],
    "agency_type": "Law",
    "agency_types": [
@@ -64,8 +116,8 @@
    "id": "9888000",
    "sequence": "2026-12-35288",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-24T22:10:35Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-24T22:10:17Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -142,8 +194,8 @@
    "id": "9887995",
    "sequence": "2026-12-35284",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-24T22:09:25Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-24T22:09:25Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -194,8 +246,8 @@
    "id": "9887991",
    "sequence": "2026-12-35283",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T22:15:07Z",
    "created": "2026-12-24T22:09:11Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -212,32 +264,6 @@
    "priority": "PRI 1",
    "lat": 35.066097,
    "lon": -85.080284,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887990",
-   "sequence": "2026-12-35281",
-   "type": "MVC Delayed",
-   "status": "Queued",
-   "status_at": "2026-12-24T22:08:39Z",
-   "created": "2026-12-24T22:08:39Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1920 GUNBARREL RD",
-   "cross": "JARNIGAN RD/GOODWIN RD",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 4",
-   "lat": 35.027917,
-   "lon": -85.154193,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -321,37 +347,11 @@
    "notable": false
   },
   {
-   "id": "9887984",
-   "sequence": "2026-12-35279",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-24T22:05:53Z",
-   "created": "2026-12-24T22:05:14Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "MCBRIEN RD / N TERRACE",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 2",
-   "lat": 35.00544,
-   "lon": -85.226633,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9887981",
    "sequence": "2026-12-35276",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T22:15:01Z",
    "created": "2026-12-24T22:05:11Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -425,37 +425,11 @@
    "notable": false
   },
   {
-   "id": "9887972",
-   "sequence": "2026-12-35269",
-   "type": "Open Door or Window",
-   "status": "On Scene",
-   "status_at": "2026-12-24T22:05:55Z",
-   "created": "2026-12-24T22:00:29Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7310 STANDIFER GAP RD",
-   "cross": "LEE HWY/COURAGE WAY",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 1",
-   "lat": 35.051734,
-   "lon": -85.149046,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9887973",
    "sequence": "2026-12-35270",
    "type": "Harrassing Threats",
-   "status": "Queued",
-   "status_at": "2026-12-24T22:01:14Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-24T22:00:29Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -507,7 +481,7 @@
    "sequence": "2026-12-35265",
    "type": "Noise Complaint",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-24T22:12:09Z",
    "created": "2026-12-24T21:58:15Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -550,32 +524,6 @@
    "priority": "PRI 3",
    "lat": 35.020101,
    "lon": -85.296114,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887941",
-   "sequence": "2026-12-35252",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": "2026-12-24T21:48:25Z",
-   "created": "2026-12-24T21:44:27Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "574 NORTHGATE MALL DR",
-   "cross": "MEADOW LN/TRINITY LN",
-   "city": "CHATTANOOGA",
-   "zone": "A2",
-   "priority": "PRI 3",
-   "lat": 35.129782,
-   "lon": -85.242875,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -732,32 +680,6 @@
    "priority": "PRI 1",
    "lat": 35.060752,
    "lon": -85.072797,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887851",
-   "sequence": "2026-12-35194",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-24T21:46:03Z",
-   "created": "2026-12-24T20:44:36Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5885 CANYON PASS CT",
-   "cross": "No Cross Street/BRIARSTONE LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 15 HC",
-   "priority": "PRI 1",
-   "lat": 35.11574,
-   "lon": -85.08024,
    "units": 1,
    "stacked": false,
    "notable": false
