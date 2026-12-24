@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-24T15:45:39+00:00",
+ "updated": "2026-12-24T15:50:43+00:00",
  "counts": {
-  "year": 405121,
-  "upstream_day": 287,
-  "day": 395,
+  "year": 405125,
+  "upstream_day": 291,
+  "day": 402,
   "day_basis": "midnight"
  },
- "raw_rows": 27,
+ "raw_rows": 29,
  "incidents": [
+  {
+   "id": "9887480",
+   "sequence": "2026-12-34925",
+   "type": "Noise Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-24T15:50:25Z",
+   "created": "2026-12-24T15:50:25Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1428 JENKINS RD",
+   "cross": "E BRAINERD RD/GRAY RD",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 3",
+   "lat": 35.009055,
+   "lon": -85.149756,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9887475",
+   "sequence": "2026-12-34922",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-24T15:46:30Z",
+   "created": "2026-12-24T15:46:30Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7707 LEE HWY",
+   "cross": "BONNY OAKS DR/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.061835,
+   "lon": -85.133853,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9887476",
+   "sequence": "2026-12-34923",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-24T15:46:30Z",
+   "created": "2026-12-24T15:46:30Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7707 LEE HWY",
+   "cross": "BONNY OAKS DR/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "701 A",
+   "priority": "PRI 2",
+   "lat": 35.061835,
+   "lon": -85.133853,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9887472",
+   "sequence": "2026-12-34921",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-24T15:45:44Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7707 LEE HWY",
+   "cross": "BONNY OAKS DR/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 03 CH A",
+   "priority": "PRI 1",
+   "lat": 35.061835,
+   "lon": -85.133853,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9887468",
    "sequence": "2026-12-34918",
@@ -38,8 +142,8 @@
    "id": "9887466",
    "sequence": "2026-12-34916",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T15:48:17Z",
    "created": "2026-12-24T15:42:17Z",
    "jurisdiction": "East Ridge FD",
    "agencies": [
@@ -87,37 +191,11 @@
    "notable": false
   },
   {
-   "id": "9887451",
-   "sequence": "2026-12-34911",
-   "type": "Check For A Hazard",
-   "status": "On Scene",
-   "status_at": "2026-12-24T15:43:27Z",
-   "created": "2026-12-24T15:35:02Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1596 OOLTEWAH RINGGOLD RD",
-   "cross": "COBBLECREEK WAY/E BRAINERD RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 1",
-   "priority": "PRI 2",
-   "lat": 34.995413,
-   "lon": -85.095911,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9887449",
    "sequence": "2026-12-34909",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T15:46:30Z",
    "created": "2026-12-24T15:33:05Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -579,32 +657,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9887225",
-   "sequence": "2026-12-34756",
-   "type": "Supplemental Reports",
-   "status": "Stacked",
-   "status_at": "2026-12-24T12:44:58Z",
-   "created": "2026-12-24T12:44:58Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "825 W 12th St",
-   "cross": "",
-   "city": "Chattanooga",
-   "zone": "",
-   "priority": "PRI 4",
-   "lat": 0,
-   "lon": 0,
-   "units": 1,
-   "stacked": true,
-   "notable": false
   },
   {
    "id": "9886990",
