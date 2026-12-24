@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-24T00:45:43+00:00",
+ "updated": "2026-12-24T00:50:41+00:00",
  "counts": {
-  "year": 404635,
+  "year": 404647,
   "upstream_day": 0,
-  "day": 1223,
+  "day": 1227,
   "day_basis": "midnight"
  },
- "raw_rows": 45,
+ "raw_rows": 44,
  "incidents": [
+  {
+   "id": "9886564",
+   "sequence": "2026-12-34283",
+   "type": "Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-24T00:50:10Z",
+   "created": "2026-12-24T00:48:57Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2145 S HOLLY ST",
+   "cross": "E 21ST ST/E 23RD ST",
+   "city": "CHATTANOOGA",
+   "zone": "B6A",
+   "priority": "PRI 3",
+   "lat": 35.021844,
+   "lon": -85.28819,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9886562",
+   "sequence": "2026-12-34282",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-24T00:48:09Z",
+   "created": "2026-12-24T00:48:04Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7127 LEE HWY",
+   "cross": "ST STEPHENS PL/ROBIN DR",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.049087,
+   "lon": -85.156569,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9886557",
    "sequence": "2026-12-34279",
-   "type": "Backup Fire Unit",
-   "status": "Queued",
-   "status_at": "2026-12-24T00:45:39Z",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": "2026-12-24T00:47:09Z",
    "created": "2026-12-24T00:45:01Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -27,12 +79,12 @@
    "cross": "S GERMANTOWN RD/JOHN SIMS RD",
    "city": "EAST RIDGE",
    "zone": "ERPD WEST",
-   "priority": "PRI 2",
+   "priority": "PRI 3",
    "lat": 35.011547,
    "lon": -85.25331,
    "units": 1,
    "stacked": false,
-   "notable": true
+   "notable": false
   },
   {
    "id": "9886550",
@@ -168,8 +220,8 @@
    "id": "9886540",
    "sequence": "2026-12-34270",
    "type": "MVC Unknown Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T00:49:33Z",
    "created": "2026-12-24T00:36:24Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -221,7 +273,7 @@
    "sequence": "2026-12-34267",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-24T00:45:58Z",
    "created": "2026-12-24T00:35:09Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -350,8 +402,8 @@
    "id": "9886529",
    "sequence": "2026-12-34261",
    "type": "MVC Delayed",
-   "status": "Stacked",
-   "status_at": "2026-12-24T00:30:13Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-24T00:30:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -369,7 +421,7 @@
    "lat": 35.087992,
    "lon": -85.065018,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -428,8 +480,8 @@
    "id": "9886524",
    "sequence": "2026-12-34258",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T00:45:46Z",
    "created": "2026-12-24T00:27:18Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -472,84 +524,6 @@
    "priority": "PRI 3",
    "lat": 35.239678,
    "lon": -85.152804,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9886521",
-   "sequence": "2026-12-34255",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-24T00:36:46Z",
-   "created": "2026-12-24T00:24:47Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "E BRAINERD RD / PHILS DR",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 3",
-   "lat": 35.017878,
-   "lon": -85.173776,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9886519",
-   "sequence": "2026-12-34253",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-24T00:21:51Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "8560 MULBERRY WAY",
-   "cross": "PRICKLY LOOP/PRICKLY LOOP",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 4 HC F",
-   "priority": "PRI 2",
-   "lat": 35.108999,
-   "lon": -85.062682,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9886520",
-   "sequence": "2026-12-34254",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-24T00:21:51Z",
-   "created": "2026-12-24T00:21:51Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8560 MULBERRY WAY",
-   "cross": "PRICKLY LOOP/PRICKLY LOOP",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 8 A",
-   "priority": "PRI 3",
-   "lat": 35.108999,
-   "lon": -85.062682,
    "units": 1,
    "stacked": false,
    "notable": false
