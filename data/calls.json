@@ -1,13 +1,169 @@
 {
- "updated": "2026-12-24T13:50:42+00:00",
+ "updated": "2026-12-24T13:55:42+00:00",
  "counts": {
   "year": 405033,
   "upstream_day": 199,
-  "day": 281,
+  "day": 288,
   "day_basis": "midnight"
  },
- "raw_rows": 27,
+ "raw_rows": 30,
  "incidents": [
+  {
+   "id": "9887303",
+   "sequence": "2026-12-34810",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-24T13:53:04Z",
+   "created": "2026-12-24T13:53:04Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1318 LEASIDE LN",
+   "cross": "LEASIDE VIEW CT/BROOKMEAD CIR",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 3",
+   "lat": 35.158609,
+   "lon": -85.199819,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9887304",
+   "sequence": "2026-12-34811",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-24T13:53:04Z",
+   "created": "2026-12-24T13:53:04Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1318 LEASIDE LN",
+   "cross": "LEASIDE VIEW CT/BROOKMEAD CIR",
+   "city": "CHATTANOOGA",
+   "zone": "1102",
+   "priority": "PRI 2",
+   "lat": 35.158609,
+   "lon": -85.199819,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9887301",
+   "sequence": "2026-12-34809",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-24T13:52:44Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1318 LEASIDE LN",
+   "cross": "LEASIDE VIEW CT/BROOKMEAD CIR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 04 CH A",
+   "priority": "PRI 1",
+   "lat": 35.158609,
+   "lon": -85.199819,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9887302",
+   "sequence": "2026-12-34808",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-24T13:52:38Z",
+   "created": "2026-12-24T13:52:38Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "521 SHADOW PKWY",
+   "cross": "PICTURE RIDGE DR/MOUNTAIN SHADOWS DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 5 F",
+   "priority": "PRI 2",
+   "lat": 35.012258,
+   "lon": -85.104066,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9887300",
+   "sequence": "2026-12-34807",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-24T13:51:57Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "521 SHADOW PKWY",
+   "cross": "PICTURE RIDGE DR/MOUNTAIN SHADOWS DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 05 HC C",
+   "priority": "PRI 1",
+   "lat": 35.012258,
+   "lon": -85.104066,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9887297",
+   "sequence": "2026-12-34806",
+   "type": "Check For A Hazard",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-24T13:51:29Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "310 HIGHWAY 27 SB",
+   "cross": "EXIT DAYTON BLVD ON RAMP SB/EXIT SIGNAL MOUNTAIN RD ON RAMP SB",
+   "city": "CHATTANOOGA",
+   "zone": "A5",
+   "priority": "PRI 2",
+   "lat": 35.072887,
+   "lon": -85.321577,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9887293",
    "sequence": "2026-12-34804",
@@ -64,8 +220,8 @@
    "id": "9887287",
    "sequence": "2026-12-34801",
    "type": "Not Endangered",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T13:53:46Z",
    "created": "2026-12-24T13:43:27Z",
    "jurisdiction": "Red Bank PD",
    "agencies": [
@@ -90,24 +246,24 @@
    "id": "9887286",
    "sequence": "2026-12-34800",
    "type": "Auto Broken Down",
-   "status": "Queued",
-   "status_at": "2026-12-24T13:42:24Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-24T13:42:24Z",
-   "jurisdiction": "Chattanooga PD",
+   "jurisdiction": "Red Bank PD",
    "agencies": [
-    "Chattanooga PD"
+    "Red Bank PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "770 - 918 HIGHWAY 27 SB",
-   "cross": "EXIT MORRISON SPRINGS RD OFF RAMP SB/EXIT MOUNTAIN CREEK RD ON RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
+   "address": "420 HIGHWAY 27 NB",
+   "cross": "EXIT SIGNAL MOUNTAIN RD ON RAMP NB/EXIT MORRISON SPRINGS RD OFF RAMP NB",
+   "city": "RED BANK",
+   "zone": "RED BANK 2",
    "priority": "PRI 4",
-   "lat": 35.133139,
-   "lon": -85.293864,
+   "lat": 35.089848,
+   "lon": -85.324052,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -142,8 +298,8 @@
    "id": "9887282",
    "sequence": "2026-12-34796",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T13:51:58Z",
    "created": "2026-12-24T13:35:48Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -168,8 +324,8 @@
    "id": "9887280",
    "sequence": "2026-12-34795",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T13:53:02Z",
    "created": "2026-12-24T13:34:32Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -191,63 +347,11 @@
    "notable": false
   },
   {
-   "id": "9887259",
-   "sequence": "2026-12-34782",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-24T13:18:40Z",
-   "created": "2026-12-24T13:18:40Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5441 HIGHWAY 153",
-   "cross": "NORTHPOINT BLVD/HELENA DR",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 3",
-   "lat": 35.141099,
-   "lon": -85.249165,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887256",
-   "sequence": "2026-12-34779",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-24T13:17:59Z",
-   "created": "2026-12-24T13:17:59Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5441 HIGHWAY 153",
-   "cross": "NORTHPOINT BLVD/HELENA DR",
-   "city": "CHATTANOOGA",
-   "zone": "1903",
-   "priority": "PRI 2",
-   "lat": 35.141099,
-   "lon": -85.249165,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9887255",
    "sequence": "2026-12-34778",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-24T13:31:58Z",
+   "status": "Transporting",
+   "status_at": "2026-12-24T13:51:11Z",
    "created": "2026-12-24T13:17:15Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -264,32 +368,6 @@
    "priority": "PRI 1",
    "lat": 35.141099,
    "lon": -85.249165,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887250",
-   "sequence": "2026-12-34776",
-   "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-24T13:13:14Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5425 MOUNTAIN CREEK RD",
-   "cross": "STREAM LN/ABBY GRACE LOOP",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 3",
-   "lat": 35.157931,
-   "lon": -85.283885,
    "units": 1,
    "stacked": false,
    "notable": false
