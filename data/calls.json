@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-24T04:10:39+00:00",
+ "updated": "2026-12-24T04:15:40+00:00",
  "counts": {
   "year": 404793,
   "upstream_day": 0,
-  "day": 1422,
+  "day": 1426,
   "day_basis": "midnight"
  },
- "raw_rows": 27,
+ "raw_rows": 26,
  "incidents": [
+  {
+   "id": "9886861",
+   "sequence": "2026-12-34482",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-24T04:15:26Z",
+   "created": "2026-12-24T04:15:21Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3801 CUMMINGS HWY",
+   "cross": "I-24 WB @ EXIT 174 RAMP/FRANCIS ST",
+   "city": "CHATTANOOGA",
+   "zone": "A13 A",
+   "priority": "PRI 3",
+   "lat": 35.019695,
+   "lon": -85.384626,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9886852",
    "sequence": "2026-12-34477",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-24T04:10:26Z",
+   "type": "Backup EMS Unit",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-24T04:10:26Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -27,7 +53,7 @@
    "cross": "COPELAND CEMETERY RD/BENTON LN",
    "city": "SODDY DAISY",
    "zone": "SODDY DAISY 13",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 35.2163,
    "lon": -85.198118,
    "units": 1,
@@ -38,8 +64,8 @@
    "id": "9886853",
    "sequence": "2026-12-34478",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-24T04:10:26Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-24T04:10:26Z",
    "jurisdiction": "Soddy Daisy FD",
    "agencies": [
@@ -64,8 +90,8 @@
    "id": "9886851",
    "sequence": "2026-12-34476",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-24T04:10:26Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-24T04:10:04Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -80,8 +106,8 @@
    "city": "SODDY DAISY",
    "zone": "MEDIC 12 SD F",
    "priority": "PRI 1",
-   "lat": 35.2163,
-   "lon": -85.198118,
+   "lat": 35.216294,
+   "lon": -85.197926,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -295,32 +321,6 @@
    "notable": false
   },
   {
-   "id": "9886821",
-   "sequence": "2026-12-34457",
-   "type": "Non Threatening w/weapon",
-   "status": "On Scene",
-   "status_at": "2026-12-24T04:07:09Z",
-   "created": "2026-12-24T03:47:00Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1300 CARTER ST",
-   "cross": "W 13TH ST/W 14TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 2",
-   "lat": 35.041115,
-   "lon": -85.31399,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9886801",
    "sequence": "2026-12-34443",
    "type": "Residential Fire",
@@ -402,8 +402,8 @@
    "id": "9886780",
    "sequence": "2026-12-34431",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-24T04:06:16Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-24T04:12:49Z",
    "created": "2026-12-24T03:34:46Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -480,8 +480,8 @@
    "id": "9886754",
    "sequence": "2026-12-34413",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-24T03:52:40Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-24T04:11:37Z",
    "created": "2026-12-24T03:08:27Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -498,32 +498,6 @@
    "priority": "PRI 1",
    "lat": 35.056528,
    "lon": -85.13274,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9886750",
-   "sequence": "2026-12-34409",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-24T03:55:05Z",
-   "created": "2026-12-24T03:06:37Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4625 ST ELMO AVE",
-   "cross": "W 46TH ST/W 47TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 10 CH A",
-   "priority": "PRI 1",
-   "lat": 34.997172,
-   "lon": -85.329815,
    "units": 1,
    "stacked": false,
    "notable": false
