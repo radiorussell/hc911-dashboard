@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-24T16:45:41+00:00",
+ "updated": "2026-12-24T16:50:43+00:00",
  "counts": {
-  "year": 405172,
-  "upstream_day": 338,
-  "day": 470,
+  "year": 405182,
+  "upstream_day": 348,
+  "day": 475,
   "day_basis": "midnight"
  },
- "raw_rows": 44,
+ "raw_rows": 41,
  "incidents": [
+  {
+   "id": "9887576",
+   "sequence": "2026-12-34998",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-24T16:50:25Z",
+   "created": "2026-12-24T16:50:25Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2062 HAMILL RD",
+   "cross": "HIGHWAY 153/OLD GODSEY LN",
+   "city": "CHATTANOOGA",
+   "zone": "1901",
+   "priority": "PRI 2",
+   "lat": 35.123209,
+   "lon": -85.237467,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9887575",
+   "sequence": "2026-12-34997",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-24T16:50:25Z",
+   "created": "2026-12-24T16:49:59Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2062 HAMILL RD",
+   "cross": "HIGHWAY 153/OLD GODSEY LN",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 04 CH A",
+   "priority": "PRI 1",
+   "lat": 35.123209,
+   "lon": -85.237467,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9887571",
+   "sequence": "2026-12-34995",
+   "type": "Backup Other Agency",
+   "status": "Queued",
+   "status_at": "2026-12-24T16:48:30Z",
+   "created": "2026-12-24T16:47:57Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "BELVOIR AVE / BELVOIR CIR",
+   "cross": "",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 2",
+   "lat": 35.00694,
+   "lon": -85.244968,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9887569",
    "sequence": "2026-12-34993",
@@ -64,8 +142,8 @@
    "id": "9887568",
    "sequence": "2026-12-34991",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T16:48:50Z",
    "created": "2026-12-24T16:43:51Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -116,8 +194,8 @@
    "id": "9887565",
    "sequence": "2026-12-34987",
    "type": "AFA Commercial",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T16:48:55Z",
    "created": "2026-12-24T16:43:42Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -194,8 +272,8 @@
    "id": "9887558",
    "sequence": "2026-12-34985",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T16:50:04Z",
    "created": "2026-12-24T16:42:48Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -264,58 +342,6 @@
    "priority": "PRI 1",
    "lat": 35.002176,
    "lon": -85.257862,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887553",
-   "sequence": "2026-12-34978",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-24T16:38:49Z",
-   "created": "2026-12-24T16:35:06Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3657 RINGGOLD RD",
-   "cross": "S GERMANTOWN RD/BALES AVE",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 1",
-   "priority": "PRI 1",
-   "lat": 35.002176,
-   "lon": -85.257862,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887543",
-   "sequence": "2026-12-34979",
-   "type": "Deceptive Practice",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-24T16:33:50Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8520 DAYTON PIKE",
-   "cross": "SUMMERS DR/MONTLAKE RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 13",
-   "priority": "PRI 4",
-   "lat": 35.221021,
-   "lon": -85.221821,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -446,32 +472,6 @@
    "priority": "PRI 4",
    "lat": 35.047974,
    "lon": -85.357818,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887540",
-   "sequence": "2026-12-34969",
-   "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": "2026-12-24T16:44:56Z",
-   "created": "2026-12-24T16:28:57Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4301 AMNICOLA HWY",
-   "cross": "EXIT AMNICOLA HWY W ON RAMP NB/EXIT AMNICOLA HWY E OFF RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "B1 A",
-   "priority": "PRI 3",
-   "lat": 35.098917,
-   "lon": -85.250088,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -633,84 +633,6 @@
    "notable": false
   },
   {
-   "id": "9887517",
-   "sequence": "2026-12-34955",
-   "type": "MVC Delayed",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-24T16:11:18Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2100 HAMILTON PLACE BLVD",
-   "cross": "EXIT 4A ON RAMP SB/BAMS DR",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 4",
-   "lat": 35.031788,
-   "lon": -85.155976,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887502",
-   "sequence": "2026-12-34940",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-24T16:01:12Z",
-   "created": "2026-12-24T16:01:12Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "114 THRASHER PIKE",
-   "cross": "DAYTON PIKE/WEST PKWY",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 13",
-   "priority": "PRI 3",
-   "lat": 35.215412,
-   "lon": -85.225708,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887503",
-   "sequence": "2026-12-34941",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-24T16:01:12Z",
-   "created": "2026-12-24T16:01:12Z",
-   "jurisdiction": "Soddy Daisy FD",
-   "agencies": [
-    "Soddy Daisy FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "114 THRASHER PIKE",
-   "cross": "DAYTON PIKE/WEST PKWY",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY FD 3",
-   "priority": "PRI 2",
-   "lat": 35.215412,
-   "lon": -85.225708,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9887501",
    "sequence": "2026-12-34942",
    "type": "EMS CALL",
@@ -740,8 +662,8 @@
    "id": "9887500",
    "sequence": "2026-12-34939",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-24T16:24:06Z",
+   "status": "Transporting",
+   "status_at": "2026-12-24T16:45:43Z",
    "created": "2026-12-24T16:00:52Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
