@@ -1,20 +1,72 @@
 {
- "updated": "2026-12-24T20:20:40+00:00",
+ "updated": "2026-12-24T20:25:41+00:00",
  "counts": {
   "year": 405310,
   "upstream_day": 476,
-  "day": 647,
+  "day": 652,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 27,
  "incidents": [
   {
-   "id": "9887824",
-   "sequence": "2026-12-35168",
-   "type": "EMS CALL",
+   "id": "9887830",
+   "sequence": "2026-12-35175",
+   "type": "MVC Delayed",
    "status": "Queued",
-   "status_at": "2026-12-24T20:19:10Z",
-   "created": "2026-12-24T20:19:10Z",
+   "status_at": "2026-12-24T20:24:18Z",
+   "created": "2026-12-24T20:24:18Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2003 BAILEY AVE",
+   "cross": "S BEECH ST/LEE ROBERSON ST",
+   "city": "CHATTANOOGA",
+   "zone": "B5",
+   "priority": "PRI 4",
+   "lat": 35.032874,
+   "lon": -85.27422,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9887827",
+   "sequence": "2026-12-35174",
+   "type": "Abandoned Auto",
+   "status": "Queued",
+   "status_at": "2026-12-24T20:22:28Z",
+   "created": "2026-12-24T20:21:50Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5707 RINGGOLD RD",
+   "cross": "LOCKHART LN/SEWANEE DR",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 4",
+   "lat": 34.991717,
+   "lon": -85.223352,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9887826",
+   "sequence": "2026-12-35171",
+   "type": "Harassment",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-24T20:20:15Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
     "Hamilton Co SO"
@@ -23,13 +75,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "5901 SNOW HILL RD",
-   "cross": "MOUNTAIN VIEW RD/MITCHELL MILL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 8 A",
-   "priority": "PRI 3",
-   "lat": 35.08874,
-   "lon": -85.065878,
+   "address": "3012 ANDERSON PIKE",
+   "cross": "FOX RUN DR/TAFT HWY",
+   "city": "WALDEN",
+   "zone": "WEST 2 WALDEN",
+   "priority": "PRI 4",
+   "lat": 35.166283,
+   "lon": -85.322054,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -54,6 +106,32 @@
    "city": "HAMILTON COUNTY",
    "zone": "TRI-COMM FD 4 HC F",
    "priority": "PRI 2",
+   "lat": 35.08874,
+   "lon": -85.065878,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9887824",
+   "sequence": "2026-12-35168",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-24T20:19:10Z",
+   "created": "2026-12-24T20:19:10Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5901 SNOW HILL RD",
+   "cross": "MOUNTAIN VIEW RD/MITCHELL MILL RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 8 A",
+   "priority": "PRI 3",
    "lat": 35.08874,
    "lon": -85.065878,
    "units": 1,
@@ -90,7 +168,7 @@
    "id": "9887822",
    "sequence": "2026-12-35170",
    "type": "Auto Theft",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-24T20:19:21Z",
    "created": "2026-12-24T20:18:35Z",
    "jurisdiction": "Chattanooga PD",
@@ -109,7 +187,7 @@
    "lat": 35.146629,
    "lon": -85.251724,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -194,8 +272,8 @@
    "id": "9887812",
    "sequence": "2026-12-35157",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T20:22:09Z",
    "created": "2026-12-24T20:08:07Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -212,32 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.107439,
    "lon": -85.272335,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887809",
-   "sequence": "2026-12-35155",
-   "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": "2026-12-24T20:16:33Z",
-   "created": "2026-12-24T20:03:19Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5400 OLD HIXSON PIKE",
-   "cross": "GRUBB RD/WILBANKS DR",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 3",
-   "lat": 35.143557,
-   "lon": -85.23435,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -262,32 +314,6 @@
    "city": "HAMILTON COUNTY",
    "zone": "EAST 8 A",
    "priority": "PRI 3",
-   "lat": 35.102136,
-   "lon": -85.091373,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887802",
-   "sequence": "2026-12-35151",
-   "type": "Odor Investigation",
-   "status": "On Scene",
-   "status_at": "2026-12-24T20:10:33Z",
-   "created": "2026-12-24T19:56:36Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6920 FLAGSTONE DR",
-   "cross": "FLAGWAY DR/LODESTONE DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 4 HC F",
-   "priority": "PRI 2",
    "lat": 35.102136,
    "lon": -85.091373,
    "units": 1,
@@ -325,7 +351,7 @@
    "sequence": "2026-12-35146",
    "type": "Theft",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-24T20:24:21Z",
    "created": "2026-12-24T19:50:41Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
