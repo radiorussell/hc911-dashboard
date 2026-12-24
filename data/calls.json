@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-24T14:10:41+00:00",
+ "updated": "2026-12-24T14:15:42+00:00",
  "counts": {
   "year": 405049,
   "upstream_day": 215,
-  "day": 298,
+  "day": 304,
   "day_basis": "midnight"
  },
- "raw_rows": 30,
+ "raw_rows": 28,
  "incidents": [
+  {
+   "id": "9887321",
+   "sequence": "2026-12-34827",
+   "type": "Alarm Holdup",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-24T14:14:10Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6605 SHALLOWFORD RD",
+   "cross": "DAVID LN/BROOKHAVEN CIR",
+   "city": "CHATTANOOGA",
+   "zone": "C6",
+   "priority": "PRI 1",
+   "lat": 35.048448,
+   "lon": -85.170688,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9887316",
+   "sequence": "2026-12-34825",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-24T14:10:05Z",
+   "jurisdiction": "Soddy Daisy FD",
+   "agencies": [
+    "Soddy Daisy FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "11335 VALLEY ST",
+   "cross": "OLD DAYTON PIKE/DURHAM ST",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY FD 2",
+   "priority": "PRI 3",
+   "lat": 35.289113,
+   "lon": -85.163486,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9887314",
    "sequence": "2026-12-34820",
@@ -64,8 +116,8 @@
    "id": "9887311",
    "sequence": "2026-12-34818",
    "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2026-12-24T14:00:56Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-24T14:00:56Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -168,8 +220,8 @@
    "id": "9887305",
    "sequence": "2026-12-34812",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T14:14:23Z",
    "created": "2026-12-24T13:55:39Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -316,32 +368,6 @@
    "priority": "PRI 1",
    "lat": 35.012258,
    "lon": -85.104066,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887297",
-   "sequence": "2026-12-34806",
-   "type": "Check For A Hazard",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-24T13:51:29Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "310 HIGHWAY 27 SB",
-   "cross": "EXIT DAYTON BLVD ON RAMP SB/EXIT SIGNAL MOUNTAIN RD ON RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 2",
-   "lat": 35.072887,
-   "lon": -85.321577,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -555,32 +581,6 @@
    "notable": false
   },
   {
-   "id": "9887220",
-   "sequence": "2026-12-34753",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-24T13:15:59Z",
-   "created": "2026-12-24T12:37:21Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3957 RINGGOLD RD",
-   "cross": "WELDON DR/JOHN ROSS RD",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 34.997932,
-   "lon": -85.250762,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9887203",
    "sequence": "2026-12-34738",
    "type": "Disorder",
@@ -631,58 +631,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9887004",
-   "sequence": "2026-12-34609",
-   "type": "Street Status",
-   "status": "Queued",
-   "status_at": "2026-12-24T06:58:33Z",
-   "created": "2026-12-24T06:58:33Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "KEITH RD / LONDON LN",
-   "cross": "",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 3 HC C",
-   "priority": "PRI 9",
-   "lat": 34.987763,
-   "lon": -85.026542,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887005",
-   "sequence": "2026-12-34610",
-   "type": "Street Status",
-   "status": "Queued",
-   "status_at": "2026-12-24T06:58:33Z",
-   "created": "2026-12-24T06:58:33Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "KEITH RD / LONDON LN",
-   "cross": "",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 05 HC C",
-   "priority": "PRI 9",
-   "lat": 34.987763,
-   "lon": -85.026542,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9886990",
