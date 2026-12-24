@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24T19:30:40+00:00",
+ "updated": "2026-12-24T19:35:42+00:00",
  "counts": {
   "year": 405280,
   "upstream_day": 446,
   "day": 605,
   "day_basis": "midnight"
  },
- "raw_rows": 34,
+ "raw_rows": 28,
  "incidents": [
   {
    "id": "9887765",
@@ -64,8 +64,8 @@
    "id": "9887763",
    "sequence": "2026-12-35126",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-24T19:30:06Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-24T19:29:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -82,58 +82,6 @@
    "priority": "PRI 1",
    "lat": 35.061835,
    "lon": -85.133853,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887762",
-   "sequence": "2026-12-35125",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-24T19:28:41Z",
-   "created": "2026-12-24T19:28:41Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "364 NORTHGATE MALL DR",
-   "cross": "EXECUTIVE DR/MEADOW LN",
-   "city": "CHATTANOOGA",
-   "zone": "1901",
-   "priority": "PRI 3",
-   "lat": 35.127445,
-   "lon": -85.237336,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887761",
-   "sequence": "2026-12-35124",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-24T19:28:24Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "364 NORTHGATE MALL DR",
-   "cross": "EXECUTIVE DR/MEADOW LN",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 2",
-   "lat": 35.127445,
-   "lon": -85.237336,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -191,37 +139,11 @@
    "notable": false
   },
   {
-   "id": "9887758",
-   "sequence": "2026-12-35121",
-   "type": "CON Transport",
-   "status": "Queued",
-   "status_at": "2026-12-24T19:25:32Z",
-   "created": "2026-12-24T19:24:57Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2337 MCCALLIE AVE",
-   "cross": "S LYERLY ST/S WATKINS ST",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 3",
-   "lat": 35.034586,
-   "lon": -85.267198,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9887757",
    "sequence": "2026-12-35120",
    "type": "AFA Residential",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T19:31:15Z",
    "created": "2026-12-24T19:24:24Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -295,58 +217,6 @@
    "notable": false
   },
   {
-   "id": "9887751",
-   "sequence": "2026-12-35115",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-24T19:17:39Z",
-   "created": "2026-12-24T19:10:35Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3980 RINGGOLD RD",
-   "cross": "WELDON DR/JOHN ROSS RD",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 3",
-   "lat": 34.997134,
-   "lon": -85.250757,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887749",
-   "sequence": "2026-12-35113",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-24T19:09:40Z",
-   "created": "2026-12-24T19:09:40Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1511 E 50TH ST",
-   "cross": "WALTHALL ST/CALHOUN AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B9",
-   "priority": "PRI 3",
-   "lat": 34.986045,
-   "lon": -85.291987,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9887750",
    "sequence": "2026-12-35114",
    "type": "EMS CALL",
@@ -366,32 +236,6 @@
    "city": "CHATTANOOGA",
    "zone": "903",
    "priority": "PRI 2",
-   "lat": 34.986045,
-   "lon": -85.291987,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887745",
-   "sequence": "2026-12-35112",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-24T19:18:45Z",
-   "created": "2026-12-24T19:09:16Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1511 E 50TH ST",
-   "cross": "WALTHALL ST/CALHOUN AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
    "lat": 34.986045,
    "lon": -85.291987,
    "units": 1,
@@ -558,8 +402,8 @@
    "id": "9887705",
    "sequence": "2026-12-35084",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-24T19:07:57Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-24T19:32:39Z",
    "created": "2026-12-24T18:43:17Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
