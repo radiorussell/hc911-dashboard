@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-24T18:25:44+00:00",
+ "updated": "2026-12-24T18:30:42+00:00",
  "counts": {
-  "year": 405228,
-  "upstream_day": 394,
-  "day": 537,
+  "year": 405231,
+  "upstream_day": 397,
+  "day": 543,
   "day_basis": "midnight"
  },
  "raw_rows": 25,
  "incidents": [
   {
-   "id": "9887676",
-   "sequence": "2026-12-35059",
-   "type": "Disorder",
+   "id": "9887686",
+   "sequence": "2026-12-35066",
+   "type": "Deceptive Practice",
    "status": "Queued",
-   "status_at": "2026-12-24T18:24:50Z",
-   "created": "2026-12-24T18:24:43Z",
+   "status_at": "2026-12-24T18:30:34Z",
+   "created": "2026-12-24T18:30:34Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,65 @@
    "agency_types": [
     "Law"
    ],
-   "address": "6210 LEE HWY",
-   "cross": "VANCE RD/PERIMETER DR",
+   "address": "1327 BROAD ST",
+   "cross": "W 13TH ST/W MAIN ST",
    "city": "CHATTANOOGA",
-   "zone": "C4",
+   "zone": "A9",
+   "priority": "PRI 4",
+   "lat": 35.039515,
+   "lon": -85.3102,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9887685",
+   "sequence": "2026-12-35065",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-24T18:29:05Z",
+   "jurisdiction": "Soddy Daisy FD",
+   "agencies": [
+    "Soddy Daisy FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "11335 VALLEY ST",
+   "cross": "OLD DAYTON PIKE/DURHAM ST",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY FD 2",
    "priority": "PRI 3",
-   "lat": 35.029872,
-   "lon": -85.185312,
+   "lat": 35.289113,
+   "lon": -85.163486,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9887681",
+   "sequence": "2026-12-35064",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-24T18:29:08Z",
+   "created": "2026-12-24T18:28:28Z",
+   "jurisdiction": "Collegedale PD",
+   "agencies": [
+    "Collegedale PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4712 MCDONALD RD",
+   "cross": "BLAIR RD/WITS END LN",
+   "city": "COLLEGEDALE",
+   "zone": "COLLEGEDALE EAST",
+   "priority": "PRI 3",
+   "lat": 35.052258,
+   "lon": -85.0156,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -37,7 +89,7 @@
   {
    "id": "9887675",
    "sequence": "2026-12-35060",
-   "type": "Harassment",
+   "type": "Supplemental Reports",
    "status": "Queued",
    "status_at": "2026-12-24T18:25:14Z",
    "created": "2026-12-24T18:24:28Z",
@@ -64,8 +116,8 @@
    "id": "9887668",
    "sequence": "2026-12-35057",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T18:27:15Z",
    "created": "2026-12-24T18:15:14Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -142,8 +194,8 @@
    "id": "9887659",
    "sequence": "2026-12-35053",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-24T18:13:22Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-24T18:12:46Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -191,32 +243,6 @@
    "notable": false
   },
   {
-   "id": "9887644",
-   "sequence": "2026-12-35041",
-   "type": "Property",
-   "status": "Enroute",
-   "status_at": "2026-12-24T18:15:25Z",
-   "created": "2026-12-24T17:52:08Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2801 ASBURY PARK",
-   "cross": "No Cross Street/MORGAN AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B7A",
-   "priority": "PRI 4",
-   "lat": 35.017469,
-   "lon": -85.299731,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9887641",
    "sequence": "2026-12-35040",
    "type": "MVC No Injuries",
@@ -240,32 +266,6 @@
    "lon": -85.207902,
    "units": 1,
    "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9887642",
-   "sequence": "2026-12-35039",
-   "type": "Deceptive Practice",
-   "status": "Queued",
-   "status_at": "2026-12-24T17:49:59Z",
-   "created": "2026-12-24T17:49:59Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "736 MARKET ST",
-   "cross": "W 7TH ST/E 8TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 4",
-   "lat": 35.047423,
-   "lon": -85.309083,
-   "units": 1,
-   "stacked": false,
    "notable": false
   },
   {
