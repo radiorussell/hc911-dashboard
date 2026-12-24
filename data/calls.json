@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-24T16:55:41+00:00",
+ "updated": "2026-12-24T17:00:43+00:00",
  "counts": {
-  "year": 405182,
-  "upstream_day": 348,
-  "day": 479,
+  "year": 405190,
+  "upstream_day": 356,
+  "day": 481,
   "day_basis": "midnight"
  },
  "raw_rows": 39,
  "incidents": [
+  {
+   "id": "9887586",
+   "sequence": "2026-12-35004",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-24T16:57:42Z",
+   "created": "2026-12-24T16:57:42Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "825 RUNYAN DR",
+   "cross": "MUNDY ST/N RUNYAN DR",
+   "city": "CHATTANOOGA",
+   "zone": "1701 A",
+   "priority": "PRI 2",
+   "lat": 35.101687,
+   "lon": -85.321286,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9887585",
+   "sequence": "2026-12-35003",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-24T16:56:39Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "825 RUNYAN DR",
+   "cross": "MUNDY ST/N RUNYAN DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 06 CH A",
+   "priority": "PRI 1",
+   "lat": 35.101687,
+   "lon": -85.321286,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9887584",
    "sequence": "2026-12-35002",
@@ -37,9 +89,9 @@
   {
    "id": "9887581",
    "sequence": "2026-12-35000",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-24T16:53:29Z",
+   "type": "Backup EMS Unit",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-24T16:53:29Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -53,7 +105,7 @@
    "cross": "ROSEMONT DR/CRESTVIEW CIR",
    "city": "CHATTANOOGA",
    "zone": "C2",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 35.026166,
    "lon": -85.25612,
    "units": 1,
@@ -64,8 +116,8 @@
    "id": "9887582",
    "sequence": "2026-12-35001",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T16:58:53Z",
    "created": "2026-12-24T16:53:29Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -90,8 +142,8 @@
    "id": "9887580",
    "sequence": "2026-12-34999",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T16:58:12Z",
    "created": "2026-12-24T16:52:57Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -168,8 +220,8 @@
    "id": "9887571",
    "sequence": "2026-12-34995",
    "type": "Backup Other Agency",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T16:59:57Z",
    "created": "2026-12-24T16:47:57Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -399,63 +451,11 @@
    "notable": false
   },
   {
-   "id": "9887550",
-   "sequence": "2026-12-34975",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-24T16:31:42Z",
-   "created": "2026-12-24T16:31:42Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3300 WILCOX BLVD",
-   "cross": "MOSS DR/TUNNEL BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 1",
-   "lat": 35.047479,
-   "lon": -85.240007,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887551",
-   "sequence": "2026-12-34976",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-24T16:31:42Z",
-   "created": "2026-12-24T16:31:42Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3300 WILCOX BLVD",
-   "cross": "MOSS DR/TUNNEL BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "1501",
-   "priority": "PRI 1",
-   "lat": 35.047479,
-   "lon": -85.240007,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9887545",
    "sequence": "2026-12-34974",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Transporting",
+   "status_at": "2026-12-24T16:57:40Z",
    "created": "2026-12-24T16:30:52Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
