@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-24T20:25:41+00:00",
+ "updated": "2026-12-24T20:30:40+00:00",
  "counts": {
-  "year": 405310,
-  "upstream_day": 476,
-  "day": 652,
+  "year": 405319,
+  "upstream_day": 485,
+  "day": 657,
   "day_basis": "midnight"
  },
- "raw_rows": 27,
+ "raw_rows": 26,
  "incidents": [
+  {
+   "id": "9887838",
+   "sequence": "2026-12-35180",
+   "type": "Extra Job",
+   "status": "Queued",
+   "status_at": "2026-12-24T20:30:36Z",
+   "created": "2026-12-24T20:30:31Z",
+   "jurisdiction": "Signal Mountain PD",
+   "agencies": [
+    "Signal Mountain PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "612 JAMES BLVD",
+   "cross": "TENNESSEE AVE/OAK ST",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN 1",
+   "priority": "PRI 4",
+   "lat": 35.123629,
+   "lon": -85.35149,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9887834",
+   "sequence": "2026-12-35177",
+   "type": "AFA Residential",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-24T20:29:14Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1907 APPLING ST",
+   "cross": "N ORCHARD KNOB AVE/N BEECH ST",
+   "city": "CHATTANOOGA",
+   "zone": "404",
+   "priority": "PRI 1",
+   "lat": 35.068857,
+   "lon": -85.256285,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9887830",
    "sequence": "2026-12-35175",
@@ -38,8 +90,8 @@
    "id": "9887827",
    "sequence": "2026-12-35174",
    "type": "Abandoned Auto",
-   "status": "Queued",
-   "status_at": "2026-12-24T20:22:28Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-24T20:21:50Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -65,7 +117,7 @@
    "sequence": "2026-12-35171",
    "type": "Harassment",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-24T20:25:47Z",
    "created": "2026-12-24T20:20:15Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -142,8 +194,8 @@
    "id": "9887823",
    "sequence": "2026-12-35167",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T20:29:49Z",
    "created": "2026-12-24T20:18:54Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -168,8 +220,8 @@
    "id": "9887822",
    "sequence": "2026-12-35170",
    "type": "Auto Theft",
-   "status": "Stacked",
-   "status_at": "2026-12-24T20:19:21Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-24T20:18:35Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -187,7 +239,7 @@
    "lat": 35.146629,
    "lon": -85.251724,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -215,58 +267,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9887813",
-   "sequence": "2026-12-35158",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-24T20:08:47Z",
-   "created": "2026-12-24T20:08:47Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3637 HIXSON PIKE",
-   "cross": "INTERMONT RD/MANCHESTER DR",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 3",
-   "lat": 35.107439,
-   "lon": -85.272335,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887814",
-   "sequence": "2026-12-35159",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-24T20:10:22Z",
-   "created": "2026-12-24T20:08:47Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3637 HIXSON PIKE",
-   "cross": "INTERMONT RD/MANCHESTER DR",
-   "city": "CHATTANOOGA",
-   "zone": "1602 A",
-   "priority": "PRI 3",
-   "lat": 35.107439,
-   "lon": -85.272335,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9887812",
@@ -498,32 +498,6 @@
    "priority": "PRI 1",
    "lat": 35.109061,
    "lon": -85.21114,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887741",
-   "sequence": "2026-12-35110",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-24T19:48:11Z",
-   "created": "2026-12-24T19:06:12Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4510 HIGHWAY 58",
-   "cross": "INNWOOD LN/OAKHILL RD",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 3",
-   "lat": 35.083886,
-   "lon": -85.197621,
    "units": 1,
    "stacked": false,
    "notable": false
