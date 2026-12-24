@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-24T01:15:55+00:00",
+ "updated": "2026-12-24T01:20:40+00:00",
  "counts": {
-  "year": 404672,
+  "year": 404683,
   "upstream_day": 0,
-  "day": 1272,
+  "day": 1273,
   "day_basis": "midnight"
  },
- "raw_rows": 42,
+ "raw_rows": 39,
  "incidents": [
+  {
+   "id": "9886629",
+   "sequence": "2026-12-34329",
+   "type": "Domestic Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-24T01:19:58Z",
+   "created": "2026-12-24T01:19:19Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1300 LEASIDE LN",
+   "cross": "LEASIDE VIEW CT/BROOKMEAD CIR",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 2",
+   "lat": 35.159148,
+   "lon": -85.200483,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9886627",
    "sequence": "2026-12-34328",
    "type": "Missing Juv Not 21",
-   "status": "Queued",
-   "status_at": "2026-12-24T01:15:28Z",
+   "status": "On Scene",
+   "status_at": "2026-12-24T01:19:30Z",
    "created": "2026-12-24T01:14:59Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -38,8 +64,8 @@
    "id": "9886626",
    "sequence": "2026-12-34327",
    "type": "Harrassing Threats",
-   "status": "Queued",
-   "status_at": "2026-12-24T01:15:05Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-24T01:14:23Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -87,6 +113,32 @@
    "notable": true
   },
   {
+   "id": "9886620",
+   "sequence": "2026-12-34321",
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2026-12-24T01:17:25Z",
+   "created": "2026-12-24T01:11:42Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1508 S SMITH ST",
+   "cross": "RINGGOLD RD/MARIETTA ST",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 2",
+   "priority": "PRI 1",
+   "lat": 34.988362,
+   "lon": -85.211004,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9886619",
    "sequence": "2026-12-34320",
    "type": "EMS CALL",
@@ -106,32 +158,6 @@
    "city": "EAST RIDGE",
    "zone": "ERPD EAST",
    "priority": "PRI 3",
-   "lat": 34.988362,
-   "lon": -85.211004,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9886620",
-   "sequence": "2026-12-34321",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-24T01:11:42Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1508 S SMITH ST",
-   "cross": "RINGGOLD RD/MARIETTA ST",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 2",
-   "priority": "PRI 1",
    "lat": 34.988362,
    "lon": -85.211004,
    "units": 1,
@@ -160,32 +186,6 @@
    "priority": "PRI 1",
    "lat": 34.988362,
    "lon": -85.211004,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9886615",
-   "sequence": "2026-12-34317",
-   "type": "Check For A Hazard",
-   "status": "On Scene",
-   "status_at": "2026-12-24T01:13:06Z",
-   "created": "2026-12-24T01:10:12Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7032 IGOU GAP RD",
-   "cross": "CROY LN/SKYLINE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 2",
-   "lat": 35.029276,
-   "lon": -85.165413,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -246,8 +246,8 @@
    "id": "9886611",
    "sequence": "2026-12-34313",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T01:18:00Z",
    "created": "2026-12-24T01:06:07Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -373,32 +373,6 @@
    "notable": false
   },
   {
-   "id": "9886593",
-   "sequence": "2026-12-34306",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-24T00:59:57Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5825 MAIN ST",
-   "cross": "JAC CATE RD/OOLTEWAH INDUSTRIAL DR",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 3",
-   "lat": 35.077751,
-   "lon": -85.060615,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9886595",
    "sequence": "2026-12-34302",
    "type": "EMS CALL",
@@ -455,7 +429,7 @@
    "sequence": "2026-12-34297",
    "type": "Deceptive Practice",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-24T01:17:45Z",
    "created": "2026-12-24T00:56:31Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -558,8 +532,8 @@
    "id": "9886546",
    "sequence": "2026-12-34272",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-24T01:02:14Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-24T01:19:08Z",
    "created": "2026-12-24T00:40:15Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -688,8 +662,8 @@
    "id": "9886529",
    "sequence": "2026-12-34261",
    "type": "MVC Delayed",
-   "status": "Stacked",
-   "status_at": "2026-12-24T00:30:13Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-24T00:30:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -707,7 +681,7 @@
    "lat": 35.087992,
    "lon": -85.065018,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -763,30 +737,30 @@
    "notable": false
   },
   {
-   "id": "9886516",
-   "sequence": "2026-12-34250",
-   "type": "MVC No Injuries",
+   "id": "9886508",
+   "sequence": "2026-12-34246",
+   "type": "MVC Injuries",
    "status": "Enroute",
-   "status_at": "2026-12-24T00:27:07Z",
-   "created": "2026-12-24T00:20:36Z",
-   "jurisdiction": "Chattanooga PD",
+   "status_at": "2026-12-24T00:16:29Z",
+   "created": "2026-12-24T00:15:38Z",
+   "jurisdiction": "Hamilton Co SO",
    "agencies": [
-    "Chattanooga PD"
+    "Hamilton Co SO"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "SCHOOL DR / GADD RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 3",
-   "lat": 35.142785,
-   "lon": -85.238478,
+   "address": "3311 OOLTEWAH RINGGOLD RD",
+   "cross": "PEACEFUL LN/PINE RIDGE RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 2 A",
+   "priority": "PRI 1",
+   "lat": 35.033902,
+   "lon": -85.08024,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9886483",
@@ -813,58 +787,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9886482",
-   "sequence": "2026-12-34229",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-24T00:41:47Z",
-   "created": "2026-12-24T00:03:12Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1635 S SEMINOLE DR",
-   "cross": "S CLAYTON AVE/CHEROKEE AVE",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 34.991528,
-   "lon": -85.273568,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9886478",
-   "sequence": "2026-12-34221",
-   "type": "MVC Injuries",
-   "status": "At Hospital",
-   "status_at": "2026-12-24T00:52:24Z",
-   "created": "2026-12-24T00:02:46Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "OLD DAYTON PIKE / DAYTON PIKE",
-   "cross": "",
-   "city": "SODDY DAISY",
-   "zone": "MEDIC 02 SD B",
-   "priority": "PRI 1",
-   "lat": 35.300129,
-   "lon": -85.14678,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9886423",
@@ -896,8 +818,8 @@
    "id": "9886389",
    "sequence": "2026-12-34168",
    "type": "Deceptive Practice",
-   "status": "Stacked",
-   "status_at": "2026-12-23T23:19:13Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-23T23:19:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -915,7 +837,7 @@
    "lat": 35.165667,
    "lon": -85.255351,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
