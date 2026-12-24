@@ -1,20 +1,98 @@
 {
- "updated": "2026-12-24T22:20:41+00:00",
+ "updated": "2026-12-24T22:25:40+00:00",
  "counts": {
   "year": 405413,
   "upstream_day": 579,
-  "day": 781,
+  "day": 788,
   "day_basis": "midnight"
  },
  "raw_rows": 34,
  "incidents": [
   {
-   "id": "9888024",
-   "sequence": "2026-12-35304",
-   "type": "Unknown 911",
+   "id": "9888036",
+   "sequence": "2026-12-35311",
+   "type": "Check For A Hazard",
    "status": "Queued",
-   "status_at": "2026-12-24T22:20:24Z",
-   "created": "2026-12-24T22:20:20Z",
+   "status_at": "2026-12-24T22:25:27Z",
+   "created": "2026-12-24T22:25:27Z",
+   "jurisdiction": "Collegedale PD",
+   "agencies": [
+    "Collegedale PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5588 LITTLE DEBBIE PKWY",
+   "cross": "JAC CATE RD/OLD LEE HWY",
+   "city": "COLLEGEDALE",
+   "zone": "COLLEGEDALE WEST",
+   "priority": "PRI 2",
+   "lat": 35.08082,
+   "lon": -85.06329,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888034",
+   "sequence": "2026-12-35308",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-24T22:24:35Z",
+   "created": "2026-12-24T22:24:35Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "RINGGOLD RD / MCBRIEN RD",
+   "cross": "",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 3",
+   "lat": 34.995426,
+   "lon": -85.235372,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888032",
+   "sequence": "2026-12-35307",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2026-12-24T22:23:27Z",
+   "created": "2026-12-24T22:23:09Z",
+   "jurisdiction": "Collegedale PD",
+   "agencies": [
+    "Collegedale PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "LITTLE DEBBIE PKWY / OLD LEE HWY",
+   "cross": "",
+   "city": "COLLEGEDALE",
+   "zone": "COLLEGEDALE WEST",
+   "priority": "PRI 2",
+   "lat": 35.08334,
+   "lon": -85.064357,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888029",
+   "sequence": "2026-12-35305",
+   "type": "Well Being Check",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-24T22:20:48Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
     "Hamilton Co SO"
@@ -23,13 +101,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "10435 MAGNOLIA FARM DR",
-   "cross": "WEATHERVANE LOOP/HAYSTACK LN",
+   "address": "212 ROLLING RIDGE DR",
+   "cross": "ROLLING RIDGE CT/SEASONS DR",
    "city": "HAMILTON COUNTY",
    "zone": "EAST 1",
    "priority": "PRI 3",
-   "lat": 34.995751,
-   "lon": -85.065919,
+   "lat": 35.005725,
+   "lon": -85.110095,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -168,8 +246,8 @@
    "id": "9888014",
    "sequence": "2026-12-35296",
    "type": "Police Assist Citizen",
-   "status": "Stacked",
-   "status_at": "2026-12-24T22:15:25Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-24T22:15:21Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -187,7 +265,7 @@
    "lat": 35.094368,
    "lon": -85.331318,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -246,8 +324,8 @@
    "id": "9888000",
    "sequence": "2026-12-35288",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T22:25:34Z",
    "created": "2026-12-24T22:10:17Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -298,8 +376,8 @@
    "id": "9887994",
    "sequence": "2026-12-35286",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T22:24:09Z",
    "created": "2026-12-24T22:09:26Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -316,32 +394,6 @@
    "priority": "PRI 1",
    "lat": 35.119317,
    "lon": -85.27405,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887995",
-   "sequence": "2026-12-35284",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-24T22:19:35Z",
-   "created": "2026-12-24T22:09:25Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5121 APISON VILLAS CIR",
-   "cross": "APISON PIKE/APISON PIKE",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 3",
-   "lat": 35.066097,
-   "lon": -85.080284,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -454,8 +506,8 @@
    "id": "9887983",
    "sequence": "2026-12-35275",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T22:24:27Z",
    "created": "2026-12-24T22:05:19Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -581,32 +633,6 @@
    "notable": false
   },
   {
-   "id": "9887964",
-   "sequence": "2026-12-35265",
-   "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": "2026-12-24T22:12:09Z",
-   "created": "2026-12-24T21:58:15Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1233 GADD RD",
-   "cross": "ERMAN LN/AUSTIN RD",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 3",
-   "lat": 35.14241,
-   "lon": -85.243654,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9887933",
    "sequence": "2026-12-35245",
    "type": "Auto Improperly Parked",
@@ -628,32 +654,6 @@
    "priority": "PRI 4",
    "lat": 34.994629,
    "lon": -85.200364,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887926",
-   "sequence": "2026-12-35242",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-24T22:00:21Z",
-   "created": "2026-12-24T21:31:31Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2412 MCCALLIE AVE",
-   "cross": "DERBY ST/MCCALLIE AVE @ DODDS WB ON RAMP",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.032526,
-   "lon": -85.26639,
    "units": 1,
    "stacked": false,
    "notable": false
