@@ -1,38 +1,142 @@
 {
- "updated": "2026-12-24T21:30:43+00:00",
+ "updated": "2026-12-24T21:35:46+00:00",
  "counts": {
   "year": 405371,
   "upstream_day": 537,
-  "day": 714,
+  "day": 722,
   "day_basis": "midnight"
  },
- "raw_rows": 31,
+ "raw_rows": 34,
  "incidents": [
   {
-   "id": "9887921",
-   "sequence": "2026-12-35237",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-24T21:25:17Z",
-   "jurisdiction": "Tri-Community FD",
+   "id": "9887933",
+   "sequence": "2026-12-35245",
+   "type": "Auto Improperly Parked",
+   "status": "Queued",
+   "status_at": "2026-12-24T21:33:58Z",
+   "created": "2026-12-24T21:33:58Z",
+   "jurisdiction": "East Ridge PD",
    "agencies": [
-    "Tri-Community FD"
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "483 CAMP JORDAN PKWY",
+   "cross": "CAMP JORDAN RD/BASS PRO DR",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
+   "priority": "PRI 4",
+   "lat": 34.994629,
+   "lon": -85.200364,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9887930",
+   "sequence": "2026-12-35244",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-24T21:31:48Z",
+   "created": "2026-12-24T21:31:48Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
    ],
    "agency_type": "Fire",
    "agency_types": [
     "Fire"
    ],
-   "address": "LEYLAND DR / OOLTEWAH RINGGOLD RD",
-   "cross": "",
-   "city": "COLLEGEDALE",
-   "zone": "TRI-COMM FD 1-4 CO B",
-   "priority": "PRI 1",
-   "lat": 35.053805,
-   "lon": -85.069936,
+   "address": "2412 MCCALLIE AVE",
+   "cross": "DERBY ST/MCCALLIE AVE @ DODDS WB ON RAMP",
+   "city": "CHATTANOOGA",
+   "zone": "502 A",
+   "priority": "PRI 3",
+   "lat": 35.032526,
+   "lon": -85.26639,
    "units": 1,
    "stacked": false,
-   "notable": true
+   "notable": false
+  },
+  {
+   "id": "9887929",
+   "sequence": "2026-12-35243",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-24T21:31:47Z",
+   "created": "2026-12-24T21:31:47Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2412 MCCALLIE AVE",
+   "cross": "DERBY ST/MCCALLIE AVE @ DODDS WB ON RAMP",
+   "city": "CHATTANOOGA",
+   "zone": "B5",
+   "priority": "PRI 3",
+   "lat": 35.032526,
+   "lon": -85.26639,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9887926",
+   "sequence": "2026-12-35242",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-24T21:31:31Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2412 MCCALLIE AVE",
+   "cross": "DERBY ST/MCCALLIE AVE @ DODDS WB ON RAMP",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.032526,
+   "lon": -85.26639,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9887927",
+   "sequence": "2026-12-35241",
+   "type": "Property",
+   "status": "Queued",
+   "status_at": "2026-12-24T21:31:18Z",
+   "created": "2026-12-24T21:31:18Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "ROSSVILLE BLVD / E 38TH ST",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "B9",
+   "priority": "PRI 4",
+   "lat": 35.000144,
+   "lon": -85.291917,
+   "units": 1,
+   "stacked": false,
+   "notable": false
   },
   {
    "id": "9887920",
@@ -53,6 +157,32 @@
    "cross": "",
    "city": "COLLEGEDALE",
    "zone": "MEDIC 05 CO B",
+   "priority": "PRI 1",
+   "lat": 35.053805,
+   "lon": -85.069936,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9887921",
+   "sequence": "2026-12-35237",
+   "type": "MVC Injuries",
+   "status": "On Scene",
+   "status_at": "2026-12-24T21:32:42Z",
+   "created": "2026-12-24T21:25:17Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "LEYLAND DR / OOLTEWAH RINGGOLD RD",
+   "cross": "",
+   "city": "COLLEGEDALE",
+   "zone": "TRI-COMM FD 1-4 CO B",
    "priority": "PRI 1",
    "lat": 35.053805,
    "lon": -85.069936,
@@ -90,8 +220,8 @@
    "id": "9887917",
    "sequence": "2026-12-35234",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T21:31:00Z",
    "created": "2026-12-24T21:24:51Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -139,58 +269,6 @@
    "notable": false
   },
   {
-   "id": "9887908",
-   "sequence": "2026-12-35231",
-   "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": "2026-12-24T21:29:39Z",
-   "created": "2026-12-24T21:23:54Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7809 - 7865 PARKSHORE CIR",
-   "cross": "GOLD POINT CIR N/GOLD POINT CIR N",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 4",
-   "priority": "PRI 3",
-   "lat": 35.17587,
-   "lon": -85.16526,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887907",
-   "sequence": "2026-12-35230",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-24T21:27:25Z",
-   "created": "2026-12-24T21:21:57Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6706 POLLYANA LN",
-   "cross": "No Cross Street/JACKSON SQUARE DR",
-   "city": "CHATTANOOGA",
-   "zone": "1102",
-   "priority": "PRI 3",
-   "lat": 35.167194,
-   "lon": -85.194481,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9887904",
    "sequence": "2026-12-35228",
    "type": "MVC No Injuries",
@@ -220,8 +298,8 @@
    "id": "9887903",
    "sequence": "2026-12-35226",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T21:32:10Z",
    "created": "2026-12-24T21:17:19Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
