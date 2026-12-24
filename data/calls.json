@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-24T00:40:40+00:00",
+ "updated": "2026-12-24T00:45:43+00:00",
  "counts": {
   "year": 404635,
   "upstream_day": 0,
-  "day": 1217,
+  "day": 1223,
   "day_basis": "midnight"
  },
  "raw_rows": 45,
  "incidents": [
   {
+   "id": "9886557",
+   "sequence": "2026-12-34279",
+   "type": "Backup Fire Unit",
+   "status": "Queued",
+   "status_at": "2026-12-24T00:45:39Z",
+   "created": "2026-12-24T00:45:01Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3600 LARRY LN",
+   "cross": "S GERMANTOWN RD/JOHN SIMS RD",
+   "city": "EAST RIDGE",
+   "zone": "ERPD WEST",
+   "priority": "PRI 2",
+   "lat": 35.011547,
+   "lon": -85.25331,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9886550",
+   "sequence": "2026-12-34275",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-24T00:41:39Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8001 - 8125 GANN RD",
+   "cross": "THRASHER PIKE/ASHLEY DR",
+   "city": "SODDY DAISY",
+   "zone": "WEST 3 B",
+   "priority": "PRI 3",
+   "lat": 35.20264,
+   "lon": -85.20745,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9886546",
    "sequence": "2026-12-34272",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T00:44:16Z",
    "created": "2026-12-24T00:40:15Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -61,11 +113,37 @@
    "notable": false
   },
   {
+   "id": "9886545",
+   "sequence": "2026-12-34276",
+   "type": "Harassment",
+   "status": "Queued",
+   "status_at": "2026-12-24T00:42:19Z",
+   "created": "2026-12-24T00:39:55Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "915 S SEMINOLE DR",
+   "cross": "DUNLAP AVE/OLD RINGGOLD RD",
+   "city": "EAST RIDGE",
+   "zone": "ERPD WEST",
+   "priority": "PRI 4",
+   "lat": 35.009331,
+   "lon": -85.265439,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9886543",
    "sequence": "2026-12-34271",
-   "type": "MVC Unknown Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-24T00:40:00Z",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-24T00:39:35Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -79,7 +157,7 @@
    "cross": "COULTERVILLE RD/CAP ELSEA RD",
    "city": "HAMILTON COUNTY",
    "zone": "WEST 7",
-   "priority": "PRI 1",
+   "priority": "PRI 3",
    "lat": 35.425062,
    "lon": -85.087056,
    "units": 1,
@@ -116,8 +194,8 @@
    "id": "9886539",
    "sequence": "2026-12-34269",
    "type": "Miscellaneous Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-24T00:37:15Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-24T00:36:23Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -168,8 +246,8 @@
    "id": "9886536",
    "sequence": "2026-12-34268",
    "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-24T00:35:46Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-24T00:34:21Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -186,32 +264,6 @@
    "priority": "PRI 3",
    "lat": 35.040678,
    "lon": -85.239588,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9886534",
-   "sequence": "2026-12-34266",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-24T00:40:36Z",
-   "created": "2026-12-24T00:32:24Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "518 S GERMANTOWN RD",
-   "cross": "EXIT 183 OFF RAMP EB/ANDERSON AVE",
-   "city": "CHATTANOOGA",
-   "zone": "1304 B",
-   "priority": "PRI 2",
-   "lat": 35.013207,
-   "lon": -85.252131,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -402,8 +454,8 @@
    "id": "9886522",
    "sequence": "2026-12-34256",
    "type": "Harrassing Threats",
-   "status": "Queued",
-   "status_at": "2026-12-24T00:25:41Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-24T00:25:41Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -555,37 +607,11 @@
    "notable": false
   },
   {
-   "id": "9886512",
-   "sequence": "2026-12-34249",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-24T00:27:01Z",
-   "created": "2026-12-24T00:18:49Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3311 OOLTEWAH RINGGOLD RD",
-   "cross": "PEACEFUL LN/PINE RIDGE RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 5 F",
-   "priority": "PRI 1",
-   "lat": 35.033902,
-   "lon": -85.08024,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9886511",
    "sequence": "2026-12-34248",
    "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-24T00:27:54Z",
+   "status": "Transporting",
+   "status_at": "2026-12-24T00:41:14Z",
    "created": "2026-12-24T00:18:49Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -685,32 +711,6 @@
    "notable": false
   },
   {
-   "id": "9886495",
-   "sequence": "2026-12-34236",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-24T00:24:08Z",
-   "created": "2026-12-24T00:09:47Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1804 GUNBARREL RD",
-   "cross": "CRANE RD/IGOU GAP RD",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 3",
-   "lat": 35.023735,
-   "lon": -85.158512,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9886483",
    "sequence": "2026-12-34228",
    "type": "MVC No Injuries",
@@ -740,8 +740,8 @@
    "id": "9886482",
    "sequence": "2026-12-34229",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-24T00:27:55Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-24T00:41:47Z",
    "created": "2026-12-24T00:03:12Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
