@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-24T17:00:43+00:00",
+ "updated": "2026-12-24T17:05:40+00:00",
  "counts": {
   "year": 405190,
   "upstream_day": 356,
-  "day": 481,
+  "day": 484,
   "day_basis": "midnight"
  },
  "raw_rows": 39,
  "incidents": [
+  {
+   "id": "9887589",
+   "sequence": "2026-12-35007",
+   "type": "Domestic Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-24T17:00:07Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7710 LEE HWY",
+   "cross": "BONNY OAKS DR/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 2",
+   "lat": 35.061233,
+   "lon": -85.131847,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9887586",
    "sequence": "2026-12-35004",
@@ -64,8 +90,8 @@
    "id": "9887584",
    "sequence": "2026-12-35002",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-24T16:55:24Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-24T16:55:06Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -106,32 +132,6 @@
    "city": "CHATTANOOGA",
    "zone": "C2",
    "priority": "PRI 2",
-   "lat": 35.026166,
-   "lon": -85.25612,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887582",
-   "sequence": "2026-12-35001",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-24T16:58:53Z",
-   "created": "2026-12-24T16:53:29Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "111 S SEMINOLE DR",
-   "cross": "ROSEMONT DR/CRESTVIEW CIR",
-   "city": "CHATTANOOGA",
-   "zone": "1507",
-   "priority": "PRI 1",
    "lat": 35.026166,
    "lon": -85.25612,
    "units": 1,
@@ -584,8 +584,8 @@
    "id": "9887518",
    "sequence": "2026-12-34956",
    "type": "Domestic Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-24T16:37:02Z",
+   "status": "Stacked",
+   "status_at": "2026-12-24T16:12:50Z",
    "created": "2026-12-24T16:12:29Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -603,7 +603,7 @@
    "lat": 35.073763,
    "lon": -85.165783,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -636,8 +636,8 @@
    "id": "9887500",
    "sequence": "2026-12-34939",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-24T16:45:43Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-24T17:02:21Z",
    "created": "2026-12-24T16:00:52Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
