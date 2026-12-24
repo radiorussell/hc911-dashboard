@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-24T20:00:43+00:00",
+ "updated": "2026-12-24T20:05:42+00:00",
  "counts": {
   "year": 405298,
   "upstream_day": 464,
-  "day": 629,
+  "day": 633,
   "day_basis": "midnight"
  },
- "raw_rows": 25,
+ "raw_rows": 26,
  "incidents": [
+  {
+   "id": "9887810",
+   "sequence": "2026-12-35156",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-24T20:04:56Z",
+   "created": "2026-12-24T20:04:45Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7321 KENMOOR DR",
+   "cross": "KENMOOR LN/GUNBARREL RD",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 3",
+   "lat": 35.013532,
+   "lon": -85.166988,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9887809",
+   "sequence": "2026-12-35155",
+   "type": "Well Being Check",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-24T20:03:19Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "OLD HIXSON PIKE / GADD RD",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 3",
+   "lat": 35.141543,
+   "lon": -85.235457,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9887803",
    "sequence": "2026-12-35152",
@@ -90,8 +142,8 @@
    "id": "9887798",
    "sequence": "2026-12-35147",
    "type": "Backup EMS Unit",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-24T20:04:08Z",
    "created": "2026-12-24T19:51:52Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -298,8 +350,8 @@
    "id": "9887763",
    "sequence": "2026-12-35126",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-24T19:50:15Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-24T20:05:41Z",
    "created": "2026-12-24T19:29:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -324,8 +376,8 @@
    "id": "9887755",
    "sequence": "2026-12-35118",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-24T19:35:53Z",
+   "status": "Transporting",
+   "status_at": "2026-12-24T20:05:26Z",
    "created": "2026-12-24T19:22:45Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -420,32 +472,6 @@
    "priority": "PRI 4",
    "lat": 35.027446,
    "lon": -85.271376,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887695",
-   "sequence": "2026-12-35074",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-24T19:10:32Z",
-   "created": "2026-12-24T18:38:49Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "313 STRINGER ST",
-   "cross": "W MANNING ST/CHILHOWIE ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.066698,
-   "lon": -85.315541,
    "units": 1,
    "stacked": false,
    "notable": false
