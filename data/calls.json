@@ -1,19 +1,149 @@
 {
- "updated": "2026-12-25T03:50:43+00:00",
+ "updated": "2026-12-25T03:55:41+00:00",
  "counts": {
   "year": 405654,
   "upstream_day": 0,
-  "day": 1095,
+  "day": 1104,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 22,
  "incidents": [
+  {
+   "id": "9888471",
+   "sequence": "2026-12-35627",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2026-12-25T03:55:11Z",
+   "created": "2026-12-25T03:55:01Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "N WILLOW ST / E 3RD ST",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "B4",
+   "priority": "PRI 2",
+   "lat": 35.03987,
+   "lon": -85.269215,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888469",
+   "sequence": "2026-12-35624",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-25T03:52:34Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "310 OSBORNE DR",
+   "cross": "E BRAINERD RD/NICKLIN DR",
+   "city": "CHATTANOOGA",
+   "zone": "1303",
+   "priority": "PRI 3",
+   "lat": 35.015799,
+   "lon": -85.196328,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9888466",
+   "sequence": "2026-12-35621",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-25T03:51:38Z",
+   "created": "2026-12-25T03:51:38Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6698 PALMS CT",
+   "cross": "GREENWAY DR/N CONCORD RD",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 3",
+   "lat": 35.021295,
+   "lon": -85.174428,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888467",
+   "sequence": "2026-12-35622",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-25T03:51:38Z",
+   "created": "2026-12-25T03:51:38Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "6698 PALMS CT",
+   "cross": "GREENWAY DR/N CONCORD RD",
+   "city": "CHATTANOOGA",
+   "zone": "2101",
+   "priority": "PRI 1",
+   "lat": 35.021295,
+   "lon": -85.174428,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888465",
+   "sequence": "2026-12-35620",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-25T03:51:04Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "6698 PALMS CT",
+   "cross": "GREENWAY DR/N CONCORD RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.021295,
+   "lon": -85.174428,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9888461",
    "sequence": "2026-12-35618",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T03:52:43Z",
    "created": "2026-12-25T03:48:46Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -158,8 +288,8 @@
    "city": "HAMILTON COUNTY",
    "zone": "MEDIC 03 HC B",
    "priority": "PRI 1",
-   "lat": 35.123283,
-   "lon": -85.139909,
+   "lat": 35.12338,
+   "lon": -85.13997,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -183,32 +313,6 @@
    "cross": "TWILL PL/E 17TH ST",
    "city": "CHATTANOOGA",
    "zone": "B6A",
-   "priority": "PRI 2",
-   "lat": 35.021183,
-   "lon": -85.2736,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9888438",
-   "sequence": "2026-12-35601",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-25T03:25:21Z",
-   "created": "2026-12-25T03:25:21Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1682 S WATKINS ST",
-   "cross": "TWILL PL/E 17TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "502 A",
    "priority": "PRI 2",
    "lat": 35.021183,
    "lon": -85.2736,
