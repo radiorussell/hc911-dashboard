@@ -1,71 +1,97 @@
 {
- "updated": "2026-12-25T00:15:41+00:00",
+ "updated": "2026-12-25T00:20:40+00:00",
  "counts": {
   "year": null,
   "upstream_day": null,
-  "day": 893,
+  "day": 897,
   "day_basis": "midnight"
  },
  "raw_rows": 30,
  "incidents": [
   {
-   "id": "9888194",
-   "sequence": "2026-12-35416",
-   "type": "MVC Injuries",
+   "id": "9888198",
+   "sequence": "2026-12-35420",
+   "type": "Well Being Check",
    "status": "Queued",
-   "status_at": "2026-12-25T00:15:22Z",
-   "created": "2026-12-25T00:15:22Z",
-   "jurisdiction": "East Ridge FD",
+   "status_at": "2026-12-25T00:19:54Z",
+   "created": "2026-12-25T00:18:04Z",
+   "jurisdiction": "East Ridge PD",
    "agencies": [
-    "East Ridge FD"
+    "East Ridge PD"
    ],
-   "agency_type": "Fire",
+   "agency_type": "Law",
    "agency_types": [
-    "Fire"
+    "Law"
    ],
-   "address": "6401 RINGGOLD RD",
-   "cross": "N SMITH ST/MACK SMITH RD",
+   "address": "1108 TAMARACK TRL",
+   "cross": "ARDIAN TRL/TAMARACK CIR",
    "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 2",
-   "priority": "PRI 1",
-   "lat": 34.990015,
-   "lon": -85.210009,
+   "zone": "ERPD WEST",
+   "priority": "PRI 3",
+   "lat": 35.002793,
+   "lon": -85.263808,
    "units": 1,
    "stacked": false,
-   "notable": true
+   "notable": false
   },
   {
-   "id": "9888193",
-   "sequence": "2026-12-35415",
-   "type": "MVC Injuries",
+   "id": "9888197",
+   "sequence": "2026-12-35419",
+   "type": "MVC No Injuries",
    "status": "Queued",
-   "status_at": "2026-12-25T00:15:22Z",
-   "created": "2026-12-25T00:15:22Z",
-   "jurisdiction": "Hamilton Co EMS",
+   "status_at": "2026-12-25T00:17:55Z",
+   "created": "2026-12-25T00:17:29Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Hamilton Co EMS"
+    "Chattanooga PD"
    ],
-   "agency_type": "EMS",
+   "agency_type": "Law",
    "agency_types": [
-    "EMS"
+    "Law"
    ],
-   "address": "6401 RINGGOLD RD",
-   "cross": "N SMITH ST/MACK SMITH RD",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 34.990015,
-   "lon": -85.210009,
+   "address": "E MAIN ST / MARKET ST",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
+   "priority": "PRI 3",
+   "lat": 35.036137,
+   "lon": -85.307324,
    "units": 1,
    "stacked": false,
-   "notable": true
+   "notable": false
+  },
+  {
+   "id": "9888195",
+   "sequence": "2026-12-35417",
+   "type": "MVC Unknown Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-25T00:16:57Z",
+   "created": "2026-12-25T00:16:42Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2727 ROSSVILLE BLVD",
+   "cross": "E 27TH ST/E 28TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "B7A",
+   "priority": "PRI 1",
+   "lat": 35.015639,
+   "lon": -85.293809,
+   "units": 1,
+   "stacked": false,
+   "notable": false
   },
   {
    "id": "9888192",
    "sequence": "2026-12-35414",
-   "type": "MVC Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-25T00:15:22Z",
+   "type": "MVC No Injuries",
+   "status": "On Scene",
+   "status_at": "2026-12-25T00:17:05Z",
    "created": "2026-12-25T00:15:11Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -79,19 +105,19 @@
    "cross": "N SMITH ST/MACK SMITH RD",
    "city": "EAST RIDGE",
    "zone": "ERPD EAST",
-   "priority": "PRI 1",
+   "priority": "PRI 3",
    "lat": 34.990015,
    "lon": -85.210009,
    "units": 1,
    "stacked": false,
-   "notable": true
+   "notable": false
   },
   {
    "id": "9888189",
    "sequence": "2026-12-35413",
-   "type": "Domestic Disorder",
-   "status": "Queued",
-   "status_at": "2026-12-25T00:14:43Z",
+   "type": "Disorder Weapon Involve",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-25T00:14:36Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -105,35 +131,9 @@
    "cross": "S WATKINS ST/COOSA WAY",
    "city": "CHATTANOOGA",
    "zone": "B6A",
-   "priority": "PRI 2",
+   "priority": "PRI 1",
    "lat": 35.019593,
    "lon": -85.272981,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9888191",
-   "sequence": "2026-12-35412",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-25T00:14:40Z",
-   "created": "2026-12-25T00:14:28Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "311 CHESTNUT ST",
-   "cross": "W 3RD ST/W 4TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 3",
-   "lat": 35.053189,
-   "lon": -85.312293,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -247,7 +247,7 @@
    "sequence": "2026-12-35399",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-25T00:17:11Z",
    "created": "2026-12-24T23:58:40Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -480,8 +480,8 @@
    "id": "9888113",
    "sequence": "2026-12-35357",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-24T23:50:29Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-25T00:18:56Z",
    "created": "2026-12-24T23:21:08Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -506,8 +506,8 @@
    "id": "9888105",
    "sequence": "2026-12-35352",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-25T00:06:04Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-25T00:19:36Z",
    "created": "2026-12-24T23:17:42Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
