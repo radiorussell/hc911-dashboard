@@ -1,20 +1,46 @@
 {
- "updated": "2026-12-25T00:55:39+00:00",
+ "updated": "2026-12-25T01:00:49+00:00",
  "counts": {
-  "year": 405532,
+  "year": 405549,
   "upstream_day": 0,
-  "day": 945,
+  "day": 950,
   "day_basis": "midnight"
  },
  "raw_rows": 39,
  "incidents": [
   {
-   "id": "9888260",
-   "sequence": "2026-12-35468",
-   "type": "Property",
+   "id": "9888266",
+   "sequence": "2026-12-35473",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-25T00:53:48Z",
-   "created": "2026-12-25T00:53:48Z",
+   "status_at": "2026-12-25T01:00:24Z",
+   "created": "2026-12-25T01:00:24Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1020 RUNYAN DR",
+   "cross": "MUNDY ST/N RUNYAN DR",
+   "city": "CHATTANOOGA",
+   "zone": "1701 A",
+   "priority": "PRI 3",
+   "lat": 35.108153,
+   "lon": -85.317953,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888265",
+   "sequence": "2026-12-35472",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-25T01:00:23Z",
+   "created": "2026-12-25T01:00:23Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +49,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "975 E 3RD ST",
-   "cross": "HAMPTON ST/WIEHL ST",
+   "address": "1020 RUNYAN DR",
+   "cross": "MUNDY ST/N RUNYAN DR",
    "city": "CHATTANOOGA",
-   "zone": "A8",
-   "priority": "PRI 4",
-   "lat": 35.048719,
-   "lon": -85.290431,
+   "zone": "A5",
+   "priority": "PRI 3",
+   "lat": 35.108153,
+   "lon": -85.317953,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888264",
+   "sequence": "2026-12-35471",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-25T01:00:03Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1020 RUNYAN DR",
+   "cross": "MUNDY ST/N RUNYAN DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 06 CH A",
+   "priority": "PRI 1",
+   "lat": 35.108153,
+   "lon": -85.317953,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +90,8 @@
    "id": "9888259",
    "sequence": "2026-12-35467",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T00:57:06Z",
    "created": "2026-12-25T00:53:05Z",
    "jurisdiction": "Soddy Daisy FD",
    "agencies": [
@@ -90,8 +142,8 @@
    "id": "9888258",
    "sequence": "2026-12-35466",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T00:58:12Z",
    "created": "2026-12-25T00:51:32Z",
    "jurisdiction": "Signal Mountain FD",
    "agencies": [
@@ -194,8 +246,8 @@
    "id": "9888250",
    "sequence": "2026-12-35458",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T01:00:19Z",
    "created": "2026-12-25T00:49:10Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -503,32 +555,6 @@
    "notable": false
   },
   {
-   "id": "9888221",
-   "sequence": "2026-12-35439",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-25T00:32:14Z",
-   "created": "2026-12-25T00:32:08Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "224 N HOWELL AVE",
-   "cross": "CLUB DR/OLD MISSION RD",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 3",
-   "lat": 35.015134,
-   "lon": -85.222549,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9888220",
    "sequence": "2026-12-35438",
    "type": "Street Status",
@@ -584,8 +610,8 @@
    "id": "9888212",
    "sequence": "2026-12-35434",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-25T00:46:38Z",
+   "status": "Transporting",
+   "status_at": "2026-12-25T01:00:05Z",
    "created": "2026-12-25T00:28:20Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -607,37 +633,11 @@
    "notable": false
   },
   {
-   "id": "9888205",
-   "sequence": "2026-12-35426",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-25T00:29:17Z",
-   "created": "2026-12-25T00:23:38Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4116 ALABAMA AVE",
-   "cross": "W 41ST ST/W 42ND ST",
-   "city": "CHATTANOOGA",
-   "zone": "1402",
-   "priority": "PRI 1",
-   "lat": 35.00519,
-   "lon": -85.329525,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9888201",
    "sequence": "2026-12-35425",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-25T00:38:19Z",
+   "status": "Transporting",
+   "status_at": "2026-12-25T01:00:33Z",
    "created": "2026-12-25T00:22:47Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
