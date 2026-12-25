@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-25T05:30:41+00:00",
+ "updated": "2026-12-25T05:35:50+00:00",
  "counts": {
-  "year": 405729,
-  "upstream_day": 15,
-  "day": 57,
+  "year": 405746,
+  "upstream_day": 32,
+  "day": 59,
   "day_basis": "midnight"
  },
- "raw_rows": 32,
+ "raw_rows": 30,
  "incidents": [
+  {
+   "id": "9888633",
+   "sequence": "2026-12-35754",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-25T05:30:58Z",
+   "created": "2026-12-25T05:30:28Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2805 FIRETHORNE LN",
+   "cross": "ARBOR LEAF LN/FERNLEAF LN",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.061366,
+   "lon": -85.148402,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9888631",
    "sequence": "2026-12-35752",
    "type": "Backup EMS Unit",
-   "status": "Queued",
-   "status_at": "2026-12-25T05:29:06Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-25T05:29:06Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -64,8 +90,8 @@
    "id": "9888629",
    "sequence": "2026-12-35750",
    "type": "Disorder Weapon Involve",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T05:31:35Z",
    "created": "2026-12-25T05:28:19Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -223,21 +249,21 @@
    "status": "Queued",
    "status_at": "2026-12-25T05:24:33Z",
    "created": "2026-12-25T05:24:33Z",
-   "jurisdiction": "Red Bank FD",
+   "jurisdiction": "Chattanooga FD",
    "agencies": [
-    "Red Bank FD"
+    "Chattanooga FD"
    ],
    "agency_type": "Fire",
    "agency_types": [
     "Fire"
    ],
-   "address": "428 GLENHILL DR",
-   "cross": "MARTIN RD/GLENHILL CIR",
-   "city": "RED BANK",
-   "zone": "RED BANK FD 1",
+   "address": "805 KAY CIR",
+   "cross": "OAK DR/GRAYSVILLE RD",
+   "city": "CHATTANOOGA",
+   "zone": "2101",
    "priority": "PRI 1",
-   "lat": 35.1058,
-   "lon": -85.307733,
+   "lat": 34.99206,
+   "lon": -85.148951,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -428,8 +454,8 @@
    "id": "9888594",
    "sequence": "2026-12-35720",
    "type": "Shots Fired",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T05:31:44Z",
    "created": "2026-12-25T05:15:24Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -503,32 +529,6 @@
    "notable": false
   },
   {
-   "id": "9888552",
-   "sequence": "2026-12-35688",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-25T05:04:09Z",
-   "created": "2026-12-25T04:50:27Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1806 GUNBARREL RD",
-   "cross": "CRANE RD/IGOU GAP RD",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 3",
-   "lat": 35.024677,
-   "lon": -85.15791,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9888542",
    "sequence": "2026-12-35680",
    "type": "Domestic Disorder",
@@ -550,32 +550,6 @@
    "priority": "PRI 2",
    "lat": 35.148742,
    "lon": -85.252475,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9888540",
-   "sequence": "2026-12-35674",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-25T04:40:46Z",
-   "created": "2026-12-25T04:40:46Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9650 LEYLAND DR",
-   "cross": "SWINYAR DR/OOLTEWAH RINGGOLD RD",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 3",
-   "lat": 35.05422,
-   "lon": -85.07207,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -636,8 +610,8 @@
    "id": "9888508",
    "sequence": "2026-12-35656",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-25T04:59:34Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-25T05:30:41Z",
    "created": "2026-12-25T04:21:18Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -706,32 +680,6 @@
    "priority": "PRI 9",
    "lat": 35.066851,
    "lon": -85.157321,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9887838",
-   "sequence": "2026-12-35180",
-   "type": "Extra Job",
-   "status": "Enroute",
-   "status_at": "2026-12-24T20:31:10Z",
-   "created": "2026-12-24T20:30:31Z",
-   "jurisdiction": "Signal Mountain PD",
-   "agencies": [
-    "Signal Mountain PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "612 JAMES BLVD",
-   "cross": "TENNESSEE AVE/OAK ST",
-   "city": "SIGNAL MOUNTAIN",
-   "zone": "SIGNAL MOUNTAIN 1",
-   "priority": "PRI 4",
-   "lat": 35.123629,
-   "lon": -85.35149,
    "units": 1,
    "stacked": false,
    "notable": false
