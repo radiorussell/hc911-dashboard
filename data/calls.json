@@ -1,72 +1,124 @@
 {
- "updated": "2026-12-25T19:55:42+00:00",
+ "updated": "2026-12-25T20:00:40+00:00",
  "counts": {
   "year": 406133,
   "upstream_day": 418,
-  "day": 547,
+  "day": 552,
   "day_basis": "midnight"
  },
- "raw_rows": 24,
+ "raw_rows": 26,
  "incidents": [
   {
-   "id": "9889296",
-   "sequence": "2026-12-36241",
-   "type": "EMS CALL",
+   "id": "9889303",
+   "sequence": "2026-12-36247",
+   "type": "Check For A Hazard",
    "status": "Queued",
-   "status_at": "2026-12-25T19:53:35Z",
-   "created": "2026-12-25T19:53:35Z",
-   "jurisdiction": "Hamilton Co EMS",
+   "status_at": "2026-12-25T20:00:20Z",
+   "created": "2026-12-25T19:59:55Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Hamilton Co EMS"
+    "Chattanooga PD"
    ],
-   "agency_type": "EMS",
+   "agency_type": "Law",
    "agency_types": [
-    "EMS"
+    "Law"
    ],
-   "address": "4719 ROBINWOOD DR",
-   "cross": "RIGHTON LN/BRENTWOOD DR",
+   "address": "1200 INTERSTATE 75 SB",
+   "cross": "EXIT 11 OFF RAMP SB/INTERSTATE 75 NB",
    "city": "CHATTANOOGA",
-   "zone": "MEDIC 03 CH A",
-   "priority": "PRI 1",
-   "lat": 35.076652,
-   "lon": -85.191294,
+   "zone": "C9",
+   "priority": "PRI 2",
+   "lat": 35.089885,
+   "lon": -85.061004,
    "units": 1,
    "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9889301",
+   "sequence": "2026-12-36245",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-25T19:59:17Z",
+   "created": "2026-12-25T19:58:38Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3601 CARL WHITE PL",
+   "cross": "W 36TH ST/W 37TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A11",
+   "priority": "PRI 3",
+   "lat": 35.011226,
+   "lon": -85.319575,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9889300",
+   "sequence": "2026-12-36244",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2026-12-25T19:59:06Z",
+   "created": "2026-12-25T19:58:13Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1120 INTERSTATE 75 SB",
+   "cross": "EXIT 9 OFF RAMP SB/EXIT 11 E ON RAMP SB",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 2",
+   "lat": 35.083911,
+   "lon": -85.074781,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9889298",
+   "sequence": "2026-12-36243",
+   "type": "Disorder",
+   "status": "Stacked",
+   "status_at": "2026-12-25T19:55:50Z",
+   "created": "2026-12-25T19:55:36Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7310 STANDIFER GAP RD",
+   "cross": "LEE HWY/COURAGE WAY",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.051734,
+   "lon": -85.149046,
+   "units": 1,
+   "stacked": true,
    "notable": false
   },
   {
    "id": "9889297",
    "sequence": "2026-12-36242",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T19:59:20Z",
    "created": "2026-12-25T19:53:35Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4719 ROBINWOOD DR",
-   "cross": "RIGHTON LN/BRENTWOOD DR",
-   "city": "CHATTANOOGA",
-   "zone": "602",
-   "priority": "PRI 1",
-   "lat": 35.076652,
-   "lon": -85.191294,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9889295",
-   "sequence": "2026-12-36240",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-25T19:53:34Z",
-   "created": "2026-12-25T19:53:34Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
     "Chattanooga FD"
@@ -142,8 +194,8 @@
    "id": "9889290",
    "sequence": "2026-12-36235",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-25T19:52:09Z",
+   "status": "Enroute",
+   "status_at": "2026-12-25T19:59:38Z",
    "created": "2026-12-25T19:52:06Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -168,8 +220,8 @@
    "id": "9889289",
    "sequence": "2026-12-36234",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T19:57:34Z",
    "created": "2026-12-25T19:51:41Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -195,7 +247,7 @@
    "sequence": "2026-12-36230",
    "type": "Unknown 911",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-25T19:58:51Z",
    "created": "2026-12-25T19:48:44Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -272,8 +324,8 @@
    "id": "9889273",
    "sequence": "2026-12-36220",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-25T19:41:08Z",
+   "status": "Transporting",
+   "status_at": "2026-12-25T19:58:36Z",
    "created": "2026-12-25T19:33:28Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
