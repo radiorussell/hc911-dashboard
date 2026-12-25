@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-25T01:15:45+00:00",
+ "updated": "2026-12-25T01:20:43+00:00",
  "counts": {
-  "year": 405559,
+  "year": 405567,
   "upstream_day": 0,
-  "day": 968,
+  "day": 970,
   "day_basis": "midnight"
  },
- "raw_rows": 43,
+ "raw_rows": 41,
  "incidents": [
+  {
+   "id": "9888287",
+   "sequence": "2026-12-35493",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-25T01:18:27Z",
+   "created": "2026-12-25T01:18:17Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "612 E 52ND ST",
+   "cross": "TANNER AVE/WILSON RD",
+   "city": "CHATTANOOGA",
+   "zone": "A12",
+   "priority": "PRI 3",
+   "lat": 34.988817,
+   "lon": -85.310867,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9888283",
    "sequence": "2026-12-35490",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-25T01:15:31Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-25T01:15:31Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +64,8 @@
    "id": "9888284",
    "sequence": "2026-12-35491",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-25T01:15:31Z",
+   "status": "On Scene",
+   "status_at": "2026-12-25T01:20:13Z",
    "created": "2026-12-25T01:15:31Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -87,32 +113,6 @@
    "notable": false
   },
   {
-   "id": "9888279",
-   "sequence": "2026-12-35487",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-25T01:13:39Z",
-   "created": "2026-12-25T01:13:08Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "900 - 999 GEORGIA AVE",
-   "cross": "CHERRY ST/E 10TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 3",
-   "lat": 35.04576,
-   "lon": -85.308257,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9888277",
    "sequence": "2026-12-35483",
    "type": "Auto Improperly Parked",
@@ -142,8 +142,8 @@
    "id": "9888275",
    "sequence": "2026-12-35484",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T01:18:36Z",
    "created": "2026-12-25T01:10:34Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -220,8 +220,8 @@
    "id": "9888269",
    "sequence": "2026-12-35477",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T01:15:58Z",
    "created": "2026-12-25T01:03:38Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -420,32 +420,6 @@
    "priority": "PRI 1",
    "lat": 35.122407,
    "lon": -85.353283,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9888250",
-   "sequence": "2026-12-35458",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-25T01:00:19Z",
-   "created": "2026-12-25T00:49:10Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "10061 CENTRAL DR",
-   "cross": "UNIVERSITY DR/No Cross Street",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE SOUTH",
-   "priority": "PRI 3",
-   "lat": 35.038657,
-   "lon": -85.056046,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -766,8 +740,8 @@
    "id": "9888201",
    "sequence": "2026-12-35425",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-25T01:00:33Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-25T01:18:48Z",
    "created": "2026-12-25T00:22:47Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -792,8 +766,8 @@
    "id": "9888200",
    "sequence": "2026-12-35421",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-25T00:51:10Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-25T01:19:47Z",
    "created": "2026-12-25T00:22:00Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -836,32 +810,6 @@
    "priority": "PRI 3",
    "lat": 35.167967,
    "lon": -85.260077,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9888174",
-   "sequence": "2026-12-35400",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-25T00:48:32Z",
-   "created": "2026-12-24T23:59:32Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5911 SNOW HILL RD",
-   "cross": "MOUNTAIN VIEW RD/MITCHELL MILL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 15 HC",
-   "priority": "PRI 1",
-   "lat": 35.09006,
-   "lon": -85.066629,
    "units": 1,
    "stacked": false,
    "notable": false
