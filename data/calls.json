@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-25T21:10:39+00:00",
+ "updated": "2026-12-25T21:15:41+00:00",
  "counts": {
-  "year": 406187,
-  "upstream_day": 472,
+  "year": 406192,
+  "upstream_day": 477,
   "day": 618,
   "day_basis": "midnight"
  },
- "raw_rows": 22,
+ "raw_rows": 19,
  "incidents": [
   {
    "id": "9889395",
    "sequence": "2026-12-36313",
-   "type": "Fire Assist Citizen",
+   "type": "Fire Still Alarm",
    "status": "Queued",
    "status_at": "2026-12-25T21:09:34Z",
    "created": "2026-12-25T21:09:15Z",
@@ -27,7 +27,7 @@
    "cross": "W SUNSET RD/FRANKLIN RD",
    "city": "LOOKOUT MOUNTAIN",
    "zone": "LOOKOUT MOUNTAIN FD",
-   "priority": "PRI 3",
+   "priority": "PRI 1",
    "lat": 34.994639,
    "lon": -85.353727,
    "units": 1,
@@ -35,37 +35,11 @@
    "notable": true
   },
   {
-   "id": "9889394",
-   "sequence": "2026-12-36312",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-25T21:05:43Z",
-   "created": "2026-12-25T21:05:39Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3301 PINEWOOD AVE",
-   "cross": "PINEWOOD TER/DELLWOOD PL",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 3",
-   "lat": 35.030627,
-   "lon": -85.252155,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9889392",
    "sequence": "2026-12-36311",
    "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2026-12-25T21:04:47Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-25T21:03:11Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -82,32 +56,6 @@
    "priority": "PRI 4",
    "lat": 35.338014,
    "lon": -85.116914,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9889393",
-   "sequence": "2026-12-36310",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-25T21:03:01Z",
-   "created": "2026-12-25T21:03:01Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3775 QUEENS RD",
-   "cross": "KINGS RD/KINGS RD",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 3",
-   "lat": 35.097282,
-   "lon": -85.198032,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -142,8 +90,8 @@
    "id": "9889390",
    "sequence": "2026-12-36308",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T21:12:43Z",
    "created": "2026-12-25T21:00:58Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -298,8 +246,8 @@
    "id": "9889351",
    "sequence": "2026-12-36285",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T21:12:54Z",
    "created": "2026-12-25T20:41:54Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -423,32 +371,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9889259",
-   "sequence": "2026-12-36209",
-   "type": "Assault EMS Needed",
-   "status": "Enroute",
-   "status_at": "2026-12-25T19:24:17Z",
-   "created": "2026-12-25T19:16:11Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8817 WACONDA LN",
-   "cross": "N HICKORY VALLEY RD/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 5",
-   "priority": "PRI 1",
-   "lat": 35.109014,
-   "lon": -85.157217,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9889254",
