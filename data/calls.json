@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-25T03:30:41+00:00",
+ "updated": "2026-12-25T03:35:41+00:00",
  "counts": {
   "year": 405646,
   "upstream_day": 0,
-  "day": 1080,
+  "day": 1085,
   "day_basis": "midnight"
  },
- "raw_rows": 20,
+ "raw_rows": 18,
  "incidents": [
+  {
+   "id": "9888449",
+   "sequence": "2026-12-35608",
+   "type": "Shots Fired",
+   "status": "Queued",
+   "status_at": "2026-12-25T03:34:35Z",
+   "created": "2026-12-25T03:34:20Z",
+   "jurisdiction": "Collegedale PD",
+   "agencies": [
+    "Collegedale PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "10074 SUNNY LN",
+   "cross": "No Cross Street/UNIVERSITY DR",
+   "city": "COLLEGEDALE",
+   "zone": "COLLEGEDALE SOUTH",
+   "priority": "PRI 1",
+   "lat": 35.027347,
+   "lon": -85.062514,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9888441",
    "sequence": "2026-12-35603",
    "type": "Backup EMS Unit",
-   "status": "Queued",
-   "status_at": "2026-12-25T03:29:13Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-25T03:29:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -64,8 +90,8 @@
    "id": "9888437",
    "sequence": "2026-12-35600",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T03:34:05Z",
    "created": "2026-12-25T03:24:57Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -85,32 +111,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9888432",
-   "sequence": "2026-12-35597",
-   "type": "Shots Fired",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-25T03:15:43Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "10079 SUNNY LN",
-   "cross": "No Cross Street/UNIVERSITY DR",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE SOUTH",
-   "priority": "PRI 1",
-   "lat": 35.027212,
-   "lon": -85.061804,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9888409",
@@ -165,32 +165,6 @@
    "notable": false
   },
   {
-   "id": "9888407",
-   "sequence": "2026-12-35584",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-25T03:07:44Z",
-   "created": "2026-12-25T03:01:42Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "124 N LOVELL AVE",
-   "cross": "CLUB DR/OLD MISSION RD",
-   "city": "CHATTANOOGA",
-   "zone": "1302 A",
-   "priority": "PRI 1",
-   "lat": 35.015607,
-   "lon": -85.225131,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9888406",
    "sequence": "2026-12-35583",
    "type": "EMS CALL",
@@ -219,7 +193,7 @@
   {
    "id": "9888405",
    "sequence": "2026-12-35582",
-   "type": "EMS CALL",
+   "type": "Backup EMS Unit",
    "status": "On Scene",
    "status_at": "2026-12-25T03:06:28Z",
    "created": "2026-12-25T03:01:12Z",
@@ -235,7 +209,7 @@
    "cross": "CLUB DR/OLD MISSION RD",
    "city": "CHATTANOOGA",
    "zone": "C3 A",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 35.015607,
    "lon": -85.225131,
    "units": 1,
@@ -290,32 +264,6 @@
    "priority": "PRI 1",
    "lat": 34.997589,
    "lon": -85.091846,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9888357",
-   "sequence": "2026-12-35549",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-25T03:01:48Z",
-   "created": "2026-12-25T02:18:37Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7453 GATES RD",
-   "cross": "BROWN BEAR TRL/SKYE LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 12 HC C",
-   "priority": "PRI 1",
-   "lat": 35.187704,
-   "lon": -85.218075,
    "units": 1,
    "stacked": false,
    "notable": false
