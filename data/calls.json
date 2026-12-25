@@ -1,20 +1,124 @@
 {
- "updated": "2026-12-25T03:55:41+00:00",
+ "updated": "2026-12-25T04:00:41+00:00",
  "counts": {
-  "year": 405654,
+  "year": 405666,
   "upstream_day": 0,
-  "day": 1104,
+  "day": 1111,
   "day_basis": "midnight"
  },
- "raw_rows": 22,
+ "raw_rows": 26,
  "incidents": [
   {
-   "id": "9888471",
-   "sequence": "2026-12-35627",
-   "type": "Check For A Hazard",
+   "id": "9888479",
+   "sequence": "2026-12-35633",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-25T03:55:11Z",
-   "created": "2026-12-25T03:55:01Z",
+   "status_at": "2026-12-25T03:58:45Z",
+   "created": "2026-12-25T03:58:45Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "500 DODDS AVE",
+   "cross": "CHAMBERLAIN AVE/BURKETT MILLER DR",
+   "city": "CHATTANOOGA",
+   "zone": "502 A",
+   "priority": "PRI 2",
+   "lat": 35.029113,
+   "lon": -85.264604,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888477",
+   "sequence": "2026-12-35630",
+   "type": "Assault EMS Needed",
+   "status": "Queued",
+   "status_at": "2026-12-25T03:58:19Z",
+   "created": "2026-12-25T03:58:19Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "WILCOX BLVD / DODSON AVE",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "407",
+   "priority": "PRI 1",
+   "lat": 35.05263,
+   "lon": -85.260803,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9888476",
+   "sequence": "2026-12-35629",
+   "type": "Assault EMS Needed",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-25T03:58:18Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "WILCOX BLVD / DODSON AVE",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 14 CH",
+   "priority": "PRI 1",
+   "lat": 35.05263,
+   "lon": -85.260803,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9888475",
+   "sequence": "2026-12-35632",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-25T03:58:10Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "500 DODDS AVE",
+   "cross": "CHAMBERLAIN AVE/BURKETT MILLER DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.029113,
+   "lon": -85.264604,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888474",
+   "sequence": "2026-12-35634",
+   "type": "Noise Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-25T03:58:50Z",
+   "created": "2026-12-25T03:57:05Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +127,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "N WILLOW ST / E 3RD ST",
-   "cross": "",
+   "address": "2811 E 38TH ST",
+   "cross": "DODDS AVE/12TH AVE",
    "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 2",
-   "lat": 35.03987,
-   "lon": -85.269215,
+   "zone": "B8",
+   "priority": "PRI 3",
+   "lat": 34.998214,
+   "lon": -85.281804,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +142,8 @@
    "id": "9888469",
    "sequence": "2026-12-35624",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T03:59:44Z",
    "created": "2026-12-25T03:52:34Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -272,8 +376,8 @@
    "id": "9888454",
    "sequence": "2026-12-35612",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T03:59:28Z",
    "created": "2026-12-25T03:39:14Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -298,8 +402,8 @@
    "id": "9888441",
    "sequence": "2026-12-35603",
    "type": "Backup EMS Unit",
-   "status": "Enroute",
-   "status_at": "2026-12-25T03:36:53Z",
+   "status": "Stacked",
+   "status_at": "2026-12-25T03:29:13Z",
    "created": "2026-12-25T03:29:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -317,15 +421,15 @@
    "lat": 35.021183,
    "lon": -85.2736,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
    "id": "9888437",
    "sequence": "2026-12-35600",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-25T03:49:05Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-25T03:58:06Z",
    "created": "2026-12-25T03:24:57Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
