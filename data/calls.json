@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-25T22:05:58+00:00",
+ "updated": "2026-12-25T22:10:41+00:00",
  "counts": {
   "year": 406210,
   "upstream_day": 495,
-  "day": 660,
+  "day": 668,
   "day_basis": "midnight"
  },
  "raw_rows": 20,
  "incidents": [
+  {
+   "id": "9889469",
+   "sequence": "2026-12-36360",
+   "type": "Backup Other Agency",
+   "status": "Queued",
+   "status_at": "2026-12-25T22:08:45Z",
+   "created": "2026-12-25T22:08:45Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "351 POPLAR ST",
+   "cross": "WILLIAMS ST/HARRIS ST",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 11",
+   "priority": "PRI 2",
+   "lat": 35.23313,
+   "lon": -85.188614,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9889468",
+   "sequence": "2026-12-36363",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2026-12-25T22:10:09Z",
+   "created": "2026-12-25T22:08:42Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1 - 9 EXIT 184 OFF RAMP EB",
+   "cross": "INTERSTATE 24 EB/S TERRACE",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
+   "priority": "PRI 2",
+   "lat": 35.007071,
+   "lon": -85.234128,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9889467",
+   "sequence": "2026-12-36359",
+   "type": "Unknown 911",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-25T22:08:25Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "414 BROUGHTON ST",
+   "cross": "NAVAJO DR/FRAWLEY ST",
+   "city": "EAST RIDGE",
+   "zone": "ERPD WEST",
+   "priority": "PRI 3",
+   "lat": 35.016292,
+   "lon": -85.252049,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9889459",
    "sequence": "2026-12-36355",
@@ -165,32 +243,6 @@
    "notable": false
   },
   {
-   "id": "9889449",
-   "sequence": "2026-12-36348",
-   "type": "MVC Unknown Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-25T22:02:19Z",
-   "created": "2026-12-25T22:02:12Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1080 INTERSTATE 75 SB",
-   "cross": "EXIT 9 OFF RAMP SB/EXIT 11 E ON RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 1",
-   "lat": 35.082061,
-   "lon": -85.081537,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9889445",
    "sequence": "2026-12-36343",
    "type": "EMS CALL",
@@ -272,8 +324,8 @@
    "id": "9889442",
    "sequence": "2026-12-36341",
    "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T22:09:18Z",
    "created": "2026-12-25T22:00:07Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -293,58 +345,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9889440",
-   "sequence": "2026-12-36340",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-25T21:57:33Z",
-   "created": "2026-12-25T21:57:27Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "821 E 48TH ST",
-   "cross": "JEFFERY LN/EDINGBURG DR",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 3",
-   "lat": 34.992227,
-   "lon": -85.304087,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9889437",
-   "sequence": "2026-12-36338",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-25T22:03:51Z",
-   "created": "2026-12-25T21:55:38Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3421 KINGS COVE LN",
-   "cross": "FLEETA LN/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "603 A",
-   "priority": "PRI 3",
-   "lat": 35.092453,
-   "lon": -85.205688,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9889436",
