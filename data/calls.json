@@ -1,19 +1,97 @@
 {
- "updated": "2026-12-25T05:55:39+00:00",
+ "updated": "2026-12-25T06:00:44+00:00",
  "counts": {
   "year": 405767,
   "upstream_day": 53,
-  "day": 79,
+  "day": 86,
   "day_basis": "midnight"
  },
  "raw_rows": 37,
  "incidents": [
   {
-   "id": "9888662",
-   "sequence": "2026-12-35774",
+   "id": "9888673",
+   "sequence": "2026-12-35781",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-25T06:00:04Z",
+   "created": "2026-12-25T06:00:04Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5035 HARLEY LN",
+   "cross": "ELLER RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "603 A",
+   "priority": "PRI 2",
+   "lat": 35.09729,
+   "lon": -85.177895,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888672",
+   "sequence": "2026-12-35780",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-25T05:59:30Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5035 HARLEY LN",
+   "cross": "ELLER RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 03 CH A",
+   "priority": "PRI 1",
+   "lat": 35.09729,
+   "lon": -85.177895,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888669",
+   "sequence": "2026-12-35779",
    "type": "AFA Residential",
    "status": "Enroute",
    "status_at": null,
+   "created": "2026-12-25T05:56:53Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1975 NOTTING HL",
+   "cross": "N NATCHEZ RD/MANSION CIR",
+   "city": "CHATTANOOGA",
+   "zone": "1201",
+   "priority": "PRI 1",
+   "lat": 35.081159,
+   "lon": -85.295272,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888662",
+   "sequence": "2026-12-35774",
+   "type": "AFA Residential",
+   "status": "On Scene",
+   "status_at": "2026-12-25T05:56:02Z",
    "created": "2026-12-25T05:49:09Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -56,32 +134,6 @@
    "priority": "PRI 1",
    "lat": 35.019709,
    "lon": -85.315427,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9888659",
-   "sequence": "2026-12-35771",
-   "type": "AFA Commercial",
-   "status": "On Scene",
-   "status_at": "2026-12-25T05:50:23Z",
-   "created": "2026-12-25T05:45:46Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "164 W 31ST ST",
-   "cross": "ALTON PARK BLVD/OHLS AVE",
-   "city": "CHATTANOOGA",
-   "zone": "1404",
-   "priority": "PRI 1",
-   "lat": 35.016758,
-   "lon": -85.311176,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -142,8 +194,8 @@
    "id": "9888656",
    "sequence": "2026-12-35768",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T05:57:45Z",
    "created": "2026-12-25T05:45:03Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -298,8 +350,8 @@
    "id": "9888645",
    "sequence": "2026-12-35762",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T05:56:30Z",
    "created": "2026-12-25T05:43:06Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -428,8 +480,8 @@
    "id": "9888630",
    "sequence": "2026-12-35751",
    "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T05:57:33Z",
    "created": "2026-12-25T05:29:01Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -506,8 +558,8 @@
    "id": "9888623",
    "sequence": "2026-12-35746",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-25T05:49:01Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-25T05:57:44Z",
    "created": "2026-12-25T05:27:01Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -527,32 +579,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9888615",
-   "sequence": "2026-12-35737",
-   "type": "Assault EMS Needed",
-   "status": "On Scene",
-   "status_at": "2026-12-25T05:47:20Z",
-   "created": "2026-12-25T05:24:33Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "805 KAY CIR",
-   "cross": "OAK DR/GRAYSVILLE RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 34.99206,
-   "lon": -85.148951,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9888616",
@@ -659,32 +685,6 @@
    "notable": false
   },
   {
-   "id": "9888604",
-   "sequence": "2026-12-35730",
-   "type": "Noise Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-25T05:19:39Z",
-   "created": "2026-12-25T05:19:12Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3414 GAIL DR",
-   "cross": "No Cross Street/BETTY LN",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 3",
-   "lat": 35.000181,
-   "lon": -85.268606,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9888598",
    "sequence": "2026-12-35723",
    "type": "EMS CALL",
@@ -714,8 +714,8 @@
    "id": "9888595",
    "sequence": "2026-12-35722",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-25T05:22:59Z",
+   "status": "Transporting",
+   "status_at": "2026-12-25T05:57:12Z",
    "created": "2026-12-25T05:16:47Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
