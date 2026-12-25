@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-25T08:00:43+00:00",
+ "updated": "2026-12-25T08:05:41+00:00",
  "counts": {
-  "year": 405817,
-  "upstream_day": 102,
-  "day": 146,
+  "year": 405820,
+  "upstream_day": 105,
+  "day": 150,
   "day_basis": "midnight"
  },
- "raw_rows": 16,
+ "raw_rows": 17,
  "incidents": [
+  {
+   "id": "9888757",
+   "sequence": "2026-12-35845",
+   "type": "Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-25T08:05:14Z",
+   "created": "2026-12-25T08:04:59Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4939 WOODLAND VIEW CIR",
+   "cross": "E 49TH ST/E 51ST ST",
+   "city": "CHATTANOOGA",
+   "zone": "A12",
+   "priority": "PRI 3",
+   "lat": 34.990744,
+   "lon": -85.308007,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888756",
+   "sequence": "2026-12-35843",
+   "type": "Assault PD Only",
+   "status": "Enroute",
+   "status_at": "2026-12-25T08:01:22Z",
+   "created": "2026-12-25T08:01:22Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "975 E 3RD ST",
+   "cross": "HAMPTON ST/WIEHL ST",
+   "city": "CHATTANOOGA",
+   "zone": "A8",
+   "priority": "PRI 3",
+   "lat": 35.048719,
+   "lon": -85.290431,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9888753",
    "sequence": "2026-12-35841",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-25T07:59:46Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-25T07:59:46Z",
    "jurisdiction": "Red Bank FD",
    "agencies": [
@@ -79,32 +131,6 @@
    "cross": "HANCOCK RD/APPROACH PATH",
    "city": "CHATTANOOGA",
    "zone": "1303",
-   "priority": "PRI 1",
-   "lat": 35.029258,
-   "lon": -85.193793,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9888750",
-   "sequence": "2026-12-35838",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-25T07:58:31Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "900 AIRPORT RD",
-   "cross": "HANCOCK RD/APPROACH PATH",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
    "priority": "PRI 1",
    "lat": 35.029258,
    "lon": -85.193793,
@@ -194,8 +220,8 @@
    "id": "9888744",
    "sequence": "2026-12-35837",
    "type": "MVC Unknown Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T08:03:45Z",
    "created": "2026-12-25T07:57:59Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -246,8 +272,8 @@
    "id": "9888709",
    "sequence": "2026-12-35804",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-25T07:29:55Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-25T08:01:39Z",
    "created": "2026-12-25T06:48:52Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
