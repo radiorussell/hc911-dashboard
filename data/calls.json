@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-25T05:10:43+00:00",
+ "updated": "2026-12-25T05:15:41+00:00",
  "counts": {
-  "year": 405714,
-  "upstream_day": 0,
-  "day": 18,
+  "year": 405723,
+  "upstream_day": 9,
+  "day": 25,
   "day_basis": "midnight"
  },
- "raw_rows": 30,
+ "raw_rows": 29,
  "incidents": [
   {
-   "id": "9888584",
-   "sequence": "2026-12-35713",
-   "type": "Noise Complaint",
+   "id": "9888594",
+   "sequence": "2026-12-35720",
+   "type": "Shots Fired",
    "status": "Queued",
-   "status_at": "2026-12-25T05:10:02Z",
-   "created": "2026-12-25T05:09:43Z",
+   "status_at": "2026-12-25T05:15:33Z",
+   "created": "2026-12-25T05:15:24Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,24 +23,50 @@
    "agency_types": [
     "Law"
    ],
-   "address": "2727 ROSSVILLE BLVD",
-   "cross": "E 27TH ST/E 28TH ST",
+   "address": "1920 GUNBARREL RD",
+   "cross": "JARNIGAN RD/GOODWIN RD",
    "city": "CHATTANOOGA",
-   "zone": "B7A",
+   "zone": "C7",
+   "priority": "PRI 1",
+   "lat": 35.02791,
+   "lon": -85.154189,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9888593",
+   "sequence": "2026-12-35718",
+   "type": "Noise Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-25T05:14:48Z",
+   "created": "2026-12-25T05:14:48Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "E MAIN ST / WASHINGTON ST",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
    "priority": "PRI 3",
-   "lat": 35.015632,
-   "lon": -85.293805,
+   "lat": 35.034316,
+   "lon": -85.302555,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9888583",
-   "sequence": "2026-12-35712",
+   "id": "9888591",
+   "sequence": "2026-12-35717",
    "type": "Noise Complaint",
    "status": "Queued",
-   "status_at": "2026-12-25T05:09:18Z",
-   "created": "2026-12-25T05:09:18Z",
+   "status_at": "2026-12-25T05:14:26Z",
+   "created": "2026-12-25T05:14:26Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -49,13 +75,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "MCBRIEN RD / LYNNLAND TER",
-   "cross": "",
+   "address": "405 FRIAR RD",
+   "cross": "CENTRAL DR/WALKER ST",
    "city": "CHATTANOOGA",
-   "zone": "C3 A",
+   "zone": "C4",
    "priority": "PRI 3",
-   "lat": 35.007271,
-   "lon": -85.225035,
+   "lat": 35.019164,
+   "lon": -85.196504,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -142,8 +168,8 @@
    "id": "9888576",
    "sequence": "2026-12-35705",
    "type": "Noise Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-25T05:06:04Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-25T05:06:04Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -217,37 +243,11 @@
    "notable": false
   },
   {
-   "id": "9888566",
-   "sequence": "2026-12-35699",
-   "type": "Noise Complaint",
-   "status": "On Scene",
-   "status_at": "2026-12-25T05:10:39Z",
-   "created": "2026-12-25T05:03:17Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6124 SHERWOOD DR",
-   "cross": "SPRING VALLEY DR/No Cross Street",
-   "city": "EAST RIDGE",
-   "zone": "ERPD EAST",
-   "priority": "PRI 3",
-   "lat": 34.996504,
-   "lon": -85.21538,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9888564",
    "sequence": "2026-12-35697",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T05:11:53Z",
    "created": "2026-12-25T05:00:39Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -290,32 +290,6 @@
    "priority": "PRI 3",
    "lat": 35.034317,
    "lon": -85.234671,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9888554",
-   "sequence": "2026-12-35689",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-25T04:53:31Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "12112 MARE CT",
-   "cross": "EQUESTRIAN DR/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 6",
-   "priority": "PRI 3",
-   "lat": 35.300015,
-   "lon": -85.115774,
    "units": 1,
    "stacked": false,
    "notable": false
