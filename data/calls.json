@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-25T06:00:44+00:00",
+ "updated": "2026-12-25T06:05:40+00:00",
  "counts": {
-  "year": 405767,
-  "upstream_day": 53,
-  "day": 86,
+  "year": 405772,
+  "upstream_day": 58,
+  "day": 87,
   "day_basis": "midnight"
  },
- "raw_rows": 37,
+ "raw_rows": 33,
  "incidents": [
+  {
+   "id": "9888675",
+   "sequence": "2026-12-35782",
+   "type": "AFA Apartment",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-25T06:01:43Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1400 DUNCAN AVE",
+   "cross": "S GREENWOOD AVE/S HIGHLAND PARK AVE",
+   "city": "CHATTANOOGA",
+   "zone": "501",
+   "priority": "PRI 1",
+   "lat": 35.037384,
+   "lon": -85.28187,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9888673",
    "sequence": "2026-12-35781",
@@ -64,8 +90,8 @@
    "id": "9888669",
    "sequence": "2026-12-35779",
    "type": "AFA Residential",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T06:04:37Z",
    "created": "2026-12-25T05:56:53Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -108,32 +134,6 @@
    "priority": "PRI 1",
    "lat": 35.029255,
    "lon": -85.293072,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9888661",
-   "sequence": "2026-12-35773",
-   "type": "AFA Commercial",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-25T05:47:06Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3021 ALTON PARK BLVD",
-   "cross": "SHIPP AVE/W 31ST ST",
-   "city": "CHATTANOOGA",
-   "zone": "1404",
-   "priority": "PRI 1",
-   "lat": 35.019709,
-   "lon": -85.315427,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -425,84 +425,6 @@
    "notable": false
   },
   {
-   "id": "9888633",
-   "sequence": "2026-12-35754",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-25T05:30:58Z",
-   "created": "2026-12-25T05:30:28Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2805 FIRETHORNE LN",
-   "cross": "ARBOR LEAF LN/FERNLEAF LN",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.061366,
-   "lon": -85.148402,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9888631",
-   "sequence": "2026-12-35752",
-   "type": "Backup EMS Unit",
-   "status": "On Scene",
-   "status_at": "2026-12-25T05:43:55Z",
-   "created": "2026-12-25T05:29:06Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "805 KAY CIR",
-   "cross": "OAK DR/GRAYSVILLE RD",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 2",
-   "lat": 34.99206,
-   "lon": -85.148951,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9888630",
-   "sequence": "2026-12-35751",
-   "type": "Noise Complaint",
-   "status": "On Scene",
-   "status_at": "2026-12-25T05:57:33Z",
-   "created": "2026-12-25T05:29:01Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1113 S SEMINOLE DR",
-   "cross": "BIMINI PL/WAKULLA DR",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 3",
-   "lat": 35.002396,
-   "lon": -85.267644,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9888629",
    "sequence": "2026-12-35750",
    "type": "Disorder Weapon Involve",
@@ -659,32 +581,6 @@
    "notable": false
   },
   {
-   "id": "9888606",
-   "sequence": "2026-12-35731",
-   "type": "Noise Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-25T05:20:32Z",
-   "created": "2026-12-25T05:20:32Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4005 BENNETT RD",
-   "cross": "ORLANDO AVE/ELEDGE RD",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 3",
-   "lat": 34.992809,
-   "lon": -85.253887,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9888598",
    "sequence": "2026-12-35723",
    "type": "EMS CALL",
@@ -714,8 +610,8 @@
    "id": "9888595",
    "sequence": "2026-12-35722",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-25T05:57:12Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-25T06:03:54Z",
    "created": "2026-12-25T05:16:47Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
