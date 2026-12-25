@@ -1,20 +1,124 @@
 {
- "updated": "2026-12-25T05:00:42+00:00",
+ "updated": "2026-12-25T05:05:43+00:00",
  "counts": {
-  "year": 405704,
+  "year": 405714,
   "upstream_day": 0,
-  "day": 0,
+  "day": 9,
   "day_basis": "midnight"
  },
- "raw_rows": 28,
+ "raw_rows": 25,
  "incidents": [
   {
-   "id": "9888560",
-   "sequence": "2026-12-35695",
-   "type": "EMS CALL",
+   "id": "9888572",
+   "sequence": "2026-12-35704",
+   "type": "Noise Complaint",
    "status": "Queued",
-   "status_at": "2026-12-25T04:58:38Z",
-   "created": "2026-12-25T04:58:38Z",
+   "status_at": "2026-12-25T05:04:57Z",
+   "created": "2026-12-25T05:04:57Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4811 MIDLAND PIKE",
+   "cross": "N LARCHMONT AVE/N MOORE RD",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
+   "priority": "PRI 3",
+   "lat": 35.026649,
+   "lon": -85.221522,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888569",
+   "sequence": "2026-12-35702",
+   "type": "Noise Complaint",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-25T05:04:24Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "11 WOODARD CIR",
+   "cross": "SWOPE DR/SWOPE DR",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 3",
+   "lat": 34.991278,
+   "lon": -85.226045,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888567",
+   "sequence": "2026-12-35700",
+   "type": "Shots Fired",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-25T05:03:42Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1140 LINCOLN PARK LN",
+   "cross": "BLACKFORD ST/MAUDE ST",
+   "city": "CHATTANOOGA",
+   "zone": "A8",
+   "priority": "PRI 1",
+   "lat": 35.048875,
+   "lon": -85.285757,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9888566",
+   "sequence": "2026-12-35699",
+   "type": "Noise Complaint",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-25T05:03:17Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6124 SHERWOOD DR",
+   "cross": "SPRING VALLEY DR/No Cross Street",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
+   "priority": "PRI 3",
+   "lat": 34.996504,
+   "lon": -85.21538,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888564",
+   "sequence": "2026-12-35697",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-25T05:00:39Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
     "Chattanooga FD"
@@ -23,49 +127,23 @@
    "agency_types": [
     "Fire"
    ],
-   "address": "105 HANEY DR",
-   "cross": "ASBURY DR/CONNER ST",
+   "address": "2338 ASHFORD DR",
+   "cross": "ASHERTON LN/No Cross Street",
    "city": "CHATTANOOGA",
-   "zone": "1301 A",
+   "zone": "802 B",
    "priority": "PRI 3",
-   "lat": 35.01285,
-   "lon": -85.23164,
+   "lat": 35.040931,
+   "lon": -85.1389,
    "units": 1,
    "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9888559",
-   "sequence": "2026-12-35694",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-25T04:58:25Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "105 HANEY DR",
-   "cross": "ASBURY DR/CONNER ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 2",
-   "lat": 35.01285,
-   "lon": -85.23164,
-   "units": 1,
-   "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9888556",
    "sequence": "2026-12-35692",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T05:05:15Z",
    "created": "2026-12-25T04:55:38Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +194,8 @@
    "id": "9888552",
    "sequence": "2026-12-35688",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-25T04:50:35Z",
    "created": "2026-12-25T04:50:27Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -135,7 +213,7 @@
    "lat": 35.024677,
    "lon": -85.15791,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -321,32 +399,6 @@
    "notable": false
   },
   {
-   "id": "9888527",
-   "sequence": "2026-12-35667",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-25T04:46:52Z",
-   "created": "2026-12-25T04:31:15Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8167 MUSTANG DR",
-   "cross": "PALOMINO DR/THOROUGHBRED DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 2 A",
-   "priority": "PRI 3",
-   "lat": 35.058151,
-   "lon": -85.108719,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9888517",
    "sequence": "2026-12-35661",
    "type": "Harrassing Threats",
@@ -399,32 +451,6 @@
    "notable": false
   },
   {
-   "id": "9888512",
-   "sequence": "2026-12-35658",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-25T04:21:57Z",
-   "created": "2026-12-25T04:21:57Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "8234 DOUBLE EAGLE CT",
-   "cross": "SNOW HILL RD/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 2",
-   "priority": "PRI 2",
-   "lat": 35.14304,
-   "lon": -85.061713,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9888508",
    "sequence": "2026-12-35656",
    "type": "EMS CALL",
@@ -472,110 +498,6 @@
    "priority": "PRI 1",
    "lat": 35.134298,
    "lon": -85.255391,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9888489",
-   "sequence": "2026-12-35640",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-25T04:08:27Z",
-   "created": "2026-12-25T04:08:27Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "LEE HWY / VANCE RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 3",
-   "lat": 35.029529,
-   "lon": -85.186986,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9888482",
-   "sequence": "2026-12-35637",
-   "type": "Intoxicated Person",
-   "status": "On Scene",
-   "status_at": "2026-12-25T04:09:54Z",
-   "created": "2026-12-25T04:05:35Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "915 S SEMINOLE DR",
-   "cross": "DUNLAP AVE/OLD RINGGOLD RD",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 2",
-   "lat": 35.008825,
-   "lon": -85.265794,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9888476",
-   "sequence": "2026-12-35629",
-   "type": "Assault EMS Needed",
-   "status": "At Hospital",
-   "status_at": "2026-12-25T04:31:06Z",
-   "created": "2026-12-25T03:58:18Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "WILCOX BLVD / DODSON AVE",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 14 CH",
-   "priority": "PRI 1",
-   "lat": 35.05263,
-   "lon": -85.260803,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9888465",
-   "sequence": "2026-12-35620",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-25T04:25:36Z",
-   "created": "2026-12-25T03:51:04Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6698 PALMS CT",
-   "cross": "GREENWAY DR/N CONCORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.021295,
-   "lon": -85.174428,
    "units": 1,
    "stacked": false,
    "notable": false
