@@ -1,19 +1,123 @@
 {
- "updated": "2026-12-25T20:30:40+00:00",
+ "updated": "2026-12-25T20:35:42+00:00",
  "counts": {
-  "year": 406159,
-  "upstream_day": 444,
-  "day": 580,
+  "year": 406164,
+  "upstream_day": 449,
+  "day": 587,
   "day_basis": "midnight"
  },
- "raw_rows": 24,
+ "raw_rows": 26,
  "incidents": [
+  {
+   "id": "9889360",
+   "sequence": "2026-12-36281",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-25T20:33:20Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1914 GUNBARREL RD",
+   "cross": "IGOU GAP RD/JARNIGAN RD",
+   "city": "CHATTANOOGA",
+   "zone": "2101",
+   "priority": "PRI 2",
+   "lat": 35.027783,
+   "lon": -85.155901,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9889361",
+   "sequence": "2026-12-36282",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-25T20:33:20Z",
+   "created": "2026-12-25T20:33:20Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1914 GUNBARREL RD",
+   "cross": "IGOU GAP RD/JARNIGAN RD",
+   "city": "CHATTANOOGA",
+   "zone": "C7",
+   "priority": "PRI 3",
+   "lat": 35.027783,
+   "lon": -85.155901,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9889359",
+   "sequence": "2026-12-36280",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-25T20:33:05Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1914 GUNBARREL RD",
+   "cross": "IGOU GAP RD/JARNIGAN RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.027783,
+   "lon": -85.155901,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9889357",
+   "sequence": "2026-12-36279",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-25T20:31:12Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1806 GUNBARREL RD",
+   "cross": "CRANE RD/IGOU GAP RD",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 3",
+   "lat": 35.024677,
+   "lon": -85.15791,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9889349",
    "sequence": "2026-12-36275",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T20:32:15Z",
    "created": "2026-12-25T20:24:20Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -142,8 +246,8 @@
    "id": "9889331",
    "sequence": "2026-12-36265",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T20:33:32Z",
    "created": "2026-12-25T20:15:57Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -272,8 +376,8 @@
    "id": "9889305",
    "sequence": "2026-12-36248",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-25T20:18:02Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-25T20:30:58Z",
    "created": "2026-12-25T20:00:12Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -299,7 +403,7 @@
    "sequence": "2026-12-36245",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-25T20:31:53Z",
    "created": "2026-12-25T19:58:38Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -316,32 +420,6 @@
    "priority": "PRI 3",
    "lat": 35.011226,
    "lon": -85.319575,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9889298",
-   "sequence": "2026-12-36243",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-25T20:28:59Z",
-   "created": "2026-12-25T19:55:36Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7310 STANDIFER GAP RD",
-   "cross": "LEE HWY/COURAGE WAY",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.051734,
-   "lon": -85.149046,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -524,32 +602,6 @@
    "priority": "PRI 4",
    "lat": 34.99816,
    "lon": -85.28717,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9889200",
-   "sequence": "2026-12-36176",
-   "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": "2026-12-25T18:38:42Z",
-   "created": "2026-12-25T18:29:40Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2502 O REAR ST",
-   "cross": "DAISY ST/APPLING ST",
-   "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 2",
-   "lat": 35.065894,
-   "lon": -85.250941,
    "units": 1,
    "stacked": false,
    "notable": false
