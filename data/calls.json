@@ -1,20 +1,46 @@
 {
- "updated": "2026-12-25T01:35:54+00:00",
+ "updated": "2026-12-25T01:40:42+00:00",
  "counts": {
-  "year": 405572,
+  "year": 405581,
   "upstream_day": 0,
-  "day": 984,
+  "day": 988,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 34,
  "incidents": [
   {
-   "id": "9888304",
-   "sequence": "2026-12-35507",
-   "type": "Police Assist Citizen",
+   "id": "9888311",
+   "sequence": "2026-12-35511",
+   "type": "Well Being Check",
    "status": "Queued",
-   "status_at": "2026-12-25T01:34:41Z",
-   "created": "2026-12-25T01:33:45Z",
+   "status_at": "2026-12-25T01:39:46Z",
+   "created": "2026-12-25T01:38:50Z",
+   "jurisdiction": "Collegedale PD",
+   "agencies": [
+    "Collegedale PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "9148 INTEGRA PRESERVE CT",
+   "cross": "LITTLE DEBBIE PKWY/LITTLE DEBBIE PKWY",
+   "city": "COLLEGEDALE",
+   "zone": "COLLEGEDALE WEST",
+   "priority": "PRI 3",
+   "lat": 35.066241,
+   "lon": -85.07533,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888309",
+   "sequence": "2026-12-35510",
+   "type": "Disorder Weapon Involve",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-25T01:37:11Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +49,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "739 E 11TH ST",
-   "cross": "BALDWIN ST/PEEPLES ST",
+   "address": "505 FISHER AVE",
+   "cross": "No Cross Street/LATIMORE ST",
    "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 3",
-   "lat": 35.040024,
-   "lon": -85.29934,
+   "zone": "B4",
+   "priority": "PRI 1",
+   "lat": 35.038454,
+   "lon": -85.257209,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888306",
+   "sequence": "2026-12-35509",
+   "type": "Property",
+   "status": "Queued",
+   "status_at": "2026-12-25T01:37:00Z",
+   "created": "2026-12-25T01:36:12Z",
+   "jurisdiction": "Red Bank PD",
+   "agencies": [
+    "Red Bank PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3901 PICKERING AVE",
+   "cross": "UNAKA ST/No Cross Street",
+   "city": "RED BANK",
+   "zone": "RED BANK 1",
+   "priority": "PRI 4",
+   "lat": 35.118262,
+   "lon": -85.286679,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -116,8 +168,8 @@
    "id": "9888299",
    "sequence": "2026-12-35501",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T01:36:11Z",
    "created": "2026-12-25T01:28:52Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -194,8 +246,8 @@
    "id": "9888281",
    "sequence": "2026-12-35489",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-25T01:34:36Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-25T01:39:07Z",
    "created": "2026-12-25T01:14:45Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -212,58 +264,6 @@
    "priority": "PRI 1",
    "lat": 35.036734,
    "lon": -85.271001,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9888277",
-   "sequence": "2026-12-35483",
-   "type": "Auto Improperly Parked",
-   "status": "Queued",
-   "status_at": "2026-12-25T01:10:58Z",
-   "created": "2026-12-25T01:10:58Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1003 HEATON DR",
-   "cross": "E BRAINERD RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 4",
-   "lat": 35.001496,
-   "lon": -85.137322,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9888275",
-   "sequence": "2026-12-35484",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-25T01:18:36Z",
-   "created": "2026-12-25T01:10:34Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1521 HICKORY VALLEY RD",
-   "cross": "SANATAN LN/HICKORY TRACE CIR",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 3",
-   "lat": 35.024877,
-   "lon": -85.178402,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -321,63 +321,11 @@
    "notable": false
   },
   {
-   "id": "9888266",
-   "sequence": "2026-12-35473",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-25T01:00:24Z",
-   "created": "2026-12-25T01:00:24Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1020 RUNYAN DR",
-   "cross": "MUNDY ST/N RUNYAN DR",
-   "city": "CHATTANOOGA",
-   "zone": "1701 A",
-   "priority": "PRI 3",
-   "lat": 35.108153,
-   "lon": -85.317953,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9888265",
-   "sequence": "2026-12-35472",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-25T01:00:23Z",
-   "created": "2026-12-25T01:00:23Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1020 RUNYAN DR",
-   "cross": "MUNDY ST/N RUNYAN DR",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 3",
-   "lat": 35.108153,
-   "lon": -85.317953,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9888264",
    "sequence": "2026-12-35471",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-25T01:12:26Z",
+   "status": "Transporting",
+   "status_at": "2026-12-25T01:38:53Z",
    "created": "2026-12-25T01:00:03Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
