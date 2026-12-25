@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-25T02:25:42+00:00",
+ "updated": "2026-12-25T02:30:40+00:00",
  "counts": {
-  "year": 405610,
+  "year": 405616,
   "upstream_day": 0,
-  "day": 1032,
+  "day": 1033,
   "day_basis": "midnight"
  },
- "raw_rows": 31,
+ "raw_rows": 28,
  "incidents": [
   {
    "id": "9888366",
    "sequence": "2026-12-35555",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-25T02:25:00Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-25T02:24:52Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +38,8 @@
    "id": "9888365",
    "sequence": "2026-12-35554",
    "type": "Elevator Emergency",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T02:28:55Z",
    "created": "2026-12-25T02:24:42Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -61,12 +61,12 @@
    "notable": false
   },
   {
-   "id": "9888363",
-   "sequence": "2026-12-35552",
-   "type": "Unknown 911",
+   "id": "9888362",
+   "sequence": "2026-12-35556",
+   "type": "Elevator Emergency",
    "status": "Queued",
-   "status_at": "2026-12-25T02:21:49Z",
-   "created": "2026-12-25T02:21:31Z",
+   "status_at": "2026-12-25T02:27:25Z",
+   "created": "2026-12-25T02:20:43Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -82,32 +82,6 @@
    "priority": "PRI 3",
    "lat": 35.047323,
    "lon": -85.311308,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9888360",
-   "sequence": "2026-12-35551",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-25T02:19:08Z",
-   "jurisdiction": "Dallas Bay VFD",
-   "agencies": [
-    "Dallas Bay VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7453 GATES RD",
-   "cross": "BROWN BEAR TRL/SKYE LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "DALLAS BAY FD 1",
-   "priority": "PRI 2",
-   "lat": 35.187704,
-   "lon": -85.218075,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -139,11 +113,37 @@
    "notable": false
   },
   {
-   "id": "9888357",
-   "sequence": "2026-12-35549",
+   "id": "9888360",
+   "sequence": "2026-12-35551",
    "type": "EMS CALL",
    "status": "Enroute",
    "status_at": null,
+   "created": "2026-12-25T02:19:08Z",
+   "jurisdiction": "Dallas Bay VFD",
+   "agencies": [
+    "Dallas Bay VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7453 GATES RD",
+   "cross": "BROWN BEAR TRL/SKYE LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "DALLAS BAY FD 1",
+   "priority": "PRI 2",
+   "lat": 35.187704,
+   "lon": -85.218075,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888357",
+   "sequence": "2026-12-35549",
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2026-12-25T02:30:17Z",
    "created": "2026-12-25T02:18:37Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -240,58 +240,6 @@
    "lon": -85.252871,
    "units": 1,
    "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9888338",
-   "sequence": "2026-12-35534",
-   "type": "Auto Broken Down",
-   "status": "On Scene",
-   "status_at": "2026-12-25T02:09:59Z",
-   "created": "2026-12-25T01:58:09Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "170 INTERSTATE 75 NB",
-   "cross": "EXIT 2 OFF RAMP NB/EXIT 185B OFF RAMP EB",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 4",
-   "lat": 35.006455,
-   "lon": -85.205992,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9888335",
-   "sequence": "2026-12-35533",
-   "type": "Well Being Check",
-   "status": "On Scene",
-   "status_at": "2026-12-25T02:06:55Z",
-   "created": "2026-12-25T01:56:20Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "160 INTERSTATE 75 NB",
-   "cross": "EXIT 2 OFF RAMP NB/EXIT 185B OFF RAMP EB",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 3",
-   "lat": 35.005958,
-   "lon": -85.207777,
-   "units": 1,
-   "stacked": false,
    "notable": false
   },
   {
@@ -396,32 +344,6 @@
    "lon": -85.221504,
    "units": 1,
    "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9888319",
-   "sequence": "2026-12-35519",
-   "type": "Auto Broken Down",
-   "status": "On Scene",
-   "status_at": "2026-12-25T01:57:43Z",
-   "created": "2026-12-25T01:44:38Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "10184 LEE HWY",
-   "cross": "EDGMON RD/WHITE OAK VALLEY CIR",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE EAST",
-   "priority": "PRI 4",
-   "lat": 35.080628,
-   "lon": -85.031032,
-   "units": 1,
-   "stacked": false,
    "notable": false
   },
   {
