@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-25T20:15:53+00:00",
+ "updated": "2026-12-25T20:20:42+00:00",
  "counts": {
   "year": 406154,
   "upstream_day": 439,
-  "day": 567,
+  "day": 570,
   "day_basis": "midnight"
  },
- "raw_rows": 28,
+ "raw_rows": 23,
  "incidents": [
+  {
+   "id": "9889331",
+   "sequence": "2026-12-36265",
+   "type": "Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-25T20:16:07Z",
+   "created": "2026-12-25T20:15:57Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "604 PARKVIEW DR",
+   "cross": "COLONIAL DR/ELLIS AVE",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
+   "priority": "PRI 3",
+   "lat": 35.021392,
+   "lon": -85.22721,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9889324",
    "sequence": "2026-12-36261",
@@ -90,8 +116,8 @@
    "id": "9889325",
    "sequence": "2026-12-36259",
    "type": "Harassment",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T20:20:36Z",
    "created": "2026-12-25T20:09:23Z",
    "jurisdiction": "Red Bank PD",
    "agencies": [
@@ -139,37 +165,11 @@
    "notable": false
   },
   {
-   "id": "9889309",
-   "sequence": "2026-12-36252",
-   "type": "AFA Commercial",
-   "status": "On Scene",
-   "status_at": "2026-12-25T20:09:26Z",
-   "created": "2026-12-25T20:02:18Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7683 SHALLOWFORD RD",
-   "cross": "ASHFORD DR/BASKETTE WAY",
-   "city": "CHATTANOOGA",
-   "zone": "802 B",
-   "priority": "PRI 1",
-   "lat": 35.038905,
-   "lon": -85.138958,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9889306",
    "sequence": "2026-12-36251",
    "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T20:19:16Z",
    "created": "2026-12-25T20:00:42Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -194,8 +194,8 @@
    "id": "9889305",
    "sequence": "2026-12-36248",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-25T20:07:29Z",
+   "status": "Transporting",
+   "status_at": "2026-12-25T20:18:02Z",
    "created": "2026-12-25T20:00:12Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -272,8 +272,8 @@
    "id": "9889298",
    "sequence": "2026-12-36243",
    "type": "Disorder",
-   "status": "Stacked",
-   "status_at": "2026-12-25T19:55:50Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-25T19:55:36Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -290,32 +290,6 @@
    "priority": "PRI 3",
    "lat": 35.051734,
    "lon": -85.149046,
-   "units": 1,
-   "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9889297",
-   "sequence": "2026-12-36242",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-25T19:59:20Z",
-   "created": "2026-12-25T19:53:35Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4719 ROBINWOOD DR",
-   "cross": "RIGHTON LN/BRENTWOOD DR",
-   "city": "CHATTANOOGA",
-   "zone": "602",
-   "priority": "PRI 1",
-   "lat": 35.076652,
-   "lon": -85.191294,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -342,58 +316,6 @@
    "priority": "PRI 1",
    "lat": 35.076652,
    "lon": -85.191294,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9889290",
-   "sequence": "2026-12-36235",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": "2026-12-25T19:59:38Z",
-   "created": "2026-12-25T19:52:06Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4719 ROBINWOOD DR",
-   "cross": "RIGHTON LN/BRENTWOOD DR",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 1",
-   "lat": 35.076652,
-   "lon": -85.191294,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9889285",
-   "sequence": "2026-12-36233",
-   "type": "Civil Matter",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-25T19:48:28Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1010 OLSEN AVE",
-   "cross": "1ST ST/FAIRMOUNT PIKE",
-   "city": "WALDEN",
-   "zone": "WEST 2 WALDEN",
-   "priority": "PRI 4",
-   "lat": 35.170847,
-   "lon": -85.316494,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -475,32 +397,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9889255",
-   "sequence": "2026-12-36205",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": "2026-12-25T19:25:10Z",
-   "created": "2026-12-25T19:12:46Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "13747 ELDRIDGE RD",
-   "cross": "EAGLEWOOD LN/BIRCHWOOD PIKE",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 7",
-   "priority": "PRI 3",
-   "lat": 35.320888,
-   "lon": -85.027995,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9889254",
@@ -605,32 +501,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9889230",
-   "sequence": "2026-12-36188",
-   "type": "Assault PD Only",
-   "status": "On Scene",
-   "status_at": "2026-12-25T18:55:00Z",
-   "created": "2026-12-25T18:49:20Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2000 HUFF PL",
-   "cross": "E 19TH ST/E 21ST ST",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 3",
-   "lat": 35.022231,
-   "lon": -85.286039,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9889200",
