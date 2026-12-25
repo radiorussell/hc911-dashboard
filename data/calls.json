@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-25T04:50:40+00:00",
+ "updated": "2026-12-25T04:55:41+00:00",
  "counts": {
-  "year": 405695,
+  "year": 405704,
   "upstream_day": 0,
-  "day": 1165,
+  "day": 1166,
   "day_basis": "midnight"
  },
- "raw_rows": 31,
+ "raw_rows": 30,
  "incidents": [
+  {
+   "id": "9888554",
+   "sequence": "2026-12-35689",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-25T04:54:11Z",
+   "created": "2026-12-25T04:53:31Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "12112 MARE CT",
+   "cross": "EQUESTRIAN DR/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 6",
+   "priority": "PRI 3",
+   "lat": 35.300015,
+   "lon": -85.115774,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9888552",
    "sequence": "2026-12-35688",
    "type": "Disorder",
-   "status": "Queued",
-   "status_at": "2026-12-25T04:50:35Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-25T04:50:27Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +64,8 @@
    "id": "9888553",
    "sequence": "2026-12-35687",
    "type": "Noise Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-25T04:50:24Z",
+   "status": "On Scene",
+   "status_at": "2026-12-25T04:54:14Z",
    "created": "2026-12-25T04:50:24Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -64,8 +90,8 @@
    "id": "9888549",
    "sequence": "2026-12-35684",
    "type": "Pedestrian Struck",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T04:54:44Z",
    "created": "2026-12-25T04:50:03Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -113,32 +139,6 @@
    "notable": false
   },
   {
-   "id": "9888551",
-   "sequence": "2026-12-35686",
-   "type": "Pedestrian Struck",
-   "status": "Queued",
-   "status_at": "2026-12-25T04:50:03Z",
-   "created": "2026-12-25T04:50:03Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "910 TROTTER LN",
-   "cross": "No Cross Street/WINDING LN",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 1",
-   "lat": 35.148742,
-   "lon": -85.252475,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9888544",
    "sequence": "2026-12-35679",
    "type": "Wires Down",
@@ -153,13 +153,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "S ORCHARD KNOB AVE / E 31ST ST",
-   "cross": "",
+   "address": "1998 E 31ST ST",
+   "cross": "S ORCHARD KNOB AVE/2ND AVE",
    "city": "CHATTANOOGA",
    "zone": "B7A",
    "priority": "PRI 2",
-   "lat": 35.009517,
-   "lon": -85.289082,
+   "lat": 35.008752,
+   "lon": -85.287002,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -272,8 +272,8 @@
    "id": "9888537",
    "sequence": "2026-12-35673",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-25T04:53:44Z",
    "created": "2026-12-25T04:39:57Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -350,8 +350,8 @@
    "id": "9888517",
    "sequence": "2026-12-35661",
    "type": "Harrassing Threats",
-   "status": "Stacked",
-   "status_at": "2026-12-25T04:25:08Z",
+   "status": "On Scene",
+   "status_at": "2026-12-25T04:53:10Z",
    "created": "2026-12-25T04:24:16Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -369,7 +369,7 @@
    "lat": 35.153574,
    "lon": -85.24824,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -628,32 +628,6 @@
    "priority": "PRI 1",
    "lat": 35.021295,
    "lon": -85.174428,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9888454",
-   "sequence": "2026-12-35612",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-25T04:35:34Z",
-   "created": "2026-12-25T03:39:14Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6107 CLARK RD",
-   "cross": "OLE FARM LN/HARRISON LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 03 HC B",
-   "priority": "PRI 1",
-   "lat": 35.12338,
-   "lon": -85.13997,
    "units": 1,
    "stacked": false,
    "notable": false
