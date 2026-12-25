@@ -1,35 +1,87 @@
 {
- "updated": "2026-12-25T02:20:41+00:00",
+ "updated": "2026-12-25T02:25:42+00:00",
  "counts": {
   "year": 405610,
   "upstream_day": 0,
-  "day": 1028,
+  "day": 1032,
   "day_basis": "midnight"
  },
- "raw_rows": 33,
+ "raw_rows": 31,
  "incidents": [
   {
-   "id": "9888359",
-   "sequence": "2026-12-35550",
-   "type": "EMS CALL",
+   "id": "9888366",
+   "sequence": "2026-12-35555",
+   "type": "Well Being Check",
    "status": "Queued",
-   "status_at": "2026-12-25T02:19:08Z",
-   "created": "2026-12-25T02:19:08Z",
-   "jurisdiction": "Hamilton Co SO",
+   "status_at": "2026-12-25T02:25:00Z",
+   "created": "2026-12-25T02:24:52Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Hamilton Co SO"
+    "Chattanooga PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "7453 GATES RD",
-   "cross": "BROWN BEAR TRL/SKYE LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 3 B",
+   "address": "HIGHWAY 153 / NORTHPOINT BLVD",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
    "priority": "PRI 3",
-   "lat": 35.187704,
-   "lon": -85.218075,
+   "lat": 35.138239,
+   "lon": -85.24772,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888365",
+   "sequence": "2026-12-35554",
+   "type": "Elevator Emergency",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-25T02:24:42Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "730 CHESTNUT ST",
+   "cross": "W 7TH ST/W 8TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "101 B",
+   "priority": "PRI 3",
+   "lat": 35.047323,
+   "lon": -85.311308,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9888363",
+   "sequence": "2026-12-35552",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-25T02:21:49Z",
+   "created": "2026-12-25T02:21:31Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "730 CHESTNUT ST",
+   "cross": "W 7TH ST/W 8TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A7",
+   "priority": "PRI 3",
+   "lat": 35.047323,
+   "lon": -85.311308,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -61,6 +113,32 @@
    "notable": false
   },
   {
+   "id": "9888359",
+   "sequence": "2026-12-35550",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-25T02:19:08Z",
+   "created": "2026-12-25T02:19:08Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7453 GATES RD",
+   "cross": "BROWN BEAR TRL/SKYE LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 3 B",
+   "priority": "PRI 3",
+   "lat": 35.187704,
+   "lon": -85.218075,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9888357",
    "sequence": "2026-12-35549",
    "type": "EMS CALL",
@@ -82,32 +160,6 @@
    "priority": "PRI 1",
    "lat": 35.187704,
    "lon": -85.218075,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9888356",
-   "sequence": "2026-12-35548",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-25T02:18:59Z",
-   "created": "2026-12-25T02:18:30Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "727 E 11TH ST",
-   "cross": "BALDWIN ST/PEEPLES ST",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 3",
-   "lat": 35.040477,
-   "lon": -85.299892,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -425,32 +477,6 @@
    "notable": false
   },
   {
-   "id": "9888316",
-   "sequence": "2026-12-35515",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-25T01:58:08Z",
-   "created": "2026-12-25T01:41:06Z",
-   "jurisdiction": "Waldens Ridge Emergency Srv",
-   "agencies": [
-    "Waldens Ridge Emergency Srv"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3832 W RD",
-   "cross": "SEAGLE DR/E BROW RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "WALDEN FD HC C",
-   "priority": "PRI 1",
-   "lat": 35.121101,
-   "lon": -85.323461,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9888313",
    "sequence": "2026-12-35513",
    "type": "EMS CALL",
@@ -503,37 +529,11 @@
    "notable": false
   },
   {
-   "id": "9888306",
-   "sequence": "2026-12-35509",
-   "type": "Property",
-   "status": "Enroute",
-   "status_at": "2026-12-25T01:56:33Z",
-   "created": "2026-12-25T01:36:12Z",
-   "jurisdiction": "Red Bank PD",
-   "agencies": [
-    "Red Bank PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3901 PICKERING AVE",
-   "cross": "UNAKA ST/No Cross Street",
-   "city": "RED BANK",
-   "zone": "RED BANK 1",
-   "priority": "PRI 4",
-   "lat": 35.118262,
-   "lon": -85.286679,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9888294",
    "sequence": "2026-12-35499",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-25T02:07:54Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-25T02:20:42Z",
    "created": "2026-12-25T01:28:10Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -550,58 +550,6 @@
    "priority": "PRI 1",
    "lat": 35.027798,
    "lon": -85.229319,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9888264",
-   "sequence": "2026-12-35471",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-25T01:56:03Z",
-   "created": "2026-12-25T01:00:03Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1020 RUNYAN DR",
-   "cross": "MUNDY ST/N RUNYAN DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.108153,
-   "lon": -85.317953,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9888254",
-   "sequence": "2026-12-35464",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-25T01:35:10Z",
-   "created": "2026-12-25T00:50:42Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "606 SIGNAL MOUNTAIN BLVD",
-   "cross": "SOUTH ST/FAIRVIEW ST",
-   "city": "SIGNAL MOUNTAIN",
-   "zone": "MEDIC 08 SM G",
-   "priority": "PRI 1",
-   "lat": 35.122407,
-   "lon": -85.353283,
    "units": 1,
    "stacked": false,
    "notable": false
