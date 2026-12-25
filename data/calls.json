@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-25T18:10:40+00:00",
+ "updated": "2026-12-25T18:15:41+00:00",
  "counts": {
-  "year": 406074,
-  "upstream_day": 359,
-  "day": 463,
+  "year": 406077,
+  "upstream_day": 362,
+  "day": 468,
   "day_basis": "midnight"
  },
- "raw_rows": 22,
+ "raw_rows": 18,
  "incidents": [
+  {
+   "id": "9889185",
+   "sequence": "2026-12-36163",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-25T18:14:55Z",
+   "created": "2026-12-25T18:14:51Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7612 DAYBREAK CIR",
+   "cross": "GENTLE MIST CIR/GENTLE MIST CIR",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 8 A",
+   "priority": "PRI 3",
+   "lat": 35.134667,
+   "lon": -85.064083,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9889181",
+   "sequence": "2026-12-36159",
+   "type": "Civil Matter",
+   "status": "Queued",
+   "status_at": "2026-12-25T18:11:28Z",
+   "created": "2026-12-25T18:11:20Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1305 TIMBERCREST LN",
+   "cross": "No Cross Street/ELIZABETH CREST RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 1",
+   "priority": "PRI 4",
+   "lat": 34.992082,
+   "lon": -85.11132,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9889176",
    "sequence": "2026-12-36158",
    "type": "Property",
-   "status": "Queued",
-   "status_at": "2026-12-25T18:00:47Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-25T18:00:47Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -30,32 +82,6 @@
    "priority": "PRI 4",
    "lat": 35.148981,
    "lon": -85.257274,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9889171",
-   "sequence": "2026-12-36154",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": "2026-12-25T17:59:38Z",
-   "created": "2026-12-25T17:56:13Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5327 OLD MISSION RD",
-   "cross": "TACOA AVE/PISGAH AVE",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 3",
-   "lat": 35.014534,
-   "lon": -85.219627,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -106,32 +132,6 @@
    "city": "SIGNAL MOUNTAIN",
    "zone": "SIGNAL MOUNTAIN 2 A",
    "priority": "PRI 3",
-   "lat": 35.122533,
-   "lon": -85.336685,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9889166",
-   "sequence": "2026-12-36152",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-25T17:51:39Z",
-   "created": "2026-12-25T17:46:47Z",
-   "jurisdiction": "Signal Mountain FD",
-   "agencies": [
-    "Signal Mountain FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "935 WHIPPOORWILL DR",
-   "cross": "RAVINE RD/DRUID DR",
-   "city": "SIGNAL MOUNTAIN",
-   "zone": "SIGNAL MOUNTAIN FD 1",
-   "priority": "PRI 2",
    "lat": 35.122533,
    "lon": -85.336685,
    "units": 1,
@@ -217,63 +217,11 @@
    "notable": false
   },
   {
-   "id": "9889147",
-   "sequence": "2026-12-36140",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-25T17:35:06Z",
-   "created": "2026-12-25T17:35:06Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9158 BELLEAU RIDGE DR",
-   "cross": "NEVILLE DR/SATJANON DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 3 A",
-   "priority": "PRI 3",
-   "lat": 35.104656,
-   "lon": -85.04502,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9889148",
-   "sequence": "2026-12-36141",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-25T18:08:51Z",
-   "created": "2026-12-25T17:35:06Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "9158 BELLEAU RIDGE DR",
-   "cross": "NEVILLE DR/SATJANON DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 4 HC F",
-   "priority": "PRI 2",
-   "lat": 35.104656,
-   "lon": -85.04502,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9889144",
    "sequence": "2026-12-36139",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-25T17:58:18Z",
+   "status": "Transporting",
+   "status_at": "2026-12-25T18:14:35Z",
    "created": "2026-12-25T17:34:50Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -319,32 +267,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9889126",
-   "sequence": "2026-12-36125",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-25T17:35:05Z",
-   "created": "2026-12-25T17:26:30Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7522 WOODLAND BAY DR",
-   "cross": "SHORT TAIL SPRINGS RD/SHORT TAIL SPRINGS RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 1",
-   "priority": "PRI 3",
-   "lat": 35.143527,
-   "lon": -85.100865,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9889121",
@@ -472,32 +394,6 @@
    "priority": "PRI 1",
    "lat": 35.056528,
    "lon": -85.13274,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9889064",
-   "sequence": "2026-12-36075",
-   "type": "Domestic Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-25T16:34:19Z",
-   "created": "2026-12-25T16:30:06Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3336 PINEWOOD AVE",
-   "cross": "PINEWOOD TER/DELLWOOD PL",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 2",
-   "lat": 35.02943,
-   "lon": -85.25,
    "units": 1,
    "stacked": false,
    "notable": false
