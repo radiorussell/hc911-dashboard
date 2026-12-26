@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-26T19:45:41+00:00",
+ "updated": "2026-12-26T19:50:40+00:00",
  "counts": {
   "year": 406940,
   "upstream_day": 450,
-  "day": 620,
+  "day": 626,
   "day_basis": "midnight"
  },
- "raw_rows": 34,
+ "raw_rows": 33,
  "incidents": [
+  {
+   "id": "9890804",
+   "sequence": "2026-12-37315",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2026-12-26T19:49:33Z",
+   "created": "2026-12-26T19:49:06Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "240 HIGHWAY 27 SB",
+   "cross": "EXIT MANUFACTURERS RD OFF RAMP SB/EXIT DAYTON BLVD ON RAMP SB",
+   "city": "CHATTANOOGA",
+   "zone": "A5",
+   "priority": "PRI 2",
+   "lat": 35.064764,
+   "lon": -85.318579,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9890799",
+   "sequence": "2026-12-37314",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-26T19:48:50Z",
+   "created": "2026-12-26T19:48:47Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5530 HIXSON PIKE",
+   "cross": "LONGVIEW DR/MIDDLE VALLEY RD",
+   "city": "CHATTANOOGA",
+   "zone": "A2",
+   "priority": "PRI 3",
+   "lat": 35.145069,
+   "lon": -85.221995,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9890796",
+   "sequence": "2026-12-37313",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-26T19:48:04Z",
+   "created": "2026-12-26T19:46:56Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7301 FLAGSTONE DR",
+   "cross": "BARONS PT/RIDGESTONE DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 8 A",
+   "priority": "PRI 3",
+   "lat": 35.094425,
+   "lon": -85.085285,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9890793",
+   "sequence": "2026-12-37311",
+   "type": "Interpreter Call",
+   "status": "Queued",
+   "status_at": "2026-12-26T19:47:16Z",
+   "created": "2026-12-26T19:46:20Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4113 DORRIS ST",
+   "cross": "E 41ST ST/E 42ND ST",
+   "city": "CHATTANOOGA",
+   "zone": "A12",
+   "priority": "PRI 9",
+   "lat": 35.002405,
+   "lon": -85.310933,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9890789",
    "sequence": "2026-12-37308",
@@ -38,8 +142,8 @@
    "id": "9890790",
    "sequence": "2026-12-37309",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-26T19:45:11Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-26T19:45:11Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -64,8 +168,8 @@
    "id": "9890786",
    "sequence": "2026-12-37307",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-26T19:45:11Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-26T19:44:40Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -139,37 +243,11 @@
    "notable": false
   },
   {
-   "id": "9890783",
-   "sequence": "2026-12-37303",
-   "type": "Residential Fire",
-   "status": "Queued",
-   "status_at": "2026-12-26T19:42:27Z",
-   "created": "2026-12-26T19:42:27Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "11503 APISON PIKE",
-   "cross": "E BRAINERD RD/SANABEL LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 3 B",
-   "priority": "PRI 2",
-   "lat": 35.018851,
-   "lon": -85.015601,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9890782",
    "sequence": "2026-12-37302",
    "type": "Backup Fire Unit",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-26T19:46:46Z",
    "created": "2026-12-26T19:42:21Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -191,63 +269,11 @@
    "notable": true
   },
   {
-   "id": "9890781",
-   "sequence": "2026-12-37300",
-   "type": "Residential Fire",
-   "status": "Queued",
-   "status_at": "2026-12-26T19:41:42Z",
-   "created": "2026-12-26T19:41:42Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "11433 APISON PIKE",
-   "cross": "E BRAINERD RD/SANABEL LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 3 B",
-   "priority": "PRI 2",
-   "lat": 35.018821,
-   "lon": -85.016204,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9890780",
-   "sequence": "2026-12-37299",
-   "type": "Brush Fire",
-   "status": "Queued",
-   "status_at": "2026-12-26T19:41:37Z",
-   "created": "2026-12-26T19:41:37Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "11433 APISON PIKE",
-   "cross": "E BRAINERD RD/SANABEL LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 3 B",
-   "priority": "PRI 3",
-   "lat": 35.018821,
-   "lon": -85.016204,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9890778",
    "sequence": "2026-12-37298",
    "type": "Residential Fire",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-26T19:47:43Z",
    "created": "2026-12-26T19:41:29Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -272,8 +298,8 @@
    "id": "9890769",
    "sequence": "2026-12-37296",
    "type": "Civil Matter",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-26T19:46:55Z",
    "created": "2026-12-26T19:37:19Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -428,8 +454,8 @@
    "id": "9890750",
    "sequence": "2026-12-37281",
    "type": "Theft",
-   "status": "Queued",
-   "status_at": "2026-12-26T19:16:04Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-26T19:16:04Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -480,8 +506,8 @@
    "id": "9890737",
    "sequence": "2026-12-37269",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-26T19:45:49Z",
    "created": "2026-12-26T19:05:03Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -607,32 +633,6 @@
    "notable": false
   },
   {
-   "id": "9890672",
-   "sequence": "2026-12-37230",
-   "type": "Animal Call",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-26T18:30:12Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6218 HANSLEY DR",
-   "cross": "No Cross Street/HANCOCK RD",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 4",
-   "lat": 35.081792,
-   "lon": -85.178738,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9890665",
    "sequence": "2026-12-37219",
    "type": "EMS CALL",
@@ -714,8 +714,8 @@
    "id": "9890614",
    "sequence": "2026-12-37272",
    "type": "Supplemental Reports",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-26T19:07:54Z",
    "created": "2026-12-26T17:43:56Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -733,7 +733,7 @@
    "lat": 35.010139,
    "lon": -85.238686,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -755,32 +755,6 @@
    "cross": "TOMBRAS AVE/ROSEBUD DR",
    "city": "EAST RIDGE",
    "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 34.993561,
-   "lon": -85.241158,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9890547",
-   "sequence": "2026-12-37147",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-26T17:06:00Z",
-   "created": "2026-12-26T17:03:37Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4310 DUVAL ST",
-   "cross": "TOMBRAS AVE/ROSEBUD DR",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
    "priority": "PRI 1",
    "lat": 34.993561,
    "lon": -85.241158,
