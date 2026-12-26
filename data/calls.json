@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-26T20:00:42+00:00",
+ "updated": "2026-12-26T20:05:41+00:00",
  "counts": {
-  "year": 406954,
-  "upstream_day": 464,
-  "day": 641,
+  "year": 406963,
+  "upstream_day": 473,
+  "day": 646,
   "day_basis": "midnight"
  },
- "raw_rows": 37,
+ "raw_rows": 36,
  "incidents": [
   {
-   "id": "9890823",
-   "sequence": "2026-12-37330",
-   "type": "Check For A Hazard",
+   "id": "9890837",
+   "sequence": "2026-12-37335",
+   "type": "Unknown 911",
    "status": "Queued",
-   "status_at": "2026-12-26T20:00:04Z",
-   "created": "2026-12-26T19:59:55Z",
+   "status_at": "2026-12-26T20:03:42Z",
+   "created": "2026-12-26T20:02:52Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,91 @@
    "agency_types": [
     "Law"
    ],
-   "address": "290 HIGHWAY 27 SB",
-   "cross": "EXIT MANUFACTURERS RD OFF RAMP SB/EXIT DAYTON BLVD ON RAMP SB",
+   "address": "6978 E BRAINERD RD",
+   "cross": "EXIT 3B ON RAMP NB/PHILS DR",
    "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 2",
-   "lat": 35.070785,
-   "lon": -85.320602,
+   "zone": "C8",
+   "priority": "PRI 3",
+   "lat": 35.017301,
+   "lon": -85.174696,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9890833",
+   "sequence": "2026-12-37334",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-26T20:01:35Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7310 STANDIFER GAP RD",
+   "cross": "LEE HWY/COURAGE WAY",
+   "city": "CHATTANOOGA",
+   "zone": "802 A",
+   "priority": "PRI 1",
+   "lat": 35.049816,
+   "lon": -85.148988,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9890832",
+   "sequence": "2026-12-37333",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-26T20:01:35Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7310 STANDIFER GAP RD",
+   "cross": "LEE HWY/COURAGE WAY",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 1",
+   "lat": 35.049816,
+   "lon": -85.148988,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9890831",
+   "sequence": "2026-12-37332",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-26T20:01:09Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7310 STANDIFER GAP RD",
+   "cross": "LEE HWY/COURAGE WAY",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.049816,
+   "lon": -85.148988,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +116,8 @@
    "id": "9890824",
    "sequence": "2026-12-37328",
    "type": "MVC Unknown Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-26T19:59:32Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-26T19:59:07Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -142,8 +220,8 @@
    "id": "9890810",
    "sequence": "2026-12-37323",
    "type": "Intoxicated Person",
-   "status": "Queued",
-   "status_at": "2026-12-26T19:56:41Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-26T19:54:51Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -189,32 +267,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9890803",
-   "sequence": "2026-12-37316",
-   "type": "Unknown Trouble",
-   "status": "Queued",
-   "status_at": "2026-12-26T19:50:50Z",
-   "created": "2026-12-26T19:48:53Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "901 SHALLOWFORD RD",
-   "cross": "GILLESPIE RD/CURLEQUE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 1",
-   "lat": 35.038266,
-   "lon": -85.237956,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9890799",
@@ -529,32 +581,6 @@
    "notable": true
   },
   {
-   "id": "9890760",
-   "sequence": "2026-12-37289",
-   "type": "Residential Fire",
-   "status": "On Scene",
-   "status_at": "2026-12-26T19:35:00Z",
-   "created": "2026-12-26T19:22:23Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7305 GRASSHOPPER RD",
-   "cross": "QUARTER OAKS TRL/BETTIS RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 4",
-   "priority": "PRI 1",
-   "lat": 35.285622,
-   "lon": -84.990734,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9890756",
    "sequence": "2026-12-37284",
    "type": "Well Being Check",
@@ -685,32 +711,6 @@
    "notable": false
   },
   {
-   "id": "9890719",
-   "sequence": "2026-12-37255",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-26T19:35:19Z",
-   "created": "2026-12-26T18:55:52Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4928 ELLER RD",
-   "cross": "HIGHWAY 58/ARBOR LN",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 03 CH A",
-   "priority": "PRI 1",
-   "lat": 35.094981,
-   "lon": -85.178136,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9890698",
    "sequence": "2026-12-37243",
    "type": "EMS CALL",
@@ -732,32 +732,6 @@
    "priority": "PRI 1",
    "lat": 35.215825,
    "lon": -85.073765,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9890682",
-   "sequence": "2026-12-37233",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-26T19:10:22Z",
-   "created": "2026-12-26T18:32:46Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "950 SISKIN DR",
-   "cross": "E 4TH ST/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 14 CH",
-   "priority": "PRI 1",
-   "lat": 35.050662,
-   "lon": -85.291613,
    "units": 1,
    "stacked": false,
    "notable": false
