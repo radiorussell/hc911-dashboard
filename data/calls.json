@@ -1,35 +1,113 @@
 {
- "updated": "2026-12-26T18:50:42+00:00",
+ "updated": "2026-12-26T18:55:42+00:00",
  "counts": {
-  "year": 406895,
-  "upstream_day": 405,
-  "day": 557,
+  "year": 406899,
+  "upstream_day": 409,
+  "day": 561,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 28,
  "incidents": [
   {
-   "id": "9890704",
-   "sequence": "2026-12-37246",
-   "type": "Unknown Trouble",
+   "id": "9890710",
+   "sequence": "2026-12-37248",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-26T18:50:03Z",
-   "created": "2026-12-26T18:49:46Z",
-   "jurisdiction": "Red Bank PD",
+   "status_at": "2026-12-26T18:51:05Z",
+   "created": "2026-12-26T18:51:05Z",
+   "jurisdiction": "Chattanooga FD",
    "agencies": [
-    "Red Bank PD"
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "727 E 11TH ST",
+   "cross": "BALDWIN ST/PEEPLES ST",
+   "city": "CHATTANOOGA",
+   "zone": "203",
+   "priority": "PRI 2",
+   "lat": 35.040477,
+   "lon": -85.299892,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9890709",
+   "sequence": "2026-12-37250",
+   "type": "Theft",
+   "status": "Stacked",
+   "status_at": "2026-12-26T18:51:39Z",
+   "created": "2026-12-26T18:50:54Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "3204 REDDING RD",
-   "cross": "E NEWBERRY ST/PIEDMONT CIR",
-   "city": "RED BANK",
-   "zone": "RED BANK 1",
+   "address": "501 SIGNAL MOUNTAIN RD",
+   "cross": "RAIDER LN/MUNDY ST",
+   "city": "CHATTANOOGA",
+   "zone": "A5",
+   "priority": "PRI 4",
+   "lat": 35.094368,
+   "lon": -85.331318,
+   "units": 1,
+   "stacked": true,
+   "notable": false
+  },
+  {
+   "id": "9890708",
+   "sequence": "2026-12-37249",
+   "type": "Supplemental Reports",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-26T18:50:33Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3410 AMNICOLA HWY",
+   "cross": "RIVERPORT RD/JUDD RD",
+   "city": "CHATTANOOGA",
+   "zone": "B1 A",
+   "priority": "PRI 4",
+   "lat": 35.081783,
+   "lon": -85.26321,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9890707",
+   "sequence": "2026-12-37247",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-26T18:50:08Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "727 E 11TH ST",
+   "cross": "BALDWIN ST/PEEPLES ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
    "priority": "PRI 1",
-   "lat": 35.10729,
-   "lon": -85.295817,
+   "lat": 35.040477,
+   "lon": -85.299892,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -324,8 +402,8 @@
    "id": "9890664",
    "sequence": "2026-12-37222",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-26T18:35:35Z",
+   "status": "Transporting",
+   "status_at": "2026-12-26T18:53:46Z",
    "created": "2026-12-26T18:20:52Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -342,32 +420,6 @@
    "priority": "PRI 1",
    "lat": 35.025713,
    "lon": -85.335435,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9890663",
-   "sequence": "2026-12-37217",
-   "type": "Supplemental Reports",
-   "status": "Enroute",
-   "status_at": "2026-12-26T18:46:11Z",
-   "created": "2026-12-26T18:19:23Z",
-   "jurisdiction": "Signal Mountain PD",
-   "agencies": [
-    "Signal Mountain PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "104 RIVER POINT RD",
-   "cross": "No Cross Street/ST CHARLES ST",
-   "city": "SIGNAL MOUNTAIN",
-   "zone": "SIGNAL MOUNTAIN 1",
-   "priority": "PRI 4",
-   "lat": 35.118803,
-   "lon": -85.364137,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -480,8 +532,8 @@
    "id": "9890600",
    "sequence": "2026-12-37174",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-26T18:12:19Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-26T18:50:57Z",
    "created": "2026-12-26T17:35:29Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
