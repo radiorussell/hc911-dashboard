@@ -1,13 +1,143 @@
 {
- "updated": "2026-12-26T20:45:41+00:00",
+ "updated": "2026-12-26T20:50:42+00:00",
  "counts": {
   "year": 407001,
   "upstream_day": 511,
-  "day": 690,
+  "day": 701,
   "day_basis": "midnight"
  },
- "raw_rows": 37,
+ "raw_rows": 39,
  "incidents": [
+  {
+   "id": "9890924",
+   "sequence": "2026-12-37390",
+   "type": "Fire Mutual Aid",
+   "status": "Queued",
+   "status_at": "2026-12-26T20:50:36Z",
+   "created": "2026-12-26T20:50:04Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5402 HIGHWAY 58",
+   "cross": "HICKORY VALLEY RD/JEWELL RD",
+   "city": "CHATTANOOGA",
+   "zone": "701 A",
+   "priority": "PRI 1",
+   "lat": 35.104407,
+   "lon": -85.158785,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9890921",
+   "sequence": "2026-12-37389",
+   "type": "Domestic Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-26T20:49:53Z",
+   "created": "2026-12-26T20:49:24Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7211 AVENTINE WAY",
+   "cross": "PANORAMA DR/PANORAMA DR",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 2",
+   "lat": 35.015997,
+   "lon": -85.168772,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9890918",
+   "sequence": "2026-12-37387",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-26T20:47:02Z",
+   "created": "2026-12-26T20:47:02Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6623 SAWTOOTH DR",
+   "cross": "BAKER BOY DR/RILEY RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 8 A",
+   "priority": "PRI 3",
+   "lat": 35.110488,
+   "lon": -85.10064,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9890915",
+   "sequence": "2026-12-37385",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-26T20:46:30Z",
+   "created": "2026-12-26T20:46:30Z",
+   "jurisdiction": "Highway 58 VFD",
+   "agencies": [
+    "Highway 58 VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "6623 SAWTOOTH DR",
+   "cross": "BAKER BOY DR/RILEY RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 1",
+   "priority": "PRI 2",
+   "lat": 35.110488,
+   "lon": -85.10064,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9890911",
+   "sequence": "2026-12-37384",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-26T20:45:14Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "6623 SAWTOOTH DR",
+   "cross": "BAKER BOY DR/RILEY RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 15 HC",
+   "priority": "PRI 1",
+   "lat": 35.110488,
+   "lon": -85.10064,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9890901",
    "sequence": "2026-12-37379",
@@ -61,37 +191,11 @@
    "notable": false
   },
   {
-   "id": "9890905",
-   "sequence": "2026-12-37376",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-26T20:40:40Z",
-   "created": "2026-12-26T20:40:40Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "701 SEQUOYAH RD",
-   "cross": "SUNSET VALLEY DR/W RIDGE TRAIL RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 3",
-   "lat": 35.233251,
-   "lon": -85.174425,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9890902",
    "sequence": "2026-12-37375",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-26T20:49:10Z",
    "created": "2026-12-26T20:39:52Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -116,8 +220,8 @@
    "id": "9890899",
    "sequence": "2026-12-37373",
    "type": "AFA Commercial",
-   "status": "On Scene",
-   "status_at": "2026-12-26T20:45:25Z",
+   "status": "Queued",
+   "status_at": "2026-12-26T20:38:23Z",
    "created": "2026-12-26T20:37:13Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -215,32 +319,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9890887",
-   "sequence": "2026-12-37364",
-   "type": "AFA Apartment",
-   "status": "On Scene",
-   "status_at": "2026-12-26T20:37:09Z",
-   "created": "2026-12-26T20:30:49Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1201 BOYNTON DR",
-   "cross": "GATEWAY AVE/GROVE ST",
-   "city": "CHATTANOOGA",
-   "zone": "101 A",
-   "priority": "PRI 1",
-   "lat": 35.045222,
-   "lon": -85.320215,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9890883",
@@ -761,32 +839,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9890737",
-   "sequence": "2026-12-37269",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-26T19:45:49Z",
-   "created": "2026-12-26T19:05:03Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "17500 - 17539 INTERSTATE 24 EB",
-   "cross": "EXIT 175 OFF RAMP EB/EXIT 175 ON RAMP EB",
-   "city": "CHATTANOOGA",
-   "zone": "A13 A",
-   "priority": "PRI 3",
-   "lat": 35.026317,
-   "lon": -85.368762,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9890731",
