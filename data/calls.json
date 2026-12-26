@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-26T05:25:52+00:00",
+ "updated": "2026-12-26T05:30:40+00:00",
  "counts": {
   "year": 406502,
   "upstream_day": 13,
-  "day": 26,
+  "day": 29,
   "day_basis": "midnight"
  },
- "raw_rows": 20,
+ "raw_rows": 19,
  "incidents": [
+  {
+   "id": "9889949",
+   "sequence": "2026-12-36718",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-26T05:30:10Z",
+   "created": "2026-12-26T05:29:52Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3410 AMNICOLA HWY",
+   "cross": "RIVERPORT RD/JUDD RD",
+   "city": "CHATTANOOGA",
+   "zone": "B1 A",
+   "priority": "PRI 3",
+   "lat": 35.081783,
+   "lon": -85.26321,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9889950",
+   "sequence": "2026-12-36716",
+   "type": "Backup EMS Unit",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-26T05:27:00Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "940 SPRING CREEK RD",
+   "cross": "N MACK SMITH RD/PECK DR",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
+   "priority": "PRI 2",
+   "lat": 34.999067,
+   "lon": -85.217259,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9889948",
    "sequence": "2026-12-36715",
@@ -64,8 +116,8 @@
    "id": "9889944",
    "sequence": "2026-12-36713",
    "type": "Noise Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-26T05:20:32Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-26T05:19:47Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -168,8 +220,8 @@
    "id": "9889938",
    "sequence": "2026-12-36708",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-26T05:29:03Z",
    "created": "2026-12-26T05:14:40Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -215,84 +267,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9889930",
-   "sequence": "2026-12-36703",
-   "type": "Commercial Fire",
-   "status": "On Scene",
-   "status_at": "2026-12-26T05:06:52Z",
-   "created": "2026-12-26T05:05:30Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "713 MOUNTAIN CREEK RD",
-   "cross": "SIGNAL MOUNTAIN RD/CROSS ST",
-   "city": "CHATTANOOGA",
-   "zone": "1701 A",
-   "priority": "PRI 1",
-   "lat": 35.099895,
-   "lon": -85.327938,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9889927",
-   "sequence": "2026-12-36702",
-   "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-26T05:03:43Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2308 GLASS ST",
-   "cross": "TAYLOR ST/LATTA ST",
-   "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 3",
-   "lat": 35.063862,
-   "lon": -85.252655,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9889929",
-   "sequence": "2026-12-36701",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-26T05:13:53Z",
-   "created": "2026-12-26T05:03:37Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "551 ELIZABETH CREST RD",
-   "cross": "PRISCILLA DR/MIKEMON DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 07 HC B",
-   "priority": "PRI 1",
-   "lat": 34.994376,
-   "lon": -85.109207,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9889926",
