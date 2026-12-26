@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-26T23:52:48+00:00",
+ "updated": "2026-12-26T23:55:53+00:00",
  "counts": {
-  "year": 407166,
-  "upstream_day": 676,
-  "day": 901,
+  "year": 407174,
+  "upstream_day": 684,
+  "day": 909,
   "day_basis": "midnight"
  },
- "raw_rows": 28,
+ "raw_rows": 30,
  "incidents": [
+  {
+   "id": "9891214",
+   "sequence": "2026-12-37598",
+   "type": "Odor Investigate",
+   "status": "Queued",
+   "status_at": "2026-12-26T23:53:13Z",
+   "created": "2026-12-26T23:53:13Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1315 CARRIAGE PARC DR",
+   "cross": "GUNBARREL RD/JOINER RD",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 3",
+   "lat": 35.011619,
+   "lon": -85.162991,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891213",
+   "sequence": "2026-12-37596",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-26T23:53:08Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "N SEMINOLE DR / BRAINERD RD",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "1507",
+   "priority": "PRI 1",
+   "lat": 35.027648,
+   "lon": -85.254876,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9891211",
+   "sequence": "2026-12-37594",
+   "type": "MVC Injuries",
+   "status": "On Scene",
+   "status_at": "2026-12-26T23:54:20Z",
+   "created": "2026-12-26T23:53:08Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "N SEMINOLE DR / BRAINERD RD",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 11 CH",
+   "priority": "PRI 1",
+   "lat": 35.027648,
+   "lon": -85.254876,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9891208",
+   "sequence": "2026-12-37597",
+   "type": "Odor Investigation",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-26T23:52:45Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1315 CARRIAGE PARC DR",
+   "cross": "GUNBARREL RD/JOINER RD",
+   "city": "CHATTANOOGA",
+   "zone": "2101",
+   "priority": "PRI 2",
+   "lat": 35.011619,
+   "lon": -85.162991,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9891203",
    "sequence": "2026-12-37590",
@@ -37,9 +141,9 @@
   {
    "id": "9891202",
    "sequence": "2026-12-37589",
-   "type": "MVC Unknown Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-26T23:49:29Z",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-26T23:48:45Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -58,40 +162,14 @@
    "lon": -85.254876,
    "units": 1,
    "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9891200",
-   "sequence": "2026-12-37585",
-   "type": "Miscellaneous Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-26T23:47:40Z",
-   "created": "2026-12-26T23:47:40Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1860 GREENWOOD RD",
-   "cross": "GENEAL LN/EMMA KATE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 4",
-   "lat": 35.056903,
-   "lon": -85.241574,
-   "units": 1,
-   "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9891199",
    "sequence": "2026-12-37584",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-26T23:46:14Z",
    "created": "2026-12-26T23:46:08Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -109,7 +187,7 @@
    "lat": 35.022834,
    "lon": -85.248604,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -290,32 +368,6 @@
    "priority": "PRI 4",
    "lat": 35.111446,
    "lon": -85.276439,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9891161",
-   "sequence": "2026-12-37556",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-26T23:16:01Z",
-   "created": "2026-12-26T23:16:01Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4803 HIGHWAY 58",
-   "cross": "OAKWOOD DR/GOLD WING WAY",
-   "city": "CHATTANOOGA",
-   "zone": "603 A",
-   "priority": "PRI 3",
-   "lat": 35.091559,
-   "lon": -85.187288,
    "units": 1,
    "stacked": false,
    "notable": false
