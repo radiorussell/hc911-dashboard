@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-26T14:35:41+00:00",
+ "updated": "2026-12-26T14:40:39+00:00",
  "counts": {
   "year": 406708,
   "upstream_day": 218,
-  "day": 305,
+  "day": 307,
   "day_basis": "midnight"
  },
  "raw_rows": 19,
  "incidents": [
   {
+   "id": "9890337",
+   "sequence": "2026-12-36995",
+   "type": "Noise Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-26T14:36:10Z",
+   "created": "2026-12-26T14:36:10Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "306 WESTGATE RD",
+   "cross": "MASTERS RD/VALLEYBROOK RD",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 3",
+   "lat": 35.159543,
+   "lon": -85.207789,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9890336",
+   "sequence": "2026-12-36996",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-26T14:36:13Z",
+   "created": "2026-12-26T14:35:43Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "716 DODSON AVE",
+   "cross": "RAMSEY ST/CITICO AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B4",
+   "priority": "PRI 3",
+   "lat": 35.042923,
+   "lon": -85.264635,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9890334",
    "sequence": "2026-12-36994",
    "type": "Fire Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-26T14:34:40Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-26T14:34:16Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -33,32 +85,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9890331",
-   "sequence": "2026-12-36992",
-   "type": "Theft",
-   "status": "Queued",
-   "status_at": "2026-12-26T14:30:20Z",
-   "created": "2026-12-26T14:30:20Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "612 N VALLEY DR",
-   "cross": "VALLEY BRIDGE RD/DEER CREEK LN",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 4",
-   "lat": 35.119424,
-   "lon": -85.30713,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9890326",
@@ -91,7 +117,7 @@
    "sequence": "2026-12-36984",
    "type": "EMS CALL",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-26T14:36:31Z",
    "created": "2026-12-26T14:23:45Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -142,8 +168,8 @@
    "id": "9890320",
    "sequence": "2026-12-36983",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-26T14:36:31Z",
    "created": "2026-12-26T14:23:26Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -191,32 +217,6 @@
    "notable": false
   },
   {
-   "id": "9890312",
-   "sequence": "2026-12-36977",
-   "type": "Carbon Monoxide Alarm",
-   "status": "On Scene",
-   "status_at": "2026-12-26T14:29:08Z",
-   "created": "2026-12-26T14:18:20Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "8279 SHREWSBURY LN",
-   "cross": "MCDANIEL LN/SCITUATE LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 4 HC F",
-   "priority": "PRI 1",
-   "lat": 35.130156,
-   "lon": -85.056257,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9890305",
    "sequence": "2026-12-36969",
    "type": "Backup EMS Unit",
@@ -246,8 +246,8 @@
    "id": "9890304",
    "sequence": "2026-12-36968",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-26T14:31:31Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-26T14:37:28Z",
    "created": "2026-12-26T14:11:20Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
