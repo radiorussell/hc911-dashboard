@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-26T17:50:40+00:00",
+ "updated": "2026-12-26T17:55:39+00:00",
  "counts": {
-  "year": 406848,
-  "upstream_day": 358,
-  "day": 501,
+  "year": 406853,
+  "upstream_day": 363,
+  "day": 503,
   "day_basis": "midnight"
  },
  "raw_rows": 28,
  "incidents": [
   {
+   "id": "9890629",
+   "sequence": "2026-12-37192",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-26T17:55:21Z",
+   "created": "2026-12-26T17:55:01Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4004 ROSSVILLE BLVD",
+   "cross": "E 40TH ST/E 41ST ST",
+   "city": "CHATTANOOGA",
+   "zone": "B9",
+   "priority": "PRI 3",
+   "lat": 34.997403,
+   "lon": -85.290898,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9890626",
+   "sequence": "2026-12-37191",
+   "type": "Backup Other Agency",
+   "status": "Queued",
+   "status_at": "2026-12-26T17:55:20Z",
+   "created": "2026-12-26T17:50:47Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1320 INTERSTATE 75 SB",
+   "cross": "EXIT 11 OFF RAMP SB/INTERSTATE 75 NB",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 2",
+   "lat": 35.10442,
+   "lon": -85.052233,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9890625",
    "sequence": "2026-12-37190",
    "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-26T17:50:37Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-26T17:50:23Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +168,8 @@
    "id": "9890601",
    "sequence": "2026-12-37175",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-26T17:54:01Z",
    "created": "2026-12-26T17:36:02Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -165,37 +217,11 @@
    "notable": false
   },
   {
-   "id": "9890591",
-   "sequence": "2026-12-37170",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-26T17:39:15Z",
-   "created": "2026-12-26T17:29:33Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3901 - 3999 ROSSVILLE BLVD",
-   "cross": "E 39TH ST/E 40TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 34.998445,
-   "lon": -85.291647,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9890582",
    "sequence": "2026-12-37164",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-26T17:48:01Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-26T17:55:27Z",
    "created": "2026-12-26T17:24:38Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -524,32 +550,6 @@
    "priority": "PRI 1",
    "lat": 35.070971,
    "lon": -85.247374,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9890429",
-   "sequence": "2026-12-37070",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-26T15:52:07Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "MARKET ST / W MARTIN LUTHER KING BLVD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 3",
-   "lat": 35.045756,
-   "lon": -85.309395,
    "units": 1,
    "stacked": false,
    "notable": false
