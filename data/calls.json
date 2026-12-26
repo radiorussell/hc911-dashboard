@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-26T20:05:41+00:00",
+ "updated": "2026-12-26T20:10:46+00:00",
  "counts": {
   "year": 406963,
   "upstream_day": 473,
-  "day": 646,
+  "day": 651,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 34,
  "incidents": [
+  {
+   "id": "9890848",
+   "sequence": "2026-12-37340",
+   "type": "MVC Delayed",
+   "status": "Queued",
+   "status_at": "2026-12-26T20:08:49Z",
+   "created": "2026-12-26T20:08:49Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1156 FOREST PLAZA CIR",
+   "cross": "NORCROSS RD/FOREST PLAZA DR",
+   "city": "CHATTANOOGA",
+   "zone": "A3 A",
+   "priority": "PRI 4",
+   "lat": 35.116322,
+   "lon": -85.257895,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9890844",
+   "sequence": "2026-12-37338",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-26T20:06:07Z",
+   "created": "2026-12-26T20:05:37Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5595 HIGHWAY 153",
+   "cross": "O HENRY DR/WINDING LN",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 3",
+   "lat": 35.147974,
+   "lon": -85.249905,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9890837",
    "sequence": "2026-12-37335",
@@ -35,37 +87,11 @@
    "notable": false
   },
   {
-   "id": "9890833",
-   "sequence": "2026-12-37334",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-26T20:01:35Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7310 STANDIFER GAP RD",
-   "cross": "LEE HWY/COURAGE WAY",
-   "city": "CHATTANOOGA",
-   "zone": "802 A",
-   "priority": "PRI 1",
-   "lat": 35.049816,
-   "lon": -85.148988,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9890832",
    "sequence": "2026-12-37333",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-26T20:07:20Z",
    "created": "2026-12-26T20:01:35Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -79,6 +105,32 @@
    "cross": "LEE HWY/COURAGE WAY",
    "city": "CHATTANOOGA",
    "zone": "C9",
+   "priority": "PRI 1",
+   "lat": 35.049816,
+   "lon": -85.148988,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9890833",
+   "sequence": "2026-12-37334",
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2026-12-26T20:08:45Z",
+   "created": "2026-12-26T20:01:35Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7310 STANDIFER GAP RD",
+   "cross": "LEE HWY/COURAGE WAY",
+   "city": "CHATTANOOGA",
+   "zone": "802 A",
    "priority": "PRI 1",
    "lat": 35.049816,
    "lon": -85.148988,
@@ -116,8 +168,8 @@
    "id": "9890824",
    "sequence": "2026-12-37328",
    "type": "MVC Unknown Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-26T20:09:19Z",
    "created": "2026-12-26T19:59:07Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -141,9 +193,9 @@
   {
    "id": "9890822",
    "sequence": "2026-12-37327",
-   "type": "MVC Unknown Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "type": "MVC No Injuries",
+   "status": "On Scene",
+   "status_at": "2026-12-26T20:06:36Z",
    "created": "2026-12-26T19:58:46Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -157,7 +209,7 @@
    "cross": "EXIT 169 OFF RAMP WB/EXIT 174 ON RAMP WB",
    "city": "CHATTANOOGA",
    "zone": "A13 A",
-   "priority": "PRI 1",
+   "priority": "PRI 3",
    "lat": 35.007874,
    "lon": -85.394184,
    "units": 1,
@@ -189,32 +241,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9890815",
-   "sequence": "2026-12-37324",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-26T19:57:17Z",
-   "created": "2026-12-26T19:56:15Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "191 - 219 HIGHWAY 27 SB",
-   "cross": "EXIT W 4TH ST OFF RAMP SB/EXIT MANUFACTURERS RD ON RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 2",
-   "lat": 35.058344,
-   "lon": -85.316581,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9890810",
@@ -298,8 +324,8 @@
    "id": "9890796",
    "sequence": "2026-12-37313",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-26T19:48:04Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-26T19:46:56Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -316,32 +342,6 @@
    "priority": "PRI 3",
    "lat": 35.094425,
    "lon": -85.085285,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9890793",
-   "sequence": "2026-12-37311",
-   "type": "Animal Call",
-   "status": "Queued",
-   "status_at": "2026-12-26T19:47:16Z",
-   "created": "2026-12-26T19:46:20Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4113 DORRIS ST",
-   "cross": "E 41ST ST/E 42ND ST",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 4",
-   "lat": 35.002405,
-   "lon": -85.310933,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -454,8 +454,8 @@
    "id": "9890784",
    "sequence": "2026-12-37305",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-26T20:08:52Z",
    "created": "2026-12-26T19:43:53Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -550,58 +550,6 @@
    "priority": "PRI 4",
    "lat": 34.993229,
    "lon": -85.264589,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9890763",
-   "sequence": "2026-12-37290",
-   "type": "Residential Fire",
-   "status": "On Scene",
-   "status_at": "2026-12-26T19:29:08Z",
-   "created": "2026-12-26T19:22:43Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7305 GRASSHOPPER RD",
-   "cross": "QUARTER OAKS TRL/BETTIS RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 7",
-   "priority": "PRI 2",
-   "lat": 35.285622,
-   "lon": -84.990734,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9890756",
-   "sequence": "2026-12-37284",
-   "type": "Well Being Check",
-   "status": "On Scene",
-   "status_at": "2026-12-26T19:43:17Z",
-   "created": "2026-12-26T19:16:45Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1850 LELA LN",
-   "cross": "No Cross Street/HOWELL MILL DR",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 3",
-   "lat": 35.015581,
-   "lon": -85.131347,
    "units": 1,
    "stacked": false,
    "notable": false
