@@ -1,13 +1,169 @@
 {
- "updated": "2026-12-26T05:00:40+00:00",
+ "updated": "2026-12-26T05:05:42+00:00",
  "counts": {
-  "year": 406481,
+  "year": 406486,
   "upstream_day": 0,
-  "day": 0,
+  "day": 13,
   "day_basis": "midnight"
  },
- "raw_rows": 13,
+ "raw_rows": 17,
  "incidents": [
+  {
+   "id": "9889927",
+   "sequence": "2026-12-36702",
+   "type": "Noise Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-26T05:03:59Z",
+   "created": "2026-12-26T05:03:43Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2308 GLASS ST",
+   "cross": "TAYLOR ST/LATTA ST",
+   "city": "CHATTANOOGA",
+   "zone": "B2",
+   "priority": "PRI 3",
+   "lat": 35.063862,
+   "lon": -85.252655,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9889929",
+   "sequence": "2026-12-36701",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-26T05:03:37Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "551 ELIZABETH CREST RD",
+   "cross": "PRISCILLA DR/MIKEMON DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 07 HC B",
+   "priority": "PRI 1",
+   "lat": 34.994376,
+   "lon": -85.109207,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9889926",
+   "sequence": "2026-12-36700",
+   "type": "Residential Fire",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-26T05:02:26Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "551 ELIZABETH CREST RD",
+   "cross": "PRISCILLA DR/MIKEMON DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 1",
+   "priority": "PRI 2",
+   "lat": 34.994376,
+   "lon": -85.109207,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9889924",
+   "sequence": "2026-12-36699",
+   "type": "Residential Fire",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-26T05:02:15Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "551 ELIZABETH CREST RD",
+   "cross": "PRISCILLA DR/MIKEMON DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 5-3 HC",
+   "priority": "PRI 1",
+   "lat": 34.994376,
+   "lon": -85.109207,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9889922",
+   "sequence": "2026-12-36697",
+   "type": "AFA Residential",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-26T05:01:17Z",
+   "jurisdiction": "Dallas Bay VFD",
+   "agencies": [
+    "Dallas Bay VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1233 NEYLAND CIR",
+   "cross": "S DENT RD/OMAHA CIR",
+   "city": "HAMILTON COUNTY",
+   "zone": "DALLAS BAY FD 1",
+   "priority": "PRI 1",
+   "lat": 35.179914,
+   "lon": -85.210845,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9889921",
+   "sequence": "2026-12-36698",
+   "type": "Unknown Trouble",
+   "status": "Queued",
+   "status_at": "2026-12-26T05:01:52Z",
+   "created": "2026-12-26T05:01:14Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3404 AMNICOLA HWY",
+   "cross": "RIVERPORT RD/JUDD RD",
+   "city": "CHATTANOOGA",
+   "zone": "B1 A",
+   "priority": "PRI 1",
+   "lat": 35.081426,
+   "lon": -85.263454,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9889912",
    "sequence": "2026-12-36689",
@@ -59,32 +215,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9889903",
-   "sequence": "2026-12-36680",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-26T04:51:21Z",
-   "created": "2026-12-26T04:41:56Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7484 RED POPPY DR",
-   "cross": "No Cross Street/TROUT LILY DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 4 HC F",
-   "priority": "PRI 3",
-   "lat": 35.128428,
-   "lon": -85.055713,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9889894",
@@ -142,8 +272,8 @@
    "id": "9889885",
    "sequence": "2026-12-36667",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-26T04:54:03Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-26T05:02:34Z",
    "created": "2026-12-26T04:25:12Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -217,37 +347,11 @@
    "notable": false
   },
   {
-   "id": "9889842",
-   "sequence": "2026-12-36644",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-26T04:45:05Z",
-   "created": "2026-12-26T03:54:28Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "976 FULLER GLEN CIR",
-   "cross": "FULLER RD/FULLER RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 07 HC B",
-   "priority": "PRI 1",
-   "lat": 34.997422,
-   "lon": -85.122311,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9889839",
    "sequence": "2026-12-36634",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-26T04:02:17Z",
+   "status": "Transporting",
+   "status_at": "2026-12-26T05:05:32Z",
    "created": "2026-12-26T03:52:01Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
