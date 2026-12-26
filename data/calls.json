@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-26T01:00:43+00:00",
+ "updated": "2026-12-26T01:05:56+00:00",
  "counts": {
-  "year": 406316,
+  "year": 406321,
   "upstream_day": 0,
-  "day": 794,
+  "day": 798,
   "day_basis": "midnight"
  },
- "raw_rows": 21,
+ "raw_rows": 20,
  "incidents": [
+  {
+   "id": "9889647",
+   "sequence": "2026-12-36491",
+   "type": "Abandoned Auto",
+   "status": "Queued",
+   "status_at": "2026-12-26T01:03:45Z",
+   "created": "2026-12-26T01:03:16Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "40 HIGHWAY 27 NB",
+   "cross": "EXIT 178 OFF RAMP WB/EXIT CARTER ST OFF RAMP NB",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
+   "priority": "PRI 4",
+   "lat": 35.038389,
+   "lon": -85.319097,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9889648",
+   "sequence": "2026-12-36493",
+   "type": "Fire Mutual Aid",
+   "status": "Queued",
+   "status_at": "2026-12-26T01:03:25Z",
+   "created": "2026-12-26T01:02:54Z",
+   "jurisdiction": "Sale Creek VFD",
+   "agencies": [
+    "Sale Creek VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "772 LONG STREET",
+   "cross": "",
+   "city": "",
+   "zone": "",
+   "priority": "PRI 1",
+   "lat": 0,
+   "lon": 0,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9889644",
+   "sequence": "2026-12-36490",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-26T00:59:51Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7014 SHALLOWFORD RD",
+   "cross": "CENTER ST/SHALLOWFORD VILLAGE DR",
+   "city": "CHATTANOOGA",
+   "zone": "C6",
+   "priority": "PRI 3",
+   "lat": 35.043087,
+   "lon": -85.15911,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9889642",
    "sequence": "2026-12-36488",
@@ -38,8 +116,8 @@
    "id": "9889643",
    "sequence": "2026-12-36489",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-26T01:05:52Z",
    "created": "2026-12-26T00:59:07Z",
    "jurisdiction": "Red Bank FD",
    "agencies": [
@@ -91,7 +169,7 @@
    "sequence": "2026-12-36486",
    "type": "Escapee",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-26T01:04:10Z",
    "created": "2026-12-26T00:58:00Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -139,58 +217,6 @@
    "notable": false
   },
   {
-   "id": "9889638",
-   "sequence": "2026-12-36484",
-   "type": "Check For A Hazard",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-26T00:55:40Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "S ORCHARD KNOB AVE / E MAIN ST",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 2",
-   "lat": 35.026073,
-   "lon": -85.280087,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9889630",
-   "sequence": "2026-12-36479",
-   "type": "Backup Other Agency",
-   "status": "On Scene",
-   "status_at": "2026-12-26T00:59:03Z",
-   "created": "2026-12-26T00:49:34Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5241 FAGAN ST",
-   "cross": "E 52ND ST/HALSEY ST",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 2",
-   "lat": 34.988415,
-   "lon": -85.315846,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9889624",
    "sequence": "2026-12-36478",
    "type": "Harassment",
@@ -212,32 +238,6 @@
    "priority": "PRI 4",
    "lat": 35.075995,
    "lon": -85.239726,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9889621",
-   "sequence": "2026-12-36475",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-26T00:52:11Z",
-   "created": "2026-12-26T00:43:30Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "701 E 11TH ST",
-   "cross": "BALDWIN ST/PEEPLES ST",
-   "city": "CHATTANOOGA",
-   "zone": "203",
-   "priority": "PRI 1",
-   "lat": 35.040903,
-   "lon": -85.300968,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -524,32 +524,6 @@
    "priority": "",
    "lat": 35.017273,
    "lon": -85.326743,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9875563",
-   "sequence": "2026-12-26274",
-   "type": "ROAD CLOSURE",
-   "status": "Queued",
-   "status_at": "2026-12-18T15:08:29Z",
-   "created": "2026-12-18T15:08:29Z",
-   "jurisdiction": "HC911",
-   "agencies": [
-    "HC911"
-   ],
-   "agency_type": "HC911",
-   "agency_types": [
-    "HC911"
-   ],
-   "address": "S ORCHARD KNOB AVE / E MAIN ST",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "HC911",
-   "priority": "",
-   "lat": 35.026073,
-   "lon": -85.280087,
    "units": 1,
    "stacked": false,
    "notable": true
