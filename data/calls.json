@@ -1,20 +1,98 @@
 {
- "updated": "2026-12-26T21:05:41+00:00",
+ "updated": "2026-12-26T21:10:41+00:00",
  "counts": {
   "year": 407020,
   "upstream_day": 530,
-  "day": 715,
+  "day": 727,
   "day_basis": "midnight"
  },
- "raw_rows": 40,
+ "raw_rows": 41,
  "incidents": [
   {
-   "id": "9890942",
-   "sequence": "2026-12-37404",
-   "type": "Unknown 911",
+   "id": "9890957",
+   "sequence": "2026-12-37416",
+   "type": "AFA Residential",
    "status": "Queued",
-   "status_at": "2026-12-26T21:04:33Z",
-   "created": "2026-12-26T21:04:25Z",
+   "status_at": "2026-12-26T21:10:33Z",
+   "created": "2026-12-26T21:10:33Z",
+   "jurisdiction": "Collegedale PD",
+   "agencies": [
+    "Collegedale PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4407 FORSYTHIA WAY",
+   "cross": "No Cross Street/ILENE CT",
+   "city": "COLLEGEDALE",
+   "zone": "COLLEGEDALE WEST",
+   "priority": "PRI 3",
+   "lat": 35.053855,
+   "lon": -85.076486,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9890956",
+   "sequence": "2026-12-37415",
+   "type": "AFA Residential",
+   "status": "Queued",
+   "status_at": "2026-12-26T21:10:33Z",
+   "created": "2026-12-26T21:09:51Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4407 FORSYTHIA WAY",
+   "cross": "No Cross Street/ILENE CT",
+   "city": "COLLEGEDALE",
+   "zone": "TRI-COMM FD 1-4 CO B",
+   "priority": "PRI 1",
+   "lat": 35.053855,
+   "lon": -85.076486,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9890955",
+   "sequence": "2026-12-37413",
+   "type": "Fire Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-26T21:10:06Z",
+   "created": "2026-12-26T21:09:42Z",
+   "jurisdiction": "Soddy Daisy FD",
+   "agencies": [
+    "Soddy Daisy FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "10116 CARD RD",
+   "cross": "DAYTON PIKE/MAPLE ST",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY FD 1",
+   "priority": "PRI 3",
+   "lat": 35.256997,
+   "lon": -85.176789,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9890954",
+   "sequence": "2026-12-37414",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-26T21:10:09Z",
+   "created": "2026-12-26T21:09:09Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +101,91 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1011 GADD RD",
-   "cross": "NORCROSS RD/HIGHWAY 153",
+   "address": "18010 - 18029 INTERSTATE 24 EB",
+   "cross": "EXIT 180B OFF RAMP EB/EXIT 180B S ON RAMP EB",
+   "city": "CHATTANOOGA",
+   "zone": "B7A",
+   "priority": "PRI 3",
+   "lat": 35.020727,
+   "lon": -85.296913,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9890952",
+   "sequence": "2026-12-37411",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-26T21:08:35Z",
+   "jurisdiction": "Dallas Bay VFD",
+   "agencies": [
+    "Dallas Bay VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7910 LAKE RIDGE DR",
+   "cross": "BROWN RIDGE LN/GOLD POINT CIR S",
+   "city": "HAMILTON COUNTY",
+   "zone": "DALLAS BAY FD 2",
+   "priority": "PRI 2",
+   "lat": 35.16559,
+   "lon": -85.15668,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9890951",
+   "sequence": "2026-12-37410",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-26T21:07:53Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7910 LAKE RIDGE DR",
+   "cross": "BROWN RIDGE LN/GOLD POINT CIR S",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 12 HC C",
+   "priority": "PRI 1",
+   "lat": 35.16559,
+   "lon": -85.15668,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9890948",
+   "sequence": "2026-12-37409",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-26T21:07:25Z",
+   "created": "2026-12-26T21:06:33Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "931 OLD LOWER MILL RD",
+   "cross": "ESQUIRE LN/SANDSWITCH RD",
    "city": "CHATTANOOGA",
    "zone": "A1",
    "priority": "PRI 3",
-   "lat": 35.14242,
-   "lon": -85.25127,
+   "lat": 35.165929,
+   "lon": -85.236898,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +246,8 @@
    "id": "9890938",
    "sequence": "2026-12-37399",
    "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-26T21:09:35Z",
    "created": "2026-12-26T20:59:56Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -139,32 +295,6 @@
    "notable": false
   },
   {
-   "id": "9890930",
-   "sequence": "2026-12-37395",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-26T20:57:39Z",
-   "created": "2026-12-26T20:53:13Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6119 FISK AVE",
-   "cross": "WALDEN AVE/SPELLMAN ST",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 1",
-   "lat": 35.038528,
-   "lon": -85.186043,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9890931",
    "sequence": "2026-12-37396",
    "type": "EMS CALL",
@@ -186,58 +316,6 @@
    "priority": "PRI 1",
    "lat": 35.038528,
    "lon": -85.186043,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9890928",
-   "sequence": "2026-12-37394",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-26T20:53:01Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6119 FISK AVE",
-   "cross": "WALDEN AVE/SPELLMAN ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.038528,
-   "lon": -85.186043,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9890927",
-   "sequence": "2026-12-37393",
-   "type": "Disorder Weapon Involve",
-   "status": "On Scene",
-   "status_at": "2026-12-26T20:58:23Z",
-   "created": "2026-12-26T20:51:56Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "HIXSON PIKE / HAYWOOD AVE",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 1",
-   "lat": 35.091402,
-   "lon": -85.286514,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -425,32 +503,6 @@
    "notable": false
   },
   {
-   "id": "9890897",
-   "sequence": "2026-12-37370",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-26T20:41:22Z",
-   "created": "2026-12-26T20:36:20Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1 - 99 N MARKET ST",
-   "cross": "RIVERSIDE DR/CHEROKEE BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 3",
-   "lat": 35.057648,
-   "lon": -85.309445,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9890891",
    "sequence": "2026-12-37367",
    "type": "Backup Fire Unit",
@@ -579,32 +631,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9890872",
-   "sequence": "2026-12-37357",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-26T20:27:13Z",
-   "created": "2026-12-26T20:24:11Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2 - 98 N MARKET ST",
-   "cross": "RIVERSIDE DR/CHEROKEE BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 3",
-   "lat": 35.056707,
-   "lon": -85.309624,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9890870",
