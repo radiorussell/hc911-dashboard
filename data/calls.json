@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-26T04:30:43+00:00",
+ "updated": "2026-12-26T04:35:41+00:00",
  "counts": {
-  "year": 406463,
+  "year": 406472,
   "upstream_day": 0,
-  "day": 977,
+  "day": 981,
   "day_basis": "midnight"
  },
- "raw_rows": 25,
+ "raw_rows": 21,
  "incidents": [
+  {
+   "id": "9889894",
+   "sequence": "2026-12-36676",
+   "type": "Assault EMS Needed",
+   "status": "Queued",
+   "status_at": "2026-12-26T04:31:54Z",
+   "created": "2026-12-26T04:31:54Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "6674 RINGGOLD RD",
+   "cross": "CAMP JORDAN PKWY/ST THOMAS ST",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 2",
+   "priority": "PRI 1",
+   "lat": 34.987784,
+   "lon": -85.200618,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9889891",
+   "sequence": "2026-12-36673",
+   "type": "Assault EMS Needed",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-26T04:31:53Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "6674 RINGGOLD RD",
+   "cross": "CAMP JORDAN PKWY/ST THOMAS ST",
+   "city": "EAST RIDGE",
+   "zone": "MEDIC 16 ER",
+   "priority": "PRI 1",
+   "lat": 34.987784,
+   "lon": -85.200618,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9889890",
    "sequence": "2026-12-36672",
    "type": "Noise Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-26T04:29:30Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-26T04:28:29Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -37,7 +89,7 @@
   {
    "id": "9889886",
    "sequence": "2026-12-36670",
-   "type": "Unknown Trouble",
+   "type": "Assault EMS Needed",
    "status": "On Scene",
    "status_at": "2026-12-26T04:29:05Z",
    "created": "2026-12-26T04:26:12Z",
@@ -58,7 +110,7 @@
    "lon": -85.200618,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9889887",
@@ -243,32 +295,6 @@
    "notable": false
   },
   {
-   "id": "9889873",
-   "sequence": "2026-12-36659",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-26T04:27:25Z",
-   "created": "2026-12-26T04:16:12Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1905 GUNBARREL RD",
-   "cross": "IGOU GAP RD/JARNIGAN RD",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 3",
-   "lat": 35.027283,
-   "lon": -85.157555,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9889869",
    "sequence": "2026-12-36657",
    "type": "Supplemental Reports",
@@ -321,63 +347,11 @@
    "notable": false
   },
   {
-   "id": "9889850",
-   "sequence": "2026-12-36645",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-26T03:55:07Z",
-   "created": "2026-12-26T03:55:07Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "976 FULLER GLEN CIR",
-   "cross": "FULLER RD/FULLER RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 1",
-   "priority": "PRI 3",
-   "lat": 34.997422,
-   "lon": -85.122311,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9889851",
-   "sequence": "2026-12-36646",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-26T03:55:07Z",
-   "created": "2026-12-26T03:55:07Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "976 FULLER GLEN CIR",
-   "cross": "FULLER RD/FULLER RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 5-3 HC",
-   "priority": "PRI 1",
-   "lat": 34.997422,
-   "lon": -85.122311,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9889842",
    "sequence": "2026-12-36644",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-26T04:09:13Z",
+   "status": "Transporting",
+   "status_at": "2026-12-26T04:32:55Z",
    "created": "2026-12-26T03:54:28Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -451,58 +425,6 @@
    "notable": false
   },
   {
-   "id": "9889835",
-   "sequence": "2026-12-36633",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-26T03:58:38Z",
-   "created": "2026-12-26T03:50:32Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1219 N CHAMBERLAIN AVE",
-   "cross": "JUDSON LN/WILSON ST",
-   "city": "CHATTANOOGA",
-   "zone": "B3",
-   "priority": "PRI 3",
-   "lat": 35.049421,
-   "lon": -85.258005,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9889829",
-   "sequence": "2026-12-36629",
-   "type": "Auto Broken Down",
-   "status": "On Scene",
-   "status_at": "2026-12-26T04:02:08Z",
-   "created": "2026-12-26T03:46:30Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1700 HIGHWAY 27 NB",
-   "cross": "EXIT HARRISON LN ON RAMP NB/EXIT SEQUOYAH RD OFF RAMP NB",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 13",
-   "priority": "PRI 4",
-   "lat": 35.233937,
-   "lon": -85.19686,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9889818",
    "sequence": "2026-12-36625",
    "type": "Unknown 911",
@@ -558,8 +480,8 @@
    "id": "9889797",
    "sequence": "2026-12-36608",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-26T04:02:45Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-26T04:34:11Z",
    "created": "2026-12-26T03:24:23Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -576,32 +498,6 @@
    "priority": "PRI 1",
    "lat": 35.289195,
    "lon": -85.118232,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9889791",
-   "sequence": "2026-12-36603",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-26T04:07:56Z",
-   "created": "2026-12-26T03:16:43Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4524 OAKLAND AVE",
-   "cross": "W 45TH ST/W 46TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 10 CH A",
-   "priority": "PRI 1",
-   "lat": 35.001175,
-   "lon": -85.319223,
    "units": 1,
    "stacked": false,
    "notable": false
