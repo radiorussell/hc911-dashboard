@@ -1,20 +1,72 @@
 {
- "updated": "2026-12-26T23:30:42+00:00",
+ "updated": "2026-12-26T23:35:43+00:00",
  "counts": {
-  "year": 407152,
-  "upstream_day": 662,
-  "day": 877,
+  "year": 407160,
+  "upstream_day": 670,
+  "day": 883,
   "day_basis": "midnight"
  },
- "raw_rows": 40,
+ "raw_rows": 38,
  "incidents": [
   {
-   "id": "9891175",
-   "sequence": "2026-12-37566",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-26T23:27:56Z",
-   "created": "2026-12-26T23:27:47Z",
+   "id": "9891182",
+   "sequence": "2026-12-37572",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-26T23:34:04Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "3900 - 3998 S TERRACE",
+   "cross": "BACON TRL/BELVOIR AVE",
+   "city": "EAST RIDGE",
+   "zone": "1304 B",
+   "priority": "PRI 1",
+   "lat": 35.011192,
+   "lon": -85.245468,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9891181",
+   "sequence": "2026-12-37571",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-26T23:34:04Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "3900 - 3998 S TERRACE",
+   "cross": "BACON TRL/BELVOIR AVE",
+   "city": "EAST RIDGE",
+   "zone": "MEDIC 11 CH",
+   "priority": "PRI 1",
+   "lat": 35.011192,
+   "lon": -85.245468,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9891179",
+   "sequence": "2026-12-37570",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-26T23:33:25Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +75,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "607 CHEROKEE BLVD",
-   "cross": "GURLEY ST/BLACK ST",
+   "address": "3901 - 3999 S TERRACE",
+   "cross": "BACON TRL/BELVOIR AVE",
    "city": "CHATTANOOGA",
-   "zone": "A4 A",
+   "zone": "C2",
+   "priority": "PRI 1",
+   "lat": 35.01114,
+   "lon": -85.245311,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9891178",
+   "sequence": "2026-12-37568",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-26T23:33:13Z",
+   "created": "2026-12-26T23:33:09Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1910 E 25TH STREET PL",
+   "cross": "S ORCHARD KNOB AVE/2ND AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B7A",
    "priority": "PRI 3",
-   "lat": 35.069629,
-   "lon": -85.317561,
+   "lat": 35.015219,
+   "lon": -85.284512,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +116,8 @@
    "id": "9891174",
    "sequence": "2026-12-37565",
    "type": "Missing Juv Not 21",
-   "status": "Queued",
-   "status_at": "2026-12-26T23:27:03Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-26T23:26:18Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +194,8 @@
    "id": "9891171",
    "sequence": "2026-12-37562",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-26T23:31:13Z",
    "created": "2026-12-26T23:23:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -212,32 +290,6 @@
    "priority": "PRI 4",
    "lat": 35.111446,
    "lon": -85.276439,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9891160",
-   "sequence": "2026-12-37555",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-26T23:16:01Z",
-   "created": "2026-12-26T23:16:01Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4803 HIGHWAY 58",
-   "cross": "OAKWOOD DR/GOLD WING WAY",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 3",
-   "lat": 35.091559,
-   "lon": -85.187288,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -373,63 +425,11 @@
    "notable": false
   },
   {
-   "id": "9891150",
-   "sequence": "2026-12-37548",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-26T23:25:07Z",
-   "created": "2026-12-26T23:12:07Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2 - 8 EXIT 180B N ON RAMP EB",
-   "cross": "ROSSVILLE BLVD/INTERSTATE 24 EB",
-   "city": "CHATTANOOGA",
-   "zone": "B7A",
-   "priority": "PRI 3",
-   "lat": 35.018276,
-   "lon": -85.291682,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9891148",
-   "sequence": "2026-12-37544",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-26T23:11:05Z",
-   "created": "2026-12-26T23:11:05Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "805 E 49TH ST",
-   "cross": "JEFFERY LN/ANGELA DR",
-   "city": "CHATTANOOGA",
-   "zone": "903",
-   "priority": "PRI 2",
-   "lat": 34.99178,
-   "lon": -85.305287,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9891145",
    "sequence": "2026-12-37543",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-26T23:22:38Z",
+   "status": "Transporting",
+   "status_at": "2026-12-26T23:31:31Z",
    "created": "2026-12-26T23:10:27Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -498,32 +498,6 @@
    "priority": "PRI 1",
    "lat": 35.139217,
    "lon": -85.159635,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9891142",
-   "sequence": "2026-12-37537",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-26T23:14:09Z",
-   "created": "2026-12-26T23:09:57Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2505 MARKET ST",
-   "cross": "W 25TH ST/W 26TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "201 B",
-   "priority": "PRI 1",
-   "lat": 35.02598,
-   "lon": -85.311894,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -636,8 +610,8 @@
    "id": "9891120",
    "sequence": "2026-12-37523",
    "type": "Auto Theft",
-   "status": "Stacked",
-   "status_at": "2026-12-26T23:02:26Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-26T23:01:53Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -655,7 +629,7 @@
    "lat": 35.001691,
    "lon": -85.293182,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -810,32 +784,6 @@
    "priority": "PRI 3",
    "lat": 35.01177,
    "lon": -85.214733,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9891089",
-   "sequence": "2026-12-37501",
-   "type": "MVC Delayed",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-26T22:41:12Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1500 N MOORE RD",
-   "cross": "SHAWHAN RD/BUCCANEER TRL",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 4",
-   "lat": 35.037687,
-   "lon": -85.219567,
    "units": 1,
    "stacked": false,
    "notable": false
