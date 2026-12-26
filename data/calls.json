@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-26T21:50:41+00:00",
+ "updated": "2026-12-26T21:55:41+00:00",
  "counts": {
-  "year": 407064,
-  "upstream_day": 574,
-  "day": 774,
+  "year": 407078,
+  "upstream_day": 588,
+  "day": 778,
   "day_basis": "midnight"
  },
- "raw_rows": 42,
+ "raw_rows": 39,
  "incidents": [
+  {
+   "id": "9891032",
+   "sequence": "2026-12-37467",
+   "type": "Abandoned Auto",
+   "status": "Queued",
+   "status_at": "2026-12-26T21:54:03Z",
+   "created": "2026-12-26T21:53:50Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "275 W 38TH ST",
+   "cross": "KIRKLAND AVE/HIGHLAND AVE",
+   "city": "CHATTANOOGA",
+   "zone": "A11",
+   "priority": "PRI 4",
+   "lat": 35.006866,
+   "lon": -85.313685,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891031",
+   "sequence": "2026-12-37466",
+   "type": "Unknown Trouble",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-26T21:52:15Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1619 ANDERSON PIKE",
+   "cross": "GARDENHIRE ST/WILSON AVE",
+   "city": "WALDEN",
+   "zone": "WEST 1 WALDEN",
+   "priority": "PRI 1",
+   "lat": 35.146629,
+   "lon": -85.318234,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9891028",
    "sequence": "2026-12-37463",
@@ -38,8 +90,8 @@
    "id": "9891023",
    "sequence": "2026-12-37460",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-26T21:54:37Z",
    "created": "2026-12-26T21:43:51Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -139,32 +191,6 @@
    "notable": false
   },
   {
-   "id": "9891017",
-   "sequence": "2026-12-37457",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-26T21:42:07Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6100 MARIETTA ST",
-   "cross": "TRUMAN AVE/CASTLEBERRY AVE",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 2",
-   "lat": 34.987743,
-   "lon": -85.215045,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9891015",
    "sequence": "2026-12-37452",
    "type": "EMS CALL",
@@ -212,32 +238,6 @@
    "priority": "PRI 2",
    "lat": 35.101687,
    "lon": -85.321286,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9891013",
-   "sequence": "2026-12-37454",
-   "type": "Supplemental Reports",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-26T21:38:33Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1303 LAREDO AVE",
-   "cross": "COLEMAN CIR/FREDERICK DR",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 4",
-   "lat": 34.993718,
-   "lon": -85.261609,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -451,32 +451,6 @@
    "notable": false
   },
   {
-   "id": "9890992",
-   "sequence": "2026-12-37436",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-26T21:39:58Z",
-   "created": "2026-12-26T21:27:45Z",
-   "jurisdiction": "Dallas Bay VFD",
-   "agencies": [
-    "Dallas Bay VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7343 STERLING RD",
-   "cross": "BOY SCOUT RD/LOVE LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "DALLAS BAY FD 1",
-   "priority": "PRI 1",
-   "lat": 35.173588,
-   "lon": -85.213618,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9890991",
    "sequence": "2026-12-37435",
    "type": "EMS CALL",
@@ -495,6 +469,32 @@
    "cross": "BOY SCOUT RD/LOVE LN",
    "city": "HAMILTON COUNTY",
    "zone": "WEST 3 B",
+   "priority": "PRI 1",
+   "lat": 35.173588,
+   "lon": -85.213618,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9890992",
+   "sequence": "2026-12-37436",
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2026-12-26T21:39:58Z",
+   "created": "2026-12-26T21:27:45Z",
+   "jurisdiction": "Dallas Bay VFD",
+   "agencies": [
+    "Dallas Bay VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7343 STERLING RD",
+   "cross": "BOY SCOUT RD/LOVE LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "DALLAS BAY FD 1",
    "priority": "PRI 1",
    "lat": 35.173588,
    "lon": -85.213618,
@@ -524,32 +524,6 @@
    "priority": "PRI 4",
    "lat": 35.020343,
    "lon": -85.239587,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9890989",
-   "sequence": "2026-12-37434",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-26T21:37:09Z",
-   "created": "2026-12-26T21:27:22Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7343 STERLING RD",
-   "cross": "BOY SCOUT RD/LOVE LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 12 HC C",
-   "priority": "PRI 1",
-   "lat": 35.173588,
-   "lon": -85.213618,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -841,32 +815,6 @@
    "notable": true
   },
   {
-   "id": "9890818",
-   "sequence": "2026-12-37326",
-   "type": "Fire Mutual Aid",
-   "status": "On Scene",
-   "status_at": "2026-12-26T20:18:56Z",
-   "created": "2026-12-26T19:57:40Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "8327 STANDIFER GAP RD",
-   "cross": "HOPE VALLEY TRL/MAPLEWOOD DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 5 F",
-   "priority": "PRI 1",
-   "lat": 35.033547,
-   "lon": -85.105719,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9890810",
    "sequence": "2026-12-37323",
    "type": "Intoxicated Person",
@@ -891,32 +839,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9890808",
-   "sequence": "2026-12-37319",
-   "type": "Fire Mutual Aid",
-   "status": "On Scene",
-   "status_at": "2026-12-26T20:13:14Z",
-   "created": "2026-12-26T19:52:16Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "9515 LEE HWY",
-   "cross": "CHESTERTON WAY/EDGMON RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 4 HC F",
-   "priority": "PRI 1",
-   "lat": 35.081942,
-   "lon": -85.052025,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9890782",
