@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-26T02:05:41+00:00",
+ "updated": "2026-12-26T02:10:40+00:00",
  "counts": {
   "year": 406368,
   "upstream_day": 0,
-  "day": 853,
+  "day": 855,
   "day_basis": "midnight"
  },
- "raw_rows": 27,
+ "raw_rows": 23,
  "incidents": [
   {
-   "id": "9889723",
-   "sequence": "2026-12-36548",
-   "type": "Unknown 911",
+   "id": "9889727",
+   "sequence": "2026-12-36550",
+   "type": "Domestic Disorder",
    "status": "Queued",
-   "status_at": "2026-12-26T02:05:30Z",
-   "created": "2026-12-26T02:04:39Z",
+   "status_at": "2026-12-26T02:09:28Z",
+   "created": "2026-12-26T02:08:56Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "180 - 199 HIGHWAY 27 NB",
-   "cross": "EXIT W 4TH ST ON RAMP NB/EXIT MANUFACTURERS RD OFF RAMP NB",
+   "address": "721 BROAD ST",
+   "cross": "W 7TH ST/W 8TH ST",
    "city": "CHATTANOOGA",
    "zone": "A7",
-   "priority": "PRI 3",
-   "lat": 35.055541,
-   "lon": -85.315507,
+   "priority": "PRI 2",
+   "lat": 35.047685,
+   "lon": -85.310889,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +38,8 @@
    "id": "9889717",
    "sequence": "2026-12-36546",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-26T02:01:23Z",
+   "status": "On Scene",
+   "status_at": "2026-12-26T02:08:49Z",
    "created": "2026-12-26T02:01:23Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -64,8 +64,8 @@
    "id": "9889718",
    "sequence": "2026-12-36547",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-26T02:08:39Z",
    "created": "2026-12-26T02:01:23Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -269,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9889703",
-   "sequence": "2026-12-36533",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-26T01:48:41Z",
-   "created": "2026-12-26T01:43:55Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2505 MARKET ST",
-   "cross": "W 25TH ST/W 26TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "201 B",
-   "priority": "PRI 2",
-   "lat": 35.026075,
-   "lon": -85.311789,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9889702",
    "sequence": "2026-12-36532",
    "type": "EMS CALL",
@@ -350,8 +324,8 @@
    "id": "9889698",
    "sequence": "2026-12-36529",
    "type": "Property",
-   "status": "Queued",
-   "status_at": "2026-12-26T01:42:02Z",
+   "status": "Enroute",
+   "status_at": "2026-12-26T02:09:10Z",
    "created": "2026-12-26T01:40:56Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -477,58 +451,6 @@
    "notable": false
   },
   {
-   "id": "9889656",
-   "sequence": "2026-12-36498",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-26T01:39:00Z",
-   "created": "2026-12-26T01:07:49Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3700 ROSSVILLE BLVD",
-   "cross": "E 37TH ST/E 38TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.001153,
-   "lon": -85.291675,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9889652",
-   "sequence": "2026-12-36495",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-26T01:45:41Z",
-   "created": "2026-12-26T01:05:46Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "601 W 14TH STREET CT",
-   "cross": "POPLAR ST/CYPRESS STREET CT",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.041088,
-   "lon": -85.316942,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9889641",
    "sequence": "2026-12-36487",
    "type": "EMS CALL",
@@ -550,32 +472,6 @@
    "priority": "PRI 1",
    "lat": 35.097515,
    "lon": -85.302463,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9889615",
-   "sequence": "2026-12-36470",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-26T00:38:59Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3035 DEE DR",
-   "cross": "JUDY ANN DR/EMMA KATE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 3",
-   "lat": 35.056021,
-   "lon": -85.244331,
    "units": 1,
    "stacked": false,
    "notable": false
