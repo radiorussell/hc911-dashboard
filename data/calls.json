@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-26T05:30:40+00:00",
+ "updated": "2026-12-26T05:35:41+00:00",
  "counts": {
-  "year": 406502,
-  "upstream_day": 13,
+  "year": 406507,
+  "upstream_day": 18,
   "day": 29,
   "day_basis": "midnight"
  },
- "raw_rows": 19,
+ "raw_rows": 18,
  "incidents": [
   {
    "id": "9889949",
    "sequence": "2026-12-36718",
-   "type": "Unknown 911",
+   "type": "Harassment",
    "status": "Queued",
    "status_at": "2026-12-26T05:30:10Z",
    "created": "2026-12-26T05:29:52Z",
@@ -23,13 +23,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "3410 AMNICOLA HWY",
-   "cross": "RIVERPORT RD/JUDD RD",
+   "address": "7030 AMIN DR",
+   "cross": "CENTER ST/SHALLOWFORD VILLAGE DR",
    "city": "CHATTANOOGA",
-   "zone": "B1 A",
-   "priority": "PRI 3",
-   "lat": 35.081783,
-   "lon": -85.26321,
+   "zone": "C6",
+   "priority": "PRI 4",
+   "lat": 35.0419,
+   "lon": -85.160588,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +38,8 @@
    "id": "9889950",
    "sequence": "2026-12-36716",
    "type": "Backup EMS Unit",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-26T05:33:21Z",
    "created": "2026-12-26T05:27:00Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -90,8 +90,8 @@
    "id": "9889947",
    "sequence": "2026-12-36714",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-26T05:33:35Z",
    "created": "2026-12-26T05:21:27Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -116,8 +116,8 @@
    "id": "9889944",
    "sequence": "2026-12-36713",
    "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-26T05:35:21Z",
    "created": "2026-12-26T05:19:47Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -134,58 +134,6 @@
    "priority": "PRI 3",
    "lat": 34.993642,
    "lon": -85.279792,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9889942",
-   "sequence": "2026-12-36712",
-   "type": "Animal Call",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-26T05:18:15Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5633 TUCKER RD",
-   "cross": "OWL NEST RD/LANDRUM DR",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE EAST",
-   "priority": "PRI 4",
-   "lat": 35.065358,
-   "lon": -85.044765,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9889940",
-   "sequence": "2026-12-36709",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-26T05:15:15Z",
-   "created": "2026-12-26T05:15:15Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "801 PINE ST",
-   "cross": "W 8TH ST/HWY 27 NB @ M L KING BLVD - OFF RAMP",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 3",
-   "lat": 35.047332,
-   "lon": -85.313128,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -210,6 +158,32 @@
    "city": "CHATTANOOGA",
    "zone": "101 B",
    "priority": "PRI 2",
+   "lat": 35.047332,
+   "lon": -85.313128,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9889940",
+   "sequence": "2026-12-36709",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-26T05:15:15Z",
+   "created": "2026-12-26T05:15:15Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "801 PINE ST",
+   "cross": "W 8TH ST/HWY 27 NB @ M L KING BLVD - OFF RAMP",
+   "city": "CHATTANOOGA",
+   "zone": "A7",
+   "priority": "PRI 3",
    "lat": 35.047332,
    "lon": -85.313128,
    "units": 1,
