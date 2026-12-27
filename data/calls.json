@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-27T22:40:42+00:00",
+ "updated": "2026-12-27T22:45:41+00:00",
  "counts": {
-  "year": 408001,
-  "upstream_day": 597,
-  "day": 811,
+  "year": 408005,
+  "upstream_day": 601,
+  "day": 812,
   "day_basis": "midnight"
  },
- "raw_rows": 31,
+ "raw_rows": 26,
  "incidents": [
+  {
+   "id": "9892757",
+   "sequence": "2026-12-38740",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-27T22:45:10Z",
+   "created": "2026-12-27T22:44:12Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2100 - 2129 HAMILTON PLACE BLVD",
+   "cross": "EXIT 4A ON RAMP SB/BAMS DR",
+   "city": "CHATTANOOGA",
+   "zone": "C7",
+   "priority": "PRI 3",
+   "lat": 35.035517,
+   "lon": -85.161919,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9892753",
    "sequence": "2026-12-38736",
@@ -38,8 +64,8 @@
    "id": "9892754",
    "sequence": "2026-12-38737",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T22:44:09Z",
    "created": "2026-12-27T22:36:50Z",
    "jurisdiction": "East Ridge FD",
    "agencies": [
@@ -54,32 +80,6 @@
    "city": "EAST RIDGE",
    "zone": "EAST RIDGE FD 2",
    "priority": "PRI 3",
-   "lat": 34.995967,
-   "lon": -85.188556,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9892752",
-   "sequence": "2026-12-38735",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-27T22:36:21Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "428 FRAWLEY RD",
-   "cross": "TIFFANY LN/WAKE ROBIN DR",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 2",
    "lat": 34.995967,
    "lon": -85.188556,
    "units": 1,
@@ -142,8 +142,8 @@
    "id": "9892748",
    "sequence": "2026-12-38734",
    "type": "Kidnapping",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T22:44:25Z",
    "created": "2026-12-27T22:32:32Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -246,8 +246,8 @@
    "id": "9892720",
    "sequence": "2026-12-38711",
    "type": "Assault EMS Needed",
-   "status": "On Scene",
-   "status_at": "2026-12-27T22:29:31Z",
+   "status": "Transporting",
+   "status_at": "2026-12-27T22:42:41Z",
    "created": "2026-12-27T22:14:40Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -269,37 +269,11 @@
    "notable": true
   },
   {
-   "id": "9892721",
-   "sequence": "2026-12-38712",
-   "type": "Assault EMS Needed",
-   "status": "Queued",
-   "status_at": "2026-12-27T22:14:40Z",
-   "created": "2026-12-27T22:14:40Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4625 ST ELMO AVE",
-   "cross": "W 46TH ST/W 47TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "1402",
-   "priority": "PRI 1",
-   "lat": 34.997172,
-   "lon": -85.329815,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9892717",
    "sequence": "2026-12-38710",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T22:44:03Z",
    "created": "2026-12-27T22:13:00Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -480,8 +454,8 @@
    "id": "9892651",
    "sequence": "2026-12-38665",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-27T22:27:28Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-27T22:43:28Z",
    "created": "2026-12-27T21:32:04Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -501,58 +475,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9892649",
-   "sequence": "2026-12-38661",
-   "type": "Assault PD Only",
-   "status": "On Scene",
-   "status_at": "2026-12-27T21:38:30Z",
-   "created": "2026-12-27T21:29:30Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2409 NIMITZ ST",
-   "cross": "SUMTER AVE/MCARTHUR AVE",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 3",
-   "lat": 35.0593,
-   "lon": -85.229167,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9892639",
-   "sequence": "2026-12-38652",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-27T21:36:01Z",
-   "created": "2026-12-27T21:27:30Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1138 BIRMINGHAM HWY",
-   "cross": "MCGILL CEMETERY RD/MANNING COLE RD",
-   "city": "CHATTANOOGA",
-   "zone": "A13 A",
-   "priority": "PRI 1",
-   "lat": 34.988059,
-   "lon": -85.39049,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9892636",
@@ -734,58 +656,6 @@
    "lon": -85.119609,
    "units": 1,
    "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9892446",
-   "sequence": "2026-12-38499",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-27T19:34:42Z",
-   "created": "2026-12-27T19:27:20Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2906 ENCLAVE BAY DR",
-   "cross": "ENCLAVE RD/REFLECTING DR",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 1",
-   "lat": 35.096559,
-   "lon": -85.270641,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9892383",
-   "sequence": "2026-12-38451",
-   "type": "Harassment",
-   "status": "Stacked",
-   "status_at": "2026-12-27T18:31:42Z",
-   "created": "2026-12-27T18:31:22Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6256 RIDGEWATER WAY",
-   "cross": "VERDANT WAY/VERDANT WAY",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 4",
-   "lat": 35.161008,
-   "lon": -85.250174,
-   "units": 1,
-   "stacked": true,
    "notable": false
   },
   {
