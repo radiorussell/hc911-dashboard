@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-27T22:05:57+00:00",
+ "updated": "2026-12-27T22:10:42+00:00",
  "counts": {
   "year": 407982,
   "upstream_day": 578,
-  "day": 774,
+  "day": 776,
   "day_basis": "midnight"
  },
- "raw_rows": 39,
+ "raw_rows": 36,
  "incidents": [
+  {
+   "id": "9892711",
+   "sequence": "2026-12-38704",
+   "type": "Backup Fire Unit",
+   "status": "Queued",
+   "status_at": "2026-12-27T22:06:20Z",
+   "created": "2026-12-27T22:06:20Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7310 STANDIFER GAP RD",
+   "cross": "LEE HWY/COURAGE WAY",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 2",
+   "lat": 35.051734,
+   "lon": -85.149046,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9892708",
    "sequence": "2026-12-38702",
@@ -116,7 +142,7 @@
    "id": "9892690",
    "sequence": "2026-12-38690",
    "type": "EMS CALL",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-27T21:52:59Z",
    "created": "2026-12-27T21:52:59Z",
    "jurisdiction": "Chattanooga PD",
@@ -135,7 +161,7 @@
    "lat": 35.051734,
    "lon": -85.149046,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -269,32 +295,6 @@
    "notable": false
   },
   {
-   "id": "9892684",
-   "sequence": "2026-12-38685",
-   "type": "Domestic Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-27T22:01:57Z",
-   "created": "2026-12-27T21:49:36Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1615 W 54TH ST",
-   "cross": "SHAUFF PL/ALABAMA AVE",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 2",
-   "lat": 34.989947,
-   "lon": -85.332337,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9892679",
    "sequence": "2026-12-38681",
    "type": "EMS CALL",
@@ -399,37 +399,11 @@
    "notable": false
   },
   {
-   "id": "9892668",
-   "sequence": "2026-12-38676",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-27T21:38:57Z",
-   "created": "2026-12-27T21:38:57Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2000 E 23RD ST",
-   "cross": "S ORCHARD KNOB AVE/S WILLOW ST",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 3",
-   "lat": 35.01856,
-   "lon": -85.28253,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9892665",
    "sequence": "2026-12-38673",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-27T21:56:04Z",
+   "status": "Transporting",
+   "status_at": "2026-12-27T22:05:53Z",
    "created": "2026-12-27T21:37:09Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -477,32 +451,6 @@
    "notable": false
   },
   {
-   "id": "9892655",
-   "sequence": "2026-12-38666",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-27T21:32:34Z",
-   "created": "2026-12-27T21:32:34Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5901 SNOW HILL RD",
-   "cross": "MOUNTAIN VIEW RD/MITCHELL MILL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 8 A",
-   "priority": "PRI 3",
-   "lat": 35.08874,
-   "lon": -85.065878,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9892656",
    "sequence": "2026-12-38667",
    "type": "EMS CALL",
@@ -532,8 +480,8 @@
    "id": "9892651",
    "sequence": "2026-12-38665",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T22:08:19Z",
    "created": "2026-12-27T21:32:04Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -654,32 +602,6 @@
    "priority": "PRI 3",
    "lat": 35.06237,
    "lon": -85.132835,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9892634",
-   "sequence": "2026-12-38649",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-27T21:21:24Z",
-   "created": "2026-12-27T21:21:24Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "8693 BRENDA DR",
-   "cross": "BRENDA CT/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 2",
-   "priority": "PRI 1",
-   "lat": 35.17908,
-   "lon": -85.089703,
    "units": 1,
    "stacked": false,
    "notable": false
