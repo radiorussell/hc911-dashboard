@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-27T22:55:43+00:00",
+ "updated": "2026-12-27T23:00:41+00:00",
  "counts": {
   "year": 408010,
   "upstream_day": 606,
-  "day": 824,
+  "day": 826,
   "day_basis": "midnight"
  },
- "raw_rows": 29,
+ "raw_rows": 26,
  "incidents": [
   {
-   "id": "9892769",
-   "sequence": "2026-12-38751",
-   "type": "EMS CALL",
+   "id": "9892772",
+   "sequence": "2026-12-38754",
+   "type": "Well Being Check",
    "status": "Queued",
-   "status_at": "2026-12-27T22:54:45Z",
-   "created": "2026-12-27T22:54:45Z",
+   "status_at": "2026-12-27T22:57:15Z",
+   "created": "2026-12-27T22:56:15Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,11 +23,37 @@
    "agency_types": [
     "Law"
    ],
+   "address": "336 BROOMSEDGE TRL",
+   "cross": "No Cross Street/MOUNTAIN CREEK RD",
+   "city": "CHATTANOOGA",
+   "zone": "A5",
+   "priority": "PRI 3",
+   "lat": 35.11123,
+   "lon": -85.324106,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9892767",
+   "sequence": "2026-12-38749",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T22:54:45Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
    "address": "601 JUSTICE WAY",
    "cross": "STANDIFER GAP RD/No Cross Street",
    "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
    "lat": 35.050831,
    "lon": -85.133053,
    "units": 1,
@@ -53,32 +79,6 @@
    "cross": "STANDIFER GAP RD/No Cross Street",
    "city": "CHATTANOOGA",
    "zone": "701 B",
-   "priority": "PRI 1",
-   "lat": 35.050831,
-   "lon": -85.133053,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9892767",
-   "sequence": "2026-12-38749",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-27T22:54:45Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "601 JUSTICE WAY",
-   "cross": "STANDIFER GAP RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
    "priority": "PRI 1",
    "lat": 35.050831,
    "lon": -85.133053,
@@ -220,8 +220,8 @@
    "id": "9892757",
    "sequence": "2026-12-38740",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T22:57:46Z",
    "created": "2026-12-27T22:44:12Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -555,32 +555,6 @@
    "notable": false
   },
   {
-   "id": "9892636",
-   "sequence": "2026-12-38653",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-27T22:31:12Z",
-   "created": "2026-12-27T21:27:16Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "8715 DON RAY WAY",
-   "cross": "CHERLEE DR/GRIFFIN ST",
-   "city": "COLLEGEDALE",
-   "zone": "MEDIC 05 CO B",
-   "priority": "PRI 1",
-   "lat": 35.063237,
-   "lon": -85.030948,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9892635",
    "sequence": "2026-12-38650",
    "type": "Disorder",
@@ -659,32 +633,6 @@
    "notable": true
   },
   {
-   "id": "9892621",
-   "sequence": "2026-12-38638",
-   "type": "Domestic Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-27T21:26:14Z",
-   "created": "2026-12-27T21:17:43Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2900 - 3049 KINGS POINT RD",
-   "cross": "No Cross Street/AMNICOLA HWY",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 2",
-   "lat": 35.09596,
-   "lon": -85.220028,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9892586",
    "sequence": "2026-12-38605",
    "type": "Harassment",
@@ -706,32 +654,6 @@
    "priority": "PRI 4",
    "lat": 35.062227,
    "lon": -85.125807,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9892580",
-   "sequence": "2026-12-38599",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-27T22:17:11Z",
-   "created": "2026-12-27T20:52:43Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "9913 WHIRLING WIND LN",
-   "cross": "E WIND DR/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 12 HC C",
-   "priority": "PRI 1",
-   "lat": 35.220744,
-   "lon": -85.119609,
    "units": 1,
    "stacked": false,
    "notable": false
