@@ -1,19 +1,97 @@
 {
- "updated": "2026-12-27T13:25:42+00:00",
+ "updated": "2026-12-27T13:30:40+00:00",
  "counts": {
   "year": 407587,
   "upstream_day": 184,
-  "day": 259,
+  "day": 268,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 16,
  "incidents": [
+  {
+   "id": "9892027",
+   "sequence": "2026-12-38196",
+   "type": "Miscellaneous Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-27T13:30:34Z",
+   "created": "2026-12-27T13:30:34Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "9362 DAYTON PIKE",
+   "cross": "SPRINGFIELD RD/HARRISON LN",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 13",
+   "priority": "PRI 4",
+   "lat": 35.236544,
+   "lon": -85.199055,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9892021",
+   "sequence": "2026-12-38189",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-27T13:26:57Z",
+   "created": "2026-12-27T13:26:57Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "727 E 11TH ST",
+   "cross": "BALDWIN ST/PEEPLES ST",
+   "city": "CHATTANOOGA",
+   "zone": "203",
+   "priority": "PRI 2",
+   "lat": 35.040477,
+   "lon": -85.299892,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9892017",
+   "sequence": "2026-12-38188",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T13:26:27Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "727 E 11TH ST",
+   "cross": "BALDWIN ST/PEEPLES ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.040477,
+   "lon": -85.299892,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9892016",
    "sequence": "2026-12-38187",
    "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-27T13:25:01Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-27T13:24:48Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -30,32 +108,6 @@
    "priority": "PRI 3",
    "lat": 35.019695,
    "lon": -85.384626,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9892009",
-   "sequence": "2026-12-38185",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": "2026-12-27T13:19:09Z",
-   "created": "2026-12-27T13:19:09Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "300 N WILLOW ST",
-   "cross": "E 5TH ST/E 4TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 3",
-   "lat": 35.038175,
-   "lon": -85.27008,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -134,32 +186,6 @@
    "priority": "PRI 4",
    "lat": 35.10535,
    "lon": -85.30318,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9892001",
-   "sequence": "2026-12-38179",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-27T13:18:36Z",
-   "created": "2026-12-27T13:12:04Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2008 E 13TH ST",
-   "cross": "S BEECH ST/S WILLOW ST",
-   "city": "CHATTANOOGA",
-   "zone": "504",
-   "priority": "PRI 3",
-   "lat": 35.02678,
-   "lon": -85.277377,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -269,63 +295,11 @@
    "notable": false
   },
   {
-   "id": "9891992",
-   "sequence": "2026-12-38170",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-27T12:59:06Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5465 HIGHWAY 58",
-   "cross": "CLAUDE RAMSEY PKWY/JEWELL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 1",
-   "priority": "PRI 3",
-   "lat": 35.107019,
-   "lon": -85.157878,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9891991",
-   "sequence": "2026-12-38169",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-27T12:59:05Z",
-   "created": "2026-12-27T12:59:05Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5465 HIGHWAY 58",
-   "cross": "CLAUDE RAMSEY PKWY/JEWELL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 5",
-   "priority": "PRI 3",
-   "lat": 35.107019,
-   "lon": -85.157878,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9891990",
    "sequence": "2026-12-38168",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-27T13:12:35Z",
+   "status": "Transporting",
+   "status_at": "2026-12-27T13:28:46Z",
    "created": "2026-12-27T12:58:09Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -420,32 +394,6 @@
    "priority": "PRI 9",
    "lat": 35.231523,
    "lon": -85.193542,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9891975",
-   "sequence": "2026-12-38153",
-   "type": "Abandoned Auto",
-   "status": "Enroute",
-   "status_at": "2026-12-27T13:24:39Z",
-   "created": "2026-12-27T12:22:39Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "KARR ST / NEIGHBORHOOD RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 4",
-   "lat": 34.990047,
-   "lon": -85.148368,
    "units": 1,
    "stacked": false,
    "notable": false
