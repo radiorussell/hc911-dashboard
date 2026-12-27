@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-27T00:40:41+00:00",
+ "updated": "2026-12-27T00:45:41+00:00",
  "counts": {
-  "year": 407207,
+  "year": 407216,
   "upstream_day": 0,
-  "day": 954,
+  "day": 958,
   "day_basis": "midnight"
  },
- "raw_rows": 35,
+ "raw_rows": 31,
  "incidents": [
+  {
+   "id": "9891279",
+   "sequence": "2026-12-37647",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-27T00:45:17Z",
+   "created": "2026-12-27T00:45:10Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2090 HAMILTON PLACE BLVD",
+   "cross": "EXIT 4A OFF RAMP NB/EXIT 4A ON RAMP SB",
+   "city": "CHATTANOOGA",
+   "zone": "C7",
+   "priority": "PRI 3",
+   "lat": 35.032761,
+   "lon": -85.16041,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9891273",
    "sequence": "2026-12-37641",
@@ -64,8 +90,8 @@
    "id": "9891271",
    "sequence": "2026-12-37643",
    "type": "Unknown Trouble",
-   "status": "Queued",
-   "status_at": "2026-12-27T00:40:09Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-27T00:38:58Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -143,7 +169,7 @@
    "sequence": "2026-12-37634",
    "type": "Civil Matter",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-27T00:44:46Z",
    "created": "2026-12-27T00:35:32Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -168,8 +194,8 @@
    "id": "9891266",
    "sequence": "2026-12-37635",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T00:41:25Z",
    "created": "2026-12-27T00:35:03Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -186,32 +212,6 @@
    "priority": "PRI 3",
    "lat": 35.046742,
    "lon": -85.154867,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9891260",
-   "sequence": "2026-12-37632",
-   "type": "AFA Commercial",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-27T00:31:31Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4717 WHISPERING HILLS LN",
-   "cross": "No Cross Street/MONTGOMERY RD",
-   "city": "CHATTANOOGA",
-   "zone": "1903",
-   "priority": "PRI 1",
-   "lat": 35.130836,
-   "lon": -85.264442,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -402,8 +402,8 @@
    "id": "9891233",
    "sequence": "2026-12-37613",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-27T00:25:21Z",
+   "status": "Transporting",
+   "status_at": "2026-12-27T00:44:50Z",
    "created": "2026-12-27T00:12:40Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -472,32 +472,6 @@
    "priority": "PRI 3",
    "lat": 35.051842,
    "lon": -85.309135,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9891218",
-   "sequence": "2026-12-37602",
-   "type": "Animal Call",
-   "status": "On Scene",
-   "status_at": "2026-12-27T00:29:34Z",
-   "created": "2026-12-26T23:56:39Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "260 - 338 MONTLAKE RD",
-   "cross": "MONTLAKE CIR/TERRACE FALLS DR",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 13",
-   "priority": "PRI 4",
-   "lat": 35.234807,
-   "lon": -85.232139,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -578,32 +552,6 @@
    "lon": -85.248604,
    "units": 1,
    "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9891179",
-   "sequence": "2026-12-37570",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-26T23:38:40Z",
-   "created": "2026-12-26T23:33:25Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3904 S TERRACE",
-   "cross": "BACON TRL/BELVOIR AVE",
-   "city": "EAST RIDGE",
-   "zone": "",
-   "priority": "PRI 3",
-   "lat": 35.010768,
-   "lon": -85.244987,
-   "units": 1,
-   "stacked": false,
    "notable": false
   },
   {
@@ -711,32 +659,6 @@
    "notable": false
   },
   {
-   "id": "9891119",
-   "sequence": "2026-12-37522",
-   "type": "Shoplifter",
-   "status": "On Scene",
-   "status_at": "2026-12-27T00:23:00Z",
-   "created": "2026-12-26T23:00:07Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "501 SIGNAL MOUNTAIN RD",
-   "cross": "RAIDER LN/MUNDY ST",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 4",
-   "lat": 35.094368,
-   "lon": -85.331318,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9891117",
    "sequence": "2026-12-37521",
    "type": "Disorder Weapon Involve",
@@ -787,32 +709,6 @@
    "units": 1,
    "stacked": true,
    "notable": false
-  },
-  {
-   "id": "9891076",
-   "sequence": "2026-12-37493",
-   "type": "Assault EMS Needed",
-   "status": "On Scene",
-   "status_at": "2026-12-26T22:46:57Z",
-   "created": "2026-12-26T22:37:20Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "100 N HOWELL AVE",
-   "cross": "S HOWELL AVE/CLUB DR",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 1",
-   "lat": 35.013063,
-   "lon": -85.223758,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9891010",
