@@ -1,13 +1,143 @@
 {
- "updated": "2026-12-27T23:25:42+00:00",
+ "updated": "2026-12-27T23:30:42+00:00",
  "counts": {
   "year": 408039,
   "upstream_day": 635,
-  "day": 858,
+  "day": 865,
   "day_basis": "midnight"
  },
- "raw_rows": 33,
+ "raw_rows": 36,
  "incidents": [
+  {
+   "id": "9892822",
+   "sequence": "2026-12-38791",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-27T23:29:13Z",
+   "created": "2026-12-27T23:29:09Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3413 CLIO AVE",
+   "cross": "E 34TH ST/S ORCHARD KNOB AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B7A",
+   "priority": "PRI 3",
+   "lat": 35.005141,
+   "lon": -85.291935,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9892821",
+   "sequence": "2026-12-38792",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T23:29:03Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1900 S ORCHARD KNOB AVE",
+   "cross": "E 19TH ST/E 20TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "B6A",
+   "priority": "PRI 3",
+   "lat": 35.022074,
+   "lon": -85.281992,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9892817",
+   "sequence": "2026-12-38790",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-27T23:28:40Z",
+   "created": "2026-12-27T23:27:56Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "800 BOY SCOUT RD",
+   "cross": "ECHO GLEN DR/SANDSWITCH RD",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 3",
+   "lat": 35.179903,
+   "lon": -85.238604,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9892819",
+   "sequence": "2026-12-38793",
+   "type": "Miscellaneous Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-27T23:29:54Z",
+   "created": "2026-12-27T23:27:47Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2505 MARKET ST",
+   "cross": "W 25TH ST/W 26TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
+   "priority": "PRI 4",
+   "lat": 35.026082,
+   "lon": -85.311793,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9892818",
+   "sequence": "2026-12-38789",
+   "type": "Noise Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-27T23:27:06Z",
+   "created": "2026-12-27T23:26:58Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "709 MANSION CIR",
+   "cross": "N NATCHEZ RD/NOTTING HL",
+   "city": "CHATTANOOGA",
+   "zone": "A4 A",
+   "priority": "PRI 3",
+   "lat": 35.081264,
+   "lon": -85.297088,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9892815",
    "sequence": "2026-12-38786",
@@ -38,7 +168,7 @@
    "id": "9892814",
    "sequence": "2026-12-38785",
    "type": "Theft",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-27T23:24:01Z",
    "created": "2026-12-27T23:24:01Z",
    "jurisdiction": "Chattanooga PD",
@@ -57,7 +187,7 @@
    "lat": 35.015639,
    "lon": -85.293809,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -220,8 +350,8 @@
    "id": "9892799",
    "sequence": "2026-12-38772",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T23:27:51Z",
    "created": "2026-12-27T23:14:17Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -246,8 +376,8 @@
    "id": "9892796",
    "sequence": "2026-12-38771",
    "type": "MVC Unknown Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T23:28:36Z",
    "created": "2026-12-27T23:13:40Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -368,32 +498,6 @@
    "priority": "PRI 4",
    "lat": 35.105913,
    "lon": -85.298216,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9892780",
-   "sequence": "2026-12-38758",
-   "type": "AFA Commercial",
-   "status": "On Scene",
-   "status_at": "2026-12-27T23:05:58Z",
-   "created": "2026-12-27T23:02:33Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "122 W MAIN ST",
-   "cross": "LONG ST/WILLIAMS ST",
-   "city": "CHATTANOOGA",
-   "zone": "201 A",
-   "priority": "PRI 1",
-   "lat": 35.036601,
-   "lon": -85.30918,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -683,32 +787,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9892677",
-   "sequence": "2026-12-38679",
-   "type": "MVC Injuries",
-   "status": "At Hospital",
-   "status_at": "2026-12-27T23:01:28Z",
-   "created": "2026-12-27T21:46:55Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1138 BIRMINGHAM HWY",
-   "cross": "MCGILL CEMETERY RD/MANNING COLE RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 10 CH A",
-   "priority": "PRI 1",
-   "lat": 34.988059,
-   "lon": -85.39049,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9892651",
