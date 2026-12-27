@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-27T23:05:55+00:00",
+ "updated": "2026-12-27T23:10:40+00:00",
  "counts": {
   "year": 408022,
   "upstream_day": 618,
-  "day": 833,
+  "day": 835,
   "day_basis": "midnight"
  },
  "raw_rows": 27,
  "incidents": [
+  {
+   "id": "9892785",
+   "sequence": "2026-12-38763",
+   "type": "Supplemental Reports",
+   "status": "Queued",
+   "status_at": "2026-12-27T23:08:29Z",
+   "created": "2026-12-27T23:08:29Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1414 JENKINS RD",
+   "cross": "E BRAINERD RD/GRAY RD",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 4",
+   "lat": 35.008278,
+   "lon": -85.152338,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9892783",
    "sequence": "2026-12-38760",
@@ -38,8 +64,8 @@
    "id": "9892782",
    "sequence": "2026-12-38761",
    "type": "Civil Matter",
-   "status": "Queued",
-   "status_at": "2026-12-27T23:05:40Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-27T23:04:00Z",
    "jurisdiction": "Red Bank PD",
    "agencies": [
@@ -64,8 +90,8 @@
    "id": "9892780",
    "sequence": "2026-12-38758",
    "type": "AFA Commercial",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T23:05:58Z",
    "created": "2026-12-27T23:02:33Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -113,32 +139,6 @@
    "notable": false
   },
   {
-   "id": "9892767",
-   "sequence": "2026-12-38749",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-27T22:54:45Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "601 JUSTICE WAY",
-   "cross": "STANDIFER GAP RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.050831,
-   "lon": -85.133053,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9892768",
    "sequence": "2026-12-38750",
    "type": "EMS CALL",
@@ -157,6 +157,32 @@
    "cross": "STANDIFER GAP RD/No Cross Street",
    "city": "CHATTANOOGA",
    "zone": "701 B",
+   "priority": "PRI 1",
+   "lat": 35.050831,
+   "lon": -85.133053,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9892767",
+   "sequence": "2026-12-38749",
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2026-12-27T23:06:30Z",
+   "created": "2026-12-27T22:54:45Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "601 JUSTICE WAY",
+   "cross": "STANDIFER GAP RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
    "priority": "PRI 1",
    "lat": 35.050831,
    "lon": -85.133053,
@@ -217,32 +243,6 @@
    "notable": true
   },
   {
-   "id": "9892762",
-   "sequence": "2026-12-38745",
-   "type": "Assault EMS Needed",
-   "status": "Queued",
-   "status_at": "2026-12-27T22:49:46Z",
-   "created": "2026-12-27T22:49:46Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "413 SPRING ST",
-   "cross": "HARPER ST/DAVENPORT ST",
-   "city": "CHATTANOOGA",
-   "zone": "1202 A",
-   "priority": "PRI 1",
-   "lat": 35.067898,
-   "lon": -85.314482,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9892761",
    "sequence": "2026-12-38744",
    "type": "Assault EMS Needed",
@@ -261,6 +261,32 @@
    "cross": "HARPER ST/DAVENPORT ST",
    "city": "CHATTANOOGA",
    "zone": "MEDIC 06 CH A",
+   "priority": "PRI 1",
+   "lat": 35.067898,
+   "lon": -85.314482,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9892762",
+   "sequence": "2026-12-38745",
+   "type": "Assault EMS Needed",
+   "status": "Queued",
+   "status_at": "2026-12-27T22:49:46Z",
+   "created": "2026-12-27T22:49:46Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "413 SPRING ST",
+   "cross": "HARPER ST/DAVENPORT ST",
+   "city": "CHATTANOOGA",
+   "zone": "1202 A",
    "priority": "PRI 1",
    "lat": 35.067898,
    "lon": -85.314482,
@@ -342,32 +368,6 @@
    "priority": "PRI 1",
    "lat": 35.074263,
    "lon": -85.16886,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9892732",
-   "sequence": "2026-12-38722",
-   "type": "Burglary",
-   "status": "On Scene",
-   "status_at": "2026-12-27T22:39:54Z",
-   "created": "2026-12-27T22:23:10Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4402 BYRD AVE",
-   "cross": "No Cross Street/PEACH ST",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 4",
-   "lat": 35.076337,
-   "lon": -85.207905,
    "units": 1,
    "stacked": false,
    "notable": false
