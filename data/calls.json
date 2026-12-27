@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-27T21:45:41+00:00",
+ "updated": "2026-12-27T21:50:40+00:00",
  "counts": {
   "year": 407963,
   "upstream_day": 559,
-  "day": 750,
+  "day": 757,
   "day_basis": "midnight"
  },
- "raw_rows": 39,
+ "raw_rows": 41,
  "incidents": [
   {
-   "id": "9892672",
-   "sequence": "2026-12-38678",
-   "type": "Disorder",
+   "id": "9892684",
+   "sequence": "2026-12-38685",
+   "type": "Domestic Disorder",
    "status": "Queued",
-   "status_at": "2026-12-27T21:43:43Z",
-   "created": "2026-12-27T21:42:55Z",
+   "status_at": "2026-12-27T21:50:20Z",
+   "created": "2026-12-27T21:49:36Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,143 @@
    "agency_types": [
     "Law"
    ],
-   "address": "2020 GUNBARREL RD",
-   "cross": "GOODWIN RD/LANDRESS DR",
+   "address": "1615 W 54TH ST",
+   "cross": "SHAUFF PL/ALABAMA AVE",
    "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 3",
-   "lat": 35.0339,
-   "lon": -85.151935,
+   "zone": "A12",
+   "priority": "PRI 2",
+   "lat": 34.989947,
+   "lon": -85.332337,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9892681",
+   "sequence": "2026-12-38683",
+   "type": "Theft",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T21:47:38Z",
+   "jurisdiction": "Red Bank PD",
+   "agencies": [
+    "Red Bank PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1945 DAYTON BLVD",
+   "cross": "MERRIMAN AVE/E MIDVALE AVE",
+   "city": "RED BANK",
+   "zone": "RED BANK 2",
+   "priority": "PRI 4",
+   "lat": 35.087915,
+   "lon": -85.31378,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9892679",
+   "sequence": "2026-12-38681",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T21:47:05Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6422 DHARMA LOOP",
+   "cross": "SHANTI DR/PREMA DR",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
+   "priority": "PRI 1",
+   "lat": 34.9962,
+   "lon": -85.19016,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9892680",
+   "sequence": "2026-12-38682",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T21:47:05Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "6422 DHARMA LOOP",
+   "cross": "SHANTI DR/PREMA DR",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 2",
+   "priority": "PRI 1",
+   "lat": 34.9962,
+   "lon": -85.19016,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9892677",
+   "sequence": "2026-12-38679",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T21:46:55Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1138 BIRMINGHAM HWY",
+   "cross": "MCGILL CEMETERY RD/MANNING COLE RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 10 CH A",
+   "priority": "PRI 1",
+   "lat": 34.988059,
+   "lon": -85.39049,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9892676",
+   "sequence": "2026-12-38680",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T21:46:50Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "6422 DHARMA LOOP",
+   "cross": "SHANTI DR/PREMA DR",
+   "city": "EAST RIDGE",
+   "zone": "MEDIC 16 ER",
+   "priority": "PRI 1",
+   "lat": 34.9962,
+   "lon": -85.19016,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -194,8 +324,8 @@
    "id": "9892651",
    "sequence": "2026-12-38665",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Queued",
+   "status_at": "2026-12-27T21:32:34Z",
    "created": "2026-12-27T21:32:04Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -238,32 +368,6 @@
    "priority": "PRI 3",
    "lat": 35.0593,
    "lon": -85.229167,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9892648",
-   "sequence": "2026-12-38660",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-27T21:37:46Z",
-   "created": "2026-12-27T21:29:18Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1138 BIRMINGHAM HWY",
-   "cross": "MCGILL CEMETERY RD/MANNING COLE RD",
-   "city": "CHATTANOOGA",
-   "zone": "2002",
-   "priority": "PRI 1",
-   "lat": 34.988059,
-   "lon": -85.39049,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -789,32 +893,6 @@
    "notable": false
   },
   {
-   "id": "9892572",
-   "sequence": "2026-12-38592",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-27T21:12:36Z",
-   "created": "2026-12-27T20:46:53Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1325 GADD RD",
-   "cross": "LYNNHAVEN CIR/SCHOOL DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.142816,
-   "lon": -85.239317,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9892567",
    "sequence": "2026-12-38587",
    "type": "EMS CALL",
@@ -917,32 +995,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9892482",
-   "sequence": "2026-12-38521",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-27T19:49:33Z",
-   "created": "2026-12-27T19:44:33Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "HAMILTON PLACE BLVD / SHALLOWFORD RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 1",
-   "lat": 35.041829,
-   "lon": -85.154033,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9892446",
