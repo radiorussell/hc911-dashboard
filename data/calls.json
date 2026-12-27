@@ -1,35 +1,113 @@
 {
- "updated": "2026-12-27T04:40:42+00:00",
+ "updated": "2026-12-27T04:45:40+00:00",
  "counts": {
-  "year": 407381,
+  "year": 407388,
   "upstream_day": 0,
-  "day": 1215,
+  "day": 1226,
   "day_basis": "midnight"
  },
- "raw_rows": 17,
+ "raw_rows": 19,
  "incidents": [
   {
-   "id": "9891638",
-   "sequence": "2026-12-37904",
-   "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-27T04:32:41Z",
-   "jurisdiction": "Chattanooga PD",
+   "id": "9891648",
+   "sequence": "2026-12-37915",
+   "type": "Fire Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-27T04:45:40Z",
+   "created": "2026-12-27T04:45:25Z",
+   "jurisdiction": "Chattanooga FD",
    "agencies": [
-    "Chattanooga PD"
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "3518 OHLS AVE",
+   "cross": "W 35TH ST/W 37TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "1402",
+   "priority": "PRI 3",
+   "lat": 35.009292,
+   "lon": -85.314989,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9891646",
+   "sequence": "2026-12-37911",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-27T04:44:43Z",
+   "created": "2026-12-27T04:44:43Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "407 HOWARD CIR",
-   "cross": "SUNSET AVE/HOWARD AVE",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
+   "address": "2133 S SHORE ACRES RD",
+   "cross": "SUSAN LN/DONNA LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 6",
    "priority": "PRI 3",
-   "lat": 35.025494,
-   "lon": -85.233389,
+   "lat": 35.301666,
+   "lon": -85.080834,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891647",
+   "sequence": "2026-12-37912",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-27T04:44:43Z",
+   "created": "2026-12-27T04:44:43Z",
+   "jurisdiction": "Sale Creek VFD",
+   "agencies": [
+    "Sale Creek VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2133 S SHORE ACRES RD",
+   "cross": "SUSAN LN/DONNA LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "SALE CREEK FD",
+   "priority": "PRI 2",
+   "lat": 35.301666,
+   "lon": -85.080834,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891644",
+   "sequence": "2026-12-37910",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T04:44:05Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2133 S SHORE ACRES RD",
+   "cross": "SUSAN LN/DONNA LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 02 HC A",
+   "priority": "PRI 1",
+   "lat": 35.301666,
+   "lon": -85.080834,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +116,8 @@
    "id": "9891629",
    "sequence": "2026-12-37899",
    "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T04:45:18Z",
    "created": "2026-12-27T04:29:24Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -64,8 +142,8 @@
    "id": "9891625",
    "sequence": "2026-12-37896",
    "type": "Assault EMS Needed",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T04:41:41Z",
    "created": "2026-12-27T04:26:59Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -163,32 +241,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9891604",
-   "sequence": "2026-12-37880",
-   "type": "Apartment Fire",
-   "status": "On Scene",
-   "status_at": "2026-12-27T04:18:53Z",
-   "created": "2026-12-27T04:14:51Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1421 CLOVERDALE CIR",
-   "cross": "CLEARPOINT DR/CLOVERDALE DR",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 1",
-   "lat": 35.130195,
-   "lon": -85.246802,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9891596",
