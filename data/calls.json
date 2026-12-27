@@ -1,20 +1,72 @@
 {
- "updated": "2026-12-27T10:10:56+00:00",
+ "updated": "2026-12-27T10:15:44+00:00",
  "counts": {
   "year": 407523,
   "upstream_day": 120,
-  "day": 169,
+  "day": 172,
   "day_basis": "midnight"
  },
- "raw_rows": 11,
+ "raw_rows": 10,
  "incidents": [
   {
-   "id": "9891888",
-   "sequence": "2026-12-38097",
-   "type": "Vehicle Fire",
+   "id": "9891892",
+   "sequence": "2026-12-38100",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-27T10:10:54Z",
-   "created": "2026-12-27T10:10:54Z",
+   "status_at": "2026-12-27T10:14:43Z",
+   "created": "2026-12-27T10:14:43Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "727 E 11TH ST",
+   "cross": "BALDWIN ST/PEEPLES ST",
+   "city": "CHATTANOOGA",
+   "zone": "203",
+   "priority": "PRI 2",
+   "lat": 35.040471,
+   "lon": -85.299887,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891891",
+   "sequence": "2026-12-38099",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T10:13:49Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "727 E 11TH ST",
+   "cross": "BALDWIN ST/PEEPLES ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.040471,
+   "lon": -85.299887,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891887",
+   "sequence": "2026-12-38095",
+   "type": "Vehicle Fire",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T10:10:47Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -35,63 +87,11 @@
    "notable": true
   },
   {
-   "id": "9891887",
-   "sequence": "2026-12-38095",
-   "type": "School Fire",
-   "status": "Queued",
-   "status_at": "2026-12-27T10:10:47Z",
-   "created": "2026-12-27T10:10:47Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1360 N CONCORD RD",
-   "cross": "PANAVISTA LN/KING ARTHUR RD",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 1",
-   "lat": 35.016781,
-   "lon": -85.172152,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9891886",
-   "sequence": "2026-12-38096",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-27T10:10:51Z",
-   "created": "2026-12-27T10:10:40Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1920 GUNBARREL RD",
-   "cross": "JARNIGAN RD/GOODWIN RD",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 3",
-   "lat": 35.026869,
-   "lon": -85.1516,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9891885",
    "sequence": "2026-12-38094",
    "type": "Vehicle Fire",
-   "status": "Queued",
-   "status_at": "2026-12-27T10:10:47Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-27T10:10:34Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -134,32 +134,6 @@
    "priority": "PRI 3",
    "lat": 35.00118,
    "lon": -85.134389,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9891871",
-   "sequence": "2026-12-38081",
-   "type": "Unknown Trouble",
-   "status": "On Scene",
-   "status_at": "2026-12-27T09:32:59Z",
-   "created": "2026-12-27T09:27:13Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "404 ORIOLE DR",
-   "cross": "MISSION VIEW AVE/N TERRACE",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 1",
-   "lat": 35.013408,
-   "lon": -85.246849,
    "units": 1,
    "stacked": false,
    "notable": false
