@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-27T07:00:40+00:00",
+ "updated": "2026-12-27T07:05:41+00:00",
  "counts": {
   "year": null,
   "upstream_day": null,
-  "day": 86,
+  "day": 91,
   "day_basis": "midnight"
  },
  "raw_rows": 10,
  "incidents": [
+  {
+   "id": "9891772",
+   "sequence": "2026-12-38019",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-27T07:05:16Z",
+   "created": "2026-12-27T07:05:16Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "843 RIVER GORGE DR",
+   "cross": "WILDROSE LN/KESTREL LN",
+   "city": "CHATTANOOGA",
+   "zone": "302",
+   "priority": "PRI 1",
+   "lat": 35.010558,
+   "lon": -85.399107,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891771",
+   "sequence": "2026-12-38018",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-27T07:05:16Z",
+   "created": "2026-12-27T07:05:16Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "843 RIVER GORGE DR",
+   "cross": "WILDROSE LN/KESTREL LN",
+   "city": "CHATTANOOGA",
+   "zone": "A13 A",
+   "priority": "PRI 3",
+   "lat": 35.010558,
+   "lon": -85.399107,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891767",
+   "sequence": "2026-12-38017",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T07:04:46Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "843 RIVER GORGE DR",
+   "cross": "WILDROSE LN/KESTREL LN",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 10 CH A",
+   "priority": "PRI 1",
+   "lat": 35.010558,
+   "lon": -85.399107,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9891764",
    "sequence": "2026-12-38012",
@@ -64,8 +142,8 @@
    "id": "9891763",
    "sequence": "2026-12-38014",
    "type": "Disorder",
-   "status": "Queued",
-   "status_at": "2026-12-27T06:59:00Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-27T06:58:45Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -113,32 +191,6 @@
    "notable": false
   },
   {
-   "id": "9891761",
-   "sequence": "2026-12-38009",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-27T06:57:07Z",
-   "created": "2026-12-27T06:57:00Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1104 MCCALLIE AVE",
-   "cross": "NATIONAL AVE/SPRUCE ST",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 3",
-   "lat": 35.039504,
-   "lon": -85.284973,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9891760",
    "sequence": "2026-12-38010",
    "type": "Police Assist Citizen",
@@ -165,37 +217,11 @@
    "notable": false
   },
   {
-   "id": "9891755",
-   "sequence": "2026-12-38004",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-27T06:51:23Z",
-   "created": "2026-12-27T06:45:22Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "975 E 3RD ST",
-   "cross": "HAMPTON ST/WIEHL ST",
-   "city": "CHATTANOOGA",
-   "zone": "A8",
-   "priority": "PRI 3",
-   "lat": 35.048719,
-   "lon": -85.290431,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9891746",
    "sequence": "2026-12-37996",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-27T06:46:52Z",
+   "status": "Transporting",
+   "status_at": "2026-12-27T07:03:36Z",
    "created": "2026-12-27T06:34:12Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -212,32 +238,6 @@
    "priority": "PRI 1",
    "lat": 35.0647,
    "lon": -85.09509,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9891661",
-   "sequence": "2026-12-37924",
-   "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-27T07:00:16Z",
-   "created": "2026-12-27T04:54:28Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4204 BROOKLET TRL",
-   "cross": "No Cross Street/NEWPORT DR",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
-   "lat": 35.001583,
-   "lon": -85.242357,
    "units": 1,
    "stacked": false,
    "notable": false
