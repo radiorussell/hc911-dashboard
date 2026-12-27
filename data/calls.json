@@ -1,17 +1,69 @@
 {
- "updated": "2026-12-27T23:45:41+00:00",
+ "updated": "2026-12-27T23:50:40+00:00",
  "counts": {
   "year": 408066,
   "upstream_day": 662,
-  "day": 892,
+  "day": 896,
   "day_basis": "midnight"
  },
- "raw_rows": 43,
+ "raw_rows": 40,
  "incidents": [
+  {
+   "id": "9892862",
+   "sequence": "2026-12-38823",
+   "type": "Fraud",
+   "status": "Queued",
+   "status_at": "2026-12-27T23:49:25Z",
+   "created": "2026-12-27T23:49:14Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4902 MARYLAND DR",
+   "cross": "S MOORE RD/S LOVELL AVE",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 4",
+   "lat": 34.99962,
+   "lon": -85.234924,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9892859",
+   "sequence": "2026-12-38824",
+   "type": "Auto Broken Down Road",
+   "status": "Queued",
+   "status_at": "2026-12-27T23:50:11Z",
+   "created": "2026-12-27T23:45:25Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6600 - 6618 RINGGOLD RD",
+   "cross": "SLATER RD/EXIT 1 ON RAMP SB",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
+   "priority": "PRI 2",
+   "lat": 34.989734,
+   "lon": -85.205491,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9892858",
    "sequence": "2026-12-38820",
-   "type": "Interpreter Call",
+   "type": "MVC No Injuries",
    "status": "Queued",
    "status_at": "2026-12-27T23:44:42Z",
    "created": "2026-12-27T23:44:15Z",
@@ -27,35 +79,9 @@
    "cross": "E 37TH ST/E 38TH ST",
    "city": "CHATTANOOGA",
    "zone": "B9",
-   "priority": "PRI 9",
+   "priority": "PRI 3",
    "lat": 35.001153,
    "lon": -85.291675,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9892857",
-   "sequence": "2026-12-38818",
-   "type": "MVC Unknown Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-27T23:44:18Z",
-   "created": "2026-12-27T23:44:13Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1005 RIVERFRONT PKWY",
-   "cross": "W MARTIN LUTHER KING BLVD/GROVE ST",
-   "city": "CHATTANOOGA",
-   "zone": "A6",
-   "priority": "PRI 1",
-   "lat": 35.0482,
-   "lon": -85.322071,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +90,8 @@
    "id": "9892856",
    "sequence": "2026-12-38819",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-27T23:44:37Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-27T23:43:58Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -142,8 +168,8 @@
    "id": "9892847",
    "sequence": "2026-12-38815",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T23:50:21Z",
    "created": "2026-12-27T23:41:11Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -220,8 +246,8 @@
    "id": "9892841",
    "sequence": "2026-12-38810",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T23:47:27Z",
    "created": "2026-12-27T23:36:10Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -243,37 +269,11 @@
    "notable": false
   },
   {
-   "id": "9892839",
-   "sequence": "2026-12-38811",
-   "type": "Theft",
-   "status": "On Scene",
-   "status_at": "2026-12-27T23:43:07Z",
-   "created": "2026-12-27T23:35:56Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "728 MARKET ST",
-   "cross": "W 7TH ST/E 8TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 4",
-   "lat": 35.047972,
-   "lon": -85.309051,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9892840",
    "sequence": "2026-12-38806",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T23:45:52Z",
    "created": "2026-12-27T23:35:43Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -293,58 +293,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9892838",
-   "sequence": "2026-12-38805",
-   "type": "MVC Entrapment",
-   "status": "On Scene",
-   "status_at": "2026-12-27T23:39:19Z",
-   "created": "2026-12-27T23:35:11Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "HIGHWAY 153 / BOY SCOUT RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "2202",
-   "priority": "PRI 1",
-   "lat": 35.18257,
-   "lon": -85.246692,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9892837",
-   "sequence": "2026-12-38804",
-   "type": "MVC Entrapment",
-   "status": "On Scene",
-   "status_at": "2026-12-27T23:43:14Z",
-   "created": "2026-12-27T23:35:11Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "HIGHWAY 153 / BOY SCOUT RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.18257,
-   "lon": -85.246692,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9892833",
@@ -1073,32 +1021,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9892586",
-   "sequence": "2026-12-38605",
-   "type": "Harassment",
-   "status": "On Scene",
-   "status_at": "2026-12-27T22:33:14Z",
-   "created": "2026-12-27T20:57:09Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7504 OLD LEE HWY",
-   "cross": "EXIT 7B ON RAMP NB/STONEHENGE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 4",
-   "lat": 35.062227,
-   "lon": -85.125807,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9883468",
