@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-27T00:50:42+00:00",
+ "updated": "2026-12-27T00:55:42+00:00",
  "counts": {
-  "year": 407216,
+  "year": 407224,
   "upstream_day": 0,
-  "day": 965,
+  "day": 974,
   "day_basis": "midnight"
  },
- "raw_rows": 29,
+ "raw_rows": 26,
  "incidents": [
   {
-   "id": "9891291",
-   "sequence": "2026-12-37654",
-   "type": "MVC No Injuries",
+   "id": "9891300",
+   "sequence": "2026-12-37663",
+   "type": "MVC Unknown Injuries",
    "status": "Queued",
-   "status_at": "2026-12-27T00:49:42Z",
-   "created": "2026-12-27T00:49:38Z",
+   "status_at": "2026-12-27T00:55:18Z",
+   "created": "2026-12-27T00:55:10Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
     "Soddy Daisy PD"
@@ -27,9 +27,35 @@
    "cross": "DURHAM ST/DEPOT ST",
    "city": "SODDY DAISY",
    "zone": "SODDY DAISY 12",
-   "priority": "PRI 3",
+   "priority": "PRI 1",
    "lat": 35.287994,
    "lon": -85.155549,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891297",
+   "sequence": "2026-12-37658",
+   "type": "City Shop",
+   "status": "Enroute",
+   "status_at": "2026-12-27T00:51:29Z",
+   "created": "2026-12-27T00:51:29Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4121 SHALLOWFORD RD",
+   "cross": "N MOORE RD/CAINE LN",
+   "city": "CHATTANOOGA",
+   "zone": "C1",
+   "priority": "PRI 4",
+   "lat": 35.043662,
+   "lon": -85.219746,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +64,8 @@
    "id": "9891290",
    "sequence": "2026-12-37653",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T00:54:21Z",
    "created": "2026-12-27T00:48:49Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -90,8 +116,8 @@
    "id": "9891284",
    "sequence": "2026-12-37650",
    "type": "Backup Other Agency",
-   "status": "Queued",
-   "status_at": "2026-12-27T00:47:55Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-27T00:46:22Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -194,8 +220,8 @@
    "id": "9891270",
    "sequence": "2026-12-37640",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T00:52:57Z",
    "created": "2026-12-27T00:38:58Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -238,32 +264,6 @@
    "priority": "PRI 4",
    "lat": 35.038892,
    "lon": -85.262468,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9891267",
-   "sequence": "2026-12-37634",
-   "type": "Civil Matter",
-   "status": "Enroute",
-   "status_at": "2026-12-27T00:44:46Z",
-   "created": "2026-12-27T00:35:32Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "642 MAPLE STREET CT",
-   "cross": "POPLAR ST/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "A6",
-   "priority": "PRI 4",
-   "lat": 35.041651,
-   "lon": -85.317671,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -373,32 +373,6 @@
    "notable": false
   },
   {
-   "id": "9891231",
-   "sequence": "2026-12-37612",
-   "type": "Domestic Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-27T00:15:21Z",
-   "created": "2026-12-27T00:11:25Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7333 MOSES RD",
-   "cross": "COFFELT RD/HARPER RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 3 B",
-   "priority": "PRI 2",
-   "lat": 35.186966,
-   "lon": -85.224574,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9891220",
    "sequence": "2026-12-37601",
    "type": "Disorder",
@@ -451,37 +425,11 @@
    "notable": true
   },
   {
-   "id": "9891202",
-   "sequence": "2026-12-37589",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-26T23:59:14Z",
-   "created": "2026-12-26T23:48:45Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "N SEMINOLE DR / BRAINERD RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 1",
-   "lat": 35.027648,
-   "lon": -85.254876,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9891199",
    "sequence": "2026-12-37584",
    "type": "Well Being Check",
-   "status": "Stacked",
-   "status_at": "2026-12-26T23:46:14Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-26T23:46:08Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -499,7 +447,7 @@
    "lat": 35.022834,
    "lon": -85.248604,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -656,32 +604,6 @@
    "lon": -85.248037,
    "units": 1,
    "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9891010",
-   "sequence": "2026-12-37453",
-   "type": "Animal Call",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-26T21:37:50Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1860 GREENWOOD RD",
-   "cross": "GENEAL LN/EMMA KATE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 4",
-   "lat": 35.056903,
-   "lon": -85.241574,
-   "units": 1,
-   "stacked": false,
    "notable": false
   },
   {
