@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-27T01:15:40+00:00",
+ "updated": "2026-12-27T01:20:45+00:00",
  "counts": {
   "year": 407241,
   "upstream_day": 0,
-  "day": 996,
+  "day": 999,
   "day_basis": "midnight"
  },
- "raw_rows": 27,
+ "raw_rows": 23,
  "incidents": [
+  {
+   "id": "9891338",
+   "sequence": "2026-12-37688",
+   "type": "Auto Broken Down Road",
+   "status": "Queued",
+   "status_at": "2026-12-27T01:18:11Z",
+   "created": "2026-12-27T01:17:38Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "N TERRACE / S MOORE RD",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "C3 A",
+   "priority": "PRI 2",
+   "lat": 35.00717,
+   "lon": -85.231358,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9891329",
    "sequence": "2026-12-37685",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-27T01:15:15Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-27T01:14:43Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -35,12 +61,12 @@
    "notable": false
   },
   {
-   "id": "9891327",
-   "sequence": "2026-12-37683",
-   "type": "Noise Complaint",
+   "id": "9891331",
+   "sequence": "2026-12-37686",
+   "type": "Police Assist Citizen",
    "status": "Queued",
-   "status_at": "2026-12-27T01:13:53Z",
-   "created": "2026-12-27T01:13:53Z",
+   "status_at": "2026-12-27T01:16:45Z",
+   "created": "2026-12-27T01:14:39Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -49,13 +75,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1098 N HAWTHORNE ST",
-   "cross": "PORTLAND ST/WILSON ST",
+   "address": "4915 BONNY OAKS DR",
+   "cross": "JERSEY PIKE/FOUNDERS WAY",
    "city": "CHATTANOOGA",
-   "zone": "B3",
+   "zone": "C5",
    "priority": "PRI 3",
-   "lat": 35.050967,
-   "lon": -85.267415,
+   "lat": 35.074032,
+   "lon": -85.189345,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +116,8 @@
    "id": "9891320",
    "sequence": "2026-12-37678",
    "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T01:18:37Z",
    "created": "2026-12-27T01:08:49Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -160,58 +186,6 @@
    "priority": "PRI 1",
    "lat": 35.108153,
    "lon": -85.317953,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9891316",
-   "sequence": "2026-12-37675",
-   "type": "Well Being Check",
-   "status": "On Scene",
-   "status_at": "2026-12-27T01:12:15Z",
-   "created": "2026-12-27T01:06:18Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1056 DODSON AVE",
-   "cross": "PORTLAND ST/COOLEY ST",
-   "city": "CHATTANOOGA",
-   "zone": "B3",
-   "priority": "PRI 3",
-   "lat": 35.048779,
-   "lon": -85.262715,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9891311",
-   "sequence": "2026-12-37672",
-   "type": "Auto Broken Down Road",
-   "status": "Queued",
-   "status_at": "2026-12-27T01:05:42Z",
-   "created": "2026-12-27T01:05:35Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "N TERRACE / S MOORE RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 2",
-   "lat": 35.00717,
-   "lon": -85.231358,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -376,8 +350,8 @@
    "id": "9891270",
    "sequence": "2026-12-37640",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-27T01:00:43Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-27T01:16:56Z",
    "created": "2026-12-27T00:38:58Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -420,32 +394,6 @@
    "priority": "PRI 1",
    "lat": 35.01856,
    "lon": -85.28253,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9891240",
-   "sequence": "2026-12-37618",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-27T00:48:26Z",
-   "created": "2026-12-27T00:16:54Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7620 SHALLOWFORD RD",
-   "cross": "ASHFORD DR/BASKETTE WAY",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.03625,
-   "lon": -85.140302,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -524,58 +472,6 @@
    "priority": "PRI 3",
    "lat": 35.022834,
    "lon": -85.248604,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9891141",
-   "sequence": "2026-12-37536",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-26T23:12:16Z",
-   "created": "2026-12-26T23:09:56Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2505 MARKET ST",
-   "cross": "W 25TH ST/W 26TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 1",
-   "lat": 35.02598,
-   "lon": -85.311894,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9891124",
-   "sequence": "2026-12-37526",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-27T00:04:24Z",
-   "created": "2026-12-26T23:04:33Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "9210 APISON PIKE",
-   "cross": "LITTLE DEBBIE PKWY/SWINYAR DR",
-   "city": "COLLEGEDALE",
-   "zone": "MEDIC 05 CO B",
-   "priority": "PRI 1",
-   "lat": 35.062053,
-   "lon": -85.073704,
    "units": 1,
    "stacked": false,
    "notable": false
