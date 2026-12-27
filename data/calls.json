@@ -1,38 +1,90 @@
 {
- "updated": "2026-12-27T13:10:42+00:00",
+ "updated": "2026-12-27T13:15:41+00:00",
  "counts": {
-  "year": 407572,
-  "upstream_day": 169,
-  "day": 248,
+  "year": 407581,
+  "upstream_day": 178,
+  "day": 254,
   "day_basis": "midnight"
  },
- "raw_rows": 14,
+ "raw_rows": 16,
  "incidents": [
   {
-   "id": "9891997",
-   "sequence": "2026-12-38175",
-   "type": "Street Status",
+   "id": "9892004",
+   "sequence": "2026-12-38182",
+   "type": "Unknown 911",
    "status": "Queued",
-   "status_at": "2026-12-27T13:00:05Z",
-   "created": "2026-12-27T13:00:05Z",
-   "jurisdiction": "Soddy Daisy FD",
+   "status_at": "2026-12-27T13:15:30Z",
+   "created": "2026-12-27T13:15:06Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Soddy Daisy FD"
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1 E 11TH ST",
+   "cross": "GEORGIA AVE/COLUMBIA ST",
+   "city": "CHATTANOOGA",
+   "zone": "A9",
+   "priority": "PRI 3",
+   "lat": 35.043857,
+   "lon": -85.308883,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9892003",
+   "sequence": "2026-12-38181",
+   "type": "Assault Delayed",
+   "status": "Queued",
+   "status_at": "2026-12-27T13:14:42Z",
+   "created": "2026-12-27T13:13:59Z",
+   "jurisdiction": "Red Bank PD",
+   "agencies": [
+    "Red Bank PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2711 BERKLEY DR",
+   "cross": "LAUREL DR/LANCASTER CIR",
+   "city": "RED BANK",
+   "zone": "RED BANK 2",
+   "priority": "PRI 4",
+   "lat": 35.10535,
+   "lon": -85.30318,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9892001",
+   "sequence": "2026-12-38179",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T13:12:04Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
    ],
    "agency_type": "Fire",
    "agency_types": [
     "Fire"
    ],
-   "address": "HOTWATER RD / RAILROAD ST",
-   "cross": "",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY FD 2",
-   "priority": "PRI 9",
-   "lat": 35.291811,
-   "lon": -85.166669,
+   "address": "2008 E 13TH ST",
+   "cross": "S BEECH ST/S WILLOW ST",
+   "city": "CHATTANOOGA",
+   "zone": "504",
+   "priority": "PRI 3",
+   "lat": 35.02678,
+   "lon": -85.277377,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9891998",
@@ -220,8 +272,8 @@
    "id": "9891990",
    "sequence": "2026-12-38168",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T13:12:35Z",
    "created": "2026-12-27T12:58:09Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
