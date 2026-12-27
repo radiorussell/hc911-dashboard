@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-27T16:30:43+00:00",
+ "updated": "2026-12-27T16:35:50+00:00",
  "counts": {
-  "year": 407687,
-  "upstream_day": 284,
-  "day": 406,
+  "year": 407694,
+  "upstream_day": 291,
+  "day": 409,
   "day_basis": "midnight"
  },
- "raw_rows": 25,
+ "raw_rows": 26,
  "incidents": [
   {
-   "id": "9892236",
-   "sequence": "2026-12-38333",
-   "type": "EMS CALL",
+   "id": "9892242",
+   "sequence": "2026-12-38337",
+   "type": "Odor Investigate",
    "status": "Queued",
-   "status_at": "2026-12-27T16:28:00Z",
-   "created": "2026-12-27T16:28:00Z",
+   "status_at": "2026-12-27T16:34:49Z",
+   "created": "2026-12-27T16:34:49Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
     "Hamilton Co SO"
@@ -23,13 +23,65 @@
    "agency_types": [
     "Law"
    ],
-   "address": "5436 HIGHWAY 60",
-   "cross": "HAMILTON LN/BUNKER HILL RD",
+   "address": "3831 OOLTEWAH RINGGOLD RD",
+   "cross": "MEMORY LN/ANDROS DR",
    "city": "HAMILTON COUNTY",
-   "zone": "EAST 7",
+   "zone": "EAST 2 A",
    "priority": "PRI 3",
-   "lat": 35.363367,
-   "lon": -84.992146,
+   "lat": 35.042052,
+   "lon": -85.076028,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9892241",
+   "sequence": "2026-12-38336",
+   "type": "Odor Investigation",
+   "status": "Queued",
+   "status_at": "2026-12-27T16:34:49Z",
+   "created": "2026-12-27T16:34:44Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "3831 OOLTEWAH RINGGOLD RD",
+   "cross": "MEMORY LN/ANDROS DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 5 F",
+   "priority": "PRI 2",
+   "lat": 35.042052,
+   "lon": -85.076028,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9892240",
+   "sequence": "2026-12-38335",
+   "type": "Supplemental Reports",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T16:31:26Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "9835 DAYTON PIKE",
+   "cross": "HOOD CIR/WESTBROOK AVE",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 11",
+   "priority": "PRI 4",
+   "lat": 35.246844,
+   "lon": -85.187857,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -53,6 +105,32 @@
    "cross": "HAMILTON LN/BUNKER HILL RD",
    "city": "HAMILTON COUNTY",
    "zone": "HIGHWAY 58 FD 3",
+   "priority": "PRI 3",
+   "lat": 35.363367,
+   "lon": -84.992146,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9892236",
+   "sequence": "2026-12-38333",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-27T16:28:00Z",
+   "created": "2026-12-27T16:28:00Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5436 HIGHWAY 60",
+   "cross": "HAMILTON LN/BUNKER HILL RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 7",
    "priority": "PRI 3",
    "lat": 35.363367,
    "lon": -84.992146,
@@ -139,58 +217,6 @@
    "notable": false
   },
   {
-   "id": "9892228",
-   "sequence": "2026-12-38329",
-   "type": "Wires Down",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-27T16:21:29Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2305 GLASS ST",
-   "cross": "TAYLOR ST/LATTA ST",
-   "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 2",
-   "lat": 35.064526,
-   "lon": -85.252541,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9892227",
-   "sequence": "2026-12-38328",
-   "type": "Wires Down",
-   "status": "On Scene",
-   "status_at": "2026-12-27T16:25:25Z",
-   "created": "2026-12-27T16:21:04Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2305 GLASS ST",
-   "cross": "TAYLOR ST/LATTA ST",
-   "city": "CHATTANOOGA",
-   "zone": "404",
-   "priority": "PRI 2",
-   "lat": 35.064526,
-   "lon": -85.252541,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9892225",
    "sequence": "2026-12-38326",
    "type": "EMS CALL",
@@ -220,8 +246,8 @@
    "id": "9892222",
    "sequence": "2026-12-38325",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T16:31:38Z",
    "created": "2026-12-27T16:18:51Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
