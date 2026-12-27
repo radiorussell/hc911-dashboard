@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-27T06:30:39+00:00",
+ "updated": "2026-12-27T06:35:50+00:00",
  "counts": {
-  "year": 407448,
-  "upstream_day": 45,
-  "day": 65,
+  "year": 407451,
+  "upstream_day": 48,
+  "day": 71,
   "day_basis": "midnight"
  },
- "raw_rows": 9,
+ "raw_rows": 10,
  "incidents": [
   {
-   "id": "9891742",
-   "sequence": "2026-12-37993",
-   "type": "Private Property Tow",
+   "id": "9891748",
+   "sequence": "2026-12-37999",
+   "type": "Well Being Check",
    "status": "Queued",
-   "status_at": "2026-12-27T06:28:03Z",
-   "created": "2026-12-27T06:28:03Z",
+   "status_at": "2026-12-27T06:35:45Z",
+   "created": "2026-12-27T06:35:05Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,91 @@
    "agency_types": [
     "Law"
    ],
-   "address": "2414 TAYLOR ST",
-   "cross": "GLASS ST/DAISY ST",
+   "address": "18460 INTERSTATE 24 EB",
+   "cross": "EXIT 184 ON RAMP EB/EXIT 185B OFF RAMP EB",
    "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 9",
-   "lat": 35.065177,
-   "lon": -85.252134,
+   "zone": "C4",
+   "priority": "PRI 3",
+   "lat": 35.005349,
+   "lon": -85.228571,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891749",
+   "sequence": "2026-12-37997",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-27T06:35:04Z",
+   "created": "2026-12-27T06:35:04Z",
+   "jurisdiction": "Collegedale PD",
+   "agencies": [
+    "Collegedale PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5119 CITY STATION DR",
+   "cross": "SUMMIT PEAK WAY/No Cross Street",
+   "city": "COLLEGEDALE",
+   "zone": "COLLEGEDALE WEST",
+   "priority": "PRI 3",
+   "lat": 35.0647,
+   "lon": -85.09509,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891750",
+   "sequence": "2026-12-37998",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-27T06:35:04Z",
+   "created": "2026-12-27T06:35:04Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5119 CITY STATION DR",
+   "cross": "SUMMIT PEAK WAY/No Cross Street",
+   "city": "COLLEGEDALE",
+   "zone": "TRI-COMM FD 1-4 CO B",
+   "priority": "PRI 1",
+   "lat": 35.0647,
+   "lon": -85.09509,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891746",
+   "sequence": "2026-12-37996",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T06:34:12Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5119 CITY STATION DR",
+   "cross": "SUMMIT PEAK WAY/No Cross Street",
+   "city": "COLLEGEDALE",
+   "zone": "MEDIC 05 CO B",
+   "priority": "PRI 1",
+   "lat": 35.0647,
+   "lon": -85.09509,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +116,8 @@
    "id": "9891735",
    "sequence": "2026-12-37988",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-27T06:22:16Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-27T06:19:30Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -75,13 +153,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "3619 SHIRL JO LN",
+   "address": "3621 SHIRL JO LN",
    "cross": "No Cross Street/JOHN ROSS RD",
    "city": "EAST RIDGE",
    "zone": "ERPD WEST",
    "priority": "PRI 3",
-   "lat": 34.9917,
-   "lon": -85.266771,
+   "lat": 34.991678,
+   "lon": -85.266707,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -108,32 +186,6 @@
    "priority": "PRI 3",
    "lat": 34.996465,
    "lon": -85.3179,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9891676",
-   "sequence": "2026-12-37941",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-27T06:02:35Z",
-   "created": "2026-12-27T05:05:06Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7444 BENDIRE LOOP",
-   "cross": "EVAN WAY/EVAN WAY",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 12 HC C",
-   "priority": "PRI 1",
-   "lat": 35.177611,
-   "lon": -85.174036,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -188,32 +240,6 @@
    "lon": -85.080834,
    "units": 1,
    "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9891548",
-   "sequence": "2026-12-37846",
-   "type": "Miscellaneous Complaint",
-   "status": "Stacked",
-   "status_at": "2026-12-27T03:51:36Z",
-   "created": "2026-12-27T03:50:42Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "719 CHERRY ST",
-   "cross": "E 7TH ST/E 8TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 4",
-   "lat": 35.047731,
-   "lon": -85.308527,
-   "units": 1,
-   "stacked": true,
    "notable": false
   },
   {
