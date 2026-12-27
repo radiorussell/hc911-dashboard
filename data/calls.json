@@ -1,20 +1,124 @@
 {
- "updated": "2026-12-27T01:40:40+00:00",
+ "updated": "2026-12-27T01:45:41+00:00",
  "counts": {
-  "year": 407255,
+  "year": 407259,
   "upstream_day": 0,
-  "day": 1012,
+  "day": 1019,
   "day_basis": "midnight"
  },
- "raw_rows": 17,
+ "raw_rows": 21,
  "incidents": [
   {
-   "id": "9891356",
-   "sequence": "2026-12-37701",
-   "type": "Disorder",
+   "id": "9891372",
+   "sequence": "2026-12-37707",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T01:44:57Z",
+   "jurisdiction": "Highway 58 VFD",
+   "agencies": [
+    "Highway 58 VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "6111 RAMSEY FORGEY RD",
+   "cross": "HARRISON BAY RD/JERRY LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 2",
+   "priority": "PRI 2",
+   "lat": 35.178784,
+   "lon": -85.110393,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891373",
+   "sequence": "2026-12-37708",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-27T01:36:09Z",
-   "created": "2026-12-27T01:33:45Z",
+   "status_at": "2026-12-27T01:44:57Z",
+   "created": "2026-12-27T01:44:57Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6111 RAMSEY FORGEY RD",
+   "cross": "HARRISON BAY RD/JERRY LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 5",
+   "priority": "PRI 3",
+   "lat": 35.178784,
+   "lon": -85.110393,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891370",
+   "sequence": "2026-12-37706",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T01:44:24Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "6111 RAMSEY FORGEY RD",
+   "cross": "HARRISON BAY RD/JERRY LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 01 HC",
+   "priority": "PRI 1",
+   "lat": 35.178784,
+   "lon": -85.110393,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891369",
+   "sequence": "2026-12-37704",
+   "type": "Unknown Trouble",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T01:44:19Z",
+   "jurisdiction": "Signal Mountain PD",
+   "agencies": [
+    "Signal Mountain PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1200 - 1205 TAFT HWY",
+   "cross": "CAUTHEN WAY/HAMPTON RD",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN 2 A",
+   "priority": "PRI 1",
+   "lat": 35.138322,
+   "lon": -85.330385,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891363",
+   "sequence": "2026-12-37703",
+   "type": "Well Being Check",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T01:40:17Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +127,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1100 INTERSTATE 75 SB",
-   "cross": "EXIT 9 OFF RAMP SB/EXIT 11 E ON RAMP SB",
+   "address": "2332 SHALLOWFORD VILLAGE DR",
+   "cross": "AMIN DR/MCCUTCHEON RD",
    "city": "CHATTANOOGA",
    "zone": "C9",
    "priority": "PRI 3",
-   "lat": 35.082948,
-   "lon": -85.078142,
+   "lat": 35.043989,
+   "lon": -85.156512,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +142,8 @@
    "id": "9891346",
    "sequence": "2026-12-37694",
    "type": "Auto Broken Down",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T01:44:28Z",
    "created": "2026-12-27T01:26:20Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -220,8 +324,8 @@
    "id": "9891309",
    "sequence": "2026-12-37667",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-27T01:32:11Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-27T01:43:41Z",
    "created": "2026-12-27T01:04:10Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
