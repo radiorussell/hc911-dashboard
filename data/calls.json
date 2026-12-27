@@ -1,19 +1,175 @@
 {
- "updated": "2026-12-27T04:05:54+00:00",
+ "updated": "2026-12-27T04:10:43+00:00",
  "counts": {
   "year": 407354,
   "upstream_day": 0,
-  "day": 1169,
+  "day": 1185,
   "day_basis": "midnight"
  },
- "raw_rows": 13,
+ "raw_rows": 17,
  "incidents": [
+  {
+   "id": "9891597",
+   "sequence": "2026-12-37874",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-27T04:10:16Z",
+   "created": "2026-12-27T04:10:16Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4901 EASTWOOD DR",
+   "cross": "FAIRWOOD LN/JERSEY PIKE",
+   "city": "CHATTANOOGA",
+   "zone": "602",
+   "priority": "PRI 2",
+   "lat": 35.080088,
+   "lon": -85.187837,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891595",
+   "sequence": "2026-12-37872",
+   "type": "Backup Fire Unit",
+   "status": "Queued",
+   "status_at": "2026-12-27T04:10:03Z",
+   "created": "2026-12-27T04:10:03Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7341 STERLING RD",
+   "cross": "BOY SCOUT RD/LOVE LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 3 B",
+   "priority": "PRI 2",
+   "lat": 35.173736,
+   "lon": -85.213414,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9891593",
+   "sequence": "2026-12-37871",
+   "type": "Trash Fire",
+   "status": "Queued",
+   "status_at": "2026-12-27T04:10:03Z",
+   "created": "2026-12-27T04:09:53Z",
+   "jurisdiction": "Dallas Bay VFD",
+   "agencies": [
+    "Dallas Bay VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7341 STERLING RD",
+   "cross": "BOY SCOUT RD/LOVE LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "DALLAS BAY FD 1",
+   "priority": "PRI 3",
+   "lat": 35.173736,
+   "lon": -85.213414,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9891594",
+   "sequence": "2026-12-37873",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-27T04:10:16Z",
+   "created": "2026-12-27T04:09:44Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "4901 EASTWOOD DR",
+   "cross": "FAIRWOOD LN/JERSEY PIKE",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 03 CH A",
+   "priority": "PRI 1",
+   "lat": 35.080088,
+   "lon": -85.187837,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891585",
+   "sequence": "2026-12-37867",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T04:06:04Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2208 TETON TRL",
+   "cross": "No Cross Street/SHALLOWFORD RD",
+   "city": "CHATTANOOGA",
+   "zone": "801 A",
+   "priority": "PRI 1",
+   "lat": 35.04879,
+   "lon": -85.176278,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891583",
+   "sequence": "2026-12-37866",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T04:05:42Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2208 TETON TRL",
+   "cross": "No Cross Street/SHALLOWFORD RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.04879,
+   "lon": -85.176278,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9891570",
    "sequence": "2026-12-37858",
    "type": "Unknown Trouble",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-27T04:05:55Z",
    "created": "2026-12-27T04:00:44Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +194,8 @@
    "id": "9891562",
    "sequence": "2026-12-37854",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T04:08:42Z",
    "created": "2026-12-27T03:56:11Z",
    "jurisdiction": "Highway 58 VFD",
    "agencies": [
@@ -113,37 +269,11 @@
    "notable": false
   },
   {
-   "id": "9891539",
-   "sequence": "2026-12-37839",
-   "type": "Well Being Check",
-   "status": "On Scene",
-   "status_at": "2026-12-27T03:56:44Z",
-   "created": "2026-12-27T03:46:29Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "E HIGHWATER RD / OLD DAYTON PIKE",
-   "cross": "",
-   "city": "SODDY DAISY",
-   "zone": "WEST 6",
-   "priority": "PRI 3",
-   "lat": 35.314533,
-   "lon": -85.132773,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9891522",
    "sequence": "2026-12-37827",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-27T03:52:44Z",
+   "status": "Transporting",
+   "status_at": "2026-12-27T04:09:55Z",
    "created": "2026-12-27T03:35:19Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -238,32 +368,6 @@
    "priority": "PRI 1",
    "lat": 35.088021,
    "lon": -85.198446,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9891432",
-   "sequence": "2026-12-37761",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-27T02:45:04Z",
-   "created": "2026-12-27T02:38:45Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3760 CUMMINGS HWY",
-   "cross": "EXIT 174 ON RAMP EB/EXIT 174 OFF RAMP WB",
-   "city": "CHATTANOOGA",
-   "zone": "A13 A",
-   "priority": "PRI 3",
-   "lat": 35.018578,
-   "lon": -85.382944,
    "units": 1,
    "stacked": false,
    "notable": false
