@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-27T03:35:43+00:00",
+ "updated": "2026-12-27T03:40:44+00:00",
  "counts": {
   "year": 407328,
   "upstream_day": 0,
-  "day": 1140,
+  "day": 1146,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 16,
  "incidents": [
+  {
+   "id": "9891532",
+   "sequence": "2026-12-37835",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-27T03:40:42Z",
+   "created": "2026-12-27T03:39:06Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6240 AIRPARK DR",
+   "cross": "VANCE RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 3",
+   "lat": 35.036887,
+   "lon": -85.185028,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9891524",
    "sequence": "2026-12-37829",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-27T03:35:36Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-27T03:35:36Z",
    "jurisdiction": "Lookout Mountain FD",
    "agencies": [
@@ -38,8 +64,8 @@
    "id": "9891522",
    "sequence": "2026-12-37827",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-27T03:35:35Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-27T03:35:19Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -64,8 +90,8 @@
    "id": "9891514",
    "sequence": "2026-12-37824",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T03:37:24Z",
    "created": "2026-12-27T03:32:48Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +142,8 @@
    "id": "9891511",
    "sequence": "2026-12-37825",
    "type": "Miscellaneous Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-27T03:35:00Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-27T03:32:33Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -142,8 +168,8 @@
    "id": "9891502",
    "sequence": "2026-12-37815",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T03:36:14Z",
    "created": "2026-12-27T03:27:10Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -160,32 +186,6 @@
    "priority": "PRI 3",
    "lat": 35.138164,
    "lon": -85.24936,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9891488",
-   "sequence": "2026-12-37807",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-27T03:25:46Z",
-   "created": "2026-12-27T03:17:02Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7434 ALLEMANDE WAY",
-   "cross": "STANDIFER GAP RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "802 B",
-   "priority": "PRI 3",
-   "lat": 35.04827,
-   "lon": -85.143177,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -246,8 +246,8 @@
    "id": "9891469",
    "sequence": "2026-12-37789",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-27T03:29:06Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-27T03:36:50Z",
    "created": "2026-12-27T03:04:21Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -298,8 +298,8 @@
    "id": "9891455",
    "sequence": "2026-12-37778",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-27T03:29:16Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-27T03:37:29Z",
    "created": "2026-12-27T02:53:37Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -319,58 +319,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9891453",
-   "sequence": "2026-12-37776",
-   "type": "Brush Fire",
-   "status": "Queued",
-   "status_at": "2026-12-27T02:49:46Z",
-   "created": "2026-12-27T02:49:46Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "WILHOIT RD / RED CLAY RD",
-   "cross": "",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 1",
-   "priority": "PRI 3",
-   "lat": 34.995743,
-   "lon": -84.995631,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9891452",
-   "sequence": "2026-12-37775",
-   "type": "Brush Fire",
-   "status": "On Scene",
-   "status_at": "2026-12-27T03:03:39Z",
-   "created": "2026-12-27T02:48:43Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "WILHOIT RD / RED CLAY RD",
-   "cross": "",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 3 HC C",
-   "priority": "PRI 2",
-   "lat": 34.995743,
-   "lon": -84.995631,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9891432",
