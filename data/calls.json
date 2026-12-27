@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-27T05:00:43+00:00",
+ "updated": "2026-12-27T05:05:49+00:00",
  "counts": {
-  "year": 407394,
+  "year": 407400,
   "upstream_day": 0,
-  "day": 2,
+  "day": 7,
   "day_basis": "midnight"
  },
  "raw_rows": 22,
  "incidents": [
+  {
+   "id": "9891674",
+   "sequence": "2026-12-37935",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-27T05:03:51Z",
+   "created": "2026-12-27T05:03:41Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7444 BENDIRE LOOP",
+   "cross": "EVAN WAY/EVAN WAY",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 4",
+   "priority": "PRI 3",
+   "lat": 35.177611,
+   "lon": -85.174036,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891673",
+   "sequence": "2026-12-37933",
+   "type": "Private Property Tow",
+   "status": "Queued",
+   "status_at": "2026-12-27T05:01:07Z",
+   "created": "2026-12-27T05:01:07Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1201 BOYNTON DR",
+   "cross": "GATEWAY AVE/GROVE ST",
+   "city": "CHATTANOOGA",
+   "zone": "A6",
+   "priority": "PRI 9",
+   "lat": 35.045229,
+   "lon": -85.32022,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9891670",
    "sequence": "2026-12-37929",
@@ -38,8 +90,8 @@
    "id": "9891671",
    "sequence": "2026-12-37930",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-27T05:00:34Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-27T05:00:34Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -61,11 +113,37 @@
    "notable": false
   },
   {
+   "id": "9891668",
+   "sequence": "2026-12-37934",
+   "type": "Property",
+   "status": "On Scene",
+   "status_at": "2026-12-27T05:05:01Z",
+   "created": "2026-12-27T05:00:30Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4603 DUSTY TRAIL LN",
+   "cross": "SUE DR/No Cross Street",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 2 A",
+   "priority": "PRI 4",
+   "lat": 35.059125,
+   "lon": -85.107954,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9891665",
    "sequence": "2026-12-37928",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-27T05:00:34Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-27T04:59:49Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -90,8 +168,8 @@
    "id": "9891663",
    "sequence": "2026-12-37931",
    "type": "Domestic Disorder",
-   "status": "Queued",
-   "status_at": "2026-12-27T05:00:39Z",
+   "status": "On Scene",
+   "status_at": "2026-12-27T05:03:53Z",
    "created": "2026-12-27T04:59:46Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +194,8 @@
    "id": "9891661",
    "sequence": "2026-12-37924",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T05:01:14Z",
    "created": "2026-12-27T04:54:28Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -194,8 +272,8 @@
    "id": "9891657",
    "sequence": "2026-12-37921",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T05:03:35Z",
    "created": "2026-12-27T04:52:13Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -295,58 +373,6 @@
    "notable": false
   },
   {
-   "id": "9891625",
-   "sequence": "2026-12-37896",
-   "type": "Assault EMS Needed",
-   "status": "On Scene",
-   "status_at": "2026-12-27T04:41:41Z",
-   "created": "2026-12-27T04:26:59Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7545 DAVIS MILL RD",
-   "cross": "STICHER TRL/DAVIS MILL CIR",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 15 HC",
-   "priority": "PRI 1",
-   "lat": 35.146019,
-   "lon": -85.083987,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9891626",
-   "sequence": "2026-12-37897",
-   "type": "Assault EMS Needed",
-   "status": "Queued",
-   "status_at": "2026-12-27T04:26:59Z",
-   "created": "2026-12-27T04:26:59Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7545 DAVIS MILL RD",
-   "cross": "STICHER TRL/DAVIS MILL CIR",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 1",
-   "priority": "PRI 1",
-   "lat": 35.146019,
-   "lon": -85.083987,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9891616",
    "sequence": "2026-12-37889",
    "type": "MVC No Injuries",
@@ -397,32 +423,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9891598",
-   "sequence": "2026-12-37876",
-   "type": "Assault EMS Needed",
-   "status": "Enroute",
-   "status_at": "2026-12-27T04:20:29Z",
-   "created": "2026-12-27T04:10:46Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7545 DAVIS MILL RD",
-   "cross": "STICHER TRL/DAVIS MILL CIR",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 8 A",
-   "priority": "PRI 1",
-   "lat": 35.146019,
-   "lon": -85.083987,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9891594",
