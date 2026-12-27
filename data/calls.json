@@ -1,35 +1,113 @@
 {
- "updated": "2026-12-27T16:50:41+00:00",
+ "updated": "2026-12-27T16:55:40+00:00",
  "counts": {
-  "year": 407700,
-  "upstream_day": 297,
-  "day": 421,
+  "year": 407709,
+  "upstream_day": 306,
+  "day": 428,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 25,
  "incidents": [
   {
-   "id": "9892261",
-   "sequence": "2026-12-38349",
+   "id": "9892271",
+   "sequence": "2026-12-38355",
    "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-27T16:47:08Z",
-   "created": "2026-12-27T16:46:03Z",
-   "jurisdiction": "Hamilton Co SO",
+   "status_at": "2026-12-27T16:54:42Z",
+   "created": "2026-12-27T16:54:42Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Hamilton Co SO"
+    "Chattanooga PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "7426 PRIVATE LN",
-   "cross": "No Cross Street/COOLIDGE LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 6",
+   "address": "1801 PINE NEEDLES TRL",
+   "cross": "No Cross Street/IGOU GAP RD",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
    "priority": "PRI 3",
-   "lat": 35.20309,
-   "lon": -85.041498,
+   "lat": 35.014723,
+   "lon": -85.123609,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9892272",
+   "sequence": "2026-12-38356",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-27T16:54:42Z",
+   "created": "2026-12-27T16:54:42Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1801 PINE NEEDLES TRL",
+   "cross": "No Cross Street/IGOU GAP RD",
+   "city": "CHATTANOOGA",
+   "zone": "2101",
+   "priority": "PRI 1",
+   "lat": 35.014723,
+   "lon": -85.123609,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9892269",
+   "sequence": "2026-12-38354",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T16:53:48Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1801 PINE NEEDLES TRL",
+   "cross": "No Cross Street/IGOU GAP RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.014723,
+   "lon": -85.123609,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9892262",
+   "sequence": "2026-12-38352",
+   "type": "Supplemental Reports",
+   "status": "Queued",
+   "status_at": "2026-12-27T16:52:11Z",
+   "created": "2026-12-27T16:46:33Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7604 STANDIFER GAP RD",
+   "cross": "WALKER RD/APPLEBROOK LN",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 4",
+   "lat": 35.050176,
+   "lon": -85.134612,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -113,30 +191,30 @@
    "notable": false
   },
   {
-   "id": "9892256",
-   "sequence": "2026-12-38345",
-   "type": "Auto Broken Down",
-   "status": "Enroute",
-   "status_at": "2026-12-27T16:42:29Z",
-   "created": "2026-12-27T16:42:29Z",
-   "jurisdiction": "Chattanooga PD",
+   "id": "9892254",
+   "sequence": "2026-12-38343",
+   "type": "Assault EMS Needed",
+   "status": "On Scene",
+   "status_at": "2026-12-27T16:52:57Z",
+   "created": "2026-12-27T16:41:10Z",
+   "jurisdiction": "Hamilton Co EMS",
    "agencies": [
-    "Chattanooga PD"
+    "Hamilton Co EMS"
    ],
-   "agency_type": "Law",
+   "agency_type": "EMS",
    "agency_types": [
-    "Law"
+    "EMS"
    ],
-   "address": "1500 HIGHWAY 27 NB",
-   "cross": "EXIT THRASHER PIKE OFF RAMP NB/EXIT THRASHER PIKE ON RAMP NB",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 4",
-   "lat": 35.211584,
-   "lon": -85.219031,
+   "address": "1775 GENERATIONS WAY",
+   "cross": "No Cross Street/E BRAINERD RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 05 HC C",
+   "priority": "PRI 1",
+   "lat": 34.997439,
+   "lon": -85.090525,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9892255",
@@ -157,32 +235,6 @@
    "cross": "No Cross Street/E BRAINERD RD",
    "city": "HAMILTON COUNTY",
    "zone": "TRI-COMM FD 5-3-CATOOSA B",
-   "priority": "PRI 1",
-   "lat": 34.997439,
-   "lon": -85.090525,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9892254",
-   "sequence": "2026-12-38343",
-   "type": "Assault EMS Needed",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-27T16:41:10Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1775 GENERATIONS WAY",
-   "cross": "No Cross Street/E BRAINERD RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 05 HC C",
    "priority": "PRI 1",
    "lat": 34.997439,
    "lon": -85.090525,
@@ -264,58 +316,6 @@
    "priority": "PRI 2",
    "lat": 35.025319,
    "lon": -85.231538,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9892242",
-   "sequence": "2026-12-38337",
-   "type": "Odor Investigate",
-   "status": "Queued",
-   "status_at": "2026-12-27T16:34:49Z",
-   "created": "2026-12-27T16:34:49Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3831 OOLTEWAH RINGGOLD RD",
-   "cross": "MEMORY LN/ANDROS DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 2 A",
-   "priority": "PRI 3",
-   "lat": 35.042052,
-   "lon": -85.076028,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9892241",
-   "sequence": "2026-12-38336",
-   "type": "Odor Investigation",
-   "status": "On Scene",
-   "status_at": "2026-12-27T16:44:55Z",
-   "created": "2026-12-27T16:34:44Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3831 OOLTEWAH RINGGOLD RD",
-   "cross": "MEMORY LN/ANDROS DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 5 F",
-   "priority": "PRI 2",
-   "lat": 35.042052,
-   "lon": -85.076028,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -425,37 +425,11 @@
    "notable": false
   },
   {
-   "id": "9892225",
-   "sequence": "2026-12-38326",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-27T16:19:01Z",
-   "created": "2026-12-27T16:19:01Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2626 WALKER RD",
-   "cross": "STANDIFER GAP RD/TYNER RD",
-   "city": "CHATTANOOGA",
-   "zone": "701 B",
-   "priority": "PRI 2",
-   "lat": 35.056528,
-   "lon": -85.13274,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9892222",
    "sequence": "2026-12-38325",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-27T16:31:38Z",
+   "status": "Transporting",
+   "status_at": "2026-12-27T16:54:37Z",
    "created": "2026-12-27T16:18:51Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -506,8 +480,8 @@
    "id": "9892205",
    "sequence": "2026-12-38313",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-27T16:36:12Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-27T16:55:27Z",
    "created": "2026-12-27T16:08:11Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
