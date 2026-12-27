@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-27T16:37:25+00:00",
+ "updated": "2026-12-27T16:40:41+00:00",
  "counts": {
   "year": 407694,
   "upstream_day": 291,
-  "day": 410,
+  "day": 413,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 22,
  "incidents": [
+  {
+   "id": "9892252",
+   "sequence": "2026-12-38341",
+   "type": "Carbon Monoxide Alarm",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T16:39:10Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4307 BUTTERFLY DR",
+   "cross": "DEERFOOT DR/PEACH ST",
+   "city": "CHATTANOOGA",
+   "zone": "605",
+   "priority": "PRI 1",
+   "lat": 35.073694,
+   "lon": -85.210302,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9892245",
    "sequence": "2026-12-38338",
@@ -191,32 +217,6 @@
    "notable": false
   },
   {
-   "id": "9892229",
-   "sequence": "2026-12-38330",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-27T16:22:11Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2232 CENTER ST",
-   "cross": "No Cross Street/AMIN DR",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 4",
-   "lat": 35.041007,
-   "lon": -85.161211,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9892225",
    "sequence": "2026-12-38326",
    "type": "EMS CALL",
@@ -272,8 +272,8 @@
    "id": "9892219",
    "sequence": "2026-12-38324",
    "type": "Auto Theft",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-27T16:18:54Z",
    "created": "2026-12-27T16:13:53Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -291,7 +291,7 @@
    "lat": 35.035694,
    "lon": -85.312076,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -316,32 +316,6 @@
    "priority": "PRI 4",
    "lat": 34.998197,
    "lon": -85.237565,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9892209",
-   "sequence": "2026-12-38315",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-27T16:08:46Z",
-   "created": "2026-12-27T16:08:46Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1502 MCDONALD RD",
-   "cross": "RINGGOLD RD/GARNER ST",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 2",
-   "priority": "PRI 1",
-   "lat": 34.988101,
-   "lon": -85.205348,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -425,32 +399,6 @@
    "notable": false
   },
   {
-   "id": "9892163",
-   "sequence": "2026-12-38293",
-   "type": "Auto Broken Down Road",
-   "status": "Enroute",
-   "status_at": "2026-12-27T16:04:45Z",
-   "created": "2026-12-27T15:43:21Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "GEORGIA AVE / E 4TH ST",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 2",
-   "lat": 35.05225,
-   "lon": -85.304592,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9892161",
    "sequence": "2026-12-38291",
    "type": "Domestic Disorder",
@@ -498,32 +446,6 @@
    "priority": "PRI 1",
    "lat": 35.029526,
    "lon": -85.363127,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9892149",
-   "sequence": "2026-12-38282",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-27T16:06:33Z",
-   "created": "2026-12-27T15:35:04Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "119 HOLLYBERRY LN",
-   "cross": "N TUXEDO AVE/CHERRYTON DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.019813,
-   "lon": -85.237764,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -602,32 +524,6 @@
    "priority": "PRI 1",
    "lat": 35.074906,
    "lon": -85.076155,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9892064",
-   "sequence": "2026-12-38223",
-   "type": "City Shop",
-   "status": "Enroute",
-   "status_at": "2026-12-27T14:09:35Z",
-   "created": "2026-12-27T14:04:35Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "805 CANAL ST",
-   "cross": "MOLLY LN/SPINNAKER WAY",
-   "city": "CHATTANOOGA",
-   "zone": "A6",
-   "priority": "PRI 4",
-   "lat": 35.051889,
-   "lon": -85.322414,
    "units": 1,
    "stacked": false,
    "notable": false
