@@ -1,19 +1,123 @@
 {
- "updated": "2026-12-27T00:15:58+00:00",
+ "updated": "2026-12-27T00:20:42+00:00",
  "counts": {
   "year": 407192,
   "upstream_day": 0,
-  "day": 926,
+  "day": 932,
   "day_basis": "midnight"
  },
- "raw_rows": 29,
+ "raw_rows": 31,
  "incidents": [
+  {
+   "id": "9891241",
+   "sequence": "2026-12-37619",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-27T00:17:25Z",
+   "created": "2026-12-27T00:17:25Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7620 SHALLOWFORD RD",
+   "cross": "ASHFORD DR/BASKETTE WAY",
+   "city": "CHATTANOOGA",
+   "zone": "C7",
+   "priority": "PRI 3",
+   "lat": 35.03625,
+   "lon": -85.140302,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891242",
+   "sequence": "2026-12-37620",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-27T00:17:25Z",
+   "created": "2026-12-27T00:17:25Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7620 SHALLOWFORD RD",
+   "cross": "ASHFORD DR/BASKETTE WAY",
+   "city": "CHATTANOOGA",
+   "zone": "2101",
+   "priority": "PRI 2",
+   "lat": 35.03625,
+   "lon": -85.140302,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891240",
+   "sequence": "2026-12-37618",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": "2026-12-27T00:18:00Z",
+   "created": "2026-12-27T00:16:54Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7620 SHALLOWFORD RD",
+   "cross": "ASHFORD DR/BASKETTE WAY",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.03625,
+   "lon": -85.140302,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891239",
+   "sequence": "2026-12-37621",
+   "type": "Harassment",
+   "status": "Queued",
+   "status_at": "2026-12-27T00:17:29Z",
+   "created": "2026-12-27T00:16:13Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1911 BAY HILL DR",
+   "cross": "JOSEPH TER/RICARDO LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 5 B",
+   "priority": "PRI 4",
+   "lat": 35.197274,
+   "lon": -85.152663,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9891235",
    "sequence": "2026-12-37614",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-27T00:13:25Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-27T00:13:25Z",
    "jurisdiction": "Highway 58 VFD",
    "agencies": [
@@ -61,32 +165,6 @@
    "notable": false
   },
   {
-   "id": "9891232",
-   "sequence": "2026-12-37615",
-   "type": "Unknown Trouble",
-   "status": "Queued",
-   "status_at": "2026-12-27T00:13:30Z",
-   "created": "2026-12-27T00:12:30Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "MOSES RD / BOY SCOUT RD",
-   "cross": "",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 3 B",
-   "priority": "PRI 1",
-   "lat": 35.176192,
-   "lon": -85.226255,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9891231",
    "sequence": "2026-12-37612",
    "type": "Domestic Disorder",
@@ -116,8 +194,8 @@
    "id": "9891230",
    "sequence": "2026-12-37611",
    "type": "Vehicle Fire",
-   "status": "Queued",
-   "status_at": "2026-12-27T00:10:44Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-27T00:10:44Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -602,32 +680,6 @@
    "priority": "PRI 4",
    "lat": 35.141391,
    "lon": -85.248037,
-   "units": 1,
-   "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9891100",
-   "sequence": "2026-12-37508",
-   "type": "Theft",
-   "status": "Stacked",
-   "status_at": "2026-12-26T22:46:19Z",
-   "created": "2026-12-26T22:46:19Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1505 W 46TH ST",
-   "cross": "VIRGINIA AVE/ST ELMO AVE",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 4",
-   "lat": 34.998652,
-   "lon": -85.328765,
    "units": 1,
    "stacked": true,
    "notable": false
