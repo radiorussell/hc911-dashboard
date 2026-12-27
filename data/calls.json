@@ -1,19 +1,123 @@
 {
- "updated": "2026-12-27T04:25:41+00:00",
+ "updated": "2026-12-27T04:30:41+00:00",
  "counts": {
   "year": 407375,
   "upstream_day": 0,
-  "day": 1202,
+  "day": 1211,
   "day_basis": "midnight"
  },
- "raw_rows": 17,
+ "raw_rows": 20,
  "incidents": [
+  {
+   "id": "9891631",
+   "sequence": "2026-12-37900",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-27T04:30:34Z",
+   "created": "2026-12-27T04:30:18Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1 E 11TH ST",
+   "cross": "GEORGIA AVE/COLUMBIA ST",
+   "city": "CHATTANOOGA",
+   "zone": "A9",
+   "priority": "PRI 3",
+   "lat": 35.043949,
+   "lon": -85.308913,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891629",
+   "sequence": "2026-12-37899",
+   "type": "Domestic Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-27T04:30:25Z",
+   "created": "2026-12-27T04:29:24Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6656 RIVERGLEN LN",
+   "cross": "ROCKVIEW LN/CASSIE LN",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 2",
+   "lat": 35.184472,
+   "lon": -85.248767,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891625",
+   "sequence": "2026-12-37896",
+   "type": "Assault EMS Needed",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T04:26:59Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7545 DAVIS MILL RD",
+   "cross": "STICHER TRL/DAVIS MILL CIR",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 15 HC",
+   "priority": "PRI 1",
+   "lat": 35.146019,
+   "lon": -85.083987,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9891626",
+   "sequence": "2026-12-37897",
+   "type": "Assault EMS Needed",
+   "status": "Queued",
+   "status_at": "2026-12-27T04:26:59Z",
+   "created": "2026-12-27T04:26:59Z",
+   "jurisdiction": "Highway 58 VFD",
+   "agencies": [
+    "Highway 58 VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7545 DAVIS MILL RD",
+   "cross": "STICHER TRL/DAVIS MILL CIR",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 1",
+   "priority": "PRI 1",
+   "lat": 35.146019,
+   "lon": -85.083987,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9891620",
    "sequence": "2026-12-37891",
    "type": "MVC Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-27T04:25:00Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-27T04:25:00Z",
    "jurisdiction": "Highway 58 VFD",
    "agencies": [
@@ -35,37 +139,11 @@
    "notable": true
   },
   {
-   "id": "9891619",
-   "sequence": "2026-12-37890",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-27T04:25:00Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "FLAMINGO LN / HIGHWAY 58",
-   "cross": "",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 15 HC",
-   "priority": "PRI 1",
-   "lat": 35.134372,
-   "lon": -85.121835,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9891616",
    "sequence": "2026-12-37889",
-   "type": "MVC Injuries",
+   "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-27T04:27:13Z",
    "created": "2026-12-27T04:24:43Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -79,12 +157,12 @@
    "cross": "",
    "city": "HAMILTON COUNTY",
    "zone": "EAST 5",
-   "priority": "PRI 1",
+   "priority": "PRI 3",
    "lat": 35.134372,
    "lon": -85.121835,
    "units": 1,
    "stacked": false,
-   "notable": true
+   "notable": false
   },
   {
    "id": "9891605",
@@ -191,11 +269,37 @@
    "notable": false
   },
   {
+   "id": "9891598",
+   "sequence": "2026-12-37876",
+   "type": "Assault EMS Needed",
+   "status": "Enroute",
+   "status_at": "2026-12-27T04:20:29Z",
+   "created": "2026-12-27T04:10:46Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7545 DAVIS MILL RD",
+   "cross": "STICHER TRL/DAVIS MILL CIR",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 8 A",
+   "priority": "PRI 1",
+   "lat": 35.146019,
+   "lon": -85.083987,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
    "id": "9891597",
    "sequence": "2026-12-37874",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T04:28:51Z",
    "created": "2026-12-27T04:10:16Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -238,32 +342,6 @@
    "priority": "PRI 1",
    "lat": 35.080088,
    "lon": -85.187837,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9891585",
-   "sequence": "2026-12-37867",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-27T04:12:15Z",
-   "created": "2026-12-27T04:06:04Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2208 TETON TRL",
-   "cross": "No Cross Street/SHALLOWFORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "801 A",
-   "priority": "PRI 1",
-   "lat": 35.04879,
-   "lon": -85.176278,
    "units": 1,
    "stacked": false,
    "notable": false
