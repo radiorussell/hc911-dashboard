@@ -1,38 +1,90 @@
 {
- "updated": "2026-12-27T20:40:41+00:00",
+ "updated": "2026-12-27T20:45:40+00:00",
  "counts": {
-  "year": 407885,
-  "upstream_day": 481,
-  "day": 654,
+  "year": 407887,
+  "upstream_day": 483,
+  "day": 660,
   "day_basis": "midnight"
  },
- "raw_rows": 33,
+ "raw_rows": 29,
  "incidents": [
   {
-   "id": "9892560",
-   "sequence": "2026-12-38582",
-   "type": "Auto Improperly Parked",
+   "id": "9892569",
+   "sequence": "2026-12-38588",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-27T20:39:50Z",
-   "created": "2026-12-27T20:39:28Z",
-   "jurisdiction": "Chattanooga PD",
+   "status_at": "2026-12-27T20:44:23Z",
+   "created": "2026-12-27T20:44:23Z",
+   "jurisdiction": "Red Bank FD",
    "agencies": [
-    "Chattanooga PD"
+    "Red Bank FD"
    ],
-   "agency_type": "Law",
+   "agency_type": "Fire",
    "agency_types": [
-    "Law"
+    "Fire"
    ],
-   "address": "726 CHERRY ST",
-   "cross": "E 7TH ST/E 8TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 4",
-   "lat": 35.04806,
-   "lon": -85.308412,
+   "address": "407 MCCLURE TER",
+   "cross": "No Cross Street/ALEXANDER DR",
+   "city": "RED BANK",
+   "zone": "RED BANK FD 1",
+   "priority": "PRI 3",
+   "lat": 35.101235,
+   "lon": -85.293612,
    "units": 1,
    "stacked": false,
    "notable": false
+  },
+  {
+   "id": "9892567",
+   "sequence": "2026-12-38587",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T20:43:40Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "407 MCCLURE TER",
+   "cross": "No Cross Street/ALEXANDER DR",
+   "city": "RED BANK",
+   "zone": "MEDIC 06 RB C",
+   "priority": "PRI 1",
+   "lat": 35.101235,
+   "lon": -85.293612,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9892565",
+   "sequence": "2026-12-38586",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T20:43:24Z",
+   "jurisdiction": "Highway 58 VFD",
+   "agencies": [
+    "Highway 58 VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7387 GAMBLE RD",
+   "cross": "RUNYAN RD/HIGHWAY 58",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 4",
+   "priority": "PRI 3",
+   "lat": 35.256947,
+   "lon": -85.011829,
+   "units": 1,
+   "stacked": false,
+   "notable": true
   },
   {
    "id": "9892552",
@@ -116,8 +168,8 @@
    "id": "9892541",
    "sequence": "2026-12-38567",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T20:41:17Z",
    "created": "2026-12-27T20:24:10Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -191,58 +243,6 @@
    "notable": false
   },
   {
-   "id": "9892536",
-   "sequence": "2026-12-38561",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-27T20:22:34Z",
-   "created": "2026-12-27T20:22:34Z",
-   "jurisdiction": "Red Bank PD",
-   "agencies": [
-    "Red Bank PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1810 ASHMORE AVE",
-   "cross": "MASON DR/MERRIMAN AVE",
-   "city": "RED BANK",
-   "zone": "RED BANK 2",
-   "priority": "PRI 3",
-   "lat": 35.084254,
-   "lon": -85.313774,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9892535",
-   "sequence": "2026-12-38560",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-27T20:27:18Z",
-   "created": "2026-12-27T20:22:21Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1810 ASHMORE AVE",
-   "cross": "MASON DR/MERRIMAN AVE",
-   "city": "RED BANK",
-   "zone": "MEDIC 06 RB C",
-   "priority": "PRI 1",
-   "lat": 35.084254,
-   "lon": -85.313774,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9892530",
    "sequence": "2026-12-38554",
    "type": "Residential Fire",
@@ -295,37 +295,11 @@
    "notable": false
   },
   {
-   "id": "9892528",
-   "sequence": "2026-12-38551",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-27T20:17:12Z",
-   "created": "2026-12-27T20:17:12Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2720 BUTLERS GREEN CIR",
-   "cross": "PINEWOOD DR/PINEWOOD DR",
-   "city": "CHATTANOOGA",
-   "zone": "802 B",
-   "priority": "PRI 2",
-   "lat": 35.045854,
-   "lon": -85.133711,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9892525",
    "sequence": "2026-12-38549",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-27T20:24:43Z",
+   "status": "Transporting",
+   "status_at": "2026-12-27T20:43:59Z",
    "created": "2026-12-27T20:16:45Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -529,32 +503,6 @@
    "notable": false
   },
   {
-   "id": "9892503",
-   "sequence": "2026-12-38532",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-27T19:55:45Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "237 ACORN OAKS CIR",
-   "cross": "FROSTY PINE TRL/PINEVILLE RD",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 4",
-   "lat": 35.082199,
-   "lon": -85.325625,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9892501",
    "sequence": "2026-12-38530",
    "type": "Child Found",
@@ -711,32 +659,6 @@
    "notable": true
   },
   {
-   "id": "9892438",
-   "sequence": "2026-12-38494",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-27T19:54:13Z",
-   "created": "2026-12-27T19:20:23Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1437 MANASSAS DR",
-   "cross": "BULLOCK WAY/ELY FORD PL",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 12 HC C",
-   "priority": "PRI 1",
-   "lat": 35.172442,
-   "lon": -85.181316,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9892413",
    "sequence": "2026-12-38475",
    "type": "EMS CALL",
@@ -810,32 +732,6 @@
    "priority": "PRI 2",
    "lat": 35.079005,
    "lon": -85.168868,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9891252",
-   "sequence": "2026-12-37626",
-   "type": "Property",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-27T00:24:37Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "751 NORFOLK GREEN CIR",
-   "cross": "WORLICK WAY/PLAXCO DR",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 4",
-   "lat": 34.993974,
-   "lon": -85.157589,
    "units": 1,
    "stacked": false,
    "notable": false
