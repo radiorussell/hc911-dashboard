@@ -1,20 +1,72 @@
 {
- "updated": "2026-12-27T02:45:41+00:00",
+ "updated": "2026-12-27T02:50:43+00:00",
  "counts": {
   "year": 407287,
   "upstream_day": 0,
-  "day": 1075,
+  "day": 1087,
   "day_basis": "midnight"
  },
- "raw_rows": 15,
+ "raw_rows": 18,
  "incidents": [
   {
-   "id": "9891436",
-   "sequence": "2026-12-37764",
-   "type": "Unknown 911",
+   "id": "9891453",
+   "sequence": "2026-12-37776",
+   "type": "Brush Fire",
+   "status": "Queued",
+   "status_at": "2026-12-27T02:49:46Z",
+   "created": "2026-12-27T02:49:46Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "WILHOIT RD / RED CLAY RD",
+   "cross": "",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 1",
+   "priority": "PRI 3",
+   "lat": 34.995743,
+   "lon": -84.995631,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9891452",
+   "sequence": "2026-12-37775",
+   "type": "Brush Fire",
    "status": "Enroute",
    "status_at": null,
-   "created": "2026-12-27T02:41:56Z",
+   "created": "2026-12-27T02:48:43Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "WILHOIT RD / RED CLAY RD",
+   "cross": "",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 3 HC C",
+   "priority": "PRI 2",
+   "lat": 34.995743,
+   "lon": -84.995631,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9891450",
+   "sequence": "2026-12-37774",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-27T02:49:18Z",
+   "created": "2026-12-27T02:48:15Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +75,91 @@
    "agency_types": [
     "Law"
    ],
-   "address": "404 TUNNEL BLVD",
-   "cross": "RIDGESIDE RD/WINDMERE DR",
+   "address": "4707 ENTERPRISE LN",
+   "cross": "No Cross Street/WINNIESPAN RD",
    "city": "CHATTANOOGA",
-   "zone": "C2",
+   "zone": "C5",
    "priority": "PRI 3",
-   "lat": 35.034145,
-   "lon": -85.242579,
+   "lat": 35.085083,
+   "lon": -85.171399,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891449",
+   "sequence": "2026-12-37773",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-27T02:48:38Z",
+   "created": "2026-12-27T02:47:49Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1201 BOYNTON DR",
+   "cross": "GATEWAY AVE/GROVE ST",
+   "city": "CHATTANOOGA",
+   "zone": "A6",
+   "priority": "PRI 3",
+   "lat": 35.045222,
+   "lon": -85.320215,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891446",
+   "sequence": "2026-12-37771",
+   "type": "Domestic Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-27T02:47:45Z",
+   "created": "2026-12-27T02:46:38Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6860 LEE HWY",
+   "cross": "HICKORY VALLEY RD/CONNER LN",
+   "city": "CHATTANOOGA",
+   "zone": "C6",
+   "priority": "PRI 2",
+   "lat": 35.041274,
+   "lon": -85.167206,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891445",
+   "sequence": "2026-12-37768",
+   "type": "AFA Commercial",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T02:46:04Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "915 S SEMINOLE DR",
+   "cross": "DUNLAP AVE/OLD RINGGOLD RD",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 1",
+   "priority": "PRI 1",
+   "lat": 35.009134,
+   "lon": -85.265454,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -37,7 +167,7 @@
   {
    "id": "9891432",
    "sequence": "2026-12-37761",
-   "type": "MVC Unknown Injuries",
+   "type": "MVC No Injuries",
    "status": "On Scene",
    "status_at": "2026-12-27T02:45:04Z",
    "created": "2026-12-27T02:38:45Z",
@@ -53,7 +183,7 @@
    "cross": "BIRMINGHAM HWY/I-24 EB @ CUMMINGS HWY - ON RAMP",
    "city": "CHATTANOOGA",
    "zone": "A13 A",
-   "priority": "PRI 1",
+   "priority": "PRI 3",
    "lat": 35.01849,
    "lon": -85.380847,
    "units": 1,
@@ -191,32 +321,6 @@
    "notable": false
   },
   {
-   "id": "9891408",
-   "sequence": "2026-12-37745",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-27T02:16:12Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9019 KESLER LN",
-   "cross": "No Cross Street/JENNIFER LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 1",
-   "priority": "PRI 3",
-   "lat": 34.995427,
-   "lon": -85.118142,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9891407",
    "sequence": "2026-12-37736",
    "type": "Private Property Tow",
@@ -266,32 +370,6 @@
    "lon": -85.156512,
    "units": 1,
    "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9891317",
-   "sequence": "2026-12-37676",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-27T02:09:44Z",
-   "created": "2026-12-27T01:06:26Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1020 RUNYAN DR",
-   "cross": "MUNDY ST/N RUNYAN DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.108153,
-   "lon": -85.317953,
-   "units": 1,
-   "stacked": false,
    "notable": false
   },
   {
