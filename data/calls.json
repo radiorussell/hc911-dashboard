@@ -1,38 +1,90 @@
 {
- "updated": "2026-12-27T04:20:41+00:00",
+ "updated": "2026-12-27T04:25:41+00:00",
  "counts": {
-  "year": 407364,
+  "year": 407375,
   "upstream_day": 0,
-  "day": 1195,
+  "day": 1202,
   "day_basis": "midnight"
  },
- "raw_rows": 20,
+ "raw_rows": 17,
  "incidents": [
   {
-   "id": "9891609",
-   "sequence": "2026-12-37884",
-   "type": "Police Assist Citizen",
+   "id": "9891620",
+   "sequence": "2026-12-37891",
+   "type": "MVC Injuries",
    "status": "Queued",
-   "status_at": "2026-12-27T04:18:52Z",
-   "created": "2026-12-27T04:18:52Z",
-   "jurisdiction": "Chattanooga PD",
+   "status_at": "2026-12-27T04:25:00Z",
+   "created": "2026-12-27T04:25:00Z",
+   "jurisdiction": "Highway 58 VFD",
    "agencies": [
-    "Chattanooga PD"
+    "Highway 58 VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "FLAMINGO LN / HIGHWAY 58",
+   "cross": "",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 1",
+   "priority": "PRI 1",
+   "lat": 35.134372,
+   "lon": -85.121835,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9891619",
+   "sequence": "2026-12-37890",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T04:25:00Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "FLAMINGO LN / HIGHWAY 58",
+   "cross": "",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 15 HC",
+   "priority": "PRI 1",
+   "lat": 35.134372,
+   "lon": -85.121835,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9891616",
+   "sequence": "2026-12-37889",
+   "type": "MVC Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T04:24:43Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "4915 BONNY OAKS DR",
-   "cross": "JERSEY PIKE/FOUNDERS WAY",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 3",
-   "lat": 35.074032,
-   "lon": -85.189345,
+   "address": "FLAMINGO LN / HIGHWAY 58",
+   "cross": "",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 5",
+   "priority": "PRI 1",
+   "lat": 35.134372,
+   "lon": -85.121835,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9891605",
@@ -142,8 +194,8 @@
    "id": "9891597",
    "sequence": "2026-12-37874",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-27T04:10:16Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-27T04:10:16Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -165,63 +217,11 @@
    "notable": false
   },
   {
-   "id": "9891595",
-   "sequence": "2026-12-37872",
-   "type": "Backup Fire Unit",
-   "status": "On Scene",
-   "status_at": "2026-12-27T04:16:14Z",
-   "created": "2026-12-27T04:10:03Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7343 STERLING RD",
-   "cross": "BOY SCOUT RD/LOVE LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 3 B",
-   "priority": "PRI 2",
-   "lat": 35.173588,
-   "lon": -85.213618,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9891593",
-   "sequence": "2026-12-37871",
-   "type": "Trash Fire",
-   "status": "On Scene",
-   "status_at": "2026-12-27T04:16:55Z",
-   "created": "2026-12-27T04:09:53Z",
-   "jurisdiction": "Dallas Bay VFD",
-   "agencies": [
-    "Dallas Bay VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7343 STERLING RD",
-   "cross": "BOY SCOUT RD/LOVE LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "DALLAS BAY FD 1",
-   "priority": "PRI 3",
-   "lat": 35.173588,
-   "lon": -85.213618,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9891594",
    "sequence": "2026-12-37873",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T04:21:14Z",
    "created": "2026-12-27T04:09:44Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -295,37 +295,11 @@
    "notable": false
   },
   {
-   "id": "9891562",
-   "sequence": "2026-12-37854",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-27T04:08:42Z",
-   "created": "2026-12-27T03:56:11Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "300 HAMILTON LN",
-   "cross": "HIGHWAY 60/DILBECK LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 3",
-   "priority": "PRI 1",
-   "lat": 35.366516,
-   "lon": -84.990467,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9891559",
    "sequence": "2026-12-37853",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-27T04:14:01Z",
+   "status": "Transporting",
+   "status_at": "2026-12-27T04:23:13Z",
    "created": "2026-12-27T03:54:17Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -423,58 +397,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9891455",
-   "sequence": "2026-12-37778",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-27T03:37:29Z",
-   "created": "2026-12-27T02:53:37Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4616 SUNFLOWER LN",
-   "cross": "OAKHILL RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 03 CH A",
-   "priority": "PRI 1",
-   "lat": 35.088021,
-   "lon": -85.198446,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9891305",
-   "sequence": "2026-12-37666",
-   "type": "Assault Delayed",
-   "status": "Enroute",
-   "status_at": "2026-12-27T01:52:28Z",
-   "created": "2026-12-27T01:01:25Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "771 SHEARER COVE RD",
-   "cross": "N RUNYAN DR/SADDLEBROOK DR",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 4",
-   "lat": 35.113256,
-   "lon": -85.311248,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9890183",
