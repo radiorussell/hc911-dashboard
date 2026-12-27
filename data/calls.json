@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-27T15:55:41+00:00",
+ "updated": "2026-12-27T16:00:41+00:00",
  "counts": {
   "year": 407669,
   "upstream_day": 266,
-  "day": 372,
+  "day": 375,
   "day_basis": "midnight"
  },
- "raw_rows": 22,
+ "raw_rows": 20,
  "incidents": [
+  {
+   "id": "9892188",
+   "sequence": "2026-12-38303",
+   "type": "Check For A Hazard",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T15:58:46Z",
+   "jurisdiction": "Signal Mountain PD",
+   "agencies": [
+    "Signal Mountain PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "WHIPPOORWILL DR / RAVINE RD",
+   "cross": "",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN 2 A",
+   "priority": "PRI 2",
+   "lat": 35.121856,
+   "lon": -85.336495,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9892181",
    "sequence": "2026-12-38300",
@@ -64,8 +90,8 @@
    "id": "9892179",
    "sequence": "2026-12-38298",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-27T15:55:39Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-27T15:55:09Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -89,7 +115,7 @@
   {
    "id": "9892170",
    "sequence": "2026-12-38297",
-   "type": "MVC Unknown Injuries",
+   "type": "MVC No Injuries",
    "status": "Enroute",
    "status_at": "2026-12-27T15:50:40Z",
    "created": "2026-12-27T15:48:31Z",
@@ -105,7 +131,7 @@
    "cross": "",
    "city": "HAMILTON COUNTY",
    "zone": "C9",
-   "priority": "PRI 1",
+   "priority": "PRI 3",
    "lat": 35.087992,
    "lon": -85.065018,
    "units": 1,
@@ -165,6 +191,32 @@
    "notable": false
   },
   {
+   "id": "9892161",
+   "sequence": "2026-12-38291",
+   "type": "Domestic Disorder",
+   "status": "Enroute",
+   "status_at": "2026-12-27T15:49:42Z",
+   "created": "2026-12-27T15:40:32Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7808 HOLIDAY HILLS CIR",
+   "cross": "NAUTICAL WAY/HOLIDAY HILLS DR",
+   "city": "CHATTANOOGA",
+   "zone": "C5",
+   "priority": "PRI 2",
+   "lat": 35.079005,
+   "lon": -85.168868,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9892158",
    "sequence": "2026-12-38289",
    "type": "EMS CALL",
@@ -194,8 +246,8 @@
    "id": "9892155",
    "sequence": "2026-12-38288",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-27T15:45:48Z",
+   "status": "Transporting",
+   "status_at": "2026-12-27T15:57:33Z",
    "created": "2026-12-27T15:37:58Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -264,84 +316,6 @@
    "priority": "PRI 1",
    "lat": 35.083486,
    "lon": -85.056358,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9892135",
-   "sequence": "2026-12-38275",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": "2026-12-27T15:31:35Z",
-   "created": "2026-12-27T15:20:10Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3628 RIDGESIDE RD",
-   "cross": "N GERMANTOWN RD/GILLESPIE RD",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 4",
-   "lat": 35.03059,
-   "lon": -85.240149,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9892133",
-   "sequence": "2026-12-38273",
-   "type": "Auto Theft",
-   "status": "Enroute",
-   "status_at": "2026-12-27T15:54:20Z",
-   "created": "2026-12-27T15:17:59Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7600 MEADOW STREAM LOOP",
-   "cross": "RESERVE WAY/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 4",
-   "lat": 35.006929,
-   "lon": -85.159192,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9892132",
-   "sequence": "2026-12-38272",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-27T15:17:09Z",
-   "created": "2026-12-27T15:17:09Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "825 RUNYAN DR",
-   "cross": "MUNDY ST/N RUNYAN DR",
-   "city": "CHATTANOOGA",
-   "zone": "1701 A",
-   "priority": "PRI 2",
-   "lat": 35.101687,
-   "lon": -85.321286,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -420,32 +394,6 @@
    "priority": "PRI 1",
    "lat": 35.074906,
    "lon": -85.076155,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9892074",
-   "sequence": "2026-12-38233",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-27T15:17:23Z",
-   "created": "2026-12-27T14:14:57Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "9610 SHOOTING STAR CIR",
-   "cross": "SUNSET VALLEY DR/SUNSET VALLEY DR",
-   "city": "SODDY DAISY",
-   "zone": "MEDIC 12 SD F",
-   "priority": "PRI 1",
-   "lat": 35.234332,
-   "lon": -85.175701,
    "units": 1,
    "stacked": false,
    "notable": false
