@@ -1,20 +1,46 @@
 {
- "updated": "2026-12-27T05:05:49+00:00",
+ "updated": "2026-12-27T05:10:42+00:00",
  "counts": {
   "year": 407400,
   "upstream_day": 0,
-  "day": 7,
+  "day": 17,
   "day_basis": "midnight"
  },
- "raw_rows": 22,
+ "raw_rows": 23,
  "incidents": [
   {
-   "id": "9891674",
-   "sequence": "2026-12-37935",
-   "type": "Unknown 911",
+   "id": "9891680",
+   "sequence": "2026-12-37945",
+   "type": "Disorder Weapon Involve",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T05:08:33Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2308 GLASS ST",
+   "cross": "TAYLOR ST/LATTA ST",
+   "city": "CHATTANOOGA",
+   "zone": "B2",
+   "priority": "PRI 1",
+   "lat": 35.063862,
+   "lon": -85.252655,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891682",
+   "sequence": "2026-12-37942",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-27T05:03:51Z",
-   "created": "2026-12-27T05:03:41Z",
+   "status_at": "2026-12-27T05:06:33Z",
+   "created": "2026-12-27T05:06:33Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
     "Hamilton Co SO"
@@ -35,27 +61,53 @@
    "notable": false
   },
   {
-   "id": "9891673",
-   "sequence": "2026-12-37933",
-   "type": "Private Property Tow",
-   "status": "Queued",
-   "status_at": "2026-12-27T05:01:07Z",
-   "created": "2026-12-27T05:01:07Z",
-   "jurisdiction": "Chattanooga PD",
+   "id": "9891683",
+   "sequence": "2026-12-37943",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T05:06:33Z",
+   "jurisdiction": "Dallas Bay VFD",
    "agencies": [
-    "Chattanooga PD"
+    "Dallas Bay VFD"
    ],
-   "agency_type": "Law",
+   "agency_type": "Fire",
    "agency_types": [
-    "Law"
+    "Fire"
    ],
-   "address": "1201 BOYNTON DR",
-   "cross": "GATEWAY AVE/GROVE ST",
-   "city": "CHATTANOOGA",
-   "zone": "A6",
-   "priority": "PRI 9",
-   "lat": 35.045229,
-   "lon": -85.32022,
+   "address": "7444 BENDIRE LOOP",
+   "cross": "EVAN WAY/EVAN WAY",
+   "city": "HAMILTON COUNTY",
+   "zone": "DALLAS BAY FD 1",
+   "priority": "PRI 1",
+   "lat": 35.177611,
+   "lon": -85.174036,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9891676",
+   "sequence": "2026-12-37941",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-27T05:05:06Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7444 BENDIRE LOOP",
+   "cross": "EVAN WAY/EVAN WAY",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 12 HC C",
+   "priority": "PRI 1",
+   "lat": 35.177611,
+   "lon": -85.174036,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +142,8 @@
    "id": "9891671",
    "sequence": "2026-12-37930",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T05:08:34Z",
    "created": "2026-12-27T05:00:34Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -142,8 +194,8 @@
    "id": "9891665",
    "sequence": "2026-12-37928",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-27T05:09:01Z",
    "created": "2026-12-27T04:59:49Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -428,8 +480,8 @@
    "id": "9891594",
    "sequence": "2026-12-37873",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-27T04:50:06Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-27T05:09:40Z",
    "created": "2026-12-27T04:09:44Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -446,32 +498,6 @@
    "priority": "PRI 1",
    "lat": 35.080088,
    "lon": -85.187837,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9891583",
-   "sequence": "2026-12-37866",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-27T04:51:45Z",
-   "created": "2026-12-27T04:05:42Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2208 TETON TRL",
-   "cross": "No Cross Street/SHALLOWFORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.04879,
-   "lon": -85.176278,
    "units": 1,
    "stacked": false,
    "notable": false
