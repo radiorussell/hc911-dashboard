@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-28T06:20:43+00:00",
+ "updated": "2026-12-28T06:25:41+00:00",
  "counts": {
-  "year": 408337,
-  "upstream_day": 28,
+  "year": 408343,
+  "upstream_day": 34,
   "day": 56,
   "day_basis": "midnight"
  },
- "raw_rows": 20,
+ "raw_rows": 18,
  "incidents": [
   {
    "id": "9893376",
    "sequence": "2026-12-39172",
-   "type": "EMS CALL",
+   "type": "Backup EMS Unit",
    "status": "Queued",
    "status_at": "2026-12-28T06:20:17Z",
    "created": "2026-12-28T06:20:17Z",
@@ -23,13 +23,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "319 CHEROKEE BLVD",
-   "cross": "MINOR ST/SOMERVILLE AVE",
+   "address": "370 HARPER ST",
+   "cross": "W MANNING ST/FAIRPOINT ST",
    "city": "CHATTANOOGA",
    "zone": "A4 A",
-   "priority": "PRI 3",
-   "lat": 35.065498,
-   "lon": -85.312854,
+   "priority": "PRI 2",
+   "lat": 35.066306,
+   "lon": -85.313023,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -49,13 +49,13 @@
    "agency_types": [
     "Fire"
    ],
-   "address": "319 CHEROKEE BLVD",
-   "cross": "MINOR ST/SOMERVILLE AVE",
+   "address": "370 HARPER ST",
+   "cross": "W MANNING ST/FAIRPOINT ST",
    "city": "CHATTANOOGA",
    "zone": "1202 A",
    "priority": "PRI 2",
-   "lat": 35.065498,
-   "lon": -85.312854,
+   "lat": 35.066306,
+   "lon": -85.313023,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +64,8 @@
    "id": "9893375",
    "sequence": "2026-12-39171",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-28T06:20:17Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-28T06:19:13Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -75,13 +75,13 @@
    "agency_types": [
     "EMS"
    ],
-   "address": "319 CHEROKEE BLVD",
-   "cross": "MINOR ST/SOMERVILLE AVE",
+   "address": "370 HARPER ST",
+   "cross": "W MANNING ST/FAIRPOINT ST",
    "city": "CHATTANOOGA",
    "zone": "MEDIC 06 CH A",
    "priority": "PRI 1",
-   "lat": 35.065498,
-   "lon": -85.312854,
+   "lat": 35.066306,
+   "lon": -85.313023,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +90,8 @@
    "id": "9893365",
    "sequence": "2026-12-39164",
    "type": "Unknown Trouble",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-28T06:21:09Z",
    "created": "2026-12-28T06:11:36Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -117,7 +117,7 @@
    "sequence": "2026-12-39163",
    "type": "Disorder",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-28T06:21:30Z",
    "created": "2026-12-28T06:10:05Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -168,8 +168,8 @@
    "id": "9893361",
    "sequence": "2026-12-39161",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-28T06:08:50Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-28T06:08:50Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -194,8 +194,8 @@
    "id": "9893359",
    "sequence": "2026-12-39159",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-28T06:20:45Z",
    "created": "2026-12-28T06:08:12Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -243,32 +243,6 @@
    "notable": false
   },
   {
-   "id": "9893353",
-   "sequence": "2026-12-39154",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-28T06:08:53Z",
-   "created": "2026-12-28T05:58:01Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "601 JUSTICE WAY",
-   "cross": "STANDIFER GAP RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "701 B",
-   "priority": "PRI 1",
-   "lat": 35.050831,
-   "lon": -85.133053,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9893351",
    "sequence": "2026-12-39152",
    "type": "EMS CALL",
@@ -290,32 +264,6 @@
    "priority": "PRI 1",
    "lat": 35.050831,
    "lon": -85.133053,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9893347",
-   "sequence": "2026-12-39150",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-28T06:02:03Z",
-   "created": "2026-12-28T05:56:29Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1 E 11TH ST",
-   "cross": "GEORGIA AVE/COLUMBIA ST",
-   "city": "CHATTANOOGA",
-   "zone": "101 B",
-   "priority": "PRI 1",
-   "lat": 35.043857,
-   "lon": -85.308883,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -481,7 +429,7 @@
    "sequence": "2026-12-39101",
    "type": "Supplemental Reports",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-28T06:24:14Z",
    "created": "2026-12-28T04:43:00Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
