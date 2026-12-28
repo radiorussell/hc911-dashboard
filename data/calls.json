@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-28T18:30:42+00:00",
+ "updated": "2026-12-28T18:35:40+00:00",
  "counts": {
-  "year": 408799,
-  "upstream_day": 490,
-  "day": 696,
+  "year": 408809,
+  "upstream_day": 500,
+  "day": 708,
   "day_basis": "midnight"
  },
- "raw_rows": 40,
+ "raw_rows": 41,
  "incidents": [
+  {
+   "id": "9894393",
+   "sequence": "2026-12-39825",
+   "type": "Trash Fire",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-28T18:33:24Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2127 ELENA DR",
+   "cross": "DELANO DR/QUEENS DR",
+   "city": "CHATTANOOGA",
+   "zone": "1002",
+   "priority": "PRI 3",
+   "lat": 35.067597,
+   "lon": -85.268656,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9894386",
+   "sequence": "2026-12-39821",
+   "type": "Trash Fire",
+   "status": "Queued",
+   "status_at": "2026-12-28T18:32:51Z",
+   "created": "2026-12-28T18:31:45Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2127 ELENA DR",
+   "cross": "DELANO DR/QUEENS DR",
+   "city": "CHATTANOOGA",
+   "zone": "B2",
+   "priority": "PRI 3",
+   "lat": 35.067597,
+   "lon": -85.268656,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9894371",
    "sequence": "2026-12-39813",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-28T18:31:58Z",
    "created": "2026-12-28T18:26:09Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -64,8 +116,8 @@
    "id": "9894369",
    "sequence": "2026-12-39811",
    "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-28T18:33:07Z",
    "created": "2026-12-28T18:26:06Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -350,7 +402,7 @@
    "id": "9894328",
    "sequence": "2026-12-39788",
    "type": "Harassment",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-28T18:08:54Z",
    "created": "2026-12-28T18:06:39Z",
    "jurisdiction": "Chattanooga PD",
@@ -369,7 +421,7 @@
    "lat": 35.043202,
    "lon": -85.273166,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -477,32 +529,6 @@
    "notable": false
   },
   {
-   "id": "9894320",
-   "sequence": "2026-12-39774",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-28T17:59:10Z",
-   "created": "2026-12-28T17:59:10Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7357 TIERCEL DR",
-   "cross": "FALCON CREST DR/GAWAIN PATH",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 4",
-   "priority": "PRI 2",
-   "lat": 35.226119,
-   "lon": -85.026789,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9894319",
    "sequence": "2026-12-39775",
    "type": "EMS CALL",
@@ -532,8 +558,8 @@
    "id": "9894318",
    "sequence": "2026-12-39773",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-28T18:18:49Z",
+   "status": "Transporting",
+   "status_at": "2026-12-28T18:31:35Z",
    "created": "2026-12-28T17:58:43Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
