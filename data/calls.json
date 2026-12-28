@@ -1,18 +1,70 @@
 {
- "updated": "2026-12-28T18:15:43+00:00",
+ "updated": "2026-12-28T18:20:40+00:00",
  "counts": {
   "year": 408783,
   "upstream_day": 474,
-  "day": 683,
+  "day": 688,
   "day_basis": "midnight"
  },
- "raw_rows": 45,
+ "raw_rows": 43,
  "incidents": [
+  {
+   "id": "9894361",
+   "sequence": "2026-12-39805",
+   "type": "Private Property Tow",
+   "status": "Queued",
+   "status_at": "2026-12-28T18:19:48Z",
+   "created": "2026-12-28T18:19:48Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "305 FRAZIER AVE",
+   "cross": "DELMONT ST/TREMONT ST",
+   "city": "CHATTANOOGA",
+   "zone": "A4 A",
+   "priority": "PRI 9",
+   "lat": 35.062383,
+   "lon": -85.305591,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9894358",
+   "sequence": "2026-12-39802",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-28T18:18:19Z",
+   "created": "2026-12-28T18:18:10Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1708 S CLAYTON AVE",
+   "cross": "MAPLEWOOD LN/CLAYTON AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B9",
+   "priority": "PRI 3",
+   "lat": 34.989901,
+   "lon": -85.271947,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9894356",
    "sequence": "2026-12-39800",
    "type": "Deceptive Practice",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-28T18:15:33Z",
    "created": "2026-12-28T18:15:33Z",
    "jurisdiction": "East Ridge PD",
@@ -31,60 +83,8 @@
    "lat": 34.990343,
    "lon": -85.268707,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
-  },
-  {
-   "id": "9894353",
-   "sequence": "2026-12-39799",
-   "type": "MVC Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-28T18:13:45Z",
-   "created": "2026-12-28T18:13:45Z",
-   "jurisdiction": "Lookout Mountain FD",
-   "agencies": [
-    "Lookout Mountain FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "710 SCENIC HWY",
-   "cross": "W SUNSET RD/FRANKLIN RD",
-   "city": "LOOKOUT MOUNTAIN",
-   "zone": "LOOKOUT MOUNTAIN FD",
-   "priority": "PRI 1",
-   "lat": 34.994639,
-   "lon": -85.353727,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9894352",
-   "sequence": "2026-12-39798",
-   "type": "MVC Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-28T18:13:45Z",
-   "created": "2026-12-28T18:13:45Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "710 SCENIC HWY",
-   "cross": "W SUNSET RD/FRANKLIN RD",
-   "city": "LOOKOUT MOUNTAIN",
-   "zone": "MEDIC 10 LM U",
-   "priority": "PRI 1",
-   "lat": 34.994639,
-   "lon": -85.353727,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9894351",
@@ -217,32 +217,6 @@
    "notable": false
   },
   {
-   "id": "9894336",
-   "sequence": "2026-12-39791",
-   "type": "AFA Commercial",
-   "status": "Queued",
-   "status_at": "2026-12-28T18:09:44Z",
-   "created": "2026-12-28T18:09:44Z",
-   "jurisdiction": "Red Bank FD",
-   "agencies": [
-    "Red Bank FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "204 LULLWATER RD",
-   "cross": "STRAWBERRY LN/HEDGEWOOD DR",
-   "city": "RED BANK",
-   "zone": "RED BANK FD 1",
-   "priority": "PRI 1",
-   "lat": 35.086342,
-   "lon": -85.32144,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9894335",
    "sequence": "2026-12-39789",
    "type": "MVC No Injuries",
@@ -324,8 +298,8 @@
    "id": "9894331",
    "sequence": "2026-12-39785",
    "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-28T18:17:55Z",
    "created": "2026-12-28T18:06:38Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -350,8 +324,8 @@
    "id": "9894330",
    "sequence": "2026-12-39784",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-28T18:05:50Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-28T18:05:50Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -506,8 +480,8 @@
    "id": "9894318",
    "sequence": "2026-12-39773",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-28T18:18:49Z",
    "created": "2026-12-28T17:58:43Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -550,32 +524,6 @@
    "priority": "PRI 3",
    "lat": 35.00709,
    "lon": -85.250258,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9894305",
-   "sequence": "2026-12-39767",
-   "type": "Domestic Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-28T17:59:09Z",
-   "created": "2026-12-28T17:55:26Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1906 HICKORY VALLEY RD",
-   "cross": "MARY DUPRE DR/BACON LN",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 2",
-   "lat": 35.033082,
-   "lon": -85.17282,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -844,8 +792,8 @@
    "id": "9894228",
    "sequence": "2026-12-39718",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-28T18:02:43Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-28T18:20:09Z",
    "created": "2026-12-28T17:18:11Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -896,8 +844,8 @@
    "id": "9894204",
    "sequence": "2026-12-39702",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-28T18:01:12Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-28T18:16:05Z",
    "created": "2026-12-28T17:08:42Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
