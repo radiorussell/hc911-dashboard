@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-28T02:25:53+00:00",
+ "updated": "2026-12-28T02:30:44+00:00",
  "counts": {
   "year": 408212,
   "upstream_day": 0,
-  "day": 1074,
+  "day": 1076,
   "day_basis": "midnight"
  },
- "raw_rows": 33,
+ "raw_rows": 32,
  "incidents": [
+  {
+   "id": "9893140",
+   "sequence": "2026-12-39004",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-28T02:30:42Z",
+   "created": "2026-12-28T02:30:34Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1001 AIRPORT RD",
+   "cross": "EXIT AIRPORT CONNECTOR OFF RAMP/LOVELL FIELD LOOP",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 3",
+   "lat": 35.037448,
+   "lon": -85.197068,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9893136",
    "sequence": "2026-12-39002",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-28T02:27:11Z",
    "created": "2026-12-28T02:22:45Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -38,8 +64,8 @@
    "id": "9893135",
    "sequence": "2026-12-39000",
    "type": "Deceptive Practice",
-   "status": "Queued",
-   "status_at": "2026-12-28T02:22:09Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-28T02:22:09Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +116,8 @@
    "id": "9893127",
    "sequence": "2026-12-38996",
    "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-28T02:26:18Z",
    "created": "2026-12-28T02:12:44Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -160,32 +186,6 @@
    "priority": "PRI 4",
    "lat": 35.169585,
    "lon": -85.075715,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9893114",
-   "sequence": "2026-12-38989",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-28T02:03:21Z",
-   "created": "2026-12-28T02:03:21Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "228 DEPOT ST",
-   "cross": "PRUETT ST/SPRING ST",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 12",
-   "priority": "PRI 3",
-   "lat": 35.287919,
-   "lon": -85.160954,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -350,8 +350,8 @@
    "id": "9893091",
    "sequence": "2026-12-38978",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-28T02:18:47Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-28T02:27:24Z",
    "created": "2026-12-28T02:00:11Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -498,32 +498,6 @@
    "priority": "PRI 3",
    "lat": 34.983198,
    "lon": -85.40895,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9893031",
-   "sequence": "2026-12-38940",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-28T01:56:41Z",
-   "created": "2026-12-28T01:27:00Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "307 E 8TH ST",
-   "cross": "LINDSAY ST/HOUSTON ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.046639,
-   "lon": -85.305603,
    "units": 1,
    "stacked": false,
    "notable": false
