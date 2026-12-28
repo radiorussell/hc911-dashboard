@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-28T06:25:41+00:00",
+ "updated": "2026-12-28T06:30:42+00:00",
  "counts": {
   "year": 408343,
   "upstream_day": 34,
-  "day": 56,
+  "day": 59,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 19,
  "incidents": [
   {
-   "id": "9893376",
-   "sequence": "2026-12-39172",
-   "type": "Backup EMS Unit",
-   "status": "Queued",
-   "status_at": "2026-12-28T06:20:17Z",
-   "created": "2026-12-28T06:20:17Z",
+   "id": "9893380",
+   "sequence": "2026-12-39175",
+   "type": "Noise Complaint",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-28T06:26:36Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "370 HARPER ST",
-   "cross": "W MANNING ST/FAIRPOINT ST",
+   "address": "7710 E BRAINERD RD",
+   "cross": "RESERVE WAY/JENKINS RD",
    "city": "CHATTANOOGA",
-   "zone": "A4 A",
+   "zone": "C8",
+   "priority": "PRI 3",
+   "lat": 35.008704,
+   "lon": -85.156033,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9893379",
+   "sequence": "2026-12-39176",
+   "type": "Domestic Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-28T06:26:29Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6836 RIDGE CREEK DR",
+   "cross": "BROWNING LN/BARKLEY CREEK DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 8 A",
    "priority": "PRI 2",
-   "lat": 35.066306,
-   "lon": -85.313023,
+   "lat": 35.119484,
+   "lon": -85.098512,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +90,8 @@
    "id": "9893375",
    "sequence": "2026-12-39171",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-28T06:26:48Z",
    "created": "2026-12-28T06:19:13Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -402,8 +428,8 @@
    "id": "9893312",
    "sequence": "2026-12-39124",
    "type": "Harassment",
-   "status": "Stacked",
-   "status_at": "2026-12-28T05:14:09Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-28T05:13:55Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -421,7 +447,7 @@
    "lat": 35.022986,
    "lon": -85.268992,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
