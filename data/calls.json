@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-28T00:15:42+00:00",
+ "updated": "2026-12-28T00:20:41+00:00",
  "counts": {
   "year": 408094,
   "upstream_day": 0,
-  "day": 920,
+  "day": 922,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 34,
  "incidents": [
   {
-   "id": "9892898",
-   "sequence": "2026-12-38847",
-   "type": "Disorder",
-   "status": "Queued",
-   "status_at": "2026-12-28T00:14:17Z",
-   "created": "2026-12-28T00:14:00Z",
-   "jurisdiction": "Chattanooga PD",
+   "id": "9892901",
+   "sequence": "2026-12-38850",
+   "type": "AFA Commercial",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-28T00:17:22Z",
+   "jurisdiction": "Chattanooga FD",
    "agencies": [
-    "Chattanooga PD"
+    "Chattanooga FD"
    ],
-   "agency_type": "Law",
+   "agency_type": "Fire",
    "agency_types": [
-    "Law"
+    "Fire"
    ],
-   "address": "4026 SHALLOWFORD RD",
-   "cross": "AGAWELA DR/N MOORE RD",
+   "address": "6698 PALMS CT",
+   "cross": "GREENWAY DR/N CONCORD RD",
    "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 3",
-   "lat": 35.043089,
-   "lon": -85.219116,
+   "zone": "2101",
+   "priority": "PRI 1",
+   "lat": 35.021295,
+   "lon": -85.174428,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +38,8 @@
    "id": "9892894",
    "sequence": "2026-12-38848",
    "type": "Harrassing Threats",
-   "status": "Queued",
-   "status_at": "2026-12-28T00:14:21Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-28T00:10:58Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -220,8 +220,8 @@
    "id": "9892872",
    "sequence": "2026-12-38832",
    "type": "Backup Other Agency",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-27T23:56:29Z",
    "created": "2026-12-27T23:55:52Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -239,7 +239,7 @@
    "lat": 34.989114,
    "lon": -85.20849,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -324,8 +324,8 @@
    "id": "9892858",
    "sequence": "2026-12-38820",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-28T00:16:21Z",
    "created": "2026-12-27T23:44:15Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -455,7 +455,7 @@
    "sequence": "2026-12-38813",
    "type": "Theft",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-28T00:16:49Z",
    "created": "2026-12-27T23:38:23Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -533,7 +533,7 @@
    "sequence": "2026-12-38801",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-28T00:15:47Z",
    "created": "2026-12-27T23:32:05Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -654,32 +654,6 @@
    "priority": "PRI 4",
    "lat": 35.026082,
    "lon": -85.311793,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9892818",
-   "sequence": "2026-12-38789",
-   "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-27T23:26:58Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "709 MANSION CIR",
-   "cross": "N NATCHEZ RD/NOTTING HL",
-   "city": "CHATTANOOGA",
-   "zone": "A4 A",
-   "priority": "PRI 3",
-   "lat": 35.081264,
-   "lon": -85.297088,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -810,32 +784,6 @@
    "priority": "PRI 1",
    "lat": 35.041882,
    "lon": -85.297201,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9892722",
-   "sequence": "2026-12-38713",
-   "type": "Assault EMS Needed",
-   "status": "On Scene",
-   "status_at": "2026-12-27T22:22:46Z",
-   "created": "2026-12-27T22:14:41Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4625 ST ELMO AVE",
-   "cross": "W 46TH ST/W 47TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 1",
-   "lat": 34.997172,
-   "lon": -85.329815,
    "units": 1,
    "stacked": false,
    "notable": true
