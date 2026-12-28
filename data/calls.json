@@ -1,19 +1,97 @@
 {
- "updated": "2026-12-28T01:55:41+00:00",
+ "updated": "2026-12-28T02:00:41+00:00",
  "counts": {
   "year": 408184,
   "upstream_day": 0,
-  "day": 1043,
+  "day": 1047,
   "day_basis": "midnight"
  },
- "raw_rows": 38,
+ "raw_rows": 36,
  "incidents": [
+  {
+   "id": "9893083",
+   "sequence": "2026-12-38974",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-28T01:56:41Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "4827 HIXSON PIKE",
+   "cross": "WILLIAMS RD/GREENDALE WAY",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 04 CH A",
+   "priority": "PRI 1",
+   "lat": 35.127031,
+   "lon": -85.247487,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9893085",
+   "sequence": "2026-12-38975",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-28T01:56:41Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4827 HIXSON PIKE",
+   "cross": "WILLIAMS RD/GREENDALE WAY",
+   "city": "CHATTANOOGA",
+   "zone": "1903",
+   "priority": "PRI 1",
+   "lat": 35.127031,
+   "lon": -85.247487,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9893081",
+   "sequence": "2026-12-38973",
+   "type": "MVC Unknown Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-28T01:55:50Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4714 WOODLAND DR",
+   "cross": "BIG COLT LN/SANDERS RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 2 A",
+   "priority": "PRI 1",
+   "lat": 35.063397,
+   "lon": -85.097164,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9893079",
    "sequence": "2026-12-38971",
    "type": "Civil Matter",
-   "status": "Queued",
-   "status_at": "2026-12-28T01:54:24Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-28T01:54:01Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -38,7 +116,7 @@
    "id": "9893078",
    "sequence": "2026-12-38969",
    "type": "Disorder",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-28T01:53:26Z",
    "created": "2026-12-28T01:53:02Z",
    "jurisdiction": "Chattanooga PD",
@@ -57,7 +135,7 @@
    "lat": 35.03253,
    "lon": -85.16001,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -165,32 +243,6 @@
    "notable": false
   },
   {
-   "id": "9893054",
-   "sequence": "2026-12-38956",
-   "type": "Backup EMS Unit",
-   "status": "Queued",
-   "status_at": "2026-12-28T01:36:45Z",
-   "created": "2026-12-28T01:36:45Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "500 W MARTIN LUTHER KING BLVD",
-   "cross": "GATEWAY AVE/BOYNTON DR",
-   "city": "CHATTANOOGA",
-   "zone": "A6",
-   "priority": "PRI 2",
-   "lat": 35.047873,
-   "lon": -85.319044,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9893055",
    "sequence": "2026-12-38957",
    "type": "EMS CALL",
@@ -246,8 +298,8 @@
    "id": "9893039",
    "sequence": "2026-12-38946",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-28T01:47:30Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-28T01:58:05Z",
    "created": "2026-12-28T01:29:29Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -298,8 +350,8 @@
    "id": "9893031",
    "sequence": "2026-12-38940",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-28T01:51:44Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-28T01:56:41Z",
    "created": "2026-12-28T01:27:00Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -316,32 +368,6 @@
    "priority": "PRI 1",
    "lat": 35.046639,
    "lon": -85.305603,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9893026",
-   "sequence": "2026-12-38935",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-28T01:28:21Z",
-   "created": "2026-12-28T01:23:46Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "100 W 21ST ST",
-   "cross": "EXIT 179 S OFF RAMP WB/EXIT 178 N ON RAMP WB",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 3",
-   "lat": 35.031276,
-   "lon": -85.311528,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -480,8 +506,8 @@
    "id": "9893006",
    "sequence": "2026-12-38919",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-28T01:38:58Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-28T01:57:32Z",
    "created": "2026-12-28T01:04:48Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -659,32 +685,6 @@
    "notable": true
   },
   {
-   "id": "9892965",
-   "sequence": "2026-12-38897",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-28T01:28:50Z",
-   "created": "2026-12-28T00:51:48Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "717 E 11TH ST",
-   "cross": "BALDWIN ST/PEEPLES ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.040579,
-   "lon": -85.300251,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9892956",
    "sequence": "2026-12-38889",
    "type": "Residential Fire",
@@ -709,32 +709,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9892951",
-   "sequence": "2026-12-38883",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-28T01:20:04Z",
-   "created": "2026-12-28T00:46:30Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2426 CHAMBERLAIN AVE",
-   "cross": "S WATKINS ST/BUCKLEY ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.031033,
-   "lon": -85.267546,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9892933",
@@ -865,32 +839,6 @@
    "units": 1,
    "stacked": true,
    "notable": false
-  },
-  {
-   "id": "9892858",
-   "sequence": "2026-12-38820",
-   "type": "MVC Injuries",
-   "status": "Stacked",
-   "status_at": "2026-12-27T23:44:42Z",
-   "created": "2026-12-27T23:44:15Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3700 ROSSVILLE BLVD",
-   "cross": "E 37TH ST/E 38TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B9",
-   "priority": "PRI 1",
-   "lat": 35.001153,
-   "lon": -85.291675,
-   "units": 1,
-   "stacked": true,
-   "notable": true
   },
   {
    "id": "9892827",
