@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-28T16:25:41+00:00",
+ "updated": "2026-12-28T16:30:48+00:00",
  "counts": {
   "year": null,
   "upstream_day": null,
-  "day": 520,
+  "day": 525,
   "day_basis": "midnight"
  },
- "raw_rows": 47,
+ "raw_rows": 45,
  "incidents": [
+  {
+   "id": "9894117",
+   "sequence": "2026-12-39642",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-28T16:29:59Z",
+   "created": "2026-12-28T16:29:54Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1420 CHOATE RD",
+   "cross": "FIKE DR/RINGGOLD RD",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 3",
+   "lat": 34.996253,
+   "lon": -85.235755,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9894105",
    "sequence": "2026-12-39637",
    "type": "Theft From a Vehicle",
-   "status": "Queued",
-   "status_at": "2026-12-28T16:25:18Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-28T16:25:18Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -321,32 +347,6 @@
    "notable": false
   },
   {
-   "id": "9894055",
-   "sequence": "2026-12-39615",
-   "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": "2026-12-28T16:25:30Z",
-   "created": "2026-12-28T16:17:50Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4705 MONTVIEW DR",
-   "cross": "WOODVALE AVE/N MOORE RD",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 3",
-   "lat": 35.019501,
-   "lon": -85.226617,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9894054",
    "sequence": "2026-12-39614",
    "type": "EMS CALL",
@@ -428,8 +428,8 @@
    "id": "9894048",
    "sequence": "2026-12-39610",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-28T16:29:53Z",
    "created": "2026-12-28T16:13:17Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -529,32 +529,6 @@
    "notable": false
   },
   {
-   "id": "9894020",
-   "sequence": "2026-12-39592",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-28T16:03:39Z",
-   "created": "2026-12-28T16:03:24Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "CROMWELL RD / JERSEY PIKE",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 2",
-   "lat": 35.064307,
-   "lon": -85.196157,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9894018",
    "sequence": "2026-12-39589",
    "type": "Backup Fire Unit",
@@ -584,8 +558,8 @@
    "id": "9894017",
    "sequence": "2026-12-39588",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-28T16:26:26Z",
    "created": "2026-12-28T16:02:34Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -636,8 +610,8 @@
    "id": "9894008",
    "sequence": "2026-12-39583",
    "type": "Gas Leak",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-28T16:27:36Z",
    "created": "2026-12-28T15:57:14Z",
    "jurisdiction": "Highway 58 VFD",
    "agencies": [
@@ -647,13 +621,13 @@
    "agency_types": [
     "Fire"
    ],
-   "address": "7900 OOLTEWAH GEORGETOWN RD",
-   "cross": "PROVIDENCE RD/FRONT GATE CIR",
+   "address": "8611 - 8699 OOLTEWAH GEORGETOWN RD",
+   "cross": "ABBAS LN/MCKENZIE LN",
    "city": "HAMILTON COUNTY",
    "zone": "HIGHWAY 58 FD 2",
    "priority": "PRI 2",
-   "lat": 35.139985,
-   "lon": -85.037982,
+   "lat": 35.162959,
+   "lon": -85.034447,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -922,8 +896,8 @@
    "id": "9893953",
    "sequence": "2026-12-39552",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-28T16:18:09Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-28T16:27:59Z",
    "created": "2026-12-28T15:38:09Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -966,32 +940,6 @@
    "priority": "PRI 1",
    "lat": 34.995893,
    "lon": -85.240177,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9893944",
-   "sequence": "2026-12-39548",
-   "type": "Miscellaneous Complaint",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-28T15:36:48Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "625 GEORGIA AVE",
-   "cross": "E 6TH ST/LOOKOUT ST",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 4",
-   "lat": 35.049301,
-   "lon": -85.306913,
    "units": 1,
    "stacked": false,
    "notable": false
