@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-28T01:45:42+00:00",
+ "updated": "2026-12-28T01:50:41+00:00",
  "counts": {
   "year": 408176,
   "upstream_day": 0,
-  "day": 1034,
+  "day": 1037,
   "day_basis": "midnight"
  },
- "raw_rows": 38,
+ "raw_rows": 36,
  "incidents": [
+  {
+   "id": "9893064",
+   "sequence": "2026-12-38964",
+   "type": "Backup Other Agency",
+   "status": "Queued",
+   "status_at": "2026-12-28T01:46:39Z",
+   "created": "2026-12-28T01:46:14Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "975 E 3RD ST",
+   "cross": "HAMPTON ST/WIEHL ST",
+   "city": "CHATTANOOGA",
+   "zone": "A8",
+   "priority": "PRI 2",
+   "lat": 35.048719,
+   "lon": -85.290431,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9893063",
+   "sequence": "2026-12-38965",
+   "type": "Domestic Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-28T01:47:01Z",
+   "created": "2026-12-28T01:45:29Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4743 RUBY RED DR",
+   "cross": "OLD LEE HWY/OLD LEE HWY",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 2 A",
+   "priority": "PRI 2",
+   "lat": 35.067275,
+   "lon": -85.105372,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9893059",
    "sequence": "2026-12-38961",
@@ -61,35 +113,9 @@
    "notable": false
   },
   {
-   "id": "9893057",
-   "sequence": "2026-12-38959",
-   "type": "MVC Unknown Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-28T01:40:07Z",
-   "created": "2026-12-28T01:39:06Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "17400 INTERSTATE 24 EB",
-   "cross": "EXIT 174 ON RAMP EB/EXIT 175 OFF RAMP EB",
-   "city": "CHATTANOOGA",
-   "zone": "A13 A",
-   "priority": "PRI 1",
-   "lat": 35.02142,
-   "lon": -85.380501,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9893054",
    "sequence": "2026-12-38956",
-   "type": "EMS CALL",
+   "type": "Backup EMS Unit",
    "status": "Queued",
    "status_at": "2026-12-28T01:36:45Z",
    "created": "2026-12-28T01:36:45Z",
@@ -105,7 +131,7 @@
    "cross": "GATEWAY AVE/BOYNTON DR",
    "city": "CHATTANOOGA",
    "zone": "A6",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 35.047873,
    "lon": -85.319044,
    "units": 1,
@@ -116,8 +142,8 @@
    "id": "9893055",
    "sequence": "2026-12-38957",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-28T01:48:32Z",
    "created": "2026-12-28T01:36:45Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -142,8 +168,8 @@
    "id": "9893051",
    "sequence": "2026-12-38955",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-28T01:50:40Z",
    "created": "2026-12-28T01:35:12Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -165,63 +191,11 @@
    "notable": false
   },
   {
-   "id": "9893049",
-   "sequence": "2026-12-38952",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-28T01:40:06Z",
-   "created": "2026-12-28T01:34:20Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "507 SPEARS AVE",
-   "cross": "BUSH ST/ZIEGLER ST",
-   "city": "CHATTANOOGA",
-   "zone": "1202 A",
-   "priority": "PRI 3",
-   "lat": 35.067451,
-   "lon": -85.310434,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9893040",
-   "sequence": "2026-12-38947",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-28T01:29:29Z",
-   "created": "2026-12-28T01:29:29Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6230 VANCE RD",
-   "cross": "AIRPARK DR/AIRWAYS BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "801 B",
-   "priority": "PRI 2",
-   "lat": 35.031779,
-   "lon": -85.18671,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9893039",
    "sequence": "2026-12-38946",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-28T01:40:25Z",
+   "status": "Transporting",
+   "status_at": "2026-12-28T01:47:30Z",
    "created": "2026-12-28T01:29:29Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -243,37 +217,11 @@
    "notable": false
   },
   {
-   "id": "9893035",
-   "sequence": "2026-12-38942",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-28T01:34:58Z",
-   "created": "2026-12-28T01:27:26Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "307 E 8TH ST",
-   "cross": "LINDSAY ST/HOUSTON ST",
-   "city": "CHATTANOOGA",
-   "zone": "101 B",
-   "priority": "PRI 3",
-   "lat": 35.046639,
-   "lon": -85.305603,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9893033",
    "sequence": "2026-12-38943",
    "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-28T01:48:59Z",
    "created": "2026-12-28T01:27:14Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -922,8 +870,8 @@
    "id": "9892814",
    "sequence": "2026-12-38785",
    "type": "Theft",
-   "status": "Stacked",
-   "status_at": "2026-12-27T23:24:01Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-27T23:24:01Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -941,7 +889,7 @@
    "lat": 35.015639,
    "lon": -85.293809,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
