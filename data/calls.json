@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-28T03:30:39+00:00",
+ "updated": "2026-12-28T03:35:39+00:00",
  "counts": {
-  "year": 408239,
+  "year": 408246,
   "upstream_day": 0,
-  "day": 1112,
+  "day": 1116,
   "day_basis": "midnight"
  },
- "raw_rows": 19,
+ "raw_rows": 17,
  "incidents": [
   {
-   "id": "9893196",
-   "sequence": "2026-12-39040",
-   "type": "Unknown 911",
+   "id": "9893202",
+   "sequence": "2026-12-39043",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-28T03:30:25Z",
-   "created": "2026-12-28T03:29:55Z",
+   "status_at": "2026-12-28T03:34:26Z",
+   "created": "2026-12-28T03:34:26Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,65 @@
    "agency_types": [
     "Law"
    ],
-   "address": "4118 FAGAN ST",
-   "cross": "E 41ST ST/E 42ND ST",
+   "address": "4723 MURRAY HILLS DR",
+   "cross": "ROSALEE TER/GLENMAR CIR",
    "city": "CHATTANOOGA",
-   "zone": "A12",
+   "zone": "C5",
    "priority": "PRI 3",
-   "lat": 35.001273,
-   "lon": -85.309776,
+   "lat": 35.094479,
+   "lon": -85.201634,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9893203",
+   "sequence": "2026-12-39044",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-28T03:34:26Z",
+   "created": "2026-12-28T03:34:26Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4723 MURRAY HILLS DR",
+   "cross": "ROSALEE TER/GLENMAR CIR",
+   "city": "CHATTANOOGA",
+   "zone": "603 A",
+   "priority": "PRI 3",
+   "lat": 35.094479,
+   "lon": -85.201634,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9893201",
+   "sequence": "2026-12-39042",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-28T03:33:55Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "4723 MURRAY HILLS DR",
+   "cross": "ROSALEE TER/GLENMAR CIR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 03 CH A",
+   "priority": "PRI 1",
+   "lat": 35.094479,
+   "lon": -85.201634,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +116,8 @@
    "id": "9893193",
    "sequence": "2026-12-39037",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-28T03:32:48Z",
    "created": "2026-12-28T03:24:16Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -108,32 +160,6 @@
    "priority": "PRI 3",
    "lat": 35.04213,
    "lon": -85.317467,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9893172",
-   "sequence": "2026-12-39025",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": "2026-12-28T02:59:21Z",
-   "created": "2026-12-28T02:56:50Z",
-   "jurisdiction": "Red Bank PD",
-   "agencies": [
-    "Red Bank PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4825 APPIAN WAY",
-   "cross": "APPIAN CIR/ALPINE DR",
-   "city": "RED BANK",
-   "zone": "RED BANK 1",
-   "priority": "PRI 3",
-   "lat": 35.13829,
-   "lon": -85.276429,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -186,32 +212,6 @@
    "priority": "PRI 3",
    "lat": 35.127339,
    "lon": -85.242188,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9893133",
-   "sequence": "2026-12-39001",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-28T02:54:49Z",
-   "created": "2026-12-28T02:21:54Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1020 W 37TH ST",
-   "cross": "PIROLA ST/CHARGER DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 10 CH A",
-   "priority": "PRI 1",
-   "lat": 35.010456,
-   "lon": -85.32141,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -295,32 +295,6 @@
    "notable": false
   },
   {
-   "id": "9893081",
-   "sequence": "2026-12-38973",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-28T02:03:25Z",
-   "created": "2026-12-28T01:55:50Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4714 WOODLAND DR",
-   "cross": "BIG COLT LN/SANDERS RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 2 A",
-   "priority": "PRI 3",
-   "lat": 35.063397,
-   "lon": -85.097164,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9893063",
    "sequence": "2026-12-38965",
    "type": "Domestic Disorder",
@@ -394,32 +368,6 @@
    "priority": "PRI 3",
    "lat": 34.994857,
    "lon": -85.317076,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9893005",
-   "sequence": "2026-12-38918",
-   "type": "Disorder Weapon Involve",
-   "status": "On Scene",
-   "status_at": "2026-12-28T01:08:48Z",
-   "created": "2026-12-28T01:03:52Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1 E 11TH ST",
-   "cross": "GEORGIA AVE/COLUMBIA ST",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 1",
-   "lat": 35.043857,
-   "lon": -85.308883,
    "units": 1,
    "stacked": false,
    "notable": false
