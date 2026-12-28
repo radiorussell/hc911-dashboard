@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-28T00:05:53+00:00",
+ "updated": "2026-12-28T00:10:42+00:00",
  "counts": {
   "year": 408083,
   "upstream_day": 0,
   "day": 915,
   "day_basis": "midnight"
  },
- "raw_rows": 41,
+ "raw_rows": 40,
  "incidents": [
   {
    "id": "9892889",
    "sequence": "2026-12-38843",
    "type": "Theft",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-28T00:03:21Z",
    "created": "2026-12-28T00:03:21Z",
    "jurisdiction": "Chattanooga PD",
@@ -31,15 +31,15 @@
    "lat": 35.03602,
    "lon": -85.146643,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
    "id": "9892888",
    "sequence": "2026-12-38842",
    "type": "Backup EMS Unit",
-   "status": "Queued",
-   "status_at": "2026-12-28T00:03:17Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-28T00:03:17Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -64,8 +64,8 @@
    "id": "9892885",
    "sequence": "2026-12-38839",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-28T00:02:22Z",
+   "status": "On Scene",
+   "status_at": "2026-12-28T00:10:28Z",
    "created": "2026-12-28T00:02:22Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -90,8 +90,8 @@
    "id": "9892886",
    "sequence": "2026-12-38840",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-28T00:10:27Z",
    "created": "2026-12-28T00:02:22Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -220,8 +220,8 @@
    "id": "9892873",
    "sequence": "2026-12-38833",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-28T00:06:21Z",
    "created": "2026-12-27T23:57:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -376,8 +376,8 @@
    "id": "9892862",
    "sequence": "2026-12-38823",
    "type": "Fraud",
-   "status": "Queued",
-   "status_at": "2026-12-27T23:49:25Z",
+   "status": "On Scene",
+   "status_at": "2026-12-28T00:08:12Z",
    "created": "2026-12-27T23:49:14Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -558,8 +558,8 @@
    "id": "9892840",
    "sequence": "2026-12-38806",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-27T23:58:00Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-28T00:08:02Z",
    "created": "2026-12-27T23:35:43Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -662,8 +662,8 @@
    "id": "9892828",
    "sequence": "2026-12-38797",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-27T23:44:52Z",
+   "status": "Transporting",
+   "status_at": "2026-12-28T00:08:38Z",
    "created": "2026-12-27T23:31:20Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -836,32 +836,6 @@
    "priority": "PRI 3",
    "lat": 35.041045,
    "lon": -85.290586,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9892803",
-   "sequence": "2026-12-38776",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-27T23:17:45Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3117 ST PAUL ST",
-   "cross": "MCCORD AVE/GREENWOOD RD",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 4",
-   "lat": 35.045583,
-   "lon": -85.244267,
    "units": 1,
    "stacked": false,
    "notable": false
