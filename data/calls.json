@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-28T14:35:40+00:00",
+ "updated": "2026-12-28T14:40:40+00:00",
  "counts": {
   "year": 408514,
   "upstream_day": 205,
-  "day": 329,
+  "day": 333,
   "day_basis": "midnight"
  },
- "raw_rows": 23,
+ "raw_rows": 24,
  "incidents": [
+  {
+   "id": "9893797",
+   "sequence": "2026-12-39450",
+   "type": "Civil Matter",
+   "status": "Queued",
+   "status_at": "2026-12-28T14:38:47Z",
+   "created": "2026-12-28T14:38:26Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5726 OLD DAYTON PIKE",
+   "cross": "DAYDREAM LN/ABELIA LN",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 4",
+   "lat": 35.15583,
+   "lon": -85.269031,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9893795",
+   "sequence": "2026-12-39449",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-28T14:37:21Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "124 DOUGLAS DR",
+   "cross": "No Cross Street/FRAWLEY RD",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 2",
+   "priority": "PRI 3",
+   "lat": 35.006513,
+   "lon": -85.183103,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9893791",
    "sequence": "2026-12-39446",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-28T14:34:38Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-28T14:34:17Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -52,7 +104,7 @@
    "address": "1812 GUNBARREL RD",
    "cross": "CRANE RD/IGOU GAP RD",
    "city": "CHATTANOOGA",
-   "zone": "C8",
+   "zone": "",
    "priority": "PRI 4",
    "lat": 35.023121,
    "lon": -85.15637,
@@ -142,8 +194,8 @@
    "id": "9893778",
    "sequence": "2026-12-39437",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-28T14:35:45Z",
    "created": "2026-12-28T14:27:44Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -376,8 +428,8 @@
    "id": "9893751",
    "sequence": "2026-12-39416",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-28T14:21:39Z",
+   "status": "Transporting",
+   "status_at": "2026-12-28T14:39:51Z",
    "created": "2026-12-28T14:11:39Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -529,37 +581,11 @@
    "notable": false
   },
   {
-   "id": "9893638",
-   "sequence": "2026-12-39348",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-28T13:00:54Z",
-   "created": "2026-12-28T13:00:54Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9800 APISON PIKE",
-   "cross": "OOLTEWAH RINGGOLD RD/SANBORN DR",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE SOUTH",
-   "priority": "PRI 3",
-   "lat": 35.056002,
-   "lon": -85.056277,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9893600",
    "sequence": "2026-12-39329",
    "type": "Open Door or Window",
-   "status": "Stacked",
-   "status_at": "2026-12-28T12:31:09Z",
+   "status": "On Scene",
+   "status_at": "2026-12-28T12:35:33Z",
    "created": "2026-12-28T12:30:21Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -577,7 +603,7 @@
    "lat": 35.080527,
    "lon": -85.206791,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
