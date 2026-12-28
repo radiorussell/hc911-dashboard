@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-28T03:55:40+00:00",
+ "updated": "2026-12-28T04:00:42+00:00",
  "counts": {
   "year": 408254,
   "upstream_day": 0,
-  "day": 1128,
+  "day": 1133,
   "day_basis": "midnight"
  },
- "raw_rows": 19,
+ "raw_rows": 17,
  "incidents": [
+  {
+   "id": "9893223",
+   "sequence": "2026-12-39061",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-28T03:59:59Z",
+   "created": "2026-12-28T03:59:59Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5706 JAMES CIR",
+   "cross": "CASSANDRA SMITH RD/CASSANDRA SMITH RD",
+   "city": "CHATTANOOGA",
+   "zone": "1101",
+   "priority": "PRI 2",
+   "lat": 35.144446,
+   "lon": -85.20841,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9893222",
+   "sequence": "2026-12-39060",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-28T03:58:55Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5706 JAMES CIR",
+   "cross": "CASSANDRA SMITH RD/CASSANDRA SMITH RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 04 CH A",
+   "priority": "PRI 1",
+   "lat": 35.144446,
+   "lon": -85.20841,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9893216",
    "sequence": "2026-12-39056",
@@ -38,8 +90,8 @@
    "id": "9893213",
    "sequence": "2026-12-39052",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-28T03:53:12Z",
+   "status": "Enroute",
+   "status_at": "2026-12-28T03:58:45Z",
    "created": "2026-12-28T03:53:12Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -90,8 +142,8 @@
    "id": "9893212",
    "sequence": "2026-12-39051",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-28T03:59:15Z",
    "created": "2026-12-28T03:52:28Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -116,8 +168,8 @@
    "id": "9893210",
    "sequence": "2026-12-39049",
    "type": "Theft",
-   "status": "Queued",
-   "status_at": "2026-12-28T03:49:26Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-28T03:48:39Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -243,58 +295,6 @@
    "notable": false
   },
   {
-   "id": "9893192",
-   "sequence": "2026-12-39036",
-   "type": "Unknown Trouble",
-   "status": "On Scene",
-   "status_at": "2026-12-28T03:30:50Z",
-   "created": "2026-12-28T03:24:05Z",
-   "jurisdiction": "Red Bank PD",
-   "agencies": [
-    "Red Bank PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "19 JOHNSON BLVD",
-   "cross": "DAYTON BLVD/HIGHTOP RD",
-   "city": "RED BANK",
-   "zone": "RED BANK 1",
-   "priority": "PRI 1",
-   "lat": 35.129541,
-   "lon": -85.286432,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9893176",
-   "sequence": "2026-12-39028",
-   "type": "Noise Complaint",
-   "status": "On Scene",
-   "status_at": "2026-12-28T03:38:46Z",
-   "created": "2026-12-28T03:07:54Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "648 W 13TH STREET CT",
-   "cross": "POPLAR ST/CYPRESS STREET CT",
-   "city": "CHATTANOOGA",
-   "zone": "A6",
-   "priority": "PRI 3",
-   "lat": 35.04213,
-   "lon": -85.317467,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9893165",
    "sequence": "2026-12-39022",
    "type": "EMS CALL",
@@ -316,32 +316,6 @@
    "priority": "PRI 1",
    "lat": 35.056528,
    "lon": -85.13274,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9893161",
-   "sequence": "2026-12-39018",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-28T03:06:30Z",
-   "created": "2026-12-28T02:53:19Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5300 HIGHWAY 153",
-   "cross": "NORTHGATE MALL DR/EXIT HIGHWAY 153 S ON RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 3",
-   "lat": 35.127339,
-   "lon": -85.242188,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -394,32 +368,6 @@
    "priority": "PRI 2",
    "lat": 35.067275,
    "lon": -85.105372,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9893023",
-   "sequence": "2026-12-38932",
-   "type": "Burglary",
-   "status": "On Scene",
-   "status_at": "2026-12-28T01:22:12Z",
-   "created": "2026-12-28T01:17:30Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7313 EDGEFIELD DR",
-   "cross": "GLENFIELD LN/DALEFIELD LN",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 4",
-   "lat": 35.055301,
-   "lon": -85.153749,
    "units": 1,
    "stacked": false,
    "notable": false
