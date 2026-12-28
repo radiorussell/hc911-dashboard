@@ -1,20 +1,46 @@
 {
- "updated": "2026-12-28T17:55:41+00:00",
+ "updated": "2026-12-28T17:58:10+00:00",
  "counts": {
   "year": 408758,
   "upstream_day": 449,
-  "day": 649,
+  "day": 654,
   "day_basis": "midnight"
  },
- "raw_rows": 29,
+ "raw_rows": 30,
  "incidents": [
   {
-   "id": "9894307",
-   "sequence": "2026-12-39766",
-   "type": "Repossessed Auto",
+   "id": "9894310",
+   "sequence": "2026-12-39771",
+   "type": "Sex Offense",
    "status": "Queued",
-   "status_at": "2026-12-28T17:55:39Z",
-   "created": "2026-12-28T17:55:39Z",
+   "status_at": "2026-12-28T17:58:07Z",
+   "created": "2026-12-28T17:57:04Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3725 FOUNTAIN AVE",
+   "cross": "JASON DR/MARLEY WAY",
+   "city": "EAST RIDGE",
+   "zone": "ERPD WEST",
+   "priority": "PRI 3",
+   "lat": 35.00709,
+   "lon": -85.250258,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9894305",
+   "sequence": "2026-12-39767",
+   "type": "Domestic Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-28T17:55:26Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +49,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "714 MOORE ST",
-   "cross": "MIDLAND PIKE/WILSONIA AVE",
+   "address": "1906 HICKORY VALLEY RD",
+   "cross": "MARY DUPRE DR/BACON LN",
    "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 9",
-   "lat": 35.03029,
-   "lon": -85.228696,
+   "zone": "C6",
+   "priority": "PRI 2",
+   "lat": 35.033082,
+   "lon": -85.17282,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +64,8 @@
    "id": "9894301",
    "sequence": "2026-12-39765",
    "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-28T17:54:28Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-28T17:54:15Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -169,7 +195,7 @@
    "sequence": "2026-12-39756",
    "type": "Theft",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-28T17:56:23Z",
    "created": "2026-12-28T17:47:19Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -269,32 +295,6 @@
    "notable": false
   },
   {
-   "id": "9894274",
-   "sequence": "2026-12-39744",
-   "type": "AFA Commercial",
-   "status": "On Scene",
-   "status_at": "2026-12-28T17:46:26Z",
-   "created": "2026-12-28T17:40:27Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "848 ASHLAND TER",
-   "cross": "CHUMLEY LN/OAK RIDGE DR",
-   "city": "CHATTANOOGA",
-   "zone": "1602 A",
-   "priority": "PRI 1",
-   "lat": 35.115702,
-   "lon": -85.270139,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9894267",
    "sequence": "2026-12-39742",
    "type": "Deceptive Practice",
@@ -325,7 +325,7 @@
    "sequence": "2026-12-39739",
    "type": "Police Assist Citizen",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-28T17:57:41Z",
    "created": "2026-12-28T17:35:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -558,8 +558,8 @@
    "id": "9894135",
    "sequence": "2026-12-39658",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-28T17:31:04Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-28T17:57:11Z",
    "created": "2026-12-28T16:38:55Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -709,6 +709,32 @@
    "units": 1,
    "stacked": false,
    "notable": false
+  },
+  {
+   "id": "9893970",
+   "sequence": "2026-12-39561",
+   "type": "Not Endangered",
+   "status": "Queued",
+   "status_at": "2026-12-28T17:56:54Z",
+   "created": "2026-12-28T15:44:11Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "210 EDWINA CT",
+   "cross": "BEULAH DR/No Cross Street",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
+   "priority": "PRI 2",
+   "lat": 35.003005,
+   "lon": -85.185187,
+   "units": 1,
+   "stacked": false,
+   "notable": true
   },
   {
    "id": "9893934",
