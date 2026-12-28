@@ -1,20 +1,46 @@
 {
- "updated": "2026-12-28T17:35:41+00:00",
+ "updated": "2026-12-28T17:40:41+00:00",
  "counts": {
   "year": 408739,
   "upstream_day": 430,
-  "day": 618,
+  "day": 627,
   "day_basis": "midnight"
  },
- "raw_rows": 31,
+ "raw_rows": 29,
  "incidents": [
   {
-   "id": "9894250",
-   "sequence": "2026-12-39735",
-   "type": "CON Transport",
+   "id": "9894274",
+   "sequence": "2026-12-39744",
+   "type": "AFA Commercial",
    "status": "Queued",
-   "status_at": "2026-12-28T17:32:01Z",
-   "created": "2026-12-28T17:31:11Z",
+   "status_at": "2026-12-28T17:40:27Z",
+   "created": "2026-12-28T17:40:27Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "848 ASHLAND TER",
+   "cross": "CHUMLEY LN/OAK RIDGE DR",
+   "city": "CHATTANOOGA",
+   "zone": "1602 A",
+   "priority": "PRI 1",
+   "lat": 35.115702,
+   "lon": -85.270139,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9894267",
+   "sequence": "2026-12-39742",
+   "type": "Deceptive Practice",
+   "status": "Queued",
+   "status_at": "2026-12-28T17:38:09Z",
+   "created": "2026-12-28T17:38:09Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +49,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "975 E 3RD ST",
-   "cross": "HAMPTON ST/WIEHL ST",
+   "address": "1607 LAKE MARINA DR",
+   "cross": "INLET VIEW LN/SEA COVE LN",
    "city": "CHATTANOOGA",
-   "zone": "A8",
+   "zone": "A2",
+   "priority": "PRI 4",
+   "lat": 35.120886,
+   "lon": -85.208356,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9894257",
+   "sequence": "2026-12-39739",
+   "type": "Police Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-28T17:35:13Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3211 OSWEGO ST",
+   "cross": "SALUDA ST/WAUCHULA ST",
+   "city": "CHATTANOOGA",
+   "zone": "B1 A",
    "priority": "PRI 3",
-   "lat": 35.048719,
-   "lon": -85.290431,
+   "lat": 35.073277,
+   "lon": -85.230045,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +116,8 @@
    "id": "9894247",
    "sequence": "2026-12-39731",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-28T17:37:35Z",
    "created": "2026-12-28T17:29:54Z",
    "jurisdiction": "Soddy Daisy FD",
    "agencies": [
@@ -108,58 +160,6 @@
    "priority": "PRI 1",
    "lat": 35.295473,
    "lon": -85.138136,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9894238",
-   "sequence": "2026-12-39726",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-28T17:35:35Z",
-   "created": "2026-12-28T17:22:22Z",
-   "jurisdiction": "Flat Top Mountain VFD",
-   "agencies": [
-    "Flat Top Mountain VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "13427 JONES GAP RD",
-   "cross": "REED LN/SMITH RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "FLAT TOP MOUNTAIN FD",
-   "priority": "PRI 3",
-   "lat": 35.358221,
-   "lon": -85.20071,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9894236",
-   "sequence": "2026-12-39724",
-   "type": "Auto Broken Down Road",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-28T17:19:43Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5221 HIGHWAY 153",
-   "cross": "HAMILL RD/NORTHGATE MALL DR",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 2",
-   "lat": 35.12443,
-   "lon": -85.240969,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -295,58 +295,6 @@
    "notable": false
   },
   {
-   "id": "9894212",
-   "sequence": "2026-12-39701",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-28T17:09:19Z",
-   "created": "2026-12-28T17:09:19Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7528 NOAH REID RD",
-   "cross": "PLANTATION DR/MIDDLE DR",
-   "city": "CHATTANOOGA",
-   "zone": "701 A",
-   "priority": "PRI 1",
-   "lat": 35.0679,
-   "lon": -85.173285,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9894211",
-   "sequence": "2026-12-39700",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-28T17:09:18Z",
-   "created": "2026-12-28T17:09:18Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7528 NOAH REID RD",
-   "cross": "PLANTATION DR/MIDDLE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 3",
-   "lat": 35.0679,
-   "lon": -85.173285,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9894205",
    "sequence": "2026-12-39697",
    "type": "Deceptive Practice",
@@ -402,8 +350,8 @@
    "id": "9894202",
    "sequence": "2026-12-39699",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-28T17:23:48Z",
+   "status": "Transporting",
+   "status_at": "2026-12-28T17:39:16Z",
    "created": "2026-12-28T17:08:23Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -737,30 +685,30 @@
    "notable": false
   },
   {
-   "id": "9893970",
-   "sequence": "2026-12-39561",
-   "type": "Not Endangered",
-   "status": "Stacked",
-   "status_at": "2026-12-28T15:45:20Z",
-   "created": "2026-12-28T15:44:11Z",
-   "jurisdiction": "East Ridge PD",
+   "id": "9893931",
+   "sequence": "2026-12-39536",
+   "type": "Sex Offense",
+   "status": "Queued",
+   "status_at": "2026-12-28T17:35:54Z",
+   "created": "2026-12-28T15:32:35Z",
+   "jurisdiction": "Red Bank PD",
    "agencies": [
-    "East Ridge PD"
+    "Red Bank PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "210 EDWINA CT",
-   "cross": "BEULAH DR/No Cross Street",
-   "city": "EAST RIDGE",
-   "zone": "ERPD EAST",
-   "priority": "PRI 2",
-   "lat": 35.003005,
-   "lon": -85.185187,
+   "address": "2404 BRIGGS AVE",
+   "cross": "No Cross Street/SIGNAL VIEW ST",
+   "city": "RED BANK",
+   "zone": "RED BANK 2",
+   "priority": "PRI 3",
+   "lat": 35.09833,
+   "lon": -85.308953,
    "units": 1,
-   "stacked": true,
-   "notable": true
+   "stacked": false,
+   "notable": false
   },
   {
    "id": "9893934",
