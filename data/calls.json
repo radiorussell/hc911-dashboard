@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-29T13:40:42+00:00",
+ "updated": "2026-12-29T13:45:40+00:00",
  "counts": {
   "year": null,
   "upstream_day": null,
-  "day": 240,
+  "day": 244,
   "day_basis": "midnight"
  },
- "raw_rows": 29,
+ "raw_rows": 27,
  "incidents": [
+  {
+   "id": "9895676",
+   "sequence": "2026-12-40752",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-29T13:41:39Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4240 LAZARD ST",
+   "cross": "SCHMIDT RD/TOMBRAS AVE",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 1",
+   "priority": "PRI 3",
+   "lat": 34.991486,
+   "lon": -85.243847,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9895675",
+   "sequence": "2026-12-40750",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-29T13:41:10Z",
+   "created": "2026-12-29T13:41:10Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2636 WALKER RD",
+   "cross": "STANDIFER GAP RD/TYNER RD",
+   "city": "CHATTANOOGA",
+   "zone": "701 B",
+   "priority": "PRI 2",
+   "lat": 35.057245,
+   "lon": -85.132162,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9895674",
+   "sequence": "2026-12-40749",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-29T13:40:15Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2636 WALKER RD",
+   "cross": "STANDIFER GAP RD/TYNER RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.057245,
+   "lon": -85.132162,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9895671",
    "sequence": "2026-12-40748",
@@ -64,8 +142,8 @@
    "id": "9895659",
    "sequence": "2026-12-40743",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T13:44:05Z",
    "created": "2026-12-29T13:32:36Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -141,7 +219,7 @@
   {
    "id": "9895655",
    "sequence": "2026-12-40740",
-   "type": "Alarm Distress",
+   "type": "Alarm Holdup",
    "status": "Enroute",
    "status_at": null,
    "created": "2026-12-29T13:30:34Z",
@@ -157,7 +235,7 @@
    "cross": "CITICO AVE/WILSON ST",
    "city": "CHATTANOOGA",
    "zone": "B3",
-   "priority": "PRI 2",
+   "priority": "PRI 1",
    "lat": 35.04963,
    "lon": -85.277608,
    "units": 1,
@@ -212,32 +290,6 @@
    "priority": "PRI 4",
    "lat": 35.005849,
    "lon": -85.289392,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9895649",
-   "sequence": "2026-12-40735",
-   "type": "Deceptive Practice",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-29T13:23:25Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9309 SHADOW POINT CIR",
-   "cross": "SHADOW WALK DR/SHADOW RIDGE DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 1",
-   "priority": "PRI 4",
-   "lat": 35.008826,
-   "lon": -85.107763,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -373,58 +425,6 @@
    "notable": false
   },
   {
-   "id": "9895640",
-   "sequence": "2026-12-40726",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-29T13:16:32Z",
-   "created": "2026-12-29T13:16:32Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "398 E VIEW DR",
-   "cross": "OLD RINGGOLD RD/S CREST RD",
-   "city": "CHATTANOOGA",
-   "zone": "B8",
-   "priority": "PRI 3",
-   "lat": 35.005745,
-   "lon": -85.269212,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9895641",
-   "sequence": "2026-12-40727",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-29T13:27:27Z",
-   "created": "2026-12-29T13:16:32Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "398 E VIEW DR",
-   "cross": "OLD RINGGOLD RD/S CREST RD",
-   "city": "CHATTANOOGA",
-   "zone": "901",
-   "priority": "PRI 1",
-   "lat": 35.005745,
-   "lon": -85.269212,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9895639",
    "sequence": "2026-12-40724",
    "type": "Police Assist Citizen",
@@ -454,8 +454,8 @@
    "id": "9895638",
    "sequence": "2026-12-40725",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-29T13:30:37Z",
+   "status": "Transporting",
+   "status_at": "2026-12-29T13:44:43Z",
    "created": "2026-12-29T13:15:46Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -472,32 +472,6 @@
    "priority": "PRI 1",
    "lat": 35.005745,
    "lon": -85.269212,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9895631",
-   "sequence": "2026-12-40720",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-29T13:27:13Z",
-   "created": "2026-12-29T13:11:50Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4617 HIGHLAND AVE",
-   "cross": "W 46TH ST/W 47TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 10 CH A",
-   "priority": "PRI 1",
-   "lat": 34.99965,
-   "lon": -85.318126,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -706,32 +680,6 @@
    "priority": "PRI 4",
    "lat": 35.114154,
    "lon": -85.140686,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9895505",
-   "sequence": "2026-12-40631",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-29T11:28:16Z",
-   "created": "2026-12-29T11:13:29Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6218 SAM SMITH RD",
-   "cross": "BIRCHWOOD PIKE/PIERCE RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 7",
-   "priority": "PRI 1",
-   "lat": 35.331076,
-   "lon": -84.993893,
    "units": 1,
    "stacked": false,
    "notable": false
