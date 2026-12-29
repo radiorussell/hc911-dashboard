@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-29T14:55:43+00:00",
+ "updated": "2026-12-29T15:00:55+00:00",
  "counts": {
   "year": 409592,
   "upstream_day": 267,
-  "day": 346,
+  "day": 349,
   "day_basis": "midnight"
  },
- "raw_rows": 37,
+ "raw_rows": 36,
  "incidents": [
+  {
+   "id": "9895815",
+   "sequence": "2026-12-40857",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-29T14:57:56Z",
+   "created": "2026-12-29T14:57:56Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7268 JARNIGAN RD",
+   "cross": "BELLA VISTA DR/GUNBARREL RD",
+   "city": "CHATTANOOGA",
+   "zone": "2101",
+   "priority": "PRI 2",
+   "lat": 35.029042,
+   "lon": -85.15979,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9895814",
+   "sequence": "2026-12-40856",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-29T14:57:42Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7268 JARNIGAN RD",
+   "cross": "BELLA VISTA DR/GUNBARREL RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.029042,
+   "lon": -85.15979,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9895813",
+   "sequence": "2026-12-40855",
+   "type": "AFA Residential",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-29T14:56:31Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4549 TRICIA DR",
+   "cross": "MARY HALL LN/JERSEY PIKE",
+   "city": "CHATTANOOGA",
+   "zone": "601 A",
+   "priority": "PRI 1",
+   "lat": 35.084291,
+   "lon": -85.180452,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9895811",
    "sequence": "2026-12-40853",
@@ -64,7 +142,7 @@
    "id": "9895804",
    "sequence": "2026-12-40854",
    "type": "Police Assist Citizen",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-29T14:55:28Z",
    "created": "2026-12-29T14:51:51Z",
    "jurisdiction": "Chattanooga PD",
@@ -83,7 +161,7 @@
    "lat": 35.056528,
    "lon": -85.13274,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -451,32 +529,6 @@
    "notable": false
   },
   {
-   "id": "9895765",
-   "sequence": "2026-12-40821",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-29T14:29:41Z",
-   "created": "2026-12-29T14:29:41Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6130 SHALLOWFORD RD",
-   "cross": "OLAN MILLS DR/NOAH REID RD",
-   "city": "CHATTANOOGA",
-   "zone": "801 A",
-   "priority": "PRI 1",
-   "lat": 35.050294,
-   "lon": -85.181645,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9895756",
    "sequence": "2026-12-40817",
    "type": "EMS CALL",
@@ -737,58 +789,6 @@
    "notable": false
   },
   {
-   "id": "9895722",
-   "sequence": "2026-12-40786",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-29T14:07:59Z",
-   "created": "2026-12-29T14:07:59Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "950 SPRING CREEK RD",
-   "cross": "N MACK SMITH RD/PECK DR",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 2",
-   "priority": "PRI 2",
-   "lat": 34.998675,
-   "lon": -85.216785,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9895720",
-   "sequence": "2026-12-40785",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-29T14:40:53Z",
-   "created": "2026-12-29T14:06:32Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "950 SPRING CREEK RD",
-   "cross": "N MACK SMITH RD/PECK DR",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 34.998675,
-   "lon": -85.216785,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9895716",
    "sequence": "2026-12-40782",
    "type": "EMS CALL",
@@ -862,32 +862,6 @@
    "priority": "PRI 1",
    "lat": 35.139891,
    "lon": -85.327621,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9895665",
-   "sequence": "2026-12-40747",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-29T14:33:26Z",
-   "created": "2026-12-29T13:37:03Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1020 RUNYAN DR",
-   "cross": "MUNDY ST/N RUNYAN DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.108153,
-   "lon": -85.317953,
    "units": 1,
    "stacked": false,
    "notable": false
