@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-29T14:40:41+00:00",
+ "updated": "2026-12-29T14:45:40+00:00",
  "counts": {
-  "year": 409568,
-  "upstream_day": 243,
-  "day": 329,
+  "year": 409586,
+  "upstream_day": 261,
+  "day": 333,
   "day_basis": "midnight"
  },
- "raw_rows": 40,
+ "raw_rows": 37,
  "incidents": [
+  {
+   "id": "9895790",
+   "sequence": "2026-12-40841",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-29T14:43:38Z",
+   "created": "2026-12-29T14:43:12Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "230 SCHOOL ST",
+   "cross": "DEPOT ST/SPRING ST",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 12",
+   "priority": "PRI 3",
+   "lat": 35.291417,
+   "lon": -85.15997,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9895786",
    "sequence": "2026-12-40837",
@@ -35,37 +61,11 @@
    "notable": false
   },
   {
-   "id": "9895780",
-   "sequence": "2026-12-40833",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-29T14:36:30Z",
-   "created": "2026-12-29T14:36:30Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "286 TEMPLETON LN",
-   "cross": "HIXSON PIKE/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "A2",
-   "priority": "PRI 3",
-   "lat": 35.146524,
-   "lon": -85.210196,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9895781",
    "sequence": "2026-12-40834",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T14:42:19Z",
    "created": "2026-12-29T14:36:30Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -503,32 +503,6 @@
    "notable": false
   },
   {
-   "id": "9895747",
-   "sequence": "2026-12-40810",
-   "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-29T14:23:47Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "410 GLENWOOD DR",
-   "cross": "E 3RD ST/HEALTHY ST",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 3",
-   "lat": 35.038007,
-   "lon": -85.260809,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9895744",
    "sequence": "2026-12-40809",
    "type": "Domestic Disorder",
@@ -550,32 +524,6 @@
    "priority": "PRI 2",
    "lat": 35.050245,
    "lon": -85.148581,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9895742",
-   "sequence": "2026-12-40805",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-29T14:20:20Z",
-   "created": "2026-12-29T14:20:20Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "842 WELLSTONE DR",
-   "cross": "TRAVERTINE LN/MOUNTAIN CREEK RD",
-   "city": "CHATTANOOGA",
-   "zone": "1702",
-   "priority": "PRI 2",
-   "lat": 35.113576,
-   "lon": -85.319119,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -610,8 +558,8 @@
    "id": "9895740",
    "sequence": "2026-12-40804",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-29T14:30:39Z",
+   "status": "Transporting",
+   "status_at": "2026-12-29T14:43:39Z",
    "created": "2026-12-29T14:19:49Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -662,8 +610,8 @@
    "id": "9895734",
    "sequence": "2026-12-40798",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-29T14:23:28Z",
+   "status": "Transporting",
+   "status_at": "2026-12-29T14:43:49Z",
    "created": "2026-12-29T14:17:37Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -766,8 +714,8 @@
    "id": "9895720",
    "sequence": "2026-12-40785",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-29T14:38:58Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-29T14:40:53Z",
    "created": "2026-12-29T14:06:32Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -784,32 +732,6 @@
    "priority": "PRI 1",
    "lat": 34.998675,
    "lon": -85.216785,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9895719",
-   "sequence": "2026-12-40784",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-29T14:06:03Z",
-   "created": "2026-12-29T14:06:03Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "100 DORROH LN",
-   "cross": "MARGARETA LN/No Cross Street",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 1",
-   "priority": "PRI 2",
-   "lat": 34.986335,
-   "lon": -85.251204,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -922,8 +844,8 @@
    "id": "9895657",
    "sequence": "2026-12-40741",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-29T14:10:55Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-29T14:42:44Z",
    "created": "2026-12-29T13:32:05Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
