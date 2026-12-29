@@ -1,19 +1,149 @@
 {
- "updated": "2026-12-29T20:05:43+00:00",
+ "updated": "2026-12-29T20:10:42+00:00",
  "counts": {
   "year": 409925,
   "upstream_day": 600,
-  "day": 770,
+  "day": 780,
   "day_basis": "midnight"
  },
- "raw_rows": 45,
+ "raw_rows": 49,
  "incidents": [
+  {
+   "id": "9896457",
+   "sequence": "2026-12-41288",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-29T20:10:16Z",
+   "created": "2026-12-29T20:10:04Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3401 ROSSVILLE BLVD",
+   "cross": "E 34TH ST/E 35TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "B7A",
+   "priority": "PRI 3",
+   "lat": 35.00478,
+   "lon": -85.293204,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9896458",
+   "sequence": "2026-12-41287",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-29T20:10:03Z",
+   "created": "2026-12-29T20:10:03Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4715 BONNY OAKS DR",
+   "cross": "REDLANDS DR/POWERS CT",
+   "city": "CHATTANOOGA",
+   "zone": "602",
+   "priority": "PRI 2",
+   "lat": 35.075959,
+   "lon": -85.194911,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9896453",
+   "sequence": "2026-12-41286",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-29T20:09:19Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "4715 BONNY OAKS DR",
+   "cross": "REDLANDS DR/POWERS CT",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 03 CH A",
+   "priority": "PRI 1",
+   "lat": 35.075959,
+   "lon": -85.194911,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9896451",
+   "sequence": "2026-12-41283",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-29T20:09:05Z",
+   "created": "2026-12-29T20:08:27Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "178 ROXBURY CIR",
+   "cross": "DAYTON BLVD/DAYTON BLVD",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 3",
+   "lat": 35.173821,
+   "lon": -85.254887,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9896450",
+   "sequence": "2026-12-41281",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-29T20:08:07Z",
+   "created": "2026-12-29T20:08:04Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "120 W 28TH ST",
+   "cross": "LONG ST/WILLIAMS ST",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
+   "priority": "PRI 3",
+   "lat": 35.023584,
+   "lon": -85.316333,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9896447",
    "sequence": "2026-12-41278",
    "type": "MVC Unknown Injuries",
-   "status": "Queued",
-   "status_at": "2026-12-29T20:04:39Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-29T20:04:35Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -61,32 +191,6 @@
    "notable": false
   },
   {
-   "id": "9896435",
-   "sequence": "2026-12-41267",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-29T20:00:16Z",
-   "created": "2026-12-29T20:00:16Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6800 HARRISON PARK DR",
-   "cross": "No Cross Street/HIGHWAY 58",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 5",
-   "priority": "PRI 3",
-   "lat": 35.12431,
-   "lon": -85.126978,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9896436",
    "sequence": "2026-12-41268",
    "type": "EMS CALL",
@@ -106,6 +210,32 @@
    "city": "HAMILTON COUNTY",
    "zone": "HIGHWAY 58 FD 1",
    "priority": "PRI 1",
+   "lat": 35.12431,
+   "lon": -85.126978,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9896435",
+   "sequence": "2026-12-41267",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-29T20:00:16Z",
+   "created": "2026-12-29T20:00:16Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6800 HARRISON PARK DR",
+   "cross": "No Cross Street/HIGHWAY 58",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 5",
+   "priority": "PRI 3",
    "lat": 35.12431,
    "lon": -85.126978,
    "units": 1,
@@ -194,8 +324,8 @@
    "id": "9896425",
    "sequence": "2026-12-41263",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T20:10:11Z",
    "created": "2026-12-29T19:58:18Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -350,8 +480,8 @@
    "id": "9896406",
    "sequence": "2026-12-41254",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T20:07:29Z",
    "created": "2026-12-29T19:53:26Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -585,7 +715,7 @@
    "sequence": "2026-12-41236",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-29T20:06:01Z",
    "created": "2026-12-29T19:43:09Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -628,32 +758,6 @@
    "priority": "PRI 4",
    "lat": 35.063047,
    "lon": -85.30872,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9896374",
-   "sequence": "2026-12-41233",
-   "type": "Miscellaneous Complaint",
-   "status": "Enroute",
-   "status_at": "2026-12-29T19:49:09Z",
-   "created": "2026-12-29T19:39:20Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4931 ROSSVILLE BLVD",
-   "cross": "E 49TH ST/E 50TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B9",
-   "priority": "PRI 4",
-   "lat": 34.985842,
-   "lon": -85.287699,
    "units": 1,
    "stacked": false,
    "notable": false
