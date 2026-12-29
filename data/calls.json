@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-29T21:35:43+00:00",
+ "updated": "2026-12-29T21:40:43+00:00",
  "counts": {
   "year": 410037,
   "upstream_day": 712,
-  "day": 921,
+  "day": 924,
   "day_basis": "midnight"
  },
  "raw_rows": 36,
  "incidents": [
+  {
+   "id": "9896658",
+   "sequence": "2026-12-41432",
+   "type": "Burglary Attempt",
+   "status": "Queued",
+   "status_at": "2026-12-29T21:37:08Z",
+   "created": "2026-12-29T21:37:08Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "321 GARDEN RD",
+   "cross": "OLD WAUHATCHIE PIKE/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "A13 A",
+   "priority": "PRI 4",
+   "lat": 35.012476,
+   "lon": -85.361251,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9896657",
+   "sequence": "2026-12-41431",
+   "type": "Supplemental Reports",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-29T21:37:00Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3131 MOUNTAIN CREEK RD",
+   "cross": "VALLEY BRIDGE RD/VALLEY TRL",
+   "city": "CHATTANOOGA",
+   "zone": "A5",
+   "priority": "PRI 4",
+   "lat": 35.1226,
+   "lon": -85.315953,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9896656",
+   "sequence": "2026-12-41430",
+   "type": "Miscellaneous Complaint",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-29T21:36:42Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "314 CENTRAL DR",
+   "cross": "FRIAR RD/NELSON RD",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 4",
+   "lat": 35.020337,
+   "lon": -85.19632,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9896652",
    "sequence": "2026-12-41428",
@@ -194,8 +272,8 @@
    "id": "9896630",
    "sequence": "2026-12-41415",
    "type": "Assault PD Only",
-   "status": "Queued",
-   "status_at": "2026-12-29T21:27:50Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-29T21:27:18Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -212,32 +290,6 @@
    "priority": "PRI 3",
    "lat": 34.988617,
    "lon": -85.149503,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9896633",
-   "sequence": "2026-12-41414",
-   "type": "HazMat Incident",
-   "status": "Queued",
-   "status_at": "2026-12-29T21:27:11Z",
-   "created": "2026-12-29T21:27:11Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "964 JUBILEE DR",
-   "cross": "BRAINERD RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 2",
-   "lat": 35.034095,
-   "lon": -85.206252,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -269,37 +321,11 @@
    "notable": false
   },
   {
-   "id": "9896628",
-   "sequence": "2026-12-41410",
-   "type": "AFA Commercial",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-29T21:25:56Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4717 WHISPERING HILLS LN",
-   "cross": "No Cross Street/MONTGOMERY RD",
-   "city": "CHATTANOOGA",
-   "zone": "1903",
-   "priority": "PRI 1",
-   "lat": 35.130836,
-   "lon": -85.264442,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9896627",
    "sequence": "2026-12-41411",
    "type": "Civil Matter",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-29T21:26:20Z",
    "created": "2026-12-29T21:24:58Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -309,15 +335,15 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1007 TUNNEL BLVD",
-   "cross": "BELMEADE AVE/LA SALLE ST",
+   "address": "1201 BOYNTON DR",
+   "cross": "GATEWAY AVE/GROVE ST",
    "city": "CHATTANOOGA",
-   "zone": "C1",
+   "zone": "A6",
    "priority": "PRI 4",
-   "lat": 35.040678,
-   "lon": -85.239588,
+   "lat": 35.045222,
+   "lon": -85.320215,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -633,37 +659,11 @@
    "notable": false
   },
   {
-   "id": "9896550",
-   "sequence": "2026-12-41358",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-29T21:03:13Z",
-   "created": "2026-12-29T20:52:14Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "530 MANUFACTURERS RD",
-   "cross": "MIDDLE RIVER  RD/EXIT MANUFACTURERS RD ON RAMP NB",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.059871,
-   "lon": -85.315736,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9896544",
    "sequence": "2026-12-41355",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-29T21:17:54Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-29T21:39:27Z",
    "created": "2026-12-29T20:50:24Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
