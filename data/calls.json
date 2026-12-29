@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-29T19:30:41+00:00",
+ "updated": "2026-12-29T19:35:40+00:00",
  "counts": {
-  "year": 409871,
-  "upstream_day": 546,
-  "day": 716,
+  "year": 409898,
+  "upstream_day": 573,
+  "day": 719,
   "day_basis": "midnight"
  },
  "raw_rows": 39,
  "incidents": [
+  {
+   "id": "9896361",
+   "sequence": "2026-12-41227",
+   "type": "Alarm Holdup",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-29T19:33:22Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "125 W 20TH ST",
+   "cross": "LONG ST/WILLIAMS ST",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
+   "priority": "PRI 1",
+   "lat": 35.032793,
+   "lon": -85.311231,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9896355",
    "sequence": "2026-12-41224",
@@ -116,8 +142,8 @@
    "id": "9896349",
    "sequence": "2026-12-41219",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T19:35:38Z",
    "created": "2026-12-29T19:25:04Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -243,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9896336",
-   "sequence": "2026-12-41211",
-   "type": "AFA Commercial",
-   "status": "On Scene",
-   "status_at": "2026-12-29T19:26:42Z",
-   "created": "2026-12-29T19:21:28Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "500 W MARTIN LUTHER KING BLVD",
-   "cross": "GATEWAY AVE/BOYNTON DR",
-   "city": "CHATTANOOGA",
-   "zone": "101 A",
-   "priority": "PRI 1",
-   "lat": 35.047873,
-   "lon": -85.319044,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9896333",
    "sequence": "2026-12-41209",
    "type": "Unknown 911",
@@ -298,8 +298,8 @@
    "id": "9896331",
    "sequence": "2026-12-41207",
    "type": "MVC Delayed",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T19:35:10Z",
    "created": "2026-12-29T19:18:56Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -454,8 +454,8 @@
    "id": "9896318",
    "sequence": "2026-12-41210",
    "type": "MVC Delayed",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T19:32:04Z",
    "created": "2026-12-29T19:16:27Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -740,8 +740,8 @@
    "id": "9896216",
    "sequence": "2026-12-41127",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-29T18:57:20Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-29T19:32:50Z",
    "created": "2026-12-29T18:23:41Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -974,7 +974,7 @@
    "id": "9896111",
    "sequence": "2026-12-41051",
    "type": "Supplemental Reports",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-29T17:38:17Z",
    "created": "2026-12-29T17:38:00Z",
    "jurisdiction": "Chattanooga PD",
@@ -993,7 +993,7 @@
    "lat": 35.013535,
    "lon": -85.22846,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
