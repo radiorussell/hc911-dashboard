@@ -1,18 +1,148 @@
 {
- "updated": "2026-12-29T17:30:44+00:00",
+ "updated": "2026-12-29T17:35:40+00:00",
  "counts": {
-  "year": 409726,
-  "upstream_day": 401,
-  "day": 529,
+  "year": 409739,
+  "upstream_day": 414,
+  "day": 537,
   "day_basis": "midnight"
  },
  "raw_rows": 36,
  "incidents": [
   {
+   "id": "9896097",
+   "sequence": "2026-12-41045",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-29T17:32:51Z",
+   "created": "2026-12-29T17:32:51Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5840 LAKE RESORT TER",
+   "cross": "LAKE RESORT DR/LAKESHORE LN",
+   "city": "CHATTANOOGA",
+   "zone": "1101",
+   "priority": "PRI 2",
+   "lat": 35.108854,
+   "lon": -85.212672,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9896090",
+   "sequence": "2026-12-41044",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-29T17:32:21Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5840 LAKE RESORT TER",
+   "cross": "LAKE RESORT DR/LAKESHORE LN",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 04 CH A",
+   "priority": "PRI 1",
+   "lat": 35.108854,
+   "lon": -85.212672,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9896089",
+   "sequence": "2026-12-41041",
+   "type": "Elevator Emergency",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-29T17:31:09Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "8202 APISON PIKE",
+   "cross": "OLD LEE HWY/PATSY PL",
+   "city": "CHATTANOOGA",
+   "zone": "TRI-COMM FD 23-1 CH",
+   "priority": "PRI 3",
+   "lat": 35.069049,
+   "lon": -85.100063,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9896088",
+   "sequence": "2026-12-41039",
+   "type": "Private Property Tow",
+   "status": "Queued",
+   "status_at": "2026-12-29T17:31:07Z",
+   "created": "2026-12-29T17:31:07Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8277 PRUETT RD",
+   "cross": "OXFORD DR/AMBROSE LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 4",
+   "priority": "PRI 9",
+   "lat": 35.193731,
+   "lon": -85.168767,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9896087",
+   "sequence": "2026-12-41040",
+   "type": "Elevator Emergency",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-29T17:30:30Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "8202 APISON PIKE",
+   "cross": "OLD LEE HWY/PATSY PL",
+   "city": "CHATTANOOGA",
+   "zone": "TRI-COMM FD 23-1 CH",
+   "priority": "PRI 3",
+   "lat": 35.069049,
+   "lon": -85.100063,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9896085",
    "sequence": "2026-12-41037",
    "type": "Theft",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-29T17:28:46Z",
    "created": "2026-12-29T17:27:40Z",
    "jurisdiction": "Chattanooga PD",
@@ -31,33 +161,7 @@
    "lat": 35.02825,
    "lon": -85.228386,
    "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9896082",
-   "sequence": "2026-12-41036",
-   "type": "Well Being Check",
-   "status": "On Scene",
-   "status_at": "2026-12-29T17:29:39Z",
-   "created": "2026-12-29T17:22:19Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3318 LIGHTFOOT MILL RD",
-   "cross": "NEW YORK AVE/HIGGS ST",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 3",
-   "lat": 35.067695,
-   "lon": -85.226696,
-   "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -194,8 +298,8 @@
    "id": "9896070",
    "sequence": "2026-12-41029",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T17:31:54Z",
    "created": "2026-12-29T17:18:14Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -215,32 +319,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9896068",
-   "sequence": "2026-12-41026",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-29T17:27:30Z",
-   "created": "2026-12-29T17:16:58Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1106 COLLINS CIR",
-   "cross": "SANFORD AVE/DRUMMOND DR",
-   "city": "CHATTANOOGA",
-   "zone": "1506",
-   "priority": "PRI 3",
-   "lat": 35.033155,
-   "lon": -85.225428,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9896066",
@@ -298,8 +376,8 @@
    "id": "9896065",
    "sequence": "2026-12-41023",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T17:34:50Z",
    "created": "2026-12-29T17:16:29Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -342,32 +420,6 @@
    "priority": "PRI 4",
    "lat": 34.998181,
    "lon": -85.148713,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9896041",
-   "sequence": "2026-12-41020",
-   "type": "Miscellaneous Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-29T17:14:57Z",
-   "created": "2026-12-29T17:06:46Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4222 RINGGOLD RD",
-   "cross": "MARLBORO AVE/TOMBRAS AVE",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 4",
-   "lat": 34.996019,
-   "lon": -85.241578,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -633,32 +685,6 @@
    "notable": false
   },
   {
-   "id": "9896003",
-   "sequence": "2026-12-40989",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-29T16:48:56Z",
-   "created": "2026-12-29T16:48:56Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "9210 APISON PIKE",
-   "cross": "LITTLE DEBBIE PKWY/SWINYAR DR",
-   "city": "COLLEGEDALE",
-   "zone": "TRI-COMM FD 1-4 CO B",
-   "priority": "PRI 1",
-   "lat": 35.062053,
-   "lon": -85.073704,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9896001",
    "sequence": "2026-12-40987",
    "type": "EMS CALL",
@@ -810,32 +836,6 @@
    "priority": "PRI 4",
    "lat": 35.083958,
    "lon": -85.199223,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9895915",
-   "sequence": "2026-12-40920",
-   "type": "Harrassing Threats",
-   "status": "Enroute",
-   "status_at": "2026-12-29T15:53:11Z",
-   "created": "2026-12-29T15:48:32Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1607 DALLAS LAKE RD",
-   "cross": "WOMACK AVE/ROBERTS AVE",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 4",
-   "priority": "PRI 3",
-   "lat": 35.209085,
-   "lon": -85.15954,
    "units": 1,
    "stacked": false,
    "notable": false
