@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-29T21:50:42+00:00",
+ "updated": "2026-12-29T21:55:41+00:00",
  "counts": {
-  "year": 410052,
-  "upstream_day": 727,
-  "day": 924,
+  "year": 410057,
+  "upstream_day": 732,
+  "day": 933,
   "day_basis": "midnight"
  },
  "raw_rows": 30,
  "incidents": [
+  {
+   "id": "9896674",
+   "sequence": "2026-12-41440",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-29T21:55:14Z",
+   "created": "2026-12-29T21:55:14Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2505 MARKET ST",
+   "cross": "W 25TH ST/W 26TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
+   "priority": "PRI 3",
+   "lat": 35.026082,
+   "lon": -85.311793,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9896675",
+   "sequence": "2026-12-41441",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-29T21:55:14Z",
+   "created": "2026-12-29T21:55:14Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2505 MARKET ST",
+   "cross": "W 25TH ST/W 26TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "201 B",
+   "priority": "PRI 1",
+   "lat": 35.026082,
+   "lon": -85.311793,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9896673",
+   "sequence": "2026-12-41439",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-29T21:54:30Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2505 MARKET ST",
+   "cross": "W 25TH ST/W 26TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.026082,
+   "lon": -85.311793,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9896658",
    "sequence": "2026-12-41432",
@@ -246,8 +324,8 @@
    "id": "9896627",
    "sequence": "2026-12-41411",
    "type": "Civil Matter",
-   "status": "Stacked",
-   "status_at": "2026-12-29T21:26:20Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-29T21:24:58Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -265,7 +343,7 @@
    "lat": 35.045222,
    "lon": -85.320215,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -321,32 +399,6 @@
    "notable": false
   },
   {
-   "id": "9896603",
-   "sequence": "2026-12-41394",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-29T21:42:19Z",
-   "created": "2026-12-29T21:18:40Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1050 - 1199 ASHLAND TER",
-   "cross": "NORCROSS RD/HIXSON PIKE",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 3",
-   "lat": 35.1146,
-   "lon": -85.260999,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9896601",
    "sequence": "2026-12-41392",
    "type": "MVC No Injuries",
@@ -396,32 +448,6 @@
    "lon": -85.087189,
    "units": 1,
    "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9896582",
-   "sequence": "2026-12-41385",
-   "type": "Well Being Check",
-   "status": "On Scene",
-   "status_at": "2026-12-29T21:21:15Z",
-   "created": "2026-12-29T21:10:08Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3131 MOUNTAIN CREEK RD",
-   "cross": "VALLEY BRIDGE RD/VALLEY TRL",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 3",
-   "lat": 35.122554,
-   "lon": -85.318033,
-   "units": 1,
-   "stacked": false,
    "notable": false
   },
   {
@@ -475,32 +501,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9896572",
-   "sequence": "2026-12-41375",
-   "type": "Civil Matter",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-29T21:03:11Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7560 GRASSHOPPER RD",
-   "cross": "BETTIS RD/MADDOX DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 7",
-   "priority": "PRI 4",
-   "lat": 35.277933,
-   "lon": -84.987445,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9896544",
