@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-29T01:45:41+00:00",
+ "updated": "2026-12-29T01:50:39+00:00",
  "counts": {
   "year": 409192,
   "upstream_day": 0,
-  "day": 1210,
+  "day": 1214,
   "day_basis": "midnight"
  },
- "raw_rows": 23,
+ "raw_rows": 22,
  "incidents": [
+  {
+   "id": "9895136",
+   "sequence": "2026-12-40331",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-29T01:46:47Z",
+   "created": "2026-12-29T01:46:47Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "407 CHESTNUT ST",
+   "cross": "W 4TH ST/W 5TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A7",
+   "priority": "PRI 3",
+   "lat": 35.051245,
+   "lon": -85.312336,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9895133",
+   "sequence": "2026-12-40329",
+   "type": "Domestic Disorder",
+   "status": "Queued",
+   "status_at": "2026-12-29T01:46:34Z",
+   "created": "2026-12-29T01:46:22Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5555 HIXSON PIKE",
+   "cross": "LONGVIEW DR/MIDDLE VALLEY RD",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 2",
+   "lat": 35.147143,
+   "lon": -85.222728,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9895130",
    "sequence": "2026-12-40327",
    "type": "Disorder",
-   "status": "Queued",
-   "status_at": "2026-12-29T01:45:31Z",
+   "status": "Enroute",
+   "status_at": "2026-12-29T01:46:49Z",
    "created": "2026-12-29T01:45:29Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +168,8 @@
    "id": "9895124",
    "sequence": "2026-12-40323",
    "type": "MVC Delayed",
-   "status": "Queued",
-   "status_at": "2026-12-29T01:42:14Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-29T01:41:43Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -142,8 +194,8 @@
    "id": "9895123",
    "sequence": "2026-12-40322",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T01:48:09Z",
    "created": "2026-12-29T01:40:49Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -191,32 +243,6 @@
    "notable": false
   },
   {
-   "id": "9895119",
-   "sequence": "2026-12-40319",
-   "type": "Shots Fired",
-   "status": "Enroute",
-   "status_at": "2026-12-29T01:36:59Z",
-   "created": "2026-12-29T01:32:03Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4009 FAGAN ST",
-   "cross": "E 40TH ST/E 41ST ST",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 1",
-   "lat": 35.003061,
-   "lon": -85.309297,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9895113",
    "sequence": "2026-12-40313",
    "type": "Auto Broken Down",
@@ -241,32 +267,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9895112",
-   "sequence": "2026-12-40314",
-   "type": "Shots Fired",
-   "status": "Enroute",
-   "status_at": "2026-12-29T01:38:18Z",
-   "created": "2026-12-29T01:25:38Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "10500 DALLAS HOLLOW RD",
-   "cross": "LOVELADY RD/OLD THATCHER RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 12",
-   "priority": "PRI 1",
-   "lat": 35.251971,
-   "lon": -85.151566,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9895103",
@@ -347,37 +347,11 @@
    "notable": false
   },
   {
-   "id": "9895084",
-   "sequence": "2026-12-40287",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-29T01:10:35Z",
-   "created": "2026-12-29T01:10:35Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5875 HIGHWAY 153",
-   "cross": "LITTLEBURY WAY/STONE RIDGE DR",
-   "city": "CHATTANOOGA",
-   "zone": "2202",
-   "priority": "PRI 2",
-   "lat": 35.163237,
-   "lon": -85.249301,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9895081",
    "sequence": "2026-12-40286",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Transporting",
+   "status_at": "2026-12-29T01:47:16Z",
    "created": "2026-12-29T01:09:55Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
