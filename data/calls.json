@@ -1,20 +1,72 @@
 {
- "updated": "2026-12-29T11:45:41+00:00",
+ "updated": "2026-12-29T11:50:43+00:00",
  "counts": {
   "year": 409441,
   "upstream_day": 117,
-  "day": 152,
+  "day": 157,
   "day_basis": "midnight"
  },
- "raw_rows": 21,
+ "raw_rows": 24,
  "incidents": [
   {
-   "id": "9895541",
-   "sequence": "2026-12-40660",
-   "type": "Backup EMS Unit",
+   "id": "9895546",
+   "sequence": "2026-12-40665",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-29T11:47:37Z",
+   "jurisdiction": "Highway 58 VFD",
+   "agencies": [
+    "Highway 58 VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "6902 BARCHEL CIR",
+   "cross": "HARRISON OOLTEWAH RD/HARRISON OOLTEWAH RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 1",
+   "priority": "PRI 2",
+   "lat": 35.122355,
+   "lon": -85.122442,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9895545",
+   "sequence": "2026-12-40664",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-29T11:47:36Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6902 BARCHEL CIR",
+   "cross": "HARRISON OOLTEWAH RD/HARRISON OOLTEWAH RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 8 A",
+   "priority": "PRI 1",
+   "lat": 35.122355,
+   "lon": -85.122442,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9895543",
+   "sequence": "2026-12-40662",
+   "type": "MVC No Injuries",
    "status": "Queued",
-   "status_at": "2026-12-29T11:45:08Z",
-   "created": "2026-12-29T11:45:08Z",
+   "status_at": "2026-12-29T11:47:32Z",
+   "created": "2026-12-29T11:47:06Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +75,65 @@
    "agency_types": [
     "Law"
    ],
-   "address": "4619 ENGLISH AVE",
-   "cross": "E 46TH STREET PL/COVINGTON ST",
+   "address": "ROSSVILLE BLVD / WORKMAN RD",
+   "cross": "",
    "city": "CHATTANOOGA",
    "zone": "B9",
-   "priority": "PRI 2",
-   "lat": 34.988895,
-   "lon": -85.290096,
+   "priority": "PRI 3",
+   "lat": 34.989704,
+   "lon": -85.289837,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9895544",
+   "sequence": "2026-12-40663",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-29T11:47:01Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "6902 BARCHEL CIR",
+   "cross": "HARRISON OOLTEWAH RD/HARRISON OOLTEWAH RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 15 HC",
+   "priority": "PRI 1",
+   "lat": 35.122355,
+   "lon": -85.122442,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9895542",
+   "sequence": "2026-12-40661",
+   "type": "MVC Unknown Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-29T11:46:12Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3221 ROSSVILLE BLVD",
+   "cross": "E 32ND ST/E 34TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "B7A",
+   "priority": "PRI 1",
+   "lat": 35.005553,
+   "lon": -85.293502,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +142,8 @@
    "id": "9895537",
    "sequence": "2026-12-40656",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T11:49:02Z",
    "created": "2026-12-29T11:41:46Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -64,8 +168,8 @@
    "id": "9895538",
    "sequence": "2026-12-40657",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T11:48:10Z",
    "created": "2026-12-29T11:41:46Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -115,7 +219,7 @@
   {
    "id": "9895534",
    "sequence": "2026-12-40653",
-   "type": "EMS CALL",
+   "type": "Backup EMS Unit",
    "status": "Enroute",
    "status_at": null,
    "created": "2026-12-29T11:40:50Z",
@@ -131,7 +235,7 @@
    "cross": "E 46TH STREET PL/COVINGTON ST",
    "city": "CHATTANOOGA",
    "zone": "B9",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 34.988895,
    "lon": -85.290096,
    "units": 1,
@@ -313,32 +417,6 @@
    "cross": "BIRCHWOOD PIKE/PIERCE RD",
    "city": "HAMILTON COUNTY",
    "zone": "EAST 7",
-   "priority": "PRI 1",
-   "lat": 35.331681,
-   "lon": -84.993618,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9895506",
-   "sequence": "2026-12-40632",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-29T11:19:25Z",
-   "created": "2026-12-29T11:13:29Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6226 SAM SMITH RD",
-   "cross": "BIRCHWOOD PIKE/PIERCE RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 3",
    "priority": "PRI 1",
    "lat": 35.331681,
    "lon": -84.993618,
