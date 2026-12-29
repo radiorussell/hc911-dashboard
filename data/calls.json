@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-29T15:00:55+00:00",
+ "updated": "2026-12-29T15:05:56+00:00",
  "counts": {
-  "year": 409592,
-  "upstream_day": 267,
-  "day": 349,
+  "year": 409604,
+  "upstream_day": 279,
+  "day": 354,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 33,
  "incidents": [
+  {
+   "id": "9895825",
+   "sequence": "2026-12-40862",
+   "type": "Property",
+   "status": "Queued",
+   "status_at": "2026-12-29T15:02:48Z",
+   "created": "2026-12-29T15:02:48Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "150 RIVER ST",
+   "cross": "No Cross Street/TREMONT ST",
+   "city": "CHATTANOOGA",
+   "zone": "",
+   "priority": "PRI 4",
+   "lat": 35.061596,
+   "lon": -85.307614,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9895815",
    "sequence": "2026-12-40857",
@@ -61,32 +87,6 @@
    "notable": false
   },
   {
-   "id": "9895813",
-   "sequence": "2026-12-40855",
-   "type": "AFA Residential",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-29T14:56:31Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4549 TRICIA DR",
-   "cross": "MARY HALL LN/JERSEY PIKE",
-   "city": "CHATTANOOGA",
-   "zone": "601 A",
-   "priority": "PRI 1",
-   "lat": 35.084291,
-   "lon": -85.180452,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9895811",
    "sequence": "2026-12-40853",
    "type": "Property",
@@ -104,7 +104,7 @@
    "address": "2318 E MAIN ST",
    "cross": "S WATKINS ST/BUCKLEY ST",
    "city": "CHATTANOOGA",
-   "zone": "B6A",
+   "zone": "",
    "priority": "PRI 4",
    "lat": 35.023348,
    "lon": -85.273002,
@@ -298,8 +298,8 @@
    "id": "9895799",
    "sequence": "2026-12-40842",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T15:04:56Z",
    "created": "2026-12-29T14:46:59Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -376,8 +376,8 @@
    "id": "9895777",
    "sequence": "2026-12-40832",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-29T14:50:26Z",
+   "status": "Transporting",
+   "status_at": "2026-12-29T15:05:09Z",
    "created": "2026-12-29T14:35:44Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -425,37 +425,11 @@
    "notable": false
   },
   {
-   "id": "9895774",
-   "sequence": "2026-12-40828",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-29T14:33:07Z",
-   "created": "2026-12-29T14:33:07Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3831 WILCOX BLVD",
-   "cross": "TALLEY RD/AGAWELA DR",
-   "city": "CHATTANOOGA",
-   "zone": "1506",
-   "priority": "PRI 1",
-   "lat": 35.044369,
-   "lon": -85.224364,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9895771",
    "sequence": "2026-12-40826",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-29T14:46:02Z",
+   "status": "Transporting",
+   "status_at": "2026-12-29T15:05:24Z",
    "created": "2026-12-29T14:32:22Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -506,8 +480,8 @@
    "id": "9895767",
    "sequence": "2026-12-40823",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-29T14:38:25Z",
+   "status": "Transporting",
+   "status_at": "2026-12-29T15:04:38Z",
    "created": "2026-12-29T14:30:03Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -555,63 +529,11 @@
    "notable": false
   },
   {
-   "id": "9895754",
-   "sequence": "2026-12-40815",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": "2026-12-29T14:32:29Z",
-   "created": "2026-12-29T14:27:21Z",
-   "jurisdiction": "Signal Mountain PD",
-   "agencies": [
-    "Signal Mountain PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5 STACEY CIR",
-   "cross": "HATHAWAY DR/No Cross Street",
-   "city": "SIGNAL MOUNTAIN",
-   "zone": "SIGNAL MOUNTAIN 1",
-   "priority": "PRI 3",
-   "lat": 35.142,
-   "lon": -85.348045,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9895755",
-   "sequence": "2026-12-40816",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-29T14:33:07Z",
-   "created": "2026-12-29T14:27:21Z",
-   "jurisdiction": "Signal Mountain FD",
-   "agencies": [
-    "Signal Mountain FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5 STACEY CIR",
-   "cross": "HATHAWAY DR/No Cross Street",
-   "city": "SIGNAL MOUNTAIN",
-   "zone": "SIGNAL MOUNTAIN FD 1",
-   "priority": "PRI 2",
-   "lat": 35.142,
-   "lon": -85.348045,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9895753",
    "sequence": "2026-12-40814",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-29T14:47:17Z",
+   "status": "Transporting",
+   "status_at": "2026-12-29T15:01:34Z",
    "created": "2026-12-29T14:27:10Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -673,13 +595,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1814 E MAIN ST",
+   "address": "1815 E MAIN ST",
    "cross": "LYNNBROOK AVE/S ORCHARD KNOB AVE",
    "city": "CHATTANOOGA",
-   "zone": "B6A",
+   "zone": "B5",
    "priority": "PRI 4",
-   "lat": 35.026058,
-   "lon": -85.280749,
+   "lat": 35.026689,
+   "lon": -85.2805,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -844,8 +766,8 @@
    "id": "9895686",
    "sequence": "2026-12-40756",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-29T14:27:55Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-29T15:02:15Z",
    "created": "2026-12-29T13:50:35Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
