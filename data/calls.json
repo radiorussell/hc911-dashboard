@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-29T15:40:43+00:00",
+ "updated": "2026-12-29T15:45:42+00:00",
  "counts": {
-  "year": 409623,
-  "upstream_day": 298,
-  "day": 403,
+  "year": 409635,
+  "upstream_day": 310,
+  "day": 408,
   "day_basis": "midnight"
  },
- "raw_rows": 37,
+ "raw_rows": 36,
  "incidents": [
+  {
+   "id": "9895908",
+   "sequence": "2026-12-40916",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-29T15:45:36Z",
+   "created": "2026-12-29T15:45:31Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1306 CYPRESS STREET CT",
+   "cross": "W 13TH STREET CT/W 14TH STREET CT",
+   "city": "CHATTANOOGA",
+   "zone": "A6",
+   "priority": "PRI 3",
+   "lat": 35.042083,
+   "lon": -85.317653,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9895899",
    "sequence": "2026-12-40911",
    "type": "Backup Police",
-   "status": "Queued",
-   "status_at": "2026-12-29T15:39:13Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-29T15:39:03Z",
    "jurisdiction": "Signal Mountain PD",
    "agencies": [
@@ -90,8 +116,8 @@
    "id": "9895894",
    "sequence": "2026-12-40906",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-29T15:38:10Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-29T15:38:10Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -220,8 +246,8 @@
    "id": "9895870",
    "sequence": "2026-12-40893",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T15:43:07Z",
    "created": "2026-12-29T15:28:19Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -290,32 +316,6 @@
    "priority": "PRI 1",
    "lat": 35.233251,
    "lon": -85.174425,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9895866",
-   "sequence": "2026-12-40892",
-   "type": "Carbon Monoxide Alarm",
-   "status": "On Scene",
-   "status_at": "2026-12-29T15:35:31Z",
-   "created": "2026-12-29T15:27:59Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2102 HAMILTON PLACE BLVD",
-   "cross": "EXIT 4A ON RAMP SB/BAMS DR",
-   "city": "CHATTANOOGA",
-   "zone": "802 B",
-   "priority": "PRI 1",
-   "lat": 35.032135,
-   "lon": -85.156746,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -917,32 +917,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9895686",
-   "sequence": "2026-12-40756",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-29T15:02:15Z",
-   "created": "2026-12-29T13:50:35Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1238 TAFT HWY",
-   "cross": "HAMPTON RD/BROCKTON DR",
-   "city": "SIGNAL MOUNTAIN",
-   "zone": "MEDIC 08 SM G",
-   "priority": "PRI 1",
-   "lat": 35.139891,
-   "lon": -85.327621,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9895598",
