@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-29T17:45:40+00:00",
+ "updated": "2026-12-29T17:50:55+00:00",
  "counts": {
   "year": 409748,
   "upstream_day": 423,
-  "day": 561,
+  "day": 563,
   "day_basis": "midnight"
  },
- "raw_rows": 47,
+ "raw_rows": 43,
  "incidents": [
+  {
+   "id": "9896134",
+   "sequence": "2026-12-41071",
+   "type": "Deceptive Practice",
+   "status": "Queued",
+   "status_at": "2026-12-29T17:46:22Z",
+   "created": "2026-12-29T17:46:22Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2040 HAMILTON PLACE BLVD",
+   "cross": "EXIT 4A OFF RAMP NB/EXIT 4A ON RAMP SB",
+   "city": "CHATTANOOGA",
+   "zone": "C7",
+   "priority": "PRI 4",
+   "lat": 35.030249,
+   "lon": -85.158685,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9896131",
    "sequence": "2026-12-41068",
@@ -27,32 +53,6 @@
    "cross": "MCCALLIE AVE/E 8TH ST",
    "city": "CHATTANOOGA",
    "zone": "A8",
-   "priority": "PRI 1",
-   "lat": 35.041458,
-   "lon": -85.290524,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9896132",
-   "sequence": "2026-12-41069",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-29T17:43:11Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "702 CENTRAL AVE",
-   "cross": "MCCALLIE AVE/E 8TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "203",
    "priority": "PRI 1",
    "lat": 35.041458,
    "lon": -85.290524,
@@ -191,32 +191,6 @@
    "notable": true
   },
   {
-   "id": "9896120",
-   "sequence": "2026-12-41064",
-   "type": "Noise Complaint",
-   "status": "Queued",
-   "status_at": "2026-12-29T17:41:30Z",
-   "created": "2026-12-29T17:40:20Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "300 OSBORNE DR",
-   "cross": "E BRAINERD RD/NICKLIN DR",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 3",
-   "lat": 35.01648,
-   "lon": -85.197294,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9896118",
    "sequence": "2026-12-41059",
    "type": "EMS CALL",
@@ -298,8 +272,8 @@
    "id": "9896114",
    "sequence": "2026-12-41053",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T17:50:27Z",
    "created": "2026-12-29T17:38:47Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -319,32 +293,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9896113",
-   "sequence": "2026-12-41052",
-   "type": "Fire Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-29T17:39:13Z",
-   "created": "2026-12-29T17:38:25Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6951 SKI CLUB RD",
-   "cross": "PEARSON RD/POOLSIDE DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 2",
-   "priority": "PRI 3",
-   "lat": 35.215825,
-   "lon": -85.073765,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9896111",
@@ -376,8 +324,8 @@
    "id": "9896103",
    "sequence": "2026-12-41050",
    "type": "Check For A Hazard",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T17:49:42Z",
    "created": "2026-12-29T17:36:35Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -418,32 +366,6 @@
    "city": "CHATTANOOGA",
    "zone": "1101",
    "priority": "PRI 2",
-   "lat": 35.108854,
-   "lon": -85.212672,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9896090",
-   "sequence": "2026-12-41044",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-29T17:45:24Z",
-   "created": "2026-12-29T17:32:21Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5840 LAKE RESORT TER",
-   "cross": "LAKE RESORT DR/LAKESHORE LN",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
    "lat": 35.108854,
    "lon": -85.212672,
    "units": 1,
@@ -529,37 +451,11 @@
    "notable": false
   },
   {
-   "id": "9896080",
-   "sequence": "2026-12-41034",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-29T17:21:27Z",
-   "created": "2026-12-29T17:21:27Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6468 SERENADE LN",
-   "cross": "No Cross Street/DESTINY DR",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 3",
-   "lat": 35.155146,
-   "lon": -85.195262,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9896077",
    "sequence": "2026-12-41033",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-29T17:28:07Z",
+   "status": "Transporting",
+   "status_at": "2026-12-29T17:47:35Z",
    "created": "2026-12-29T17:20:55Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -740,8 +636,8 @@
    "id": "9896034",
    "sequence": "2026-12-41015",
    "type": "Property",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T17:46:27Z",
    "created": "2026-12-29T17:04:14Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
