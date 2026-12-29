@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-29T23:25:41+00:00",
+ "updated": "2026-12-29T23:30:43+00:00",
  "counts": {
   "year": 410130,
   "upstream_day": 805,
-  "day": 1031,
+  "day": 1035,
   "day_basis": "midnight"
  },
- "raw_rows": 30,
+ "raw_rows": 32,
  "incidents": [
+  {
+   "id": "9896817",
+   "sequence": "2026-12-41542",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-29T23:28:46Z",
+   "created": "2026-12-29T23:28:46Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "902 S GREENWOOD AVE",
+   "cross": "VANCE  AVE/ANDERSON AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B5",
+   "priority": "PRI 3",
+   "lat": 35.032895,
+   "lon": -85.283875,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9896818",
+   "sequence": "2026-12-41543",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-29T23:28:46Z",
+   "created": "2026-12-29T23:28:46Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "902 S GREENWOOD AVE",
+   "cross": "VANCE  AVE/ANDERSON AVE",
+   "city": "CHATTANOOGA",
+   "zone": "504",
+   "priority": "PRI 1",
+   "lat": 35.032895,
+   "lon": -85.283875,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9896816",
+   "sequence": "2026-12-41541",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-29T23:28:09Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "902 S GREENWOOD AVE",
+   "cross": "VANCE  AVE/ANDERSON AVE",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.032895,
+   "lon": -85.283875,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9896813",
    "sequence": "2026-12-41539",
@@ -38,8 +116,8 @@
    "id": "9896810",
    "sequence": "2026-12-41537",
    "type": "Disorder",
-   "status": "Queued",
-   "status_at": "2026-12-29T23:23:39Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-29T23:23:29Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +168,8 @@
    "id": "9896804",
    "sequence": "2026-12-41534",
    "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-29T23:21:22Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-29T23:19:41Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +194,8 @@
    "id": "9896799",
    "sequence": "2026-12-41528",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T23:29:40Z",
    "created": "2026-12-29T23:17:53Z",
    "jurisdiction": "Soddy Daisy FD",
    "agencies": [
@@ -220,8 +298,8 @@
    "id": "9896791",
    "sequence": "2026-12-41522",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T23:26:37Z",
    "created": "2026-12-29T23:14:51Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -402,8 +480,8 @@
    "id": "9896774",
    "sequence": "2026-12-41506",
    "type": "Wires Down",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T23:26:02Z",
    "created": "2026-12-29T23:11:23Z",
    "jurisdiction": "Dallas Bay VFD",
    "agencies": [
@@ -581,37 +659,11 @@
    "notable": false
   },
   {
-   "id": "9896759",
-   "sequence": "2026-12-41494",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-29T22:57:07Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2325 E 3RD ST",
-   "cross": "N LYERLY ST/DERBY CIR",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 4",
-   "lat": 35.038814,
-   "lon": -85.265059,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9896755",
    "sequence": "2026-12-41496",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-29T23:07:00Z",
+   "status": "Transporting",
+   "status_at": "2026-12-29T23:29:41Z",
    "created": "2026-12-29T22:56:33Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
