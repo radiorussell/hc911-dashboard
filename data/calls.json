@@ -1,18 +1,70 @@
 {
- "updated": "2026-12-29T17:10:39+00:00",
+ "updated": "2026-12-29T17:15:41+00:00",
  "counts": {
-  "year": 409710,
-  "upstream_day": 385,
-  "day": 507,
+  "year": 409722,
+  "upstream_day": 397,
+  "day": 513,
   "day_basis": "midnight"
  },
- "raw_rows": 31,
+ "raw_rows": 32,
  "incidents": [
+  {
+   "id": "9896062",
+   "sequence": "2026-12-41021",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-29T17:15:08Z",
+   "created": "2026-12-29T17:14:54Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "455 N HIGHLAND PARK AVE",
+   "cross": "E 3RD ST/CLEVELAND AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B4",
+   "priority": "PRI 3",
+   "lat": 35.044662,
+   "lon": -85.27774,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9896041",
+   "sequence": "2026-12-41020",
+   "type": "Miscellaneous Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-29T17:14:57Z",
+   "created": "2026-12-29T17:06:46Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4222 RINGGOLD RD",
+   "cross": "MARLBORO AVE/TOMBRAS AVE",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 4",
+   "lat": 34.996019,
+   "lon": -85.241578,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9896034",
    "sequence": "2026-12-41015",
    "type": "Property",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-29T17:04:38Z",
    "created": "2026-12-29T17:04:14Z",
    "jurisdiction": "Chattanooga PD",
@@ -31,7 +83,7 @@
    "lat": 35.033539,
    "lon": -85.277957,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -142,8 +194,8 @@
    "id": "9896030",
    "sequence": "2026-12-41009",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T17:13:41Z",
    "created": "2026-12-29T17:03:16Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -220,8 +272,8 @@
    "id": "9896024",
    "sequence": "2026-12-41006",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T17:11:21Z",
    "created": "2026-12-29T17:00:46Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -506,8 +558,8 @@
    "id": "9895984",
    "sequence": "2026-12-40975",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-29T16:48:39Z",
+   "status": "Transporting",
+   "status_at": "2026-12-29T17:15:34Z",
    "created": "2026-12-29T16:38:11Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -784,32 +836,6 @@
    "priority": "",
    "lat": 35.047817,
    "lon": -85.293613,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9895598",
-   "sequence": "2026-12-40696",
-   "type": "Shooting/Person Shot",
-   "status": "On Scene",
-   "status_at": "2026-12-29T12:58:40Z",
-   "created": "2026-12-29T12:53:40Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1717 WHITE OAK RD",
-   "cross": "W OXFORD RD/AUBURNDALE AVE",
-   "city": "CHATTANOOGA",
-   "zone": "A4 A",
-   "priority": "PRI 1",
-   "lat": 35.083513,
-   "lon": -85.300168,
    "units": 1,
    "stacked": false,
    "notable": true
