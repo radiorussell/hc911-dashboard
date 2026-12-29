@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-29T15:30:44+00:00",
+ "updated": "2026-12-29T15:35:43+00:00",
  "counts": {
-  "year": 409615,
-  "upstream_day": 290,
-  "day": 387,
+  "year": 409623,
+  "upstream_day": 298,
+  "day": 392,
   "day_basis": "midnight"
  },
- "raw_rows": 35,
+ "raw_rows": 33,
  "incidents": [
   {
-   "id": "9895873",
-   "sequence": "2026-12-40894",
-   "type": "EMS CALL",
+   "id": "9895881",
+   "sequence": "2026-12-40899",
+   "type": "CON Transport",
    "status": "Queued",
-   "status_at": "2026-12-29T15:29:23Z",
-   "created": "2026-12-29T15:29:23Z",
+   "status_at": "2026-12-29T15:33:16Z",
+   "created": "2026-12-29T15:32:58Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "202 E MASTERS RD",
-   "cross": "MASTERS RD/MASTERS CT",
+   "address": "975 E 3RD ST",
+   "cross": "HAMPTON ST/WIEHL ST",
    "city": "CHATTANOOGA",
-   "zone": "A1",
+   "zone": "A8",
    "priority": "PRI 3",
-   "lat": 35.156907,
-   "lon": -85.211759,
+   "lat": 35.048719,
+   "lon": -85.290431,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9895878",
+   "sequence": "2026-12-40900",
+   "type": "Supplemental Reports",
+   "status": "Queued",
+   "status_at": "2026-12-29T15:34:01Z",
+   "created": "2026-12-29T15:32:32Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "302 DUNLAP AVE",
+   "cross": "BLOOM RD/CASTLE AVE",
+   "city": "EAST RIDGE",
+   "zone": "ERPD WEST",
+   "priority": "PRI 4",
+   "lat": 35.017421,
+   "lon": -85.260053,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +64,8 @@
    "id": "9895874",
    "sequence": "2026-12-40895",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-29T15:29:23Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-29T15:29:23Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -53,7 +79,7 @@
    "cross": "MASTERS RD/MASTERS CT",
    "city": "CHATTANOOGA",
    "zone": "1102",
-   "priority": "PRI 1",
+   "priority": "PRI 2",
    "lat": 35.156907,
    "lon": -85.211759,
    "units": 1,
@@ -142,8 +168,8 @@
    "id": "9895866",
    "sequence": "2026-12-40892",
    "type": "Carbon Monoxide Alarm",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T15:35:31Z",
    "created": "2026-12-29T15:27:59Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -168,8 +194,8 @@
    "id": "9895863",
    "sequence": "2026-12-40889",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T15:34:01Z",
    "created": "2026-12-29T15:27:24Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -194,8 +220,8 @@
    "id": "9895857",
    "sequence": "2026-12-40886",
    "type": "MVC Delayed",
-   "status": "Queued",
-   "status_at": "2026-12-29T15:23:34Z",
+   "status": "Enroute",
+   "status_at": "2026-12-29T15:32:20Z",
    "created": "2026-12-29T15:23:34Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -272,8 +298,8 @@
    "id": "9895853",
    "sequence": "2026-12-40882",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T15:32:00Z",
    "created": "2026-12-29T15:21:45Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -290,32 +316,6 @@
    "priority": "PRI 1",
    "lat": 35.116378,
    "lon": -85.145523,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9895836",
-   "sequence": "2026-12-40870",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-29T15:17:12Z",
-   "created": "2026-12-29T15:10:38Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2424 6TH AVE",
-   "cross": "5TH AVENUE CT/E 25TH STREET CT",
-   "city": "CHATTANOOGA",
-   "zone": "902",
-   "priority": "PRI 2",
-   "lat": 35.014778,
-   "lon": -85.279312,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -390,7 +390,7 @@
    "address": "150 RIVER ST",
    "cross": "No Cross Street/TREMONT ST",
    "city": "CHATTANOOGA",
-   "zone": "",
+   "zone": "A7",
    "priority": "PRI 4",
    "lat": 35.061596,
    "lon": -85.307614,
@@ -399,37 +399,11 @@
    "notable": false
   },
   {
-   "id": "9895815",
-   "sequence": "2026-12-40857",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-29T14:57:56Z",
-   "created": "2026-12-29T14:57:56Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7268 JARNIGAN RD",
-   "cross": "BELLA VISTA DR/GUNBARREL RD",
-   "city": "CHATTANOOGA",
-   "zone": "2101",
-   "priority": "PRI 2",
-   "lat": 35.029042,
-   "lon": -85.15979,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9895814",
    "sequence": "2026-12-40856",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-29T15:09:52Z",
+   "status": "Transporting",
+   "status_at": "2026-12-29T15:31:02Z",
    "created": "2026-12-29T14:57:42Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -532,8 +506,8 @@
    "id": "9895808",
    "sequence": "2026-12-40850",
    "type": "Noise Complaint",
-   "status": "Stacked",
-   "status_at": "2026-12-29T14:51:15Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-29T14:51:15Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -551,7 +525,7 @@
    "lat": 35.010281,
    "lon": -85.261033,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -610,8 +584,8 @@
    "id": "9895786",
    "sequence": "2026-12-40837",
    "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2026-12-29T14:39:26Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-29T14:39:26Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -758,32 +732,6 @@
    "priority": "PRI 1",
    "lat": 35.142,
    "lon": -85.348045,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9895741",
-   "sequence": "2026-12-40803",
-   "type": "Supplemental Reports",
-   "status": "Enroute",
-   "status_at": "2026-12-29T14:20:05Z",
-   "created": "2026-12-29T14:20:05Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1815 E MAIN ST",
-   "cross": "LYNNBROOK AVE/S ORCHARD KNOB AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 4",
-   "lat": 35.026689,
-   "lon": -85.2805,
    "units": 1,
    "stacked": false,
    "notable": false
