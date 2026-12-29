@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-29T15:45:42+00:00",
+ "updated": "2026-12-29T15:50:41+00:00",
  "counts": {
   "year": 409635,
   "upstream_day": 310,
-  "day": 408,
+  "day": 415,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 35,
  "incidents": [
   {
-   "id": "9895908",
-   "sequence": "2026-12-40916",
-   "type": "Unknown 911",
+   "id": "9895916",
+   "sequence": "2026-12-40923",
+   "type": "Theft From a Vehicle",
    "status": "Queued",
-   "status_at": "2026-12-29T15:45:36Z",
-   "created": "2026-12-29T15:45:31Z",
+   "status_at": "2026-12-29T15:49:58Z",
+   "created": "2026-12-29T15:49:49Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,39 +23,91 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1306 CYPRESS STREET CT",
-   "cross": "W 13TH STREET CT/W 14TH STREET CT",
+   "address": "255 N HAWTHORNE ST",
+   "cross": "IVY ST/E 5TH ST",
    "city": "CHATTANOOGA",
-   "zone": "A6",
-   "priority": "PRI 3",
-   "lat": 35.042083,
-   "lon": -85.317653,
+   "zone": "B4",
+   "priority": "PRI 4",
+   "lat": 35.039348,
+   "lon": -85.274831,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9895899",
-   "sequence": "2026-12-40911",
-   "type": "Backup Police",
+   "id": "9895912",
+   "sequence": "2026-12-40922",
+   "type": "Check For A Hazard",
    "status": "Enroute",
    "status_at": null,
-   "created": "2026-12-29T15:39:03Z",
-   "jurisdiction": "Signal Mountain PD",
+   "created": "2026-12-29T15:49:31Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Signal Mountain PD"
+    "Chattanooga PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "935 RIDGEWAY AVE",
-   "cross": "PIPERS PATH/KEY ST",
-   "city": "SIGNAL MOUNTAIN",
-   "zone": "SIGNAL MOUNTAIN 2 A",
+   "address": "S MOORE RD / N TERRACE",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "C3 A",
    "priority": "PRI 2",
-   "lat": 35.124731,
-   "lon": -85.338673,
+   "lat": 35.00717,
+   "lon": -85.231358,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9895913",
+   "sequence": "2026-12-40921",
+   "type": "MVC Delayed",
+   "status": "Queued",
+   "status_at": "2026-12-29T15:48:46Z",
+   "created": "2026-12-29T15:48:37Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "HIGHWAY 58 / BRAMLETT RD",
+   "cross": "",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 4",
+   "priority": "PRI 4",
+   "lat": 35.168144,
+   "lon": -85.078092,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9895915",
+   "sequence": "2026-12-40920",
+   "type": "Harrassing Threats",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-29T15:48:32Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1607 DALLAS LAKE RD",
+   "cross": "WOMACK AVE/ROBERTS AVE",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 4",
+   "priority": "PRI 3",
+   "lat": 35.209085,
+   "lon": -85.15954,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -116,8 +168,8 @@
    "id": "9895894",
    "sequence": "2026-12-40906",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T15:46:34Z",
    "created": "2026-12-29T15:38:10Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -168,8 +220,8 @@
    "id": "9895888",
    "sequence": "2026-12-40904",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T15:48:11Z",
    "created": "2026-12-29T15:37:25Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -212,32 +264,6 @@
    "priority": "PRI 4",
    "lat": 35.017421,
    "lon": -85.260053,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9895874",
-   "sequence": "2026-12-40895",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-29T15:37:54Z",
-   "created": "2026-12-29T15:29:23Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "202 E MASTERS RD",
-   "cross": "MASTERS RD/MASTERS CT",
-   "city": "CHATTANOOGA",
-   "zone": "1102",
-   "priority": "PRI 2",
-   "lat": 35.156907,
-   "lon": -85.211759,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -295,37 +321,11 @@
    "notable": false
   },
   {
-   "id": "9895869",
-   "sequence": "2026-12-40891",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-29T15:28:11Z",
-   "created": "2026-12-29T15:28:11Z",
-   "jurisdiction": "Soddy Daisy FD",
-   "agencies": [
-    "Soddy Daisy FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "701 SEQUOYAH RD",
-   "cross": "SUNSET VALLEY DR/W RIDGE TRAIL RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY FD 1",
-   "priority": "PRI 1",
-   "lat": 35.233251,
-   "lon": -85.174425,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9895863",
    "sequence": "2026-12-40889",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-29T15:34:01Z",
+   "status": "Transporting",
+   "status_at": "2026-12-29T15:49:34Z",
    "created": "2026-12-29T15:27:24Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -377,7 +377,7 @@
    "sequence": "2026-12-40884",
    "type": "Theft",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-29T15:46:38Z",
    "created": "2026-12-29T15:22:46Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -454,8 +454,8 @@
    "id": "9895835",
    "sequence": "2026-12-40869",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-29T15:39:06Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-29T15:50:04Z",
    "created": "2026-12-29T15:10:01Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -628,32 +628,6 @@
    "priority": "PRI 3",
    "lat": 35.056528,
    "lon": -85.13274,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9895808",
-   "sequence": "2026-12-40850",
-   "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-29T14:51:15Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5 FRANKLIN PL",
-   "cross": "POINDEXTER AVE/SUMMIT AVE",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 3",
-   "lat": 35.010281,
-   "lon": -85.261033,
    "units": 1,
    "stacked": false,
    "notable": false
