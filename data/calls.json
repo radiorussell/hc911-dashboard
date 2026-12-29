@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-29T17:25:44+00:00",
+ "updated": "2026-12-29T17:30:44+00:00",
  "counts": {
   "year": 409726,
   "upstream_day": 401,
-  "day": 528,
+  "day": 529,
   "day_basis": "midnight"
  },
- "raw_rows": 38,
+ "raw_rows": 36,
  "incidents": [
+  {
+   "id": "9896085",
+   "sequence": "2026-12-41037",
+   "type": "Theft",
+   "status": "Queued",
+   "status_at": "2026-12-29T17:28:46Z",
+   "created": "2026-12-29T17:27:40Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4342 SHAWNEE CIR",
+   "cross": "HARGRAVES AVE/HARGRAVES AVE",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
+   "priority": "PRI 4",
+   "lat": 35.02825,
+   "lon": -85.228386,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9896082",
    "sequence": "2026-12-41036",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T17:29:39Z",
    "created": "2026-12-29T17:22:19Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -87,37 +113,11 @@
    "notable": false
   },
   {
-   "id": "9896078",
-   "sequence": "2026-12-41031",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": "2026-12-29T17:20:55Z",
-   "created": "2026-12-29T17:20:55Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "490 GREENWAY VIEW DR",
-   "cross": "SKURLOCK RD/CORNELISON RD",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 4",
-   "lat": 35.008709,
-   "lon": -85.205213,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9896077",
    "sequence": "2026-12-41033",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T17:28:07Z",
    "created": "2026-12-29T17:20:55Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -220,8 +220,8 @@
    "id": "9896068",
    "sequence": "2026-12-41026",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T17:27:30Z",
    "created": "2026-12-29T17:16:58Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -477,32 +477,6 @@
    "notable": false
   },
   {
-   "id": "9896027",
-   "sequence": "2026-12-41007",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": "2026-12-29T17:10:23Z",
-   "created": "2026-12-29T17:01:48Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3938 JUNIPER ST",
-   "cross": "No Cross Street/CAMELLIA DR",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 3",
-   "lat": 35.060088,
-   "lon": -85.213281,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9896024",
    "sequence": "2026-12-41006",
    "type": "EMS CALL",
@@ -584,7 +558,7 @@
    "id": "9896006",
    "sequence": "2026-12-40993",
    "type": "Disorder",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-29T16:49:35Z",
    "created": "2026-12-29T16:49:28Z",
    "jurisdiction": "East Ridge PD",
@@ -603,7 +577,7 @@
    "lat": 34.996398,
    "lon": -85.245409,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -659,32 +633,6 @@
    "notable": false
   },
   {
-   "id": "9896002",
-   "sequence": "2026-12-40988",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-29T16:48:56Z",
-   "created": "2026-12-29T16:48:56Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9210 APISON PIKE",
-   "cross": "LITTLE DEBBIE PKWY/SWINYAR DR",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 1",
-   "lat": 35.062053,
-   "lon": -85.073704,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9896003",
    "sequence": "2026-12-40989",
    "type": "EMS CALL",
@@ -714,8 +662,8 @@
    "id": "9896001",
    "sequence": "2026-12-40987",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-29T17:08:02Z",
+   "status": "Transporting",
+   "status_at": "2026-12-29T17:29:11Z",
    "created": "2026-12-29T16:48:28Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -740,8 +688,8 @@
    "id": "9895984",
    "sequence": "2026-12-40975",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-29T17:15:34Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-29T17:30:02Z",
    "created": "2026-12-29T16:38:11Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
