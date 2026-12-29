@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-29T14:20:42+00:00",
+ "updated": "2026-12-29T14:25:40+00:00",
  "counts": {
-  "year": 409546,
-  "upstream_day": 221,
-  "day": 297,
+  "year": 409555,
+  "upstream_day": 230,
+  "day": 302,
   "day_basis": "midnight"
  },
- "raw_rows": 32,
+ "raw_rows": 30,
  "incidents": [
+  {
+   "id": "9895747",
+   "sequence": "2026-12-40810",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-29T14:23:58Z",
+   "created": "2026-12-29T14:23:47Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2100 - 2199 RANDOLPH ST",
+   "cross": "E 21ST ST/E 23RD ST",
+   "city": "CHATTANOOGA",
+   "zone": "B6A",
+   "priority": "PRI 3",
+   "lat": 35.017024,
+   "lon": -85.273562,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9895744",
+   "sequence": "2026-12-40809",
+   "type": "Domestic Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-29T14:22:26Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7310 STANDIFER GAP RD",
+   "cross": "LEE HWY/COURAGE WAY",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 2",
+   "lat": 35.050245,
+   "lon": -85.148581,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9895742",
    "sequence": "2026-12-40805",
@@ -38,8 +90,8 @@
    "id": "9895740",
    "sequence": "2026-12-40804",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-29T14:19:58Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-29T14:19:49Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -61,37 +113,11 @@
    "notable": false
   },
   {
-   "id": "9895737",
-   "sequence": "2026-12-40799",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-29T14:18:10Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8606 DAISY DALLAS RD",
-   "cross": "SEDMAN RD/LOVELL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 4",
-   "priority": "PRI 3",
-   "lat": 35.21172,
-   "lon": -85.174258,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9895738",
    "sequence": "2026-12-40800",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T14:23:49Z",
    "created": "2026-12-29T14:18:10Z",
    "jurisdiction": "Dallas Bay VFD",
    "agencies": [
@@ -108,32 +134,6 @@
    "priority": "PRI 1",
    "lat": 35.21172,
    "lon": -85.174258,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9895736",
-   "sequence": "2026-12-40802",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2026-12-29T14:18:29Z",
-   "created": "2026-12-29T14:18:09Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2600 - 2899 AMNICOLA HWY",
-   "cross": "APPLING ST/STUART ST",
-   "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 3",
-   "lat": 35.073272,
-   "lon": -85.268603,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -168,8 +168,8 @@
    "id": "9895734",
    "sequence": "2026-12-40798",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T14:23:28Z",
    "created": "2026-12-29T14:17:37Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -272,8 +272,8 @@
    "id": "9895726",
    "sequence": "2026-12-40790",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T14:24:24Z",
    "created": "2026-12-29T14:12:56Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -350,8 +350,8 @@
    "id": "9895720",
    "sequence": "2026-12-40785",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-29T14:22:59Z",
    "created": "2026-12-29T14:06:32Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -449,58 +449,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9895692",
-   "sequence": "2026-12-40760",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-29T13:53:29Z",
-   "created": "2026-12-29T13:53:29Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6231 PERIMETER DR",
-   "cross": "LEE HWY/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 3",
-   "lat": 35.029927,
-   "lon": -85.184085,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9895691",
-   "sequence": "2026-12-40759",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-29T14:04:06Z",
-   "created": "2026-12-29T13:52:54Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6231 PERIMETER DR",
-   "cross": "LEE HWY/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.029927,
-   "lon": -85.184085,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9895689",
