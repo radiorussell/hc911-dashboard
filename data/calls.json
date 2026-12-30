@@ -1,35 +1,61 @@
 {
- "updated": "2026-12-30T00:30:41+00:00",
+ "updated": "2026-12-30T00:35:41+00:00",
  "counts": {
-  "year": 410182,
+  "year": 410188,
   "upstream_day": 0,
-  "day": 1101,
+  "day": 1105,
   "day_basis": "midnight"
  },
- "raw_rows": 23,
+ "raw_rows": 21,
  "incidents": [
   {
-   "id": "9896902",
-   "sequence": "2026-12-41609",
-   "type": "Repossessed Auto",
+   "id": "9896907",
+   "sequence": "2026-12-41613",
+   "type": "Non Threatening w/weapon",
    "status": "Queued",
-   "status_at": "2026-12-30T00:29:59Z",
-   "created": "2026-12-30T00:29:59Z",
-   "jurisdiction": "Hamilton Co SO",
+   "status_at": "2026-12-30T00:35:38Z",
+   "created": "2026-12-30T00:35:12Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Hamilton Co SO"
+    "Chattanooga PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "4171 AUBURN HILLS DR",
-   "cross": "HICKORY GROVE LN/WOODLAND DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 2 A",
-   "priority": "PRI 9",
-   "lat": 35.047284,
-   "lon": -85.095034,
+   "address": "S HAWTHORNE ST / UNION AVE",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "B5",
+   "priority": "PRI 2",
+   "lat": 35.033112,
+   "lon": -85.277886,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9896904",
+   "sequence": "2026-12-41611",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-30T00:32:22Z",
+   "created": "2026-12-30T00:32:00Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "711 O GRADY DR",
+   "cross": "VOLS LN/ANGELA LN",
+   "city": "CHATTANOOGA",
+   "zone": "A13 A",
+   "priority": "PRI 3",
+   "lat": 35.046058,
+   "lon": -85.360191,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -142,8 +168,8 @@
    "id": "9896891",
    "sequence": "2026-12-41601",
    "type": "Harassment",
-   "status": "Queued",
-   "status_at": "2026-12-30T00:16:56Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-30T00:15:22Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -243,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9896883",
-   "sequence": "2026-12-41590",
-   "type": "Civil Matter",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-30T00:08:12Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7206 LEE HWY",
-   "cross": "ROBIN DR/STANDIFER GAP RD",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 4",
-   "lat": 35.050624,
-   "lon": -85.152316,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9896877",
    "sequence": "2026-12-41588",
    "type": "Assault PD Only",
@@ -350,8 +350,8 @@
    "id": "9896844",
    "sequence": "2026-12-41568",
    "type": "Well Being Check",
-   "status": "Stacked",
-   "status_at": "2026-12-29T23:48:46Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-29T23:48:12Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -369,7 +369,7 @@
    "lat": 35.000846,
    "lon": -85.132545,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -397,58 +397,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9896836",
-   "sequence": "2026-12-41557",
-   "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-29T23:42:58Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6310 WALDEN AVE",
-   "cross": "MEHARRY DR/WILBERFORCE ST",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 3",
-   "lat": 35.038687,
-   "lon": -85.18292,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9896816",
-   "sequence": "2026-12-41541",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-29T23:59:28Z",
-   "created": "2026-12-29T23:28:09Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "902 S GREENWOOD AVE",
-   "cross": "VANCE  AVE/ANDERSON AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.032895,
-   "lon": -85.283875,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9896786",
