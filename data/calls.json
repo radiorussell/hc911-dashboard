@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-30T19:45:43+00:00",
+ "updated": "2026-12-30T19:50:40+00:00",
  "counts": {
   "year": 411022,
   "upstream_day": 632,
-  "day": 880,
+  "day": 886,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 37,
  "incidents": [
   {
    "id": "9898418",
@@ -82,6 +82,32 @@
    "priority": "PRI 3",
    "lat": 35.039183,
    "lon": -85.260618,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9898408",
+   "sequence": "2026-12-42770",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2026-12-30T19:44:57Z",
+   "created": "2026-12-30T19:37:23Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "BRAINERD RD / N MOORE RD",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "C3 A",
+   "priority": "PRI 2",
+   "lat": 35.012947,
+   "lon": -85.228272,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -194,8 +220,8 @@
    "id": "9898393",
    "sequence": "2026-12-42744",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-30T19:47:23Z",
    "created": "2026-12-30T19:31:33Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -220,8 +246,8 @@
    "id": "9898388",
    "sequence": "2026-12-42741",
    "type": "Abandoned Auto",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-30T19:27:50Z",
    "created": "2026-12-30T19:27:50Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -239,7 +265,7 @@
    "lat": 35.009506,
    "lon": -85.237856,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -451,6 +477,32 @@
    "notable": false
   },
   {
+   "id": "9898335",
+   "sequence": "2026-12-42699",
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2026-12-30T19:07:05Z",
+   "created": "2026-12-30T18:58:43Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4117 E STUMP ST",
+   "cross": "GREENS LAKE RD/CORA DR",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 3",
+   "lat": 34.98716,
+   "lon": -85.253451,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9898332",
    "sequence": "2026-12-42704",
    "type": "Miscellaneous Complaint",
@@ -602,32 +654,6 @@
    "priority": "PRI 1",
    "lat": 35.097353,
    "lon": -85.219747,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9898246",
-   "sequence": "2026-12-42646",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-30T19:24:23Z",
-   "created": "2026-12-30T18:20:15Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5806 BUNCH ST",
-   "cross": "PATRICK PL/TALLADEGA DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.042586,
-   "lon": -85.193217,
    "units": 1,
    "stacked": false,
    "notable": false
