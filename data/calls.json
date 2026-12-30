@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-30T16:35:40+00:00",
+ "updated": "2026-12-30T16:40:42+00:00",
  "counts": {
   "year": 410790,
   "upstream_day": 400,
-  "day": 584,
+  "day": 588,
   "day_basis": "midnight"
  },
- "raw_rows": 44,
+ "raw_rows": 39,
  "incidents": [
+  {
+   "id": "9898021",
+   "sequence": "2026-12-42472",
+   "type": "Civil Matter",
+   "status": "Queued",
+   "status_at": "2026-12-30T16:37:32Z",
+   "created": "2026-12-30T16:31:21Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7206 LEE HWY",
+   "cross": "ROBIN DR/STANDIFER GAP RD",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 4",
+   "lat": 35.050617,
+   "lon": -85.152312,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9898028",
    "sequence": "2026-12-42468",
@@ -38,7 +64,7 @@
    "id": "9898026",
    "sequence": "2026-12-42466",
    "type": "Property",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-30T16:30:42Z",
    "created": "2026-12-30T16:30:42Z",
    "jurisdiction": "Hamilton Co SO",
@@ -57,15 +83,15 @@
    "lat": 35.26004,
    "lon": -85.209339,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
    "id": "9898024",
    "sequence": "2026-12-42463",
    "type": "Deceptive Practice",
-   "status": "Queued",
-   "status_at": "2026-12-30T16:29:56Z",
+   "status": "Enroute",
+   "status_at": "2026-12-30T16:39:22Z",
    "created": "2026-12-30T16:29:56Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -82,32 +108,6 @@
    "priority": "PRI 4",
    "lat": 35.076396,
    "lon": -85.169819,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9898022",
-   "sequence": "2026-12-42462",
-   "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2026-12-30T16:29:09Z",
-   "created": "2026-12-30T16:29:09Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8815 FOREST CREEK LN",
-   "cross": "No Cross Street/SNOW HILL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 8 A",
-   "priority": "PRI 4",
-   "lat": 35.101709,
-   "lon": -85.068773,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -168,8 +168,8 @@
    "id": "9898013",
    "sequence": "2026-12-42459",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-30T16:40:21Z",
    "created": "2026-12-30T16:27:57Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -503,32 +503,6 @@
    "notable": false
   },
   {
-   "id": "9897969",
-   "sequence": "2026-12-42423",
-   "type": "Burglary",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-30T16:10:41Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "438 E VIEW DR",
-   "cross": "OLD RINGGOLD RD/S CREST RD",
-   "city": "CHATTANOOGA",
-   "zone": "B8",
-   "priority": "PRI 4",
-   "lat": 35.004462,
-   "lon": -85.270153,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9897968",
    "sequence": "2026-12-42430",
    "type": "EMS CALL",
@@ -602,32 +576,6 @@
    "priority": "PRI 3",
    "lat": 35.013569,
    "lon": -85.156376,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9897954",
-   "sequence": "2026-12-42412",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-30T16:02:14Z",
-   "created": "2026-12-30T16:02:14Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5588 LITTLE DEBBIE PKWY",
-   "cross": "JAC CATE RD/OLD LEE HWY",
-   "city": "COLLEGEDALE",
-   "zone": "TRI-COMM FD 4 CO C",
-   "priority": "PRI 1",
-   "lat": 35.08082,
-   "lon": -85.06329,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -763,63 +711,11 @@
    "notable": false
   },
   {
-   "id": "9897941",
-   "sequence": "2026-12-42403",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-30T16:00:17Z",
-   "created": "2026-12-30T16:00:17Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1148 MOUNTAIN CREEK RD",
-   "cross": "WELLSTONE DR/SOUTHWOOD DR",
-   "city": "CHATTANOOGA",
-   "zone": "1702",
-   "priority": "PRI 1",
-   "lat": 35.115468,
-   "lon": -85.31894,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9897940",
-   "sequence": "2026-12-42402",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-30T16:00:16Z",
-   "created": "2026-12-30T16:00:16Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1148 MOUNTAIN CREEK RD",
-   "cross": "WELLSTONE DR/SOUTHWOOD DR",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 3",
-   "lat": 35.115468,
-   "lon": -85.31894,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9897938",
    "sequence": "2026-12-42401",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-30T16:17:29Z",
+   "status": "Transporting",
+   "status_at": "2026-12-30T16:37:44Z",
    "created": "2026-12-30T15:59:12Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -888,32 +784,6 @@
    "priority": "PRI 4",
    "lat": 35.194987,
    "lon": -85.160469,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9897893",
-   "sequence": "2026-12-42369",
-   "type": "Deceptive Practice",
-   "status": "Enroute",
-   "status_at": "2026-12-30T16:08:46Z",
-   "created": "2026-12-30T15:32:12Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4 CHEROKEE BLVD",
-   "cross": "N MARKET ST/VELMA ST",
-   "city": "CHATTANOOGA",
-   "zone": "",
-   "priority": "PRI 4",
-   "lat": 35.062514,
-   "lon": -85.308756,
    "units": 1,
    "stacked": false,
    "notable": false
