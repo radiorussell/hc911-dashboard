@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-30T01:15:41+00:00",
+ "updated": "2026-12-30T01:20:40+00:00",
  "counts": {
   "year": 410215,
   "upstream_day": 0,
-  "day": 1142,
+  "day": 1150,
   "day_basis": "midnight"
  },
- "raw_rows": 20,
+ "raw_rows": 17,
  "incidents": [
+  {
+   "id": "9896967",
+   "sequence": "2026-12-41658",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-30T01:19:45Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "133 CECIL LN",
+   "cross": "MARGARETA LN/No Cross Street",
+   "city": "EAST RIDGE",
+   "zone": "MEDIC 16 ER",
+   "priority": "PRI 1",
+   "lat": 34.986029,
+   "lon": -85.250304,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9896962",
+   "sequence": "2026-12-41657",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-30T01:18:32Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "133 CECIL LN",
+   "cross": "MARGARETA LN/No Cross Street",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 1",
+   "lat": 34.986029,
+   "lon": -85.250304,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9896957",
    "sequence": "2026-12-41650",
@@ -142,8 +194,8 @@
    "id": "9896947",
    "sequence": "2026-12-41641",
    "type": "Miscellaneous Complaint",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-30T01:08:20Z",
    "created": "2026-12-30T01:01:28Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -161,7 +213,7 @@
    "lat": 35.000263,
    "lon": -85.226247,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -212,32 +264,6 @@
    "priority": "PRI 2",
    "lat": 35.030005,
    "lon": -85.270138,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9896930",
-   "sequence": "2026-12-41629",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-30T01:06:02Z",
-   "created": "2026-12-30T00:53:13Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1100 INTERSTATE 75 SB",
-   "cross": "EXIT 9 OFF RAMP SB/EXIT 11 E ON RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "TRI-COMM FD 23-4 CH",
-   "priority": "PRI 1",
-   "lat": 35.082948,
-   "lon": -85.078142,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -321,32 +347,6 @@
    "notable": false
   },
   {
-   "id": "9896908",
-   "sequence": "2026-12-41614",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-30T00:48:26Z",
-   "created": "2026-12-30T00:35:16Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2 - 8 EXIT 5 ON RAMP SB",
-   "cross": "EXIT 5 OFF RAMP SB/INTERSTATE 75 SB",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 3",
-   "lat": 35.041783,
-   "lon": -85.157547,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9896904",
    "sequence": "2026-12-41611",
    "type": "Unknown 911",
@@ -399,58 +399,6 @@
    "notable": false
   },
   {
-   "id": "9896850",
-   "sequence": "2026-12-41566",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-29T23:48:24Z",
-   "created": "2026-12-29T23:48:24Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5467 HIGHWAY 153",
-   "cross": "NORTHPOINT BLVD/HELENA DR",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 3",
-   "lat": 35.140674,
-   "lon": -85.248448,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9896786",
-   "sequence": "2026-12-41515",
-   "type": "MVC Injuries",
-   "status": "At Hospital",
-   "status_at": "2026-12-29T23:56:35Z",
-   "created": "2026-12-29T23:14:11Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7101 - 7149 SHALLOWFORD RD",
-   "cross": "OVERNITE DR/EXIT 5 ON RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.04289,
-   "lon": -85.157021,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9896772",
    "sequence": "2026-12-41508",
    "type": "MVC Injuries",
@@ -475,32 +423,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9896608",
-   "sequence": "2026-12-41398",
-   "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-29T21:20:12Z",
-   "created": "2026-12-29T21:19:44Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1003 E MARTIN LUTHER KING BLVD",
-   "cross": "FAIRVIEW AVE/BAILEY AVE",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 3",
-   "lat": 35.040452,
-   "lon": -85.293347,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9896119",
