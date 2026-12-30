@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-30T22:35:51+00:00",
+ "updated": "2026-12-30T22:40:42+00:00",
  "counts": {
   "year": 411255,
   "upstream_day": 865,
-  "day": 1187,
+  "day": 1190,
   "day_basis": "midnight"
  },
- "raw_rows": 37,
+ "raw_rows": 34,
  "incidents": [
   {
-   "id": "9898778",
-   "sequence": "2026-12-43070",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-30T22:33:49Z",
-   "created": "2026-12-30T22:33:49Z",
+   "id": "9898783",
+   "sequence": "2026-12-43074",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-30T22:39:22Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
     "Chattanooga FD"
@@ -23,24 +23,24 @@
    "agency_types": [
     "Fire"
    ],
-   "address": "2626 WALKER RD",
-   "cross": "STANDIFER GAP RD/TYNER RD",
+   "address": "6926 PARK DR",
+   "cross": "LEE HWY/No Cross Street",
    "city": "CHATTANOOGA",
-   "zone": "701 B",
-   "priority": "PRI 2",
-   "lat": 35.056528,
-   "lon": -85.13274,
+   "zone": "802 A",
+   "priority": "PRI 3",
+   "lat": 35.042956,
+   "lon": -85.163422,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
-   "id": "9898777",
-   "sequence": "2026-12-43071",
-   "type": "CON Transport",
+   "id": "9898781",
+   "sequence": "2026-12-43073",
+   "type": "Theft",
    "status": "Queued",
-   "status_at": "2026-12-30T22:34:45Z",
-   "created": "2026-12-30T22:33:16Z",
+   "status_at": "2026-12-30T22:38:28Z",
+   "created": "2026-12-30T22:38:18Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -49,39 +49,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "975 E 3RD ST",
-   "cross": "HAMPTON ST/WIEHL ST",
+   "address": "1105 QUEENS DR",
+   "cross": "ELENA DR/DELANO DR",
    "city": "CHATTANOOGA",
-   "zone": "A8",
-   "priority": "PRI 3",
-   "lat": 35.048719,
-   "lon": -85.290431,
+   "zone": "B2",
+   "priority": "PRI 4",
+   "lat": 35.068216,
+   "lon": -85.267201,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9898771",
-   "sequence": "2026-12-43069",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-30T22:31:57Z",
-   "jurisdiction": "Hamilton Co EMS",
+   "id": "9898782",
+   "sequence": "2026-12-43072",
+   "type": "Theft",
+   "status": "Queued",
+   "status_at": "2026-12-30T22:38:01Z",
+   "created": "2026-12-30T22:38:01Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Hamilton Co EMS"
+    "Chattanooga PD"
    ],
-   "agency_type": "EMS",
+   "agency_type": "Law",
    "agency_types": [
-    "EMS"
+    "Law"
    ],
-   "address": "2626 WALKER RD",
-   "cross": "STANDIFER GAP RD/TYNER RD",
+   "address": "503 CENTRAL DR",
+   "cross": "WHIRLAWAY DR/CHARLES DR",
    "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.056528,
-   "lon": -85.13274,
+   "zone": "C4",
+   "priority": "PRI 4",
+   "lat": 35.022525,
+   "lon": -85.195678,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -628,84 +628,6 @@
    "priority": "PRI 1",
    "lat": 35.021573,
    "lon": -85.163173,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9898644",
-   "sequence": "2026-12-42952",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-30T22:04:44Z",
-   "created": "2026-12-30T21:23:04Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5825 PINE LAKE DR",
-   "cross": "LAKEWOOD ACRES DR/HILLCREST DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 03 HC B",
-   "priority": "PRI 1",
-   "lat": 35.114502,
-   "lon": -85.136113,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9898634",
-   "sequence": "2026-12-42943",
-   "type": "Theft",
-   "status": "On Scene",
-   "status_at": "2026-12-30T22:05:31Z",
-   "created": "2026-12-30T21:15:47Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3550 CUMMINGS HWY",
-   "cross": "HEMLOCK CIR/STARVIEW LN",
-   "city": "CHATTANOOGA",
-   "zone": "A13 A",
-   "priority": "PRI 4",
-   "lat": 35.015591,
-   "lon": -85.376588,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9898630",
-   "sequence": "2026-12-42940",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-30T21:54:13Z",
-   "created": "2026-12-30T21:13:55Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4011 BRAINERD RD",
-   "cross": "BELVOIR AVE/BROOKFIELD AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.019217,
-   "lon": -85.238564,
    "units": 1,
    "stacked": false,
    "notable": false
