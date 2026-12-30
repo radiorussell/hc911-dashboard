@@ -1,13 +1,91 @@
 {
- "updated": "2026-12-30T23:35:51+00:00",
+ "updated": "2026-12-30T23:40:43+00:00",
  "counts": {
   "year": 411334,
   "upstream_day": 944,
-  "day": 1270,
+  "day": 1273,
   "day_basis": "midnight"
  },
- "raw_rows": 37,
+ "raw_rows": 40,
  "incidents": [
+  {
+   "id": "9898883",
+   "sequence": "2026-12-43157",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-30T23:36:27Z",
+   "jurisdiction": "Highway 58 VFD",
+   "agencies": [
+    "Highway 58 VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "11974 HAYCUTTER RD",
+   "cross": "GAMBLE RD/GRAZING LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 5",
+   "priority": "PRI 1",
+   "lat": 35.267808,
+   "lon": -85.039108,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9898882",
+   "sequence": "2026-12-43156",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-30T23:36:27Z",
+   "created": "2026-12-30T23:36:27Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "11974 HAYCUTTER RD",
+   "cross": "GAMBLE RD/GRAZING LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 7",
+   "priority": "PRI 3",
+   "lat": 35.267808,
+   "lon": -85.039108,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9898881",
+   "sequence": "2026-12-43155",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-30T23:36:04Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "11974 HAYCUTTER RD",
+   "cross": "GAMBLE RD/GRAZING LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 01 HC",
+   "priority": "PRI 1",
+   "lat": 35.267808,
+   "lon": -85.039108,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9898880",
    "sequence": "2026-12-43154",
@@ -37,7 +115,7 @@
   {
    "id": "9898879",
    "sequence": "2026-12-43153",
-   "type": "Shoplifter",
+   "type": "Theft",
    "status": "Queued",
    "status_at": "2026-12-30T23:34:56Z",
    "created": "2026-12-30T23:34:37Z",
@@ -143,7 +221,7 @@
    "sequence": "2026-12-43147",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-30T23:40:40Z",
    "created": "2026-12-30T23:24:24Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -220,8 +298,8 @@
    "id": "9898859",
    "sequence": "2026-12-43138",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-30T23:25:41Z",
+   "status": "Transporting",
+   "status_at": "2026-12-30T23:37:53Z",
    "created": "2026-12-30T23:17:35Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -350,7 +428,7 @@
    "id": "9898849",
    "sequence": "2026-12-43130",
    "type": "MVC No Injuries",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-30T23:14:04Z",
    "created": "2026-12-30T23:13:23Z",
    "jurisdiction": "Chattanooga PD",
@@ -369,15 +447,15 @@
    "lat": 35.011157,
    "lon": -85.189785,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
    "id": "9898848",
    "sequence": "2026-12-43126",
    "type": "Harassment",
-   "status": "Queued",
-   "status_at": "2026-12-30T23:11:46Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-30T23:11:46Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -611,7 +689,7 @@
    "sequence": "2026-12-43104",
    "type": "Police Assist Citizen",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-30T23:36:11Z",
    "created": "2026-12-30T22:55:30Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -688,8 +766,8 @@
    "id": "9898786",
    "sequence": "2026-12-43075",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-30T23:13:16Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-30T23:38:21Z",
    "created": "2026-12-30T22:40:41Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
