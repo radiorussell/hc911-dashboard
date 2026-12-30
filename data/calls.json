@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-30T04:35:40+00:00",
+ "updated": "2026-12-30T04:40:45+00:00",
  "counts": {
   "year": 410368,
   "upstream_day": 0,
-  "day": 1350,
+  "day": 1358,
   "day_basis": "midnight"
  },
  "raw_rows": 18,
  "incidents": [
+  {
+   "id": "9897233",
+   "sequence": "2026-12-41865",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-30T04:39:32Z",
+   "created": "2026-12-30T04:39:32Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4901 BONNY OAKS DR",
+   "cross": "JERSEY PIKE/FOUNDERS WAY",
+   "city": "CHATTANOOGA",
+   "zone": "C5",
+   "priority": "PRI 1",
+   "lat": 35.074071,
+   "lon": -85.189637,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9897234",
+   "sequence": "2026-12-41866",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-30T04:39:32Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4901 BONNY OAKS DR",
+   "cross": "JERSEY PIKE/FOUNDERS WAY",
+   "city": "CHATTANOOGA",
+   "zone": "601 A",
+   "priority": "PRI 1",
+   "lat": 35.074071,
+   "lon": -85.189637,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9897231",
+   "sequence": "2026-12-41864",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-30T04:38:18Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "4901 BONNY OAKS DR",
+   "cross": "JERSEY PIKE/FOUNDERS WAY",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 03 CH A",
+   "priority": "PRI 1",
+   "lat": 35.074071,
+   "lon": -85.189637,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9897229",
+   "sequence": "2026-12-41863",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-30T04:38:49Z",
+   "created": "2026-12-30T04:37:41Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7337 STERLING RD",
+   "cross": "SCOUT RD/BOY SCOUT RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 3 B",
+   "priority": "PRI 3",
+   "lat": 35.174142,
+   "lon": -85.212983,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9897226",
    "sequence": "2026-12-41858",
@@ -35,35 +139,9 @@
    "notable": false
   },
   {
-   "id": "9897215",
-   "sequence": "2026-12-41857",
-   "type": "Check For A Hazard",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-30T04:24:06Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "HOPI TRL / OOLTEWAH GEORGETOWN RD",
-   "cross": "",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 3 A",
-   "priority": "PRI 2",
-   "lat": 35.098589,
-   "lon": -85.051461,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9897208",
    "sequence": "2026-12-41844",
-   "type": "MVC Unknown Injuries",
+   "type": "MVC No Injuries",
    "status": "Enroute",
    "status_at": "2026-12-30T04:19:49Z",
    "created": "2026-12-30T04:16:15Z",
@@ -79,7 +157,7 @@
    "cross": "W 21ST ST/W 25TH ST",
    "city": "CHATTANOOGA",
    "zone": "A10",
-   "priority": "PRI 1",
+   "priority": "PRI 3",
    "lat": 35.033102,
    "lon": -85.315986,
    "units": 1,
@@ -165,32 +243,6 @@
    "notable": false
   },
   {
-   "id": "9897191",
-   "sequence": "2026-12-41833",
-   "type": "Police Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-30T04:18:47Z",
-   "created": "2026-12-30T04:05:21Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "490 CAMP JORDAN PKWY",
-   "cross": "CAMP JORDAN RD/BASS PRO DR",
-   "city": "EAST RIDGE",
-   "zone": "ERPD EAST",
-   "priority": "PRI 3",
-   "lat": 34.994951,
-   "lon": -85.203458,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9897177",
    "sequence": "2026-12-41822",
    "type": "EMS CALL",
@@ -215,32 +267,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9897141",
-   "sequence": "2026-12-41795",
-   "type": "Assault EMS Needed",
-   "status": "Queued",
-   "status_at": "2026-12-30T03:19:55Z",
-   "created": "2026-12-30T03:19:55Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1206 POPLAR ST",
-   "cross": "W 12TH ST/POPLAR STREET CT",
-   "city": "CHATTANOOGA",
-   "zone": "101 A",
-   "priority": "PRI 1",
-   "lat": 35.042318,
-   "lon": -85.315542,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9897139",
@@ -423,32 +449,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9897010",
-   "sequence": "2026-12-41690",
-   "type": "Assault EMS Needed",
-   "status": "On Scene",
-   "status_at": "2026-12-30T01:59:00Z",
-   "created": "2026-12-30T01:47:27Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3301 PINEWOOD AVE",
-   "cross": "PINEWOOD TER/DELLWOOD PL",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 1",
-   "lat": 35.030935,
-   "lon": -85.25225,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9896119",
