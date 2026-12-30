@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-30T03:20:41+00:00",
+ "updated": "2026-12-30T03:25:40+00:00",
  "counts": {
-  "year": 410317,
+  "year": 410328,
   "upstream_day": 0,
-  "day": 1287,
+  "day": 1290,
   "day_basis": "midnight"
  },
- "raw_rows": 34,
+ "raw_rows": 31,
  "incidents": [
+  {
+   "id": "9897143",
+   "sequence": "2026-12-41797",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-30T03:21:32Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1 E 11TH ST",
+   "cross": "GEORGIA AVE/COLUMBIA ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.043921,
+   "lon": -85.308934,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9897144",
+   "sequence": "2026-12-41798",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-30T03:21:32Z",
+   "created": "2026-12-30T03:21:32Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1 E 11TH ST",
+   "cross": "GEORGIA AVE/COLUMBIA ST",
+   "city": "CHATTANOOGA",
+   "zone": "101 B",
+   "priority": "PRI 2",
+   "lat": 35.043921,
+   "lon": -85.308934,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9897140",
    "sequence": "2026-12-41794",
@@ -64,8 +116,8 @@
    "id": "9897139",
    "sequence": "2026-12-41793",
    "type": "Assault EMS Needed",
-   "status": "Queued",
-   "status_at": "2026-12-30T03:19:55Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-30T03:19:47Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -85,32 +137,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9897135",
-   "sequence": "2026-12-41791",
-   "type": "Domestic Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-30T03:20:05Z",
-   "created": "2026-12-30T03:16:10Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4134 RINGGOLD RD",
-   "cross": "CEMETERY RD/E RIDGE AVE",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 2",
-   "lat": 34.997214,
-   "lon": -85.245759,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9897132",
@@ -142,8 +168,8 @@
    "id": "9897131",
    "sequence": "2026-12-41787",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-30T03:23:26Z",
    "created": "2026-12-30T03:10:37Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -168,8 +194,8 @@
    "id": "9897130",
    "sequence": "2026-12-41786",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-30T03:24:17Z",
    "created": "2026-12-30T03:10:07Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -217,32 +243,6 @@
    "notable": true
   },
   {
-   "id": "9897127",
-   "sequence": "2026-12-41782",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-30T03:15:29Z",
-   "created": "2026-12-30T03:08:58Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "9731 SMITH MORGAN RD",
-   "cross": "SASSAFRAS LN/SEQUOYAH ACCESS RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 12 HC C",
-   "priority": "PRI 1",
-   "lat": 35.227705,
-   "lon": -85.144567,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9897123",
    "sequence": "2026-12-41779",
    "type": "EMS CALL",
@@ -262,32 +262,6 @@
    "city": "CHATTANOOGA",
    "zone": "B1 A",
    "priority": "PRI 3",
-   "lat": 35.079728,
-   "lon": -85.228197,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9897124",
-   "sequence": "2026-12-41780",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-30T03:15:45Z",
-   "created": "2026-12-30T03:08:03Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3010 ADDISON RD",
-   "cross": "LOFTIS ST/HOMER ST",
-   "city": "CHATTANOOGA",
-   "zone": "404",
-   "priority": "PRI 1",
    "lat": 35.079728,
    "lon": -85.228197,
    "units": 1,
@@ -399,32 +373,6 @@
    "notable": false
   },
   {
-   "id": "9897105",
-   "sequence": "2026-12-41768",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-30T02:55:35Z",
-   "created": "2026-12-30T02:55:35Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7406 TWIN BROOK DR",
-   "cross": "STANDIFER GAP RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.049687,
-   "lon": -85.142228,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9897103",
    "sequence": "2026-12-41765",
    "type": "Narcotics Violation",
@@ -506,8 +454,8 @@
    "id": "9897091",
    "sequence": "2026-12-41758",
    "type": "Theft",
-   "status": "On Scene",
-   "status_at": "2026-12-30T03:01:01Z",
+   "status": "Stacked",
+   "status_at": "2026-12-30T02:48:25Z",
    "created": "2026-12-30T02:48:25Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -525,7 +473,7 @@
    "lat": 34.998059,
    "lon": -85.329509,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -550,32 +498,6 @@
    "priority": "PRI 2",
    "lat": 35.031067,
    "lon": -85.252794,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9897084",
-   "sequence": "2026-12-41754",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": "2026-12-30T02:56:44Z",
-   "created": "2026-12-30T02:45:29Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2323 LAURELTON CREEK LN",
-   "cross": "No Cross Street/ASHLEY OAKS DR",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 1",
-   "lat": 35.039618,
-   "lon": -85.13474,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -714,8 +636,8 @@
    "id": "9897033",
    "sequence": "2026-12-41708",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-30T02:59:25Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-30T03:22:47Z",
    "created": "2026-12-30T02:05:26Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
