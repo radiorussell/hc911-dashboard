@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-30T12:50:43+00:00",
+ "updated": "2026-12-30T12:55:42+00:00",
  "counts": {
-  "year": 410549,
-  "upstream_day": 159,
-  "day": 242,
+  "year": 410556,
+  "upstream_day": 166,
+  "day": 250,
   "day_basis": "midnight"
  },
- "raw_rows": 14,
+ "raw_rows": 16,
  "incidents": [
+  {
+   "id": "9897592",
+   "sequence": "2026-12-42134",
+   "type": "MVC No Injuries",
+   "status": "Queued",
+   "status_at": "2026-12-30T12:55:14Z",
+   "created": "2026-12-30T12:54:32Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3701 ROSSVILLE BLVD",
+   "cross": "E 37TH ST/E 38TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "B9",
+   "priority": "PRI 3",
+   "lat": 35.0008,
+   "lon": -85.29267,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9897589",
+   "sequence": "2026-12-42132",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2026-12-30T12:53:10Z",
+   "created": "2026-12-30T12:53:10Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "HIGHWAY 153 / BOY SCOUT RD",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 2",
+   "lat": 35.18257,
+   "lon": -85.246692,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9897587",
+   "sequence": "2026-12-42130",
+   "type": "Backup Fire Unit",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-30T12:52:19Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4735 HIGHWAY 58",
+   "cross": "HAL DR/OAKWOOD DR",
+   "city": "CHATTANOOGA",
+   "zone": "C5",
+   "priority": "PRI 2",
+   "lat": 35.087456,
+   "lon": -85.190747,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9897583",
+   "sequence": "2026-12-42129",
+   "type": "Brush Fire",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-30T12:51:47Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4735 HIGHWAY 58",
+   "cross": "HAL DR/OAKWOOD DR",
+   "city": "CHATTANOOGA",
+   "zone": "603 A",
+   "priority": "PRI 2",
+   "lat": 35.087456,
+   "lon": -85.190747,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9897581",
    "sequence": "2026-12-42125",
@@ -194,8 +298,8 @@
    "id": "9897573",
    "sequence": "2026-12-42117",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-30T12:43:50Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-30T12:43:50Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -316,58 +420,6 @@
    "priority": "PRI 1",
    "lat": 35.406415,
    "lon": -85.077893,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9897521",
-   "sequence": "2026-12-42083",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-30T11:52:14Z",
-   "created": "2026-12-30T11:41:31Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1829 RIVER CHASE RD",
-   "cross": "COLONIAL WAY CIR/BIG RIDGE RD",
-   "city": "CHATTANOOGA",
-   "zone": "1101",
-   "priority": "PRI 1",
-   "lat": 35.132309,
-   "lon": -85.196464,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9897519",
-   "sequence": "2026-12-42081",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2026-12-30T12:30:45Z",
-   "created": "2026-12-30T11:41:14Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1829 RIVER CHASE RD",
-   "cross": "COLONIAL WAY CIR/BIG RIDGE RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.132309,
-   "lon": -85.196464,
    "units": 1,
    "stacked": false,
    "notable": false
