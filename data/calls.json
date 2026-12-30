@@ -1,19 +1,97 @@
 {
- "updated": "2026-12-30T13:40:41+00:00",
+ "updated": "2026-12-30T13:45:42+00:00",
  "counts": {
-  "year": 410593,
-  "upstream_day": 203,
-  "day": 296,
+  "year": 410601,
+  "upstream_day": 211,
+  "day": 302,
   "day_basis": "midnight"
  },
  "raw_rows": 20,
  "incidents": [
   {
+   "id": "9897657",
+   "sequence": "2026-12-42186",
+   "type": "Backup Other Agency",
+   "status": "Queued",
+   "status_at": "2026-12-30T13:41:17Z",
+   "created": "2026-12-30T13:41:04Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3410 AMNICOLA HWY",
+   "cross": "RIVERPORT RD/JUDD RD",
+   "city": "CHATTANOOGA",
+   "zone": "B1 A",
+   "priority": "PRI 2",
+   "lat": 35.081783,
+   "lon": -85.26321,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9897658",
+   "sequence": "2026-12-42185",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-30T13:41:01Z",
+   "created": "2026-12-30T13:41:01Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "100 MOCCASIN BEND RD",
+   "cross": "No Cross Street/HAMM RD",
+   "city": "CHATTANOOGA",
+   "zone": "1204 A",
+   "priority": "PRI 1",
+   "lat": 35.025713,
+   "lon": -85.335435,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9897655",
+   "sequence": "2026-12-42184",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-30T13:40:00Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "100 MOCCASIN BEND RD",
+   "cross": "No Cross Street/HAMM RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 06 CH A",
+   "priority": "PRI 1",
+   "lat": 35.025713,
+   "lon": -85.335435,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9897650",
    "sequence": "2026-12-42180",
    "type": "AFA Commercial",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-30T13:43:46Z",
    "created": "2026-12-30T13:37:15Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -30,32 +108,6 @@
    "priority": "PRI 1",
    "lat": 35.047873,
    "lon": -85.319044,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9897648",
-   "sequence": "2026-12-42178",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2026-12-30T13:36:10Z",
-   "created": "2026-12-30T13:35:20Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "N TERRACE / S GERMANTOWN RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 2",
-   "lat": 35.014726,
-   "lon": -85.251606,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -116,8 +168,8 @@
    "id": "9897643",
    "sequence": "2026-12-42176",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-30T13:43:45Z",
    "created": "2026-12-30T13:34:25Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -246,8 +298,8 @@
    "id": "9897630",
    "sequence": "2026-12-42163",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-30T13:44:26Z",
    "created": "2026-12-30T13:18:08Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -350,8 +402,8 @@
    "id": "9897617",
    "sequence": "2026-12-42148",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-30T13:27:19Z",
+   "status": "Transporting",
+   "status_at": "2026-12-30T13:42:54Z",
    "created": "2026-12-30T13:11:38Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -373,37 +425,11 @@
    "notable": false
   },
   {
-   "id": "9897615",
-   "sequence": "2026-12-42145",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-30T13:22:03Z",
-   "created": "2026-12-30T13:09:06Z",
-   "jurisdiction": "Flat Top Mountain VFD",
-   "agencies": [
-    "Flat Top Mountain VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "13122 TELGADO LN",
-   "cross": "ELL RD/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "FLAT TOP MOUNTAIN FD",
-   "priority": "PRI 2",
-   "lat": 35.355309,
-   "lon": -85.181694,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9897613",
    "sequence": "2026-12-42144",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-30T13:31:44Z",
+   "status": "Transporting",
+   "status_at": "2026-12-30T13:41:53Z",
    "created": "2026-12-30T13:08:29Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -451,32 +477,6 @@
    "notable": false
   },
   {
-   "id": "9897579",
-   "sequence": "2026-12-42123",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-30T13:15:45Z",
-   "created": "2026-12-30T12:48:36Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "BONNY OAKS DR / BORISS DR",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 3",
-   "lat": 35.073731,
-   "lon": -85.163704,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9897574",
    "sequence": "2026-12-42118",
    "type": "EMS CALL",
@@ -506,8 +506,8 @@
    "id": "9897568",
    "sequence": "2026-12-42115",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-30T13:12:55Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-30T13:42:17Z",
    "created": "2026-12-30T12:43:16Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
