@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-30T13:55:42+00:00",
+ "updated": "2026-12-30T14:00:41+00:00",
  "counts": {
   "year": 410610,
   "upstream_day": 220,
-  "day": 317,
+  "day": 323,
   "day_basis": "midnight"
  },
  "raw_rows": 18,
  "incidents": [
   {
-   "id": "9897671",
-   "sequence": "2026-12-42201",
-   "type": "Check For A Hazard",
+   "id": "9897686",
+   "sequence": "2026-12-42207",
+   "type": "MVC Delayed",
    "status": "Queued",
-   "status_at": "2026-12-30T13:55:08Z",
-   "created": "2026-12-30T13:51:35Z",
-   "jurisdiction": "Chattanooga PD",
+   "status_at": "2026-12-30T13:59:31Z",
+   "created": "2026-12-30T13:59:31Z",
+   "jurisdiction": "Red Bank PD",
    "agencies": [
-    "Chattanooga PD"
+    "Red Bank PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "W 33RD ST / ALTON PARK BLVD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A11",
-   "priority": "PRI 2",
-   "lat": 35.014868,
-   "lon": -85.314346,
+   "address": "4901 DAYTON BLVD",
+   "cross": "FREUDENBURG LN/RIDGEWAY DR",
+   "city": "RED BANK",
+   "zone": "RED BANK 1",
+   "priority": "PRI 4",
+   "lat": 35.140361,
+   "lon": -85.277657,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +90,8 @@
    "id": "9897655",
    "sequence": "2026-12-42184",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-30T13:58:38Z",
    "created": "2026-12-30T13:40:00Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -139,37 +139,11 @@
    "notable": false
   },
   {
-   "id": "9897647",
-   "sequence": "2026-12-42177",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-30T13:35:06Z",
-   "created": "2026-12-30T13:35:06Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1304 S LYERLY ST",
-   "cross": "E 13TH ST/E 14TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "502 A",
-   "priority": "PRI 3",
-   "lat": 35.025305,
-   "lon": -85.273453,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9897643",
    "sequence": "2026-12-42176",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-30T13:43:45Z",
+   "status": "Transporting",
+   "status_at": "2026-12-30T13:55:57Z",
    "created": "2026-12-30T13:34:25Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -212,6 +186,32 @@
    "priority": "PRI 2",
    "lat": 34.989084,
    "lon": -85.197193,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9897635",
+   "sequence": "2026-12-42168",
+   "type": "Traffic Control",
+   "status": "Enroute",
+   "status_at": "2026-12-30T13:25:47Z",
+   "created": "2026-12-30T13:25:47Z",
+   "jurisdiction": "Collegedale PD",
+   "agencies": [
+    "Collegedale PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "10400 LEE HWY",
+   "cross": "WHITE OAK VALLEY CIR/GILCHRIST LN",
+   "city": "COLLEGEDALE",
+   "zone": "COLLEGEDALE EAST",
+   "priority": "PRI 4",
+   "lat": 35.082253,
+   "lon": -85.022686,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -428,8 +428,8 @@
    "id": "9897574",
    "sequence": "2026-12-42118",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-30T13:24:39Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-30T13:55:46Z",
    "created": "2026-12-30T12:44:10Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
