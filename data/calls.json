@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-30T19:35:56+00:00",
+ "updated": "2026-12-30T19:40:41+00:00",
  "counts": {
   "year": 411007,
   "upstream_day": 617,
-  "day": 870,
+  "day": 877,
   "day_basis": "midnight"
  },
- "raw_rows": 45,
+ "raw_rows": 42,
  "incidents": [
+  {
+   "id": "9898411",
+   "sequence": "2026-12-42761",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-30T19:37:35Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "HEALTHY ST / GLENWOOD DR",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "B4",
+   "priority": "PRI 3",
+   "lat": 35.039183,
+   "lon": -85.260618,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9898404",
+   "sequence": "2026-12-42756",
+   "type": "Narcotics Violation",
+   "status": "Stacked",
+   "status_at": "2026-12-30T19:36:23Z",
+   "created": "2026-12-30T19:33:51Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3400 JENKINS RD",
+   "cross": "STANDIFER GAP RD/XPRESS DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 2 A",
+   "priority": "PRI 3",
+   "lat": 35.049941,
+   "lon": -85.127588,
+   "units": 1,
+   "stacked": true,
+   "notable": false
+  },
   {
    "id": "9898405",
    "sequence": "2026-12-42753",
@@ -27,32 +79,6 @@
    "cross": "OAKDALE AVE/RINGGOLD RD",
    "city": "EAST RIDGE",
    "zone": "ERPD EAST",
-   "priority": "PRI 3",
-   "lat": 34.990941,
-   "lon": -85.219235,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9898406",
-   "sequence": "2026-12-42754",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-30T19:33:47Z",
-   "created": "2026-12-30T19:33:47Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1409 ADONNA LN",
-   "cross": "OAKDALE AVE/RINGGOLD RD",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 2",
    "priority": "PRI 3",
    "lat": 34.990941,
    "lon": -85.219235,
@@ -82,32 +108,6 @@
    "priority": "PRI 2",
    "lat": 34.990941,
    "lon": -85.219235,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9898403",
-   "sequence": "2026-12-42751",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": "2026-12-30T19:32:56Z",
-   "created": "2026-12-30T19:32:56Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4910 SWINYAR DR",
-   "cross": "FOUR CORNERS PL/MESSINGER LN",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 3",
-   "lat": 35.060281,
-   "lon": -85.070921,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -165,27 +165,27 @@
    "notable": false
   },
   {
-   "id": "9898397",
-   "sequence": "2026-12-42747",
+   "id": "9898398",
+   "sequence": "2026-12-42745",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-30T19:32:10Z",
-   "jurisdiction": "Hamilton Co EMS",
+   "status": "Queued",
+   "status_at": "2026-12-30T19:32:09Z",
+   "created": "2026-12-30T19:32:09Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Hamilton Co EMS"
+    "Chattanooga PD"
    ],
-   "agency_type": "EMS",
+   "agency_type": "Law",
    "agency_types": [
-    "EMS"
+    "Law"
    ],
-   "address": "1409 ADONNA LN",
-   "cross": "OAKDALE AVE/RINGGOLD RD",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 2",
-   "lat": 34.990941,
-   "lon": -85.219235,
+   "address": "816 WOODMORE CIR",
+   "cross": "WOODMORE TER/WOODMORE LN",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
+   "priority": "PRI 3",
+   "lat": 35.033424,
+   "lon": -85.226859,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -217,36 +217,10 @@
    "notable": false
   },
   {
-   "id": "9898398",
-   "sequence": "2026-12-42745",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-30T19:32:09Z",
-   "created": "2026-12-30T19:32:09Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "816 WOODMORE CIR",
-   "cross": "WOODMORE TER/WOODMORE LN",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 3",
-   "lat": 35.033424,
-   "lon": -85.226859,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9898394",
    "sequence": "2026-12-42750",
    "type": "Disorder",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-30T19:32:28Z",
    "created": "2026-12-30T19:31:43Z",
    "jurisdiction": "Chattanooga PD",
@@ -265,7 +239,7 @@
    "lat": 35.046528,
    "lon": -85.320609,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -351,7 +325,7 @@
    "sequence": "2026-12-42733",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-30T19:40:18Z",
    "created": "2026-12-30T19:21:01Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -376,8 +350,8 @@
    "id": "9898378",
    "sequence": "2026-12-42732",
    "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2026-12-30T19:21:50Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-30T19:20:54Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -451,63 +425,11 @@
    "notable": false
   },
   {
-   "id": "9898374",
-   "sequence": "2026-12-42728",
-   "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2026-12-30T19:17:27Z",
-   "created": "2026-12-30T19:15:39Z",
-   "jurisdiction": "Red Bank PD",
-   "agencies": [
-    "Red Bank PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4716 CURTIS CIR",
-   "cross": "No Cross Street/WICKLEY RD",
-   "city": "RED BANK",
-   "zone": "RED BANK 1",
-   "priority": "PRI 4",
-   "lat": 35.135399,
-   "lon": -85.277498,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9898370",
-   "sequence": "2026-12-42726",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-30T19:14:31Z",
-   "created": "2026-12-30T19:14:31Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2600 8TH AVE",
-   "cross": "E 24TH ST/E 28TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "902",
-   "priority": "PRI 1",
-   "lat": 35.01195,
-   "lon": -85.27748,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9898368",
    "sequence": "2026-12-42724",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-30T19:20:12Z",
+   "status": "Transporting",
+   "status_at": "2026-12-30T19:36:02Z",
    "created": "2026-12-30T19:14:24Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
