@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-30T00:15:41+00:00",
+ "updated": "2026-12-30T00:20:41+00:00",
  "counts": {
   "year": 410172,
   "upstream_day": 0,
-  "day": 1090,
+  "day": 1096,
   "day_basis": "midnight"
  },
- "raw_rows": 27,
+ "raw_rows": 25,
  "incidents": [
+  {
+   "id": "9896897",
+   "sequence": "2026-12-41604",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-30T00:20:38Z",
+   "created": "2026-12-30T00:20:38Z",
+   "jurisdiction": "Highway 58 VFD",
+   "agencies": [
+    "Highway 58 VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7012 RAMSEYTOWN RD",
+   "cross": "LIVELY LN/HIGHWAY 58",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 2",
+   "priority": "PRI 2",
+   "lat": 35.163107,
+   "lon": -85.095499,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9896896",
+   "sequence": "2026-12-41603",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-30T00:20:38Z",
+   "created": "2026-12-30T00:20:12Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7012 RAMSEYTOWN RD",
+   "cross": "LIVELY LN/HIGHWAY 58",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 01 HC",
+   "priority": "PRI 1",
+   "lat": 35.163107,
+   "lon": -85.095499,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9896894",
+   "sequence": "2026-12-41600",
+   "type": "Missing Juv Not 21",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-30T00:16:34Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "11335 VALLEY ST",
+   "cross": "OLD DAYTON PIKE/DURHAM ST",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 12",
+   "priority": "PRI 1",
+   "lat": 35.289113,
+   "lon": -85.163486,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9896891",
+   "sequence": "2026-12-41601",
+   "type": "Harassment",
+   "status": "Queued",
+   "status_at": "2026-12-30T00:16:56Z",
+   "created": "2026-12-30T00:15:22Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4715 BONNY OAKS DR",
+   "cross": "REDLANDS DR/POWERS CT",
+   "city": "CHATTANOOGA",
+   "zone": "C5",
+   "priority": "PRI 4",
+   "lat": 35.075634,
+   "lon": -85.194448,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9896890",
    "sequence": "2026-12-41598",
@@ -37,7 +141,7 @@
   {
    "id": "9896888",
    "sequence": "2026-12-41597",
-   "type": "Unknown Trouble",
+   "type": "Theft",
    "status": "Enroute",
    "status_at": null,
    "created": "2026-12-30T00:13:51Z",
@@ -53,35 +157,9 @@
    "cross": "SUNNY DELL CIR/No Cross Street",
    "city": "EAST RIDGE",
    "zone": "ERPD CENTRAL",
-   "priority": "PRI 1",
+   "priority": "PRI 4",
    "lat": 34.999786,
    "lon": -85.226113,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9896887",
-   "sequence": "2026-12-41596",
-   "type": "AFA Nursing Home",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-30T00:12:41Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "825 RUNYAN DR",
-   "cross": "MUNDY ST/N RUNYAN DR",
-   "city": "CHATTANOOGA",
-   "zone": "1701 A",
-   "priority": "PRI 1",
-   "lat": 35.101687,
-   "lon": -85.321286,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +168,8 @@
    "id": "9896886",
    "sequence": "2026-12-41595",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-30T00:18:42Z",
    "created": "2026-12-30T00:10:26Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -142,8 +220,8 @@
    "id": "9896884",
    "sequence": "2026-12-41593",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-30T00:18:07Z",
    "created": "2026-12-30T00:08:27Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -220,8 +298,8 @@
    "id": "9896877",
    "sequence": "2026-12-41588",
    "type": "Assault PD Only",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-30T00:18:41Z",
    "created": "2026-12-30T00:05:45Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -246,8 +324,8 @@
    "id": "9896874",
    "sequence": "2026-12-41586",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-30T00:16:37Z",
    "created": "2026-12-30T00:03:24Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -264,32 +342,6 @@
    "priority": "PRI 3",
    "lat": 35.002943,
    "lon": -85.2778,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9896859",
-   "sequence": "2026-12-41577",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-29T23:58:07Z",
-   "created": "2026-12-29T23:51:19Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3840 - 3905 BRAINERD RD",
-   "cross": "TALLEY RD/PROVENCE ST",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 3",
-   "lat": 35.021811,
-   "lon": -85.241541,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -350,8 +402,8 @@
    "id": "9896846",
    "sequence": "2026-12-41564",
    "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-29T23:57:45Z",
+   "status": "Transporting",
+   "status_at": "2026-12-30T00:19:16Z",
    "created": "2026-12-29T23:48:10Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -371,110 +423,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9896843",
-   "sequence": "2026-12-41563",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-29T23:51:10Z",
-   "created": "2026-12-29T23:48:01Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "121 HARRISON LN",
-   "cross": "DAYTON PIKE/RECO DR",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 1",
-   "lat": 35.237133,
-   "lon": -85.198302,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9896841",
-   "sequence": "2026-12-41562",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-29T23:58:42Z",
-   "created": "2026-12-29T23:47:36Z",
-   "jurisdiction": "Red Bank FD",
-   "agencies": [
-    "Red Bank FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "120 WOLFE ST",
-   "cross": "CALIFORNIA AVE/No Cross Street",
-   "city": "RED BANK",
-   "zone": "RED BANK FD 1",
-   "priority": "PRI 3",
-   "lat": 35.096032,
-   "lon": -85.309067,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9896840",
-   "sequence": "2026-12-41560",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-29T23:46:29Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1001 BROAD ST",
-   "cross": "W 10TH ST/W 11TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 4",
-   "lat": 35.04436,
-   "lon": -85.310763,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9896837",
-   "sequence": "2026-12-41561",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-29T23:52:50Z",
-   "created": "2026-12-29T23:46:29Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "17880 - 17949 INTERSTATE 24 EB",
-   "cross": "EXIT INTERSTATE 24 E OFF RAMP SB/EXIT 179 N ON RAMP EB",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 3",
-   "lat": 35.03031,
-   "lon": -85.314201,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9896836",
