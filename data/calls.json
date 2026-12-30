@@ -1,13 +1,169 @@
 {
- "updated": "2026-12-30T16:15:57+00:00",
+ "updated": "2026-12-30T16:20:43+00:00",
  "counts": {
   "year": 410750,
   "upstream_day": 360,
-  "day": 547,
+  "day": 559,
   "day_basis": "midnight"
  },
- "raw_rows": 38,
+ "raw_rows": 43,
  "incidents": [
+  {
+   "id": "9897992",
+   "sequence": "2026-12-42443",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-30T16:20:08Z",
+   "created": "2026-12-30T16:19:54Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7323 LEE HWY",
+   "cross": "COURAGE WAY/SILVERDALE RD",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.053567,
+   "lon": -85.148323,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9897989",
+   "sequence": "2026-12-42442",
+   "type": "Backup EMS Unit",
+   "status": "Queued",
+   "status_at": "2026-12-30T16:18:42Z",
+   "created": "2026-12-30T16:18:42Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8917 WOOTEN RD",
+   "cross": "CHESAPEAKE DR/SHERIDA LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 5",
+   "priority": "PRI 2",
+   "lat": 35.113324,
+   "lon": -85.159458,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9897985",
+   "sequence": "2026-12-42438",
+   "type": "Auto Broken Down",
+   "status": "Queued",
+   "status_at": "2026-12-30T16:17:33Z",
+   "created": "2026-12-30T16:17:23Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "17600 INTERSTATE 24 EB",
+   "cross": "EXIT 175 ON RAMP EB/EXIT 178A OFF RAMP EB",
+   "city": "CHATTANOOGA",
+   "zone": "A13 A",
+   "priority": "PRI 4",
+   "lat": 35.02857,
+   "lon": -85.350758,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9897983",
+   "sequence": "2026-12-42439",
+   "type": "Well Being Check",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-30T16:17:19Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2051 HAMILL RD",
+   "cross": "HIGHWAY 153/OLD GODSEY LN",
+   "city": "CHATTANOOGA",
+   "zone": "A2",
+   "priority": "PRI 3",
+   "lat": 35.124471,
+   "lon": -85.238114,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9897982",
+   "sequence": "2026-12-42435",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-30T16:17:02Z",
+   "created": "2026-12-30T16:17:02Z",
+   "jurisdiction": "Highway 58 VFD",
+   "agencies": [
+    "Highway 58 VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "12214 HIGHWAY 58",
+   "cross": "MAGGIE LN/HIGHWAY 60",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 4",
+   "priority": "PRI 2",
+   "lat": 35.280299,
+   "lon": -84.976467,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9897980",
+   "sequence": "2026-12-42434",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-30T16:16:06Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "12214 HIGHWAY 58",
+   "cross": "MAGGIE LN/HIGHWAY 60",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 01 HC",
+   "priority": "PRI 1",
+   "lat": 35.280299,
+   "lon": -84.976467,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9897974",
    "sequence": "2026-12-42431",
@@ -90,8 +246,8 @@
    "id": "9897971",
    "sequence": "2026-12-42427",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-30T16:11:27Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-30T16:11:27Z",
    "jurisdiction": "Highway 58 VFD",
    "agencies": [
@@ -108,32 +264,6 @@
    "priority": "PRI 2",
    "lat": 35.113324,
    "lon": -85.159458,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9897970",
-   "sequence": "2026-12-42425",
-   "type": "Repossessed Auto",
-   "status": "Queued",
-   "status_at": "2026-12-30T16:11:06Z",
-   "created": "2026-12-30T16:11:06Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "310 E 20TH ST",
-   "cross": "CAPPELLA ST/WASHINGTON ST",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 9",
-   "lat": 35.029599,
-   "lon": -85.305758,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -273,7 +403,7 @@
    "sequence": "2026-12-42420",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-30T16:16:30Z",
    "created": "2026-12-30T16:08:12Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -558,8 +688,8 @@
    "id": "9897938",
    "sequence": "2026-12-42401",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-30T16:17:29Z",
    "created": "2026-12-30T15:59:12Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -636,8 +766,8 @@
    "id": "9897916",
    "sequence": "2026-12-42389",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-30T15:59:04Z",
+   "status": "Transporting",
+   "status_at": "2026-12-30T16:17:58Z",
    "created": "2026-12-30T15:48:30Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
