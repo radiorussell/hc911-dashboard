@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-31T22:30:36+00:00",
+ "updated": "2026-12-31T22:35:41+00:00",
  "counts": {
   "year": 412323,
   "upstream_day": 734,
-  "day": 1037,
+  "day": 1042,
   "day_basis": "midnight"
  },
- "raw_rows": 33,
+ "raw_rows": 32,
  "incidents": [
+  {
+   "id": "9900694",
+   "sequence": "2026-12-44551",
+   "type": "Auto Broken Down",
+   "status": "Queued",
+   "status_at": "2026-12-31T22:35:14Z",
+   "created": "2026-12-31T22:34:02Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1320 INTERSTATE 75 SB",
+   "cross": "EXIT 11 OFF RAMP SB/INTERSTATE 75 NB",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 4",
+   "lat": 35.10442,
+   "lon": -85.052233,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9900693",
+   "sequence": "2026-12-44550",
+   "type": "Repossessed Auto",
+   "status": "Queued",
+   "status_at": "2026-12-31T22:33:45Z",
+   "created": "2026-12-31T22:33:45Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1020 W 37TH ST",
+   "cross": "PIROLA ST/CHARGER DR",
+   "city": "CHATTANOOGA",
+   "zone": "A12",
+   "priority": "PRI 9",
+   "lat": 35.010697,
+   "lon": -85.321544,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9900688",
    "sequence": "2026-12-44545",
    "type": "Interpreter Call",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-31T22:31:29Z",
    "created": "2026-12-31T22:27:53Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -64,8 +116,8 @@
    "id": "9900677",
    "sequence": "2026-12-44543",
    "type": "MVC No Injuries",
-   "status": "Stacked",
-   "status_at": "2026-12-31T22:25:00Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-31T22:24:39Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -83,7 +135,7 @@
    "lat": 35.185302,
    "lon": -85.246471,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -194,7 +246,7 @@
    "id": "9900671",
    "sequence": "2026-12-44534",
    "type": "Civil Matter",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-31T22:23:33Z",
    "created": "2026-12-31T22:22:40Z",
    "jurisdiction": "East Ridge PD",
@@ -213,7 +265,7 @@
    "lat": 34.995744,
    "lon": -85.185642,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -238,32 +290,6 @@
    "priority": "PRI 4",
    "lat": 35.040277,
    "lon": -85.318441,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900648",
-   "sequence": "2026-12-44519",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-31T22:20:14Z",
-   "created": "2026-12-31T22:14:41Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2501 MARKET ST",
-   "cross": "W 25TH ST/W 26TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "201 B",
-   "priority": "PRI 2",
-   "lat": 35.026506,
-   "lon": -85.311687,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -347,32 +373,6 @@
    "notable": false
   },
   {
-   "id": "9900631",
-   "sequence": "2026-12-44508",
-   "type": "Auto Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-31T22:06:53Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8684 GEMSTONE CIR",
-   "cross": "SAPPHIRE PL/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 4",
-   "lat": 35.018939,
-   "lon": -85.129157,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9900630",
    "sequence": "2026-12-44507",
    "type": "Harrassing Threats",
@@ -425,37 +425,11 @@
    "notable": false
   },
   {
-   "id": "9900627",
-   "sequence": "2026-12-44503",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-31T22:04:40Z",
-   "created": "2026-12-31T22:04:40Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "215 CARRIAGE PARC DR",
-   "cross": "GUNBARREL RD/JOINER RD",
-   "city": "CHATTANOOGA",
-   "zone": "2101",
-   "priority": "PRI 2",
-   "lat": 35.010854,
-   "lon": -85.165414,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9900623",
    "sequence": "2026-12-44502",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-31T22:12:41Z",
+   "status": "Transporting",
+   "status_at": "2026-12-31T22:34:09Z",
    "created": "2026-12-31T22:04:11Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -558,8 +532,8 @@
    "id": "9900608",
    "sequence": "2026-12-44489",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-31T22:27:25Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-31T22:35:24Z",
    "created": "2026-12-31T21:59:37Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
