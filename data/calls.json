@@ -1,18 +1,96 @@
 {
- "updated": "2026-12-31T18:45:41+00:00",
+ "updated": "2026-12-31T18:50:37+00:00",
  "counts": {
-  "year": 412073,
-  "upstream_day": 484,
-  "day": 712,
+  "year": 412087,
+  "upstream_day": 498,
+  "day": 724,
   "day_basis": "midnight"
  },
- "raw_rows": 35,
+ "raw_rows": 36,
  "incidents": [
+  {
+   "id": "9900261",
+   "sequence": "2026-12-44233",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2026-12-31T18:49:51Z",
+   "created": "2026-12-31T18:49:46Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "11027 DAVENPORT RD",
+   "cross": "WARD RD/No Cross Street",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 12",
+   "priority": "PRI 3",
+   "lat": 35.27714,
+   "lon": -85.172633,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9900246",
+   "sequence": "2026-12-44223",
+   "type": "MVC Unknown Injuries",
+   "status": "Enroute",
+   "status_at": "2026-12-31T18:48:44Z",
+   "created": "2026-12-31T18:46:36Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2000 - 2099 NORTHPOINT BLVD",
+   "cross": "OLD HIXSON PIKE/HIXSON PIKE",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 1",
+   "lat": 35.135973,
+   "lon": -85.239613,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9900240",
+   "sequence": "2026-12-44222",
+   "type": "Assault PD Only",
+   "status": "Enroute",
+   "status_at": "2026-12-31T18:46:44Z",
+   "created": "2026-12-31T18:45:20Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "801 BROAD ST",
+   "cross": "W 8TH ST/W MARTIN LUTHER KING BLVD",
+   "city": "CHATTANOOGA",
+   "zone": "A7",
+   "priority": "PRI 3",
+   "lat": 35.046926,
+   "lon": -85.31081,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9900239",
    "sequence": "2026-12-44221",
    "type": "Property",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-31T18:45:35Z",
    "created": "2026-12-31T18:44:44Z",
    "jurisdiction": "Chattanooga PD",
@@ -31,15 +109,15 @@
    "lat": 35.033181,
    "lon": -85.234783,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
    "id": "9900235",
    "sequence": "2026-12-44220",
    "type": "Disorder",
-   "status": "Queued",
-   "status_at": "2026-12-31T18:44:39Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-31T18:43:57Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -142,8 +220,8 @@
    "id": "9900231",
    "sequence": "2026-12-44215",
    "type": "Auto Broken Down Road",
-   "status": "Queued",
-   "status_at": "2026-12-31T18:42:03Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-31T18:41:40Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -220,8 +298,8 @@
    "id": "9900222",
    "sequence": "2026-12-44205",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-31T18:46:40Z",
    "created": "2026-12-31T18:37:23Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -272,8 +350,8 @@
    "id": "9900216",
    "sequence": "2026-12-44203",
    "type": "MVC Entrapment",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-31T18:49:09Z",
    "created": "2026-12-31T18:36:48Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -298,8 +376,8 @@
    "id": "9900213",
    "sequence": "2026-12-44200",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-31T18:45:47Z",
    "created": "2026-12-31T18:36:04Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -403,7 +481,7 @@
    "sequence": "2026-12-44196",
    "type": "Unknown 911",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-31T18:50:01Z",
    "created": "2026-12-31T18:30:16Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -547,32 +625,6 @@
    "cross": "KILMER ST/GLENWOOD DR",
    "city": "CHATTANOOGA",
    "zone": "503",
-   "priority": "PRI 1",
-   "lat": 35.035635,
-   "lon": -85.262629,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900159",
-   "sequence": "2026-12-44167",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-31T18:18:54Z",
-   "created": "2026-12-31T18:12:32Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2513 E 5TH ST",
-   "cross": "KILMER ST/GLENWOOD DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
    "priority": "PRI 1",
    "lat": 35.035635,
    "lon": -85.262629,
@@ -740,8 +792,8 @@
    "id": "9900134",
    "sequence": "2026-12-44148",
    "type": "MVC Delayed",
-   "status": "Enroute",
-   "status_at": "2026-12-31T18:09:48Z",
+   "status": "Stacked",
+   "status_at": "2026-12-31T17:57:36Z",
    "created": "2026-12-31T17:56:30Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -759,7 +811,7 @@
    "lat": 35.146073,
    "lon": -85.252215,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -787,32 +839,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9900098",
-   "sequence": "2026-12-44121",
-   "type": "Animal Call",
-   "status": "Enroute",
-   "status_at": "2026-12-31T17:33:25Z",
-   "created": "2026-12-31T17:33:25Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "CAREER LN / HIGHWAY 58",
-   "cross": "",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 4",
-   "priority": "PRI 4",
-   "lat": 35.184315,
-   "lon": -85.06297,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9900045",
