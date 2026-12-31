@@ -1,20 +1,46 @@
 {
- "updated": "2026-12-31T21:00:37+00:00",
+ "updated": "2026-12-31T21:05:40+00:00",
  "counts": {
   "year": 412233,
   "upstream_day": 644,
-  "day": 907,
+  "day": 917,
   "day_basis": "midnight"
  },
  "raw_rows": 32,
  "incidents": [
   {
-   "id": "9900506",
-   "sequence": "2026-12-44416",
-   "type": "Auto Broken Down",
+   "id": "9900523",
+   "sequence": "2026-12-44426",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-31T20:58:02Z",
-   "created": "2026-12-31T20:57:50Z",
+   "status_at": "2026-12-31T21:04:43Z",
+   "created": "2026-12-31T21:04:43Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2650 SIDNEY ST",
+   "cross": "W 26TH ST/W 28TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "103 C",
+   "priority": "PRI 1",
+   "lat": 35.026627,
+   "lon": -85.318727,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9900522",
+   "sequence": "2026-12-44425",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-31T21:04:42Z",
+   "created": "2026-12-31T21:04:42Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +49,117 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1100 INTERSTATE 75 SB",
-   "cross": "EXIT 9 OFF RAMP SB/EXIT 11 E ON RAMP SB",
+   "address": "2650 SIDNEY ST",
+   "cross": "W 26TH ST/W 28TH ST",
    "city": "CHATTANOOGA",
-   "zone": "C9",
+   "zone": "A10",
+   "priority": "PRI 3",
+   "lat": 35.026627,
+   "lon": -85.318727,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9900521",
+   "sequence": "2026-12-44424",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-31T21:04:35Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2650 SIDNEY ST",
+   "cross": "W 26TH ST/W 28TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.026627,
+   "lon": -85.318727,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9900518",
+   "sequence": "2026-12-44422",
+   "type": "Backup Fire Unit",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-31T21:02:50Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5901 - 5977 BRAINERD RD",
+   "cross": "GREENWAY VIEW DR/JUBILEE DR",
+   "city": "CHATTANOOGA",
+   "zone": "C3 A",
+   "priority": "PRI 2",
+   "lat": 35.014107,
+   "lon": -85.210867,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9900515",
+   "sequence": "2026-12-44421",
+   "type": "Unknown Fire",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-31T21:01:05Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5901 - 5977 BRAINERD RD",
+   "cross": "GREENWAY VIEW DR/JUBILEE DR",
+   "city": "CHATTANOOGA",
+   "zone": "1303",
+   "priority": "PRI 2",
+   "lat": 35.014107,
+   "lon": -85.210867,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9900512",
+   "sequence": "2026-12-44420",
+   "type": "Miscellaneous Complaint",
+   "status": "Queued",
+   "status_at": "2026-12-31T21:02:38Z",
+   "created": "2026-12-31T20:58:52Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3500 12TH AVE",
+   "cross": "E 35TH ST/E 36TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "B8",
    "priority": "PRI 4",
-   "lat": 35.082948,
-   "lon": -85.078142,
+   "lat": 35.000558,
+   "lon": -85.280239,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +194,8 @@
    "id": "9900505",
    "sequence": "2026-12-44415",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-31T21:04:50Z",
    "created": "2026-12-31T20:57:29Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -142,8 +272,8 @@
    "id": "9900491",
    "sequence": "2026-12-44404",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-31T21:02:57Z",
    "created": "2026-12-31T20:53:09Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -188,32 +318,6 @@
    "lon": -85.244291,
    "units": 1,
    "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9900487",
-   "sequence": "2026-12-44401",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-31T21:00:11Z",
-   "created": "2026-12-31T20:51:09Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "167 HAWKINS OAK LN",
-   "cross": "CENTRAL AVE/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 3",
-   "lat": 34.994618,
-   "lon": -85.317126,
-   "units": 1,
-   "stacked": false,
    "notable": false
   },
   {
@@ -347,32 +451,6 @@
    "notable": false
   },
   {
-   "id": "9900450",
-   "sequence": "2026-12-44377",
-   "type": "Well Being Check",
-   "status": "On Scene",
-   "status_at": "2026-12-31T20:52:14Z",
-   "created": "2026-12-31T20:24:50Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4119 FAGAN ST",
-   "cross": "E 41ST ST/E 42ND ST",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 3",
-   "lat": 35.001508,
-   "lon": -85.310116,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9900446",
    "sequence": "2026-12-44375",
    "type": "EMS CALL",
@@ -425,37 +503,11 @@
    "notable": false
   },
   {
-   "id": "9900440",
-   "sequence": "2026-12-44369",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-31T20:18:00Z",
-   "created": "2026-12-31T20:18:00Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "303 BELVOIR AVE",
-   "cross": "ALBEMARLE AVE/MAYFAIR AVE",
-   "city": "CHATTANOOGA",
-   "zone": "1304 A",
-   "priority": "PRI 2",
-   "lat": 35.014206,
-   "lon": -85.242519,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9900435",
    "sequence": "2026-12-44368",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-31T20:35:26Z",
+   "status": "Transporting",
+   "status_at": "2026-12-31T21:00:29Z",
    "created": "2026-12-31T20:16:42Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -555,32 +607,6 @@
    "notable": true
   },
   {
-   "id": "9900417",
-   "sequence": "2026-12-44352",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": "2026-12-31T20:09:05Z",
-   "created": "2026-12-31T20:09:05Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3550 CUMMINGS HWY",
-   "cross": "HEMLOCK CIR/STARVIEW LN",
-   "city": "CHATTANOOGA",
-   "zone": "A13 A",
-   "priority": "PRI 4",
-   "lat": 35.015591,
-   "lon": -85.376588,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9900409",
    "sequence": "2026-12-44345",
    "type": "EMS CALL",
@@ -628,32 +654,6 @@
    "priority": "PRI 1",
    "lat": 35.046528,
    "lon": -85.320609,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900356",
-   "sequence": "2026-12-44316",
-   "type": "Police Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-31T19:57:46Z",
-   "created": "2026-12-31T19:35:34Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1951 GUNBARREL RD",
-   "cross": "JARNIGAN RD/GOODWIN RD",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 3",
-   "lat": 35.029988,
-   "lon": -85.156076,
    "units": 1,
    "stacked": false,
    "notable": false
