@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-31T06:10:50+00:00",
+ "updated": "2026-12-31T06:15:43+00:00",
  "counts": {
   "year": 411616,
   "upstream_day": 30,
-  "day": 68,
+  "day": 74,
   "day_basis": "midnight"
  },
- "raw_rows": 10,
+ "raw_rows": 13,
  "incidents": [
+  {
+   "id": "9899422",
+   "sequence": "2026-12-43583",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-31T06:15:31Z",
+   "created": "2026-12-31T06:15:31Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "8249 STANDIFER GAP RD",
+   "cross": "CLIPPER DR/BANKS RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 5 F",
+   "priority": "PRI 2",
+   "lat": 35.03636,
+   "lon": -85.107885,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9899421",
+   "sequence": "2026-12-43582",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-31T06:15:30Z",
+   "created": "2026-12-31T06:15:30Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8249 STANDIFER GAP RD",
+   "cross": "CLIPPER DR/BANKS RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 2 A",
+   "priority": "PRI 3",
+   "lat": 35.03636,
+   "lon": -85.107885,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9899420",
+   "sequence": "2026-12-43581",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-31T06:15:30Z",
+   "created": "2026-12-31T06:14:37Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "8249 STANDIFER GAP RD",
+   "cross": "CLIPPER DR/BANKS RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 05 HC C",
+   "priority": "PRI 1",
+   "lat": 35.03636,
+   "lon": -85.107885,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9899419",
+   "sequence": "2026-12-43580",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-31T06:14:20Z",
+   "created": "2026-12-31T06:14:06Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7310 STANDIFER GAP RD",
+   "cross": "LEE HWY/COURAGE WAY",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.051884,
+   "lon": -85.150019,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9899414",
    "sequence": "2026-12-43576",
@@ -38,8 +142,8 @@
    "id": "9899415",
    "sequence": "2026-12-43577",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-31T06:10:08Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-31T06:10:08Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -64,8 +168,8 @@
    "id": "9899410",
    "sequence": "2026-12-43575",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-31T06:10:08Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-31T06:07:23Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -82,32 +186,6 @@
    "priority": "PRI 1",
    "lat": 35.051313,
    "lon": -85.147882,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9899397",
-   "sequence": "2026-12-43564",
-   "type": "Property",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-31T05:53:51Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5501 HIGHWAY 153",
-   "cross": "GADD RD/BEREAN LN",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 4",
-   "lat": 35.141996,
-   "lon": -85.249408,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -142,8 +220,8 @@
    "id": "9899391",
    "sequence": "2026-12-43559",
    "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2026-12-31T05:51:06Z",
+   "status": "Stacked",
+   "status_at": "2026-12-31T05:47:51Z",
    "created": "2026-12-31T05:46:44Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -161,7 +239,7 @@
    "lat": 35.050472,
    "lon": -85.268982,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -194,8 +272,8 @@
    "id": "9899364",
    "sequence": "2026-12-43541",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-31T06:05:38Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-31T06:14:39Z",
    "created": "2026-12-31T05:24:27Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
