@@ -1,13 +1,143 @@
 {
- "updated": "2026-12-31T03:35:39+00:00",
+ "updated": "2026-12-31T03:40:40+00:00",
  "counts": {
-  "year": 411521,
+  "year": 411530,
   "upstream_day": 0,
-  "day": 1556,
+  "day": 1569,
   "day_basis": "midnight"
  },
- "raw_rows": 13,
+ "raw_rows": 16,
  "incidents": [
+  {
+   "id": "9899258",
+   "sequence": "2026-12-43453",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-31T03:40:28Z",
+   "created": "2026-12-31T03:40:28Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1705 ADAIR AVE",
+   "cross": "BRACK ST/STATE LINE RD",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
+   "priority": "PRI 3",
+   "lat": 34.986359,
+   "lon": -85.213526,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9899257",
+   "sequence": "2026-12-43452",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-31T03:40:27Z",
+   "created": "2026-12-31T03:40:27Z",
+   "jurisdiction": "East Ridge FD",
+   "agencies": [
+    "East Ridge FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1705 ADAIR AVE",
+   "cross": "BRACK ST/STATE LINE RD",
+   "city": "EAST RIDGE",
+   "zone": "EAST RIDGE FD 2",
+   "priority": "PRI 2",
+   "lat": 34.986359,
+   "lon": -85.213526,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9899256",
+   "sequence": "2026-12-43451",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-31T03:40:27Z",
+   "created": "2026-12-31T03:39:45Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1705 ADAIR AVE",
+   "cross": "BRACK ST/STATE LINE RD",
+   "city": "EAST RIDGE",
+   "zone": "MEDIC 16 ER",
+   "priority": "PRI 1",
+   "lat": 34.986359,
+   "lon": -85.213526,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9899255",
+   "sequence": "2026-12-43450",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2026-12-31T03:39:10Z",
+   "created": "2026-12-31T03:39:00Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "9239 EVENING SHADOW DR",
+   "cross": "MOUNTAIN DALE LN/SHADOW PKWY",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 1",
+   "priority": "PRI 3",
+   "lat": 35.012897,
+   "lon": -85.108649,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9899252",
+   "sequence": "2026-12-43448",
+   "type": "Deceptive Practice",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-31T03:36:21Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2704 E 44TH ST",
+   "cross": "10TH AVE/DODDS AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B9",
+   "priority": "PRI 4",
+   "lat": 34.991527,
+   "lon": -85.287088,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9899239",
    "sequence": "2026-12-43440",
@@ -30,32 +160,6 @@
    "priority": "PRI 3",
    "lat": 35.012088,
    "lon": -85.227019,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9899234",
-   "sequence": "2026-12-43435",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-31T03:27:18Z",
-   "created": "2026-12-31T03:17:57Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5209 TENNESSEE AVE",
-   "cross": "W 52ND ST/W 53RD ST",
-   "city": "CHATTANOOGA",
-   "zone": "1402",
-   "priority": "PRI 2",
-   "lat": 34.990639,
-   "lon": -85.32751,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -90,8 +194,8 @@
    "id": "9899233",
    "sequence": "2026-12-43434",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-31T03:28:25Z",
+   "status": "Transporting",
+   "status_at": "2026-12-31T03:40:04Z",
    "created": "2026-12-31T03:17:25Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -246,8 +350,8 @@
    "id": "9899130",
    "sequence": "2026-12-43348",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-31T03:03:16Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-31T03:39:36Z",
    "created": "2026-12-31T02:08:54Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -264,32 +368,6 @@
    "priority": "PRI 1",
    "lat": 35.125,
    "lon": -85.36578,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9899093",
-   "sequence": "2026-12-43316",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-31T01:53:00Z",
-   "created": "2026-12-31T01:45:50Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1816 E 3RD ST",
-   "cross": "N HAWTHORNE ST/N ORCHARD KNOB AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 1",
-   "lat": 35.040852,
-   "lon": -85.272555,
    "units": 1,
    "stacked": false,
    "notable": false
