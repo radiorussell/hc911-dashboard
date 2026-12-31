@@ -1,18 +1,70 @@
 {
- "updated": "2026-12-31T22:25:58+00:00",
+ "updated": "2026-12-31T22:30:36+00:00",
  "counts": {
-  "year": 412310,
-  "upstream_day": 721,
-  "day": 1034,
+  "year": 412323,
+  "upstream_day": 734,
+  "day": 1037,
   "day_basis": "midnight"
  },
- "raw_rows": 35,
+ "raw_rows": 33,
  "incidents": [
+  {
+   "id": "9900688",
+   "sequence": "2026-12-44545",
+   "type": "Interpreter Call",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-31T22:27:53Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4305 GREENBRIAR RD",
+   "cross": "TOMBRAS AVE/LEE ST",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 9",
+   "lat": 34.990419,
+   "lon": -85.242848,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9900689",
+   "sequence": "2026-12-44546",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-31T22:27:27Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "13 BELLFLOWER CIR",
+   "cross": "BRAINERD RD/PROVENCE ST",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
+   "priority": "PRI 3",
+   "lat": 35.025268,
+   "lon": -85.249941,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9900677",
    "sequence": "2026-12-44543",
    "type": "MVC No Injuries",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2026-12-31T22:25:00Z",
    "created": "2026-12-31T22:24:39Z",
    "jurisdiction": "Chattanooga PD",
@@ -31,15 +83,15 @@
    "lat": 35.185302,
    "lon": -85.246471,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
    "id": "9900683",
    "sequence": "2026-12-44540",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-31T22:27:17Z",
    "created": "2026-12-31T22:24:09Z",
    "jurisdiction": "Dallas Bay VFD",
    "agencies": [
@@ -116,8 +168,8 @@
    "id": "9900679",
    "sequence": "2026-12-44539",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-31T22:24:09Z",
+   "status": "Enroute",
+   "status_at": "2026-12-31T22:27:13Z",
    "created": "2026-12-31T22:23:48Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -168,8 +220,8 @@
    "id": "9900654",
    "sequence": "2026-12-44523",
    "type": "Auto Broken Down",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-31T22:28:00Z",
    "created": "2026-12-31T22:17:23Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -290,32 +342,6 @@
    "priority": "PRI 3",
    "lat": 35.084723,
    "lon": -85.198638,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900635",
-   "sequence": "2026-12-44512",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2026-12-31T22:15:59Z",
-   "created": "2026-12-31T22:08:38Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "E 23RD ST / 4TH AVE",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 3",
-   "lat": 35.017928,
-   "lon": -85.279677,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -529,37 +555,11 @@
    "notable": false
   },
   {
-   "id": "9900612",
-   "sequence": "2026-12-44490",
-   "type": "Backup EMS Unit",
-   "status": "Enroute",
-   "status_at": "2026-12-31T22:05:20Z",
-   "created": "2026-12-31T21:59:48Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "400 CHESTNUT ST",
-   "cross": "W 4TH ST/W 5TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 2",
-   "lat": 35.051813,
-   "lon": -85.311457,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9900608",
    "sequence": "2026-12-44489",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Transporting",
+   "status_at": "2026-12-31T22:27:25Z",
    "created": "2026-12-31T21:59:37Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -576,32 +576,6 @@
    "priority": "PRI 1",
    "lat": 35.051813,
    "lon": -85.311457,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900604",
-   "sequence": "2026-12-44486",
-   "type": "Property",
-   "status": "On Scene",
-   "status_at": "2026-12-31T22:11:45Z",
-   "created": "2026-12-31T21:58:21Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5750 LAKE RESORT DR",
-   "cross": "LAKE RESORT TER/NORTHSHORE DR",
-   "city": "CHATTANOOGA",
-   "zone": "A2",
-   "priority": "PRI 4",
-   "lat": 35.111421,
-   "lon": -85.217008,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -628,32 +602,6 @@
    "priority": "PRI 3",
    "lat": 35.026943,
    "lon": -85.304979,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900574",
-   "sequence": "2026-12-44467",
-   "type": "Supplemental Reports",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-31T21:37:31Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2461 5TH AVENUE CT",
-   "cross": "E 24TH STREET CT/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "B8",
-   "priority": "PRI 4",
-   "lat": 35.014483,
-   "lon": -85.280731,
    "units": 1,
    "stacked": false,
    "notable": false
