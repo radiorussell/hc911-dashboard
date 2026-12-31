@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-31T00:45:51+00:00",
+ "updated": "2026-12-31T00:50:41+00:00",
  "counts": {
   "year": 411403,
   "upstream_day": 0,
-  "day": 1364,
+  "day": 1370,
   "day_basis": "midnight"
  },
- "raw_rows": 29,
+ "raw_rows": 26,
  "incidents": [
+  {
+   "id": "9899014",
+   "sequence": "2026-12-43254",
+   "type": "Backup Other Agency",
+   "status": "Queued",
+   "status_at": "2026-12-31T00:49:59Z",
+   "created": "2026-12-31T00:49:59Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2717 ROSSVILLE BLVD",
+   "cross": "EXIT 180B OFF RAMP EB/E 27TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "B7A",
+   "priority": "PRI 2",
+   "lat": 35.016146,
+   "lon": -85.293538,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9899008",
    "sequence": "2026-12-43248",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-31T00:47:55Z",
    "created": "2026-12-31T00:36:46Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -38,8 +64,8 @@
    "id": "9899003",
    "sequence": "2026-12-43245",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-31T00:46:12Z",
    "created": "2026-12-31T00:34:53Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -321,32 +347,6 @@
    "notable": false
   },
   {
-   "id": "9898971",
-   "sequence": "2026-12-43223",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-31T00:23:38Z",
-   "created": "2026-12-31T00:23:38Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "10086 DAYTON PIKE",
-   "cross": "WALMART DR/SEQUOYAH RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 3",
-   "lat": 35.254044,
-   "lon": -85.182756,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9898972",
    "sequence": "2026-12-43224",
    "type": "EMS CALL",
@@ -399,32 +399,6 @@
    "notable": false
   },
   {
-   "id": "9898967",
-   "sequence": "2026-12-43218",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-31T00:27:05Z",
-   "created": "2026-12-31T00:23:19Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "JENKINS RD / E BRAINERD RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "2101",
-   "priority": "PRI 1",
-   "lat": 35.008531,
-   "lon": -85.153223,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9898966",
    "sequence": "2026-12-43217",
    "type": "MVC Injuries",
@@ -465,39 +439,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "7670 - 7801 E BRAINERD RD",
-   "cross": "RESERVE WAY/JENKINS RD",
+   "address": "E BRAINERD RD / JENKINS RD",
+   "cross": "",
    "city": "CHATTANOOGA",
    "zone": "C8",
    "priority": "PRI 1",
-   "lat": 35.011426,
-   "lon": -85.156364,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9898953",
-   "sequence": "2026-12-43210",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": "2026-12-31T00:30:17Z",
-   "created": "2026-12-31T00:20:41Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3708 TAFT HWY",
-   "cross": "HOLLISTER RD/MOURNING DOVE LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 2 A",
-   "priority": "PRI 4",
-   "lat": 35.175133,
-   "lon": -85.328779,
+   "lat": 35.008531,
+   "lon": -85.153223,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -532,8 +480,8 @@
    "id": "9898905",
    "sequence": "2026-12-43172",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-31T00:07:14Z",
+   "status": "Transporting",
+   "status_at": "2026-12-31T00:47:51Z",
    "created": "2026-12-30T23:53:18Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -558,8 +506,8 @@
    "id": "9898904",
    "sequence": "2026-12-43171",
    "type": "Missing Endangered",
-   "status": "Stacked",
-   "status_at": "2026-12-30T23:53:30Z",
+   "status": "Enroute",
+   "status_at": "2026-12-31T00:22:57Z",
    "created": "2026-12-30T23:51:47Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -577,7 +525,7 @@
    "lat": 35.036887,
    "lon": -85.185028,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": true
   },
   {
@@ -628,32 +576,6 @@
    "priority": "PRI 1",
    "lat": 35.267808,
    "lon": -85.039108,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9898879",
-   "sequence": "2026-12-43153",
-   "type": "Theft",
-   "status": "On Scene",
-   "status_at": "2026-12-31T00:35:58Z",
-   "created": "2026-12-30T23:34:37Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5579 HIGHWAY 153",
-   "cross": "O HENRY DR/WINDING LN",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 4",
-   "lat": 35.146073,
-   "lon": -85.252215,
    "units": 1,
    "stacked": false,
    "notable": false
