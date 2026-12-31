@@ -1,13 +1,65 @@
 {
- "updated": "2026-12-31T20:25:36+00:00",
+ "updated": "2026-12-31T20:30:51+00:00",
  "counts": {
-  "year": null,
-  "upstream_day": null,
-  "day": 868,
+  "year": 412208,
+  "upstream_day": 619,
+  "day": 871,
   "day_basis": "midnight"
  },
  "raw_rows": 44,
  "incidents": [
+  {
+   "id": "9900458",
+   "sequence": "2026-12-44380",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-31T20:30:10Z",
+   "created": "2026-12-31T20:30:10Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "6845 STANDIFER GAP RD",
+   "cross": "HICKORY VALLEY RD/STANDIFER OAKS RD",
+   "city": "CHATTANOOGA",
+   "zone": "801 A",
+   "priority": "PRI 2",
+   "lat": 35.056066,
+   "lon": -85.156713,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9900456",
+   "sequence": "2026-12-44379",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-31T20:30:10Z",
+   "created": "2026-12-31T20:29:25Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "6845 STANDIFER GAP RD",
+   "cross": "HICKORY VALLEY RD/STANDIFER OAKS RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 03 CH A",
+   "priority": "PRI 1",
+   "lat": 35.056066,
+   "lon": -85.156713,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9900450",
    "sequence": "2026-12-44377",
@@ -350,8 +402,8 @@
    "id": "9900426",
    "sequence": "2026-12-44359",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-31T20:30:38Z",
    "created": "2026-12-31T20:13:35Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -401,7 +453,7 @@
   {
    "id": "9900417",
    "sequence": "2026-12-44352",
-   "type": "Shoplifter",
+   "type": "Theft",
    "status": "Enroute",
    "status_at": "2026-12-31T20:09:05Z",
    "created": "2026-12-31T20:09:05Z",
@@ -451,37 +503,11 @@
    "notable": false
   },
   {
-   "id": "9900410",
-   "sequence": "2026-12-44346",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-31T20:04:48Z",
-   "created": "2026-12-31T20:04:48Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "804 N HOLTZCLAW AVE",
-   "cross": "CITICO AVE/WILSON ST",
-   "city": "CHATTANOOGA",
-   "zone": "401",
-   "priority": "PRI 1",
-   "lat": 35.049199,
-   "lon": -85.275837,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9900409",
    "sequence": "2026-12-44345",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-31T20:11:18Z",
+   "status": "Transporting",
+   "status_at": "2026-12-31T20:26:22Z",
    "created": "2026-12-31T20:04:32Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -610,8 +636,8 @@
    "id": "9900381",
    "sequence": "2026-12-44326",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-31T20:20:57Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-31T20:26:02Z",
    "created": "2026-12-31T19:47:28Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -628,32 +654,6 @@
    "priority": "PRI 1",
    "lat": 35.046528,
    "lon": -85.320609,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900361",
-   "sequence": "2026-12-44315",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-31T19:35:51Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5341 RINGGOLD RD",
-   "cross": "REBECCA DR/KARWILL LN",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 4",
-   "lat": 34.994557,
-   "lon": -85.231888,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -922,8 +922,8 @@
    "id": "9900294",
    "sequence": "2026-12-44258",
    "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-31T20:30:50Z",
    "created": "2026-12-31T19:04:59Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
