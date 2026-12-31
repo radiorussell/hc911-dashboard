@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-31T19:20:41+00:00",
+ "updated": "2026-12-31T19:25:40+00:00",
  "counts": {
   "year": 412133,
   "upstream_day": 544,
-  "day": 787,
+  "day": 788,
   "day_basis": "midnight"
  },
- "raw_rows": 47,
+ "raw_rows": 44,
  "incidents": [
+  {
+   "id": "9900335",
+   "sequence": "2026-12-44297",
+   "type": "Supplemental Reports",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-31T19:21:32Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4003 SHERLIN DR",
+   "cross": "SYLVAN LN/GREENS LAKE RD",
+   "city": "EAST RIDGE",
+   "zone": "ERPD WEST",
+   "priority": "PRI 4",
+   "lat": 34.989054,
+   "lon": -85.255529,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9900333",
    "sequence": "2026-12-44296",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-31T19:20:15Z",
+   "status": "On Scene",
+   "status_at": "2026-12-31T19:25:05Z",
    "created": "2026-12-31T19:20:15Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -38,8 +64,8 @@
    "id": "9900332",
    "sequence": "2026-12-44295",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-31T19:20:15Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-31T19:19:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -87,37 +113,11 @@
    "notable": false
   },
   {
-   "id": "9900321",
-   "sequence": "2026-12-44284",
-   "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-31T19:13:26Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "727 N HOLLY ST",
-   "cross": "CLEVELAND AVE/CITICO AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 3",
-   "lat": 35.04773,
-   "lon": -85.274744,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9900319",
    "sequence": "2026-12-44282",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-31T19:25:15Z",
    "created": "2026-12-31T19:13:05Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -246,8 +246,8 @@
    "id": "9900311",
    "sequence": "2026-12-44276",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-31T19:22:21Z",
    "created": "2026-12-31T19:09:50Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -264,32 +264,6 @@
    "priority": "PRI 1",
    "lat": 35.052227,
    "lon": -85.174917,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900309",
-   "sequence": "2026-12-44273",
-   "type": "AFA Apartment",
-   "status": "On Scene",
-   "status_at": "2026-12-31T19:18:45Z",
-   "created": "2026-12-31T19:09:40Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5191 ELEVATED VW",
-   "cross": "NORTHPOINT BLVD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "1901",
-   "priority": "PRI 1",
-   "lat": 35.128258,
-   "lon": -85.234567,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -399,27 +373,27 @@
    "notable": false
   },
   {
-   "id": "9900300",
-   "sequence": "2026-12-44272",
-   "type": "Civil Matter",
+   "id": "9900304",
+   "sequence": "2026-12-44267",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-31T19:09:51Z",
-   "created": "2026-12-31T19:08:57Z",
-   "jurisdiction": "Chattanooga PD",
+   "status_at": "2026-12-31T19:08:45Z",
+   "created": "2026-12-31T19:08:45Z",
+   "jurisdiction": "Chattanooga FD",
    "agencies": [
-    "Chattanooga PD"
+    "Chattanooga FD"
    ],
-   "agency_type": "Law",
+   "agency_type": "Fire",
    "agency_types": [
-    "Law"
+    "Fire"
    ],
-   "address": "4829 BRAINERD RD",
-   "cross": "N LARCHMONT AVE/CLUB DR",
+   "address": "135 N MARKET ST",
+   "cross": "CHEROKEE BLVD/E KENT ST",
    "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 4",
-   "lat": 35.013529,
-   "lon": -85.228455,
+   "zone": "1202 A",
+   "priority": "PRI 2",
+   "lat": 35.064102,
+   "lon": -85.309133,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -444,32 +418,6 @@
    "city": "CHATTANOOGA",
    "zone": "A4 A",
    "priority": "PRI 3",
-   "lat": 35.064102,
-   "lon": -85.309133,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900304",
-   "sequence": "2026-12-44267",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-31T19:08:45Z",
-   "created": "2026-12-31T19:08:45Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "135 N MARKET ST",
-   "cross": "CHEROKEE BLVD/E KENT ST",
-   "city": "CHATTANOOGA",
-   "zone": "1202 A",
-   "priority": "PRI 2",
    "lat": 35.064102,
    "lon": -85.309133,
    "units": 1,
@@ -524,32 +472,6 @@
    "priority": "PRI 2",
    "lat": 35.045344,
    "lon": -85.15882,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900295",
-   "sequence": "2026-12-44259",
-   "type": "Auto Broken Down Road",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-31T19:05:37Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9101 LEE HWY",
-   "cross": "WEIR WAY/ARTESIAN CIR",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 2",
-   "lat": 35.085119,
-   "lon": -85.063979,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -974,8 +896,8 @@
    "id": "9900222",
    "sequence": "2026-12-44205",
    "type": "MVC Injuries",
-   "status": "Transporting",
-   "status_at": "2026-12-31T19:12:11Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-31T19:21:12Z",
    "created": "2026-12-31T18:37:23Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -1104,8 +1026,8 @@
    "id": "9900155",
    "sequence": "2026-12-44163",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-31T18:54:04Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-31T19:24:13Z",
    "created": "2026-12-31T18:11:44Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
