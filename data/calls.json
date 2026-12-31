@@ -1,19 +1,45 @@
 {
- "updated": "2026-12-31T17:30:37+00:00",
+ "updated": "2026-12-31T17:35:45+00:00",
  "counts": {
   "year": 412006,
   "upstream_day": 418,
-  "day": 610,
+  "day": 616,
   "day_basis": "midnight"
  },
- "raw_rows": 33,
+ "raw_rows": 27,
  "incidents": [
+  {
+   "id": "9900100",
+   "sequence": "2026-12-44125",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2026-12-31T17:35:30Z",
+   "created": "2026-12-31T17:34:31Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "514 SHANNON AVE",
+   "cross": "N GERMANTOWN RD/GILLESPIE RD",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
+   "priority": "PRI 3",
+   "lat": 35.033605,
+   "lon": -85.239842,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9900091",
    "sequence": "2026-12-44119",
    "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2026-12-31T17:29:49Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-31T17:29:49Z",
    "jurisdiction": "Signal Mountain PD",
    "agencies": [
@@ -30,32 +56,6 @@
    "priority": "PRI 3",
    "lat": 35.173467,
    "lon": -85.338849,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900085",
-   "sequence": "2026-12-44115",
-   "type": "Auto Theft",
-   "status": "Queued",
-   "status_at": "2026-12-31T17:28:02Z",
-   "created": "2026-12-31T17:27:41Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3929 MANOR RD",
-   "cross": "BRAINERD RD/N TUXEDO AVE",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 4",
-   "lat": 35.020343,
-   "lon": -85.239587,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -87,37 +87,11 @@
    "notable": false
   },
   {
-   "id": "9900076",
-   "sequence": "2026-12-44103",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-31T17:22:09Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2220 HAMILTON PLACE BLVD",
-   "cross": "BAMS DR/PINE GROVE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 4",
-   "lat": 35.0398,
-   "lon": -85.153854,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9900074",
    "sequence": "2026-12-44105",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-31T17:31:41Z",
    "created": "2026-12-31T17:21:49Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -169,7 +143,7 @@
    "sequence": "2026-12-44095",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-31T17:34:49Z",
    "created": "2026-12-31T17:18:38Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -246,8 +220,8 @@
    "id": "9900056",
    "sequence": "2026-12-44087",
    "type": "MVC No Injuries",
-   "status": "Stacked",
-   "status_at": "2026-12-31T17:14:55Z",
+   "status": "Enroute",
+   "status_at": "2026-12-31T17:34:02Z",
    "created": "2026-12-31T17:14:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -265,58 +239,6 @@
    "lat": 35.147481,
    "lon": -85.20734,
    "units": 1,
-   "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9900046",
-   "sequence": "2026-12-44077",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-31T17:08:24Z",
-   "created": "2026-12-31T17:08:24Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6675 RAPIDAN RIVER RD",
-   "cross": "JACKSON MILL DR/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 4",
-   "priority": "PRI 3",
-   "lat": 35.174011,
-   "lon": -85.184801,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900047",
-   "sequence": "2026-12-44078",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-31T17:16:15Z",
-   "created": "2026-12-31T17:08:24Z",
-   "jurisdiction": "Dallas Bay VFD",
-   "agencies": [
-    "Dallas Bay VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6675 RAPIDAN RIVER RD",
-   "cross": "JACKSON MILL DR/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "DALLAS BAY FD 1",
-   "priority": "PRI 2",
-   "lat": 35.174011,
-   "lon": -85.184801,
-   "units": 1,
    "stacked": false,
    "notable": false
   },
@@ -324,8 +246,8 @@
    "id": "9900045",
    "sequence": "2026-12-44076",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-31T17:19:21Z",
+   "status": "Transporting",
+   "status_at": "2026-12-31T17:31:51Z",
    "created": "2026-12-31T17:07:35Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -342,32 +264,6 @@
    "priority": "PRI 1",
    "lat": 35.174011,
    "lon": -85.184801,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900036",
-   "sequence": "2026-12-44074",
-   "type": "Miscellaneous Complaint",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-31T17:03:12Z",
-   "jurisdiction": "Red Bank PD",
-   "agencies": [
-    "Red Bank PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3811 PICKERING AVE",
-   "cross": "E LEAWOOD AVE/UNAKA ST",
-   "city": "RED BANK",
-   "zone": "RED BANK 1",
-   "priority": "PRI 4",
-   "lat": 35.116522,
-   "lon": -85.287329,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -394,32 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.014322,
    "lon": -85.006991,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900033",
-   "sequence": "2026-12-44065",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-31T17:01:31Z",
-   "created": "2026-12-31T17:01:31Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "730 E 11TH ST",
-   "cross": "BALDWIN ST/PEEPLES ST",
-   "city": "CHATTANOOGA",
-   "zone": "203",
-   "priority": "PRI 1",
-   "lat": 35.040022,
-   "lon": -85.299846,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -454,8 +324,8 @@
    "id": "9900028",
    "sequence": "2026-12-44063",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-31T17:11:58Z",
+   "status": "Transporting",
+   "status_at": "2026-12-31T17:31:03Z",
    "created": "2026-12-31T17:00:11Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -480,8 +350,8 @@
    "id": "9900022",
    "sequence": "2026-12-44058",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-31T17:17:10Z",
+   "status": "Transporting",
+   "status_at": "2026-12-31T17:31:15Z",
    "created": "2026-12-31T16:57:37Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -506,8 +376,8 @@
    "id": "9900019",
    "sequence": "2026-12-44054",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-31T17:26:32Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-31T17:33:33Z",
    "created": "2026-12-31T16:55:07Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -763,32 +633,6 @@
    "notable": false
   },
   {
-   "id": "9899931",
-   "sequence": "2026-12-43998",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-31T16:05:47Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4214 RINGGOLD RD",
-   "cross": "MARLBORO AVE/TOMBRAS AVE",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
-   "lat": 34.996637,
-   "lon": -85.242414,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9899920",
    "sequence": "2026-12-43991",
    "type": "EMS CALL",
@@ -818,8 +662,8 @@
    "id": "9899919",
    "sequence": "2026-12-43985",
    "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2026-12-31T15:59:16Z",
    "created": "2026-12-31T15:59:16Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -837,7 +681,7 @@
    "lat": 35.039418,
    "lon": -85.311018,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
