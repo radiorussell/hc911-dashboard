@@ -1,19 +1,97 @@
 {
- "updated": "2026-12-31T01:50:40+00:00",
+ "updated": "2026-12-31T01:55:41+00:00",
  "counts": {
   "year": null,
   "upstream_day": null,
-  "day": 1439,
+  "day": 1446,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 27,
  "incidents": [
+  {
+   "id": "9899110",
+   "sequence": "2026-12-43329",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-31T01:53:47Z",
+   "created": "2026-12-31T01:53:47Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1816 E 3RD ST",
+   "cross": "N HAWTHORNE ST/N ORCHARD KNOB AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B4",
+   "priority": "PRI 1",
+   "lat": 35.040852,
+   "lon": -85.272555,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9899111",
+   "sequence": "2026-12-43330",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-31T01:53:47Z",
+   "created": "2026-12-31T01:53:47Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1816 E 3RD ST",
+   "cross": "N HAWTHORNE ST/N ORCHARD KNOB AVE",
+   "city": "CHATTANOOGA",
+   "zone": "501",
+   "priority": "PRI 1",
+   "lat": 35.040852,
+   "lon": -85.272555,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9899107",
+   "sequence": "2026-12-43328",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-31T01:53:47Z",
+   "created": "2026-12-31T01:52:57Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1816 E 3RD ST",
+   "cross": "N HAWTHORNE ST/N ORCHARD KNOB AVE",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.040852,
+   "lon": -85.272555,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9899100",
    "sequence": "2026-12-43323",
    "type": "Harassment",
-   "status": "Queued",
-   "status_at": "2026-12-31T01:50:28Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-31T01:50:28Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -38,8 +116,8 @@
    "id": "9899096",
    "sequence": "2026-12-43320",
    "type": "MVC Unknown Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-31T01:53:30Z",
    "created": "2026-12-31T01:47:29Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -64,8 +142,8 @@
    "id": "9899093",
    "sequence": "2026-12-43316",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-31T01:53:00Z",
    "created": "2026-12-31T01:45:50Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +168,8 @@
    "id": "9899094",
    "sequence": "2026-12-43317",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-31T01:51:34Z",
    "created": "2026-12-31T01:45:50Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -142,8 +220,8 @@
    "id": "9899089",
    "sequence": "2026-12-43312",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-31T01:51:19Z",
    "created": "2026-12-31T01:41:48Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -220,8 +298,8 @@
    "id": "9899085",
    "sequence": "2026-12-43309",
    "type": "Carbon Monoxide Alarm",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-31T01:51:44Z",
    "created": "2026-12-31T01:41:08Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -272,8 +350,8 @@
    "id": "9899080",
    "sequence": "2026-12-43305",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-31T01:52:04Z",
    "created": "2026-12-31T01:37:59Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -319,32 +397,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9899077",
-   "sequence": "2026-12-43300",
-   "type": "Residential Fire",
-   "status": "Queued",
-   "status_at": "2026-12-31T01:36:52Z",
-   "created": "2026-12-31T01:36:52Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "629 BARKER RD",
-   "cross": "VANDERGRIFF CEMETERY RD/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 3 A",
-   "priority": "PRI 2",
-   "lat": 35.203116,
-   "lon": -85.257801,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9899076",
@@ -532,8 +584,8 @@
    "id": "9899015",
    "sequence": "2026-12-43255",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-31T01:38:02Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-31T01:54:53Z",
    "created": "2026-12-31T00:50:31Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -579,32 +631,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9898958",
-   "sequence": "2026-12-43213",
-   "type": "MVC Unknown Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-31T00:25:42Z",
-   "created": "2026-12-31T00:22:40Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "E BRAINERD RD / JENKINS RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 1",
-   "lat": 35.008531,
-   "lon": -85.153223,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9898904",
