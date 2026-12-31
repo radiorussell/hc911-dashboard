@@ -1,13 +1,39 @@
 {
- "updated": "2026-12-31T15:20:44+00:00",
+ "updated": "2026-12-31T15:25:36+00:00",
  "counts": {
   "year": 411866,
   "upstream_day": 278,
-  "day": 429,
+  "day": 437,
   "day_basis": "midnight"
  },
- "raw_rows": 27,
+ "raw_rows": 29,
  "incidents": [
+  {
+   "id": "9899863",
+   "sequence": "2026-12-43946",
+   "type": "MVC Delayed",
+   "status": "Queued",
+   "status_at": "2026-12-31T15:24:16Z",
+   "created": "2026-12-31T15:24:16Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "9400 LEE HWY",
+   "cross": "ARBURY WAY/CHESTERTON WAY",
+   "city": "COLLEGEDALE",
+   "zone": "C9",
+   "priority": "PRI 4",
+   "lat": 35.081527,
+   "lon": -85.055143,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9899855",
    "sequence": "2026-12-43938",
@@ -38,8 +64,8 @@
    "id": "9899853",
    "sequence": "2026-12-43937",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-31T15:20:08Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-31T15:19:29Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -54,8 +80,34 @@
    "city": "CHATTANOOGA",
    "zone": "MEDIC 07 CH A",
    "priority": "PRI 1",
-   "lat": 35.022058,
-   "lon": -85.151012,
+   "lat": 35.02215,
+   "lon": -85.15101,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9899851",
+   "sequence": "2026-12-43939",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2026-12-31T15:21:13Z",
+   "created": "2026-12-31T15:18:50Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5503 MAIN ST",
+   "cross": "OOLTEWAH RINGGOLD RD/ANN ST",
+   "city": "COLLEGEDALE",
+   "zone": "EAST 3 E",
+   "priority": "PRI 2",
+   "lat": 35.071445,
+   "lon": -85.063903,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -559,7 +611,7 @@
    "sequence": "2026-12-43882",
    "type": "Property",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2026-12-31T15:22:32Z",
    "created": "2026-12-31T14:47:57Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
