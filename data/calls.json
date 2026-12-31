@@ -1,61 +1,87 @@
 {
- "updated": "2026-12-31T02:05:41+00:00",
+ "updated": "2026-12-31T02:10:44+00:00",
  "counts": {
   "year": null,
   "upstream_day": null,
-  "day": 1458,
+  "day": 1466,
   "day_basis": "midnight"
  },
- "raw_rows": 23,
+ "raw_rows": 21,
  "incidents": [
   {
-   "id": "9899126",
-   "sequence": "2026-12-43342",
-   "type": "Unknown 911",
+   "id": "9899133",
+   "sequence": "2026-12-43349",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2026-12-31T02:05:38Z",
-   "created": "2026-12-31T02:05:33Z",
-   "jurisdiction": "Chattanooga PD",
+   "status_at": "2026-12-31T02:10:22Z",
+   "created": "2026-12-31T02:10:22Z",
+   "jurisdiction": "Signal Mountain PD",
    "agencies": [
-    "Chattanooga PD"
+    "Signal Mountain PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "5555 HIXSON PIKE",
-   "cross": "LONGVIEW DR/MIDDLE VALLEY RD",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
+   "address": "440 ALEXIAN WAY",
+   "cross": "OHIO AVE/SIGNAL POINT RD",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN 1",
    "priority": "PRI 3",
-   "lat": 35.147041,
-   "lon": -85.223341,
+   "lat": 35.125,
+   "lon": -85.36578,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9899120",
-   "sequence": "2026-12-43338",
-   "type": "AFA Commercial",
-   "status": "On Scene",
-   "status_at": "2026-12-31T02:04:46Z",
-   "created": "2026-12-31T02:00:22Z",
-   "jurisdiction": "Chattanooga FD",
+   "id": "9899134",
+   "sequence": "2026-12-43350",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-31T02:10:22Z",
+   "created": "2026-12-31T02:10:22Z",
+   "jurisdiction": "Signal Mountain FD",
    "agencies": [
-    "Chattanooga FD"
+    "Signal Mountain FD"
    ],
    "agency_type": "Fire",
    "agency_types": [
     "Fire"
    ],
-   "address": "516 E MAIN ST",
-   "cross": "ADAMS ST/JEFFERSON ST",
-   "city": "CHATTANOOGA",
-   "zone": "201 A",
+   "address": "440 ALEXIAN WAY",
+   "cross": "OHIO AVE/SIGNAL POINT RD",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN FD 1",
+   "priority": "PRI 2",
+   "lat": 35.125,
+   "lon": -85.36578,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9899130",
+   "sequence": "2026-12-43348",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2026-12-31T02:10:22Z",
+   "created": "2026-12-31T02:08:54Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "440 ALEXIAN WAY",
+   "cross": "OHIO AVE/SIGNAL POINT RD",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "MEDIC 08 SM G",
    "priority": "PRI 1",
-   "lat": 35.033485,
-   "lon": -85.300724,
+   "lat": 35.125,
+   "lon": -85.36578,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -191,32 +217,6 @@
    "notable": false
   },
   {
-   "id": "9899089",
-   "sequence": "2026-12-43312",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-31T01:51:19Z",
-   "created": "2026-12-31T01:41:48Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5873 LAKE RESORT TER",
-   "cross": "LAKE RESORT DR/LAKESHORE LN",
-   "city": "CHATTANOOGA",
-   "zone": "1101",
-   "priority": "PRI 3",
-   "lat": 35.111222,
-   "lon": -85.21403,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9899088",
    "sequence": "2026-12-43311",
    "type": "EMS CALL",
@@ -235,6 +235,32 @@
    "cross": "LAKE RESORT DR/LAKESHORE LN",
    "city": "CHATTANOOGA",
    "zone": "A2",
+   "priority": "PRI 3",
+   "lat": 35.111222,
+   "lon": -85.21403,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9899089",
+   "sequence": "2026-12-43312",
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2026-12-31T01:51:19Z",
+   "created": "2026-12-31T01:41:48Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5873 LAKE RESORT TER",
+   "cross": "LAKE RESORT DR/LAKESHORE LN",
+   "city": "CHATTANOOGA",
+   "zone": "1101",
    "priority": "PRI 3",
    "lat": 35.111222,
    "lon": -85.21403,
@@ -269,37 +295,11 @@
    "notable": false
   },
   {
-   "id": "9899085",
-   "sequence": "2026-12-43309",
-   "type": "Carbon Monoxide Alarm",
-   "status": "On Scene",
-   "status_at": "2026-12-31T01:51:44Z",
-   "created": "2026-12-31T01:41:08Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7280 SCITUATE LN",
-   "cross": "No Cross Street/SHREWSBURY LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 4 HC F",
-   "priority": "PRI 1",
-   "lat": 35.130274,
-   "lon": -85.056429,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9899080",
    "sequence": "2026-12-43305",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2026-12-31T02:03:01Z",
+   "status": "At Hospital",
+   "status_at": "2026-12-31T02:09:18Z",
    "created": "2026-12-31T01:37:59Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -324,8 +324,8 @@
    "id": "9899078",
    "sequence": "2026-12-43303",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2026-12-31T01:38:10Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-31T01:37:31Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -529,32 +529,6 @@
    "notable": false
   },
   {
-   "id": "9898966",
-   "sequence": "2026-12-43217",
-   "type": "MVC Injuries",
-   "status": "At Hospital",
-   "status_at": "2026-12-31T01:29:08Z",
-   "created": "2026-12-31T00:23:19Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "JENKINS RD / E BRAINERD RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.008531,
-   "lon": -85.153223,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9898904",
    "sequence": "2026-12-43171",
    "type": "Missing Endangered",
@@ -579,32 +553,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9898828",
-   "sequence": "2026-12-43115",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2026-12-30T23:06:40Z",
-   "created": "2026-12-30T22:59:33Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5910 LEE HWY",
-   "cross": "WHIRLAWAY DR/CHARLES DR",
-   "city": "CHATTANOOGA",
-   "zone": "C4",
-   "priority": "PRI 3",
-   "lat": 35.022837,
-   "lon": -85.197055,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   }
  ]
 }
