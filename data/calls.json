@@ -1,19 +1,71 @@
 {
- "updated": "2026-12-31T04:25:41+00:00",
+ "updated": "2026-12-31T04:30:40+00:00",
  "counts": {
-  "year": 411558,
+  "year": 411568,
   "upstream_day": 0,
-  "day": 1616,
+  "day": 1619,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 17,
  "incidents": [
+  {
+   "id": "9899320",
+   "sequence": "2026-12-43502",
+   "type": "Unknown Trouble",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-31T04:26:38Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4603 OLD MISSION RD",
+   "cross": "N PARKDALE AVE/WOODVALE AVE",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
+   "priority": "PRI 1",
+   "lat": 35.018244,
+   "lon": -85.229789,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9899318",
+   "sequence": "2026-12-43503",
+   "type": "AFA Commercial",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2026-12-31T04:24:54Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4717 WHISPERING HILLS LN",
+   "cross": "No Cross Street/MONTGOMERY RD",
+   "city": "CHATTANOOGA",
+   "zone": "1903",
+   "priority": "PRI 1",
+   "lat": 35.130836,
+   "lon": -85.264442,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9899317",
    "sequence": "2026-12-43500",
    "type": "AFA Commercial",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-31T04:28:32Z",
    "created": "2026-12-31T04:24:16Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -116,8 +168,8 @@
    "id": "9899310",
    "sequence": "2026-12-43494",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2026-12-31T04:26:20Z",
    "created": "2026-12-31T04:14:44Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -142,8 +194,8 @@
    "id": "9899297",
    "sequence": "2026-12-43483",
    "type": "Theft",
-   "status": "Queued",
-   "status_at": "2026-12-31T04:02:33Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2026-12-31T04:02:33Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -160,32 +212,6 @@
    "priority": "PRI 4",
    "lat": 34.986078,
    "lon": -85.286164,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9899287",
-   "sequence": "2026-12-43476",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-31T03:57:52Z",
-   "created": "2026-12-31T03:57:52Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "11247 FRITTS RD",
-   "cross": "No Cross Street/HIXSON PIKE",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 12",
-   "priority": "PRI 1",
-   "lat": 35.273623,
-   "lon": -85.139526,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -212,32 +238,6 @@
    "priority": "PRI 4",
    "lat": 35.069497,
    "lon": -85.211285,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9899274",
-   "sequence": "2026-12-43467",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-31T04:02:36Z",
-   "created": "2026-12-31T03:53:23Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "11247 FRITTS RD",
-   "cross": "No Cross Street/HIXSON PIKE",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 12",
-   "priority": "PRI 3",
-   "lat": 35.273623,
-   "lon": -85.139526,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -272,8 +272,8 @@
    "id": "9899272",
    "sequence": "2026-12-43466",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-31T04:05:40Z",
+   "status": "Transporting",
+   "status_at": "2026-12-31T04:26:06Z",
    "created": "2026-12-31T03:52:40Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -342,32 +342,6 @@
    "priority": "PRI 1",
    "lat": 34.986359,
    "lon": -85.213526,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9899239",
-   "sequence": "2026-12-43440",
-   "type": "Harrassing Threats",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-31T03:21:05Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5000 BRAINERD RD",
-   "cross": "S LOVELL AVE/N ST MARKS AVE",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 3",
-   "lat": 35.012088,
-   "lon": -85.227019,
    "units": 1,
    "stacked": false,
    "notable": false
