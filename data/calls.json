@@ -1,35 +1,87 @@
 {
- "updated": "2027-01-01T21:40:37+00:00",
+ "updated": "2027-01-01T21:45:38+00:00",
  "counts": {
   "year": 727,
   "upstream_day": 727,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 39,
+ "raw_rows": 36,
  "incidents": [
   {
-   "id": "9902504",
-   "sequence": "2027-01-00916",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2027-01-01T21:40:20Z",
-   "created": "2027-01-01T21:40:12Z",
-   "jurisdiction": "Chattanooga PD",
+   "id": "9902508",
+   "sequence": "2027-01-00919",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T21:41:40Z",
+   "jurisdiction": "Mowbray VFD",
    "agencies": [
-    "Chattanooga PD"
+    "Mowbray VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "SLUDER LN / HOTWATER RD",
+   "cross": "",
+   "city": "HAMILTON COUNTY",
+   "zone": "MOWBRAY MOUNTAIN FD",
+   "priority": "PRI 3",
+   "lat": 35.281566,
+   "lon": -85.193965,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902507",
+   "sequence": "2027-01-00918",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T21:41:39Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "SLUDER LN / HOTWATER RD",
+   "cross": "",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 02 HC A",
+   "priority": "PRI 1",
+   "lat": 35.281566,
+   "lon": -85.193965,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902506",
+   "sequence": "2027-01-00917",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T21:40:50Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "975 E 3RD ST",
-   "cross": "HAMPTON ST/WIEHL ST",
-   "city": "CHATTANOOGA",
-   "zone": "A8",
+   "address": "SLUDER LN / HOTWATER RD",
+   "cross": "",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 8",
    "priority": "PRI 3",
-   "lat": 35.048719,
-   "lon": -85.290431,
+   "lat": 35.281566,
+   "lon": -85.193965,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +116,8 @@
    "id": "9902494",
    "sequence": "2027-01-00911",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T21:42:00Z",
    "created": "2027-01-01T21:33:58Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -194,8 +246,8 @@
    "id": "9902485",
    "sequence": "2027-01-00903",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T21:45:05Z",
    "created": "2027-01-01T21:31:02Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -295,58 +347,6 @@
    "notable": false
   },
   {
-   "id": "9902476",
-   "sequence": "2027-01-00896",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T21:24:42Z",
-   "created": "2027-01-01T21:24:42Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3798 QUEENS RD",
-   "cross": "KINGS RD/KINGS RD",
-   "city": "CHATTANOOGA",
-   "zone": "603 A",
-   "priority": "PRI 2",
-   "lat": 35.09753,
-   "lon": -85.196564,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902475",
-   "sequence": "2027-01-00895",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T21:24:42Z",
-   "created": "2027-01-01T21:24:42Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3798 QUEENS RD",
-   "cross": "KINGS RD/KINGS RD",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 3",
-   "lat": 35.09753,
-   "lon": -85.196564,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902473",
    "sequence": "2027-01-00894",
    "type": "EMS CALL",
@@ -368,32 +368,6 @@
    "priority": "PRI 1",
    "lat": 35.09753,
    "lon": -85.196564,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902471",
-   "sequence": "2027-01-00890",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T21:31:44Z",
-   "created": "2027-01-01T21:23:19Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2100 HAMILTON PLACE BLVD",
-   "cross": "I-75 SB @ HAMILTON PLACE BLVD - ON RAMP/BAMS DR",
-   "city": "CHATTANOOGA",
-   "zone": "802 B",
-   "priority": "PRI 3",
-   "lat": 35.034528,
-   "lon": -85.158706,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -789,32 +763,6 @@
    "notable": false
   },
   {
-   "id": "9902384",
-   "sequence": "2027-01-00823",
-   "type": "Backup Fire Unit",
-   "status": "On Scene",
-   "status_at": "2027-01-01T20:40:16Z",
-   "created": "2027-01-01T20:32:56Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "600 - 799 OCHS HWY",
-   "cross": "SANDERS RD/OCHS HWY EXT",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 2",
-   "lat": 34.99466,
-   "lon": -85.338786,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9902373",
    "sequence": "2027-01-00816",
    "type": "EMS CALL",
@@ -914,32 +862,6 @@
    "priority": "PRI 1",
    "lat": 34.99466,
    "lon": -85.338786,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902313",
-   "sequence": "2027-01-00773",
-   "type": "Intoxicated Person",
-   "status": "Enroute",
-   "status_at": "2027-01-01T19:35:57Z",
-   "created": "2027-01-01T19:35:57Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2100 HAMILTON PLACE BLVD",
-   "cross": "EXIT 4A ON RAMP SB/BAMS DR",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 2",
-   "lat": 35.035517,
-   "lon": -85.161919,
    "units": 1,
    "stacked": false,
    "notable": false
