@@ -1,13 +1,91 @@
 {
- "updated": "2027-01-01T08:40:37+00:00",
+ "updated": "2027-01-01T08:45:36+00:00",
  "counts": {
   "year": 217,
   "upstream_day": 217,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 32,
+ "raw_rows": 33,
  "incidents": [
+  {
+   "id": "9901663",
+   "sequence": "2027-01-00285",
+   "type": "Disorder",
+   "status": "Queued",
+   "status_at": "2027-01-01T08:43:10Z",
+   "created": "2027-01-01T08:43:05Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "623 W 14TH STREET CT",
+   "cross": "POPLAR ST/CYPRESS STREET CT",
+   "city": "CHATTANOOGA",
+   "zone": "A6",
+   "priority": "PRI 3",
+   "lat": 35.041255,
+   "lon": -85.317376,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901662",
+   "sequence": "2027-01-00284",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2027-01-01T08:42:24Z",
+   "created": "2027-01-01T08:42:05Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "E 8TH ST / CHERRY ST",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "A7",
+   "priority": "PRI 3",
+   "lat": 35.047118,
+   "lon": -85.308382,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901661",
+   "sequence": "2027-01-00283",
+   "type": "Noise Complaint",
+   "status": "Enroute",
+   "status_at": "2027-01-01T08:44:18Z",
+   "created": "2027-01-01T08:40:43Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3725 FOUNTAIN AVE",
+   "cross": "JASON DR/MARLEY WAY",
+   "city": "EAST RIDGE",
+   "zone": "ERPD WEST",
+   "priority": "PRI 3",
+   "lat": 35.007475,
+   "lon": -85.249763,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9901659",
    "sequence": "2027-01-00281",
@@ -142,8 +220,8 @@
    "id": "9901651",
    "sequence": "2027-01-00274",
    "type": "Disorder",
-   "status": "Queued",
-   "status_at": "2027-01-01T08:33:03Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T08:31:44Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -165,32 +243,6 @@
    "notable": false
   },
   {
-   "id": "9901649",
-   "sequence": "2027-01-00271",
-   "type": "Assault EMS Needed",
-   "status": "Queued",
-   "status_at": "2027-01-01T08:30:12Z",
-   "created": "2027-01-01T08:30:12Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "404 TUNNEL BLVD",
-   "cross": "RIDGESIDE RD/WINDMERE DR",
-   "city": "CHATTANOOGA",
-   "zone": "1506",
-   "priority": "PRI 1",
-   "lat": 35.033154,
-   "lon": -85.24298,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9901648",
    "sequence": "2027-01-00270",
    "type": "Assault EMS Needed",
@@ -209,6 +261,32 @@
    "cross": "RIDGESIDE RD/WINDMERE DR",
    "city": "CHATTANOOGA",
    "zone": "MEDIC 11 CH",
+   "priority": "PRI 1",
+   "lat": 35.033154,
+   "lon": -85.24298,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9901649",
+   "sequence": "2027-01-00271",
+   "type": "Assault EMS Needed",
+   "status": "Queued",
+   "status_at": "2027-01-01T08:30:12Z",
+   "created": "2027-01-01T08:30:12Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "404 TUNNEL BLVD",
+   "cross": "RIDGESIDE RD/WINDMERE DR",
+   "city": "CHATTANOOGA",
+   "zone": "1506",
    "priority": "PRI 1",
    "lat": 35.033154,
    "lon": -85.24298,
@@ -298,8 +376,8 @@
    "id": "9901639",
    "sequence": "2027-01-00262",
    "type": "Backup EMS Unit",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T08:41:10Z",
    "created": "2027-01-01T08:23:38Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -480,8 +558,8 @@
    "id": "9901622",
    "sequence": "2027-01-00252",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T08:29:34Z",
+   "status": "Transporting",
+   "status_at": "2027-01-01T08:42:10Z",
    "created": "2027-01-01T08:13:21Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -529,32 +607,6 @@
    "notable": false
   },
   {
-   "id": "9901606",
-   "sequence": "2027-01-00242",
-   "type": "Intoxicated Person",
-   "status": "On Scene",
-   "status_at": "2027-01-01T08:06:50Z",
-   "created": "2027-01-01T07:59:04Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "10260 MCKEE DR",
-   "cross": "UNIVERSITY DR/No Cross Street",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE SOUTH",
-   "priority": "PRI 2",
-   "lat": 35.050939,
-   "lon": -85.043459,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9901595",
    "sequence": "2027-01-00233",
    "type": "Theft",
@@ -578,32 +630,6 @@
    "lon": -85.31939,
    "units": 1,
    "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9901591",
-   "sequence": "2027-01-00229",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2027-01-01T08:20:43Z",
-   "created": "2027-01-01T07:45:55Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "542 SPEARS AVE",
-   "cross": "ZIEGLER ST/W BELL AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.067943,
-   "lon": -85.31019,
-   "units": 1,
-   "stacked": false,
    "notable": false
   },
   {
