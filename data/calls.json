@@ -1,13 +1,39 @@
 {
- "updated": "2027-01-01T03:55:37+00:00",
+ "updated": "2027-01-01T04:00:36+00:00",
  "counts": {
   "year": 0,
   "upstream_day": 0,
-  "day": 1431,
+  "day": 1440,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 16,
  "incidents": [
+  {
+   "id": "9901192",
+   "sequence": "2026-12-44949",
+   "type": "Noise Complaint",
+   "status": "Queued",
+   "status_at": "2027-01-01T03:59:49Z",
+   "created": "2027-01-01T03:59:38Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1233 POPLAR STREET CT",
+   "cross": "No Cross Street/POPLAR ST",
+   "city": "CHATTANOOGA",
+   "zone": "A6",
+   "priority": "PRI 3",
+   "lat": 35.042866,
+   "lon": -85.31658,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9901178",
    "sequence": "2026-12-44940",
@@ -23,13 +49,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "160 INTERSTATE 75 NB",
-   "cross": "EXIT 2 OFF RAMP NB/EXIT 185B OFF RAMP EB",
+   "address": "160 INTERSTATE 75 SB",
+   "cross": "EXIT 2 OFF RAMP SB/EXIT 3 ON RAMP SB",
    "city": "CHATTANOOGA",
    "zone": "C4",
    "priority": "PRI 3",
-   "lat": 35.005958,
-   "lon": -85.207777,
+   "lat": 35.007242,
+   "lon": -85.20401,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -61,63 +87,11 @@
    "notable": false
   },
   {
-   "id": "9901179",
-   "sequence": "2026-12-44938",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-01T03:50:12Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6917 MIDDLE VALLEY RD",
-   "cross": "BOY SCOUT RD/COURTLAND DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 3 B",
-   "priority": "PRI 1",
-   "lat": 35.173346,
-   "lon": -85.2062,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901177",
-   "sequence": "2026-12-44937",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-01T03:49:39Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6917 MIDDLE VALLEY RD",
-   "cross": "BOY SCOUT RD/COURTLAND DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 12 HC C",
-   "priority": "PRI 1",
-   "lat": 35.173346,
-   "lon": -85.2062,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9901174",
    "sequence": "2026-12-44935",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T03:56:29Z",
    "created": "2027-01-01T03:48:15Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -163,32 +137,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9901172",
-   "sequence": "2026-12-44931",
-   "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": "2027-01-01T03:47:25Z",
-   "created": "2027-01-01T03:46:11Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9532 LEYLAND DR",
-   "cross": "TUCKAWAY LN/SWINYAR DR",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 3",
-   "lat": 35.055156,
-   "lon": -85.075167,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9901170",
@@ -272,8 +220,8 @@
    "id": "9901161",
    "sequence": "2026-12-44921",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T03:56:18Z",
    "created": "2027-01-01T03:41:22Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -324,8 +272,8 @@
    "id": "9901126",
    "sequence": "2026-12-44892",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T03:33:46Z",
+   "status": "Transporting",
+   "status_at": "2027-01-01T03:58:58Z",
    "created": "2027-01-01T03:21:27Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
