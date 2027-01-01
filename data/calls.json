@@ -1,13 +1,91 @@
 {
- "updated": "2027-01-01T10:50:37+00:00",
+ "updated": "2027-01-01T10:55:57+00:00",
  "counts": {
   "year": 264,
   "upstream_day": 264,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 13,
+ "raw_rows": 11,
  "incidents": [
+  {
+   "id": "9901763",
+   "sequence": "2027-01-00350",
+   "type": "Disorder",
+   "status": "Queued",
+   "status_at": "2027-01-01T10:55:24Z",
+   "created": "2027-01-01T10:54:48Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "727 E 11TH ST",
+   "cross": "BALDWIN ST/PEEPLES ST",
+   "city": "CHATTANOOGA",
+   "zone": "A9",
+   "priority": "PRI 3",
+   "lat": 35.040477,
+   "lon": -85.299892,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901762",
+   "sequence": "2027-01-00349",
+   "type": "Residential Fire",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T10:53:00Z",
+   "jurisdiction": "Collegedale PD",
+   "agencies": [
+    "Collegedale PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4955 SANDY TRL",
+   "cross": "APISON PIKE/No Cross Street",
+   "city": "COLLEGEDALE",
+   "zone": "COLLEGEDALE SOUTH",
+   "priority": "PRI 2",
+   "lat": 35.034251,
+   "lon": -85.028467,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9901761",
+   "sequence": "2027-01-00348",
+   "type": "Residential Fire",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T10:52:15Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4955 SANDY TRL",
+   "cross": "APISON PIKE/No Cross Street",
+   "city": "COLLEGEDALE",
+   "zone": "TRI-COMM FD 3 CO B",
+   "priority": "PRI 1",
+   "lat": 35.034251,
+   "lon": -85.028467,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9901754",
    "sequence": "2027-01-00341",
@@ -61,58 +139,6 @@
    "notable": false
   },
   {
-   "id": "9901741",
-   "sequence": "2027-01-00336",
-   "type": "Domestic Disorder",
-   "status": "On Scene",
-   "status_at": "2027-01-01T10:30:52Z",
-   "created": "2027-01-01T10:27:03Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1 E 11TH ST",
-   "cross": "GEORGIA AVE/COLUMBIA ST",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 2",
-   "lat": 35.043833,
-   "lon": -85.308817,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901737",
-   "sequence": "2027-01-00334",
-   "type": "Assault PD Only",
-   "status": "Enroute",
-   "status_at": "2027-01-01T10:23:27Z",
-   "created": "2027-01-01T10:23:27Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "975 E 3RD ST",
-   "cross": "HAMPTON ST/WIEHL ST",
-   "city": "CHATTANOOGA",
-   "zone": "A8",
-   "priority": "PRI 3",
-   "lat": 35.048719,
-   "lon": -85.290431,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9901735",
    "sequence": "2027-01-00333",
    "type": "Domestic Disorder",
@@ -137,32 +163,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9901716",
-   "sequence": "2027-01-00324",
-   "type": "Assault PD Only",
-   "status": "Stacked",
-   "status_at": "2027-01-01T09:46:56Z",
-   "created": "2027-01-01T09:46:56Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "975 E 3RD ST",
-   "cross": "HAMPTON ST/WIEHL ST",
-   "city": "CHATTANOOGA",
-   "zone": "A8",
-   "priority": "PRI 3",
-   "lat": 35.048719,
-   "lon": -85.290431,
-   "units": 1,
-   "stacked": true,
-   "notable": true
   },
   {
    "id": "9901710",
@@ -217,32 +217,6 @@
    "notable": true
   },
   {
-   "id": "9901688",
-   "sequence": "2027-01-00308",
-   "type": "Auto Theft",
-   "status": "Stacked",
-   "status_at": "2027-01-01T09:14:08Z",
-   "created": "2027-01-01T09:13:20Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1300 CARTER ST",
-   "cross": "W 13TH ST/W 14TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 4",
-   "lat": 35.041115,
-   "lon": -85.31399,
-   "units": 1,
-   "stacked": true,
-   "notable": false
-  },
-  {
    "id": "9901687",
    "sequence": "2027-01-00305",
    "type": "EMS CALL",
@@ -293,32 +267,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9901344",
-   "sequence": "2027-01-00051",
-   "type": "Backup Other Agency",
-   "status": "Enroute",
-   "status_at": "2027-01-01T05:18:41Z",
-   "created": "2027-01-01T05:18:41Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6650 RINGGOLD RD",
-   "cross": "I-75 NB @ EXIT 1A RAMP/CAMP JORDAN PKWY",
-   "city": "EAST RIDGE",
-   "zone": "ERPD EAST",
-   "priority": "PRI 2",
-   "lat": 34.989351,
-   "lon": -85.200738,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9900310",
