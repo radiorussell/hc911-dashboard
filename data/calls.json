@@ -1,19 +1,45 @@
 {
- "updated": "2027-01-01T03:15:37+00:00",
+ "updated": "2027-01-01T03:20:40+00:00",
  "counts": {
   "year": 0,
   "upstream_day": 0,
-  "day": 1374,
+  "day": 1380,
   "day_basis": "midnight"
  },
- "raw_rows": 16,
+ "raw_rows": 14,
  "incidents": [
+  {
+   "id": "9901123",
+   "sequence": "2026-12-44889",
+   "type": "Auto Broken Down",
+   "status": "Enroute",
+   "status_at": "2027-01-01T03:19:22Z",
+   "created": "2027-01-01T03:19:22Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1901 - 2059 HIGHWAY 27 SB",
+   "cross": "EXIT SEQUOYAH RD OFF RAMP SB/EXIT TSATI TER ON RAMP SB",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 11",
+   "priority": "PRI 4",
+   "lat": 35.259183,
+   "lon": -85.169688,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9901111",
    "sequence": "2026-12-44883",
    "type": "Supplemental Reports",
-   "status": "Queued",
-   "status_at": "2027-01-01T03:15:20Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T03:14:56Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -35,12 +61,12 @@
    "notable": false
   },
   {
-   "id": "9901115",
-   "sequence": "2026-12-44881",
-   "type": "Miscellaneous Complaint",
-   "status": "Queued",
-   "status_at": "2027-01-01T03:14:39Z",
-   "created": "2027-01-01T03:13:55Z",
+   "id": "9901113",
+   "sequence": "2026-12-44878",
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2027-01-01T03:16:51Z",
+   "created": "2027-01-01T03:13:17Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -49,13 +75,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "6933 LEE HWY",
-   "cross": "ROBINSON DR/PARK DR",
+   "address": "325 CHEROKEE BLVD",
+   "cross": "MINOR ST/SOMERVILLE AVE",
    "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 4",
-   "lat": 35.043994,
-   "lon": -85.166678,
+   "zone": "A4 A",
+   "priority": "PRI 1",
+   "lat": 35.065687,
+   "lon": -85.31317,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +90,8 @@
    "id": "9901114",
    "sequence": "2026-12-44879",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T03:18:05Z",
    "created": "2027-01-01T03:13:17Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -82,58 +108,6 @@
    "priority": "PRI 1",
    "lat": 35.065687,
    "lon": -85.31317,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901113",
-   "sequence": "2026-12-44878",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-01T03:13:17Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "325 CHEROKEE BLVD",
-   "cross": "MINOR ST/SOMERVILLE AVE",
-   "city": "CHATTANOOGA",
-   "zone": "A4 A",
-   "priority": "PRI 1",
-   "lat": 35.065687,
-   "lon": -85.31317,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901112",
-   "sequence": "2026-12-44876",
-   "type": "Noise Complaint",
-   "status": "Queued",
-   "status_at": "2027-01-01T03:13:00Z",
-   "created": "2027-01-01T03:13:00Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "298 NOLL ST",
-   "cross": "WOODLAND AVE/FOREST AVE",
-   "city": "CHATTANOOGA",
-   "zone": "A4 A",
-   "priority": "PRI 3",
-   "lat": 35.068377,
-   "lon": -85.306355,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -186,32 +160,6 @@
    "priority": "PRI 1",
    "lat": 35.043801,
    "lon": -85.308115,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901103",
-   "sequence": "2026-12-44870",
-   "type": "AFA Residential",
-   "status": "On Scene",
-   "status_at": "2027-01-01T03:13:47Z",
-   "created": "2027-01-01T03:07:32Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "8413 OAK DR",
-   "cross": "GENTRY RD/CHESTNUT WOOD LN",
-   "city": "CHATTANOOGA",
-   "zone": "2101",
-   "priority": "PRI 1",
-   "lat": 34.991032,
-   "lon": -85.140074,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -272,8 +220,8 @@
    "id": "9901084",
    "sequence": "2026-12-44861",
    "type": "Auto Broken Down Road",
-   "status": "Stacked",
-   "status_at": "2027-01-01T02:58:44Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T02:57:00Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -291,7 +239,7 @@
    "lat": 35.005349,
    "lon": -85.228571,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
