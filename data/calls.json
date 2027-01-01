@@ -1,19 +1,71 @@
 {
- "updated": "2027-01-01T14:45:57+00:00",
+ "updated": "2027-01-01T14:50:36+00:00",
  "counts": {
-  "year": 366,
-  "upstream_day": 366,
+  "year": 376,
+  "upstream_day": 376,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 22,
+ "raw_rows": 23,
  "incidents": [
+  {
+   "id": "9901939",
+   "sequence": "2027-01-00479",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T14:47:03Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4677 RUBY RED DR",
+   "cross": "OLD LEE HWY/OLD LEE HWY",
+   "city": "CHATTANOOGA",
+   "zone": "TRI-COMM FD 23-1 CH",
+   "priority": "PRI 3",
+   "lat": 35.067254,
+   "lon": -85.103578,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9901937",
+   "sequence": "2027-01-00478",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T14:46:27Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4677 RUBY RED DR",
+   "cross": "OLD LEE HWY/OLD LEE HWY",
+   "city": "CHATTANOOGA",
+   "zone": "TRI-COMM FD 23-1 CH",
+   "priority": "PRI 3",
+   "lat": 35.067254,
+   "lon": -85.103578,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9901934",
    "sequence": "2027-01-00476",
    "type": "Theft From a Vehicle",
-   "status": "Queued",
-   "status_at": "2027-01-01T14:44:22Z",
+   "status": "Enroute",
+   "status_at": "2027-01-01T14:47:38Z",
    "created": "2027-01-01T14:44:22Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -64,8 +116,8 @@
    "id": "9901928",
    "sequence": "2027-01-00470",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T14:49:15Z",
    "created": "2027-01-01T14:39:27Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -85,32 +137,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9901925",
-   "sequence": "2027-01-00468",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-01T14:37:18Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "446 ISBILL RD",
-   "cross": "MCNABB WAY/PIONEER DR",
-   "city": "CHATTANOOGA",
-   "zone": "A13 A",
-   "priority": "PRI 1",
-   "lat": 35.039121,
-   "lon": -85.369282,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9901926",
@@ -139,11 +165,37 @@
    "notable": false
   },
   {
+   "id": "9901925",
+   "sequence": "2027-01-00468",
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2027-01-01T14:47:12Z",
+   "created": "2027-01-01T14:37:18Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "446 ISBILL RD",
+   "cross": "MCNABB WAY/PIONEER DR",
+   "city": "CHATTANOOGA",
+   "zone": "A13 A",
+   "priority": "PRI 1",
+   "lat": 35.039068,
+   "lon": -85.369366,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9901924",
    "sequence": "2027-01-00467",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T14:49:58Z",
    "created": "2027-01-01T14:37:13Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -194,8 +246,8 @@
    "id": "9901915",
    "sequence": "2027-01-00463",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T14:31:59Z",
+   "status": "Transporting",
+   "status_at": "2027-01-01T14:46:49Z",
    "created": "2027-01-01T14:23:18Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -264,32 +316,6 @@
    "priority": "PRI 1",
    "lat": 35.122929,
    "lon": -85.238444,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901900",
-   "sequence": "2027-01-00450",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T14:08:57Z",
-   "created": "2027-01-01T14:08:57Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "15390 PANTHER LN",
-   "cross": "PATTERSON RD/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 7",
-   "priority": "PRI 3",
-   "lat": 35.384842,
-   "lon": -85.106159,
    "units": 1,
    "stacked": false,
    "notable": false
