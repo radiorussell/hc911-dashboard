@@ -1,19 +1,123 @@
 {
- "updated": "2027-01-01T06:00:51+00:00",
+ "updated": "2027-01-01T06:05:37+00:00",
  "counts": {
   "year": 92,
   "upstream_day": 92,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 42,
+ "raw_rows": 40,
  "incidents": [
+  {
+   "id": "9901435",
+   "sequence": "2027-01-00119",
+   "type": "Interpreter Call",
+   "status": "Queued",
+   "status_at": "2027-01-01T06:05:30Z",
+   "created": "2027-01-01T06:05:27Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1200 - 1298 E 34TH ST",
+   "cross": "BRANNON AVE/JEROME AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B7A",
+   "priority": "PRI 9",
+   "lat": 35.00492,
+   "lon": -85.29766,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901436",
+   "sequence": "2027-01-00118",
+   "type": "Backup Fire Unit",
+   "status": "Queued",
+   "status_at": "2027-01-01T06:05:18Z",
+   "created": "2027-01-01T06:05:18Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "MOUNT VERNON AVE / CLARENDON ST",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "A4 A",
+   "priority": "PRI 2",
+   "lat": 35.074735,
+   "lon": -85.29537,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9901432",
+   "sequence": "2027-01-00117",
+   "type": "Unknown Fire",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T06:04:40Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "MOUNT VERNON AVE / CLARENDON ST",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "1201",
+   "priority": "PRI 2",
+   "lat": 35.074735,
+   "lon": -85.29537,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9901430",
+   "sequence": "2027-01-00114",
+   "type": "Domestic Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T06:00:51Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "216 W WALDEN CIR",
+   "cross": "SPRINGFIELD RD/No Cross Street",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 13",
+   "priority": "PRI 2",
+   "lat": 35.231659,
+   "lon": -85.215199,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9901415",
    "sequence": "2027-01-00104",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T06:02:12Z",
    "created": "2027-01-01T05:52:55Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -64,8 +168,8 @@
    "id": "9901414",
    "sequence": "2027-01-00103",
    "type": "MVC Unknown Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T06:02:18Z",
    "created": "2027-01-01T05:52:44Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -165,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9901394",
-   "sequence": "2027-01-00087",
-   "type": "Domestic Disorder",
-   "status": "On Scene",
-   "status_at": "2027-01-01T05:51:31Z",
-   "created": "2027-01-01T05:41:14Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6315 ROSEMARY DR",
-   "cross": "HANCOCK RD/ROSEMARY CIR",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 2",
-   "lat": 35.081777,
-   "lon": -85.174529,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9901393",
    "sequence": "2027-01-00088",
    "type": "Shots Fired",
@@ -217,37 +295,11 @@
    "notable": true
   },
   {
-   "id": "9901391",
-   "sequence": "2027-01-00084",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T05:38:49Z",
-   "created": "2027-01-01T05:38:49Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4402 LOUISE AVE",
-   "cross": "LANOIR ST/No Cross Street",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
-   "lat": 35.004859,
-   "lon": -85.238362,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9901385",
    "sequence": "2027-01-00079",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T05:45:25Z",
+   "status": "Transporting",
+   "status_at": "2027-01-01T06:03:30Z",
    "created": "2027-01-01T05:36:07Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -373,58 +425,6 @@
    "notable": true
   },
   {
-   "id": "9901376",
-   "sequence": "2027-01-00073",
-   "type": "Shots Fired",
-   "status": "Stacked",
-   "status_at": "2027-01-01T05:32:04Z",
-   "created": "2027-01-01T05:32:04Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "PARKWAY DR / WILCOX BLVD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 1",
-   "lat": 35.046953,
-   "lon": -85.236117,
-   "units": 1,
-   "stacked": true,
-   "notable": true
-  },
-  {
-   "id": "9901370",
-   "sequence": "2027-01-00071",
-   "type": "Police Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2027-01-01T05:40:00Z",
-   "created": "2027-01-01T05:30:58Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3992 RINGGOLD RD",
-   "cross": "JOHN ROSS RD/BELVOIR AVE",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
-   "lat": 34.997033,
-   "lon": -85.249167,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9901366",
    "sequence": "2027-01-00067",
    "type": "Shots Fired",
@@ -453,7 +453,7 @@
   {
    "id": "9901367",
    "sequence": "2027-01-00066",
-   "type": "MVC Unknown Injuries",
+   "type": "MVC No Injuries",
    "status": "Enroute",
    "status_at": "2027-01-01T05:27:02Z",
    "created": "2027-01-01T05:27:02Z",
@@ -469,7 +469,7 @@
    "cross": "",
    "city": "SODDY DAISY",
    "zone": "SODDY DAISY 12",
-   "priority": "PRI 1",
+   "priority": "PRI 3",
    "lat": 35.288508,
    "lon": -85.158552,
    "units": 1,
@@ -506,8 +506,8 @@
    "id": "9901356",
    "sequence": "2027-01-00056",
    "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2027-01-01T05:22:26Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T05:22:21Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -659,37 +659,11 @@
    "notable": true
   },
   {
-   "id": "9901321",
-   "sequence": "2027-01-00033",
-   "type": "Shots Fired",
-   "status": "Enroute",
-   "status_at": "2027-01-01T05:57:24Z",
-   "created": "2027-01-01T05:09:02Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2846 HARRISON PIKE",
-   "cross": "DENHAM RD/WATERHAVEN DR",
-   "city": "CHATTANOOGA",
-   "zone": "B1 A",
-   "priority": "PRI 1",
-   "lat": 35.083139,
-   "lon": -85.228255,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9901315",
    "sequence": "2027-01-00027",
    "type": "Shots Fired",
-   "status": "Queued",
-   "status_at": "2027-01-01T05:07:32Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T05:07:09Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -943,32 +917,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9901276",
-   "sequence": "2026-12-45016",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2027-01-01T05:41:02Z",
-   "created": "2027-01-01T04:51:41Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4304 DORRIS ST",
-   "cross": "E 42ND ST/WORKMAN RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 34.999608,
-   "lon": -85.311925,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9901268",
