@@ -1,20 +1,46 @@
 {
- "updated": "2027-01-01T23:50:37+00:00",
+ "updated": "2027-01-01T23:55:38+00:00",
  "counts": {
   "year": 839,
   "upstream_day": 839,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 39,
+ "raw_rows": 38,
  "incidents": [
   {
-   "id": "9902721",
-   "sequence": "2027-01-01071",
+   "id": "9902725",
+   "sequence": "2027-01-01074",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T23:53:55Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2589 AVALON CIR",
+   "cross": "AVALON PL/ALTAMONT RD",
+   "city": "CHATTANOOGA",
+   "zone": "1601",
+   "priority": "PRI 2",
+   "lat": 35.088298,
+   "lon": -85.29332,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902726",
+   "sequence": "2027-01-01075",
    "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2027-01-01T23:50:11Z",
-   "created": "2027-01-01T23:50:11Z",
+   "status_at": "2027-01-01T23:53:55Z",
+   "created": "2027-01-01T23:53:55Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +49,65 @@
    "agency_types": [
     "Law"
    ],
-   "address": "3412 S ORCHARD KNOB AVE",
-   "cross": "E 34TH ST/CLIO AVE",
+   "address": "2589 AVALON CIR",
+   "cross": "AVALON PL/ALTAMONT RD",
    "city": "CHATTANOOGA",
-   "zone": "B7A",
+   "zone": "A3 A",
+   "priority": "PRI 3",
+   "lat": 35.088298,
+   "lon": -85.29332,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902724",
+   "sequence": "2027-01-01076",
+   "type": "Domestic Disorder",
+   "status": "Queued",
+   "status_at": "2027-01-01T23:53:58Z",
+   "created": "2027-01-01T23:53:19Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2700 CITICO AVE",
+   "cross": "DWIGHT AVE/LATIMORE ST",
+   "city": "CHATTANOOGA",
+   "zone": "B4",
+   "priority": "PRI 2",
+   "lat": 35.041188,
+   "lon": -85.257413,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902723",
+   "sequence": "2027-01-01073",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T23:53:02Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2589 AVALON CIR",
+   "cross": "AVALON PL/ALTAMONT RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 06 CH A",
    "priority": "PRI 1",
-   "lat": 35.005316,
-   "lon": -85.291137,
+   "lat": 35.088298,
+   "lon": -85.29332,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -38,8 +116,8 @@
    "id": "9902722",
    "sequence": "2027-01-01072",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T23:50:11Z",
+   "status": "On Scene",
+   "status_at": "2027-01-01T23:55:37Z",
    "created": "2027-01-01T23:50:11Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -61,11 +139,37 @@
    "notable": false
   },
   {
+   "id": "9902721",
+   "sequence": "2027-01-01071",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": "2027-01-01T23:53:49Z",
+   "created": "2027-01-01T23:50:11Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3412 S ORCHARD KNOB AVE",
+   "cross": "E 34TH ST/CLIO AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B7A",
+   "priority": "PRI 1",
+   "lat": 35.005316,
+   "lon": -85.291137,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9902720",
    "sequence": "2027-01-01070",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T23:50:10Z",
+   "status": "On Scene",
+   "status_at": "2027-01-01T23:53:35Z",
    "created": "2027-01-01T23:49:56Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -113,110 +217,6 @@
    "notable": false
   },
   {
-   "id": "9902716",
-   "sequence": "2027-01-01066",
-   "type": "MVC Injuries",
-   "status": "Queued",
-   "status_at": "2027-01-01T23:47:14Z",
-   "created": "2027-01-01T23:47:14Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "LEE HWY / OOLTEWAH GEORGETOWN RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "TRI-COMM FD 23-4 CH",
-   "priority": "PRI 1",
-   "lat": 35.082742,
-   "lon": -85.058535,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9902714",
-   "sequence": "2027-01-01064",
-   "type": "MVC Injuries",
-   "status": "Queued",
-   "status_at": "2027-01-01T23:47:13Z",
-   "created": "2027-01-01T23:47:13Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "LEE HWY / OOLTEWAH GEORGETOWN RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 15 HC",
-   "priority": "PRI 1",
-   "lat": 35.082742,
-   "lon": -85.058535,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9902712",
-   "sequence": "2027-01-01061",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-01T23:47:02Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "OOLTEWAH GEORGETOWN RD / LEE HWY",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "TRI-COMM FD 23-4 CH",
-   "priority": "PRI 1",
-   "lat": 35.082742,
-   "lon": -85.058535,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9902713",
-   "sequence": "2027-01-01062",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-01T23:47:02Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "OOLTEWAH GEORGETOWN RD / LEE HWY",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "TRI-COMM FD 23-4 CH",
-   "priority": "PRI 1",
-   "lat": 35.082742,
-   "lon": -85.058535,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9902711",
    "sequence": "2027-01-01060",
    "type": "MVC Injuries",
@@ -243,11 +243,37 @@
    "notable": true
   },
   {
+   "id": "9902712",
+   "sequence": "2027-01-01061",
+   "type": "MVC Injuries",
+   "status": "On Scene",
+   "status_at": "2027-01-01T23:51:11Z",
+   "created": "2027-01-01T23:47:02Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "OOLTEWAH GEORGETOWN RD / LEE HWY",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "TRI-COMM FD 23-4 CH",
+   "priority": "PRI 1",
+   "lat": 35.082742,
+   "lon": -85.058535,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
    "id": "9902707",
    "sequence": "2027-01-01059",
    "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T23:52:32Z",
    "created": "2027-01-01T23:46:40Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -324,8 +350,8 @@
    "id": "9902701",
    "sequence": "2027-01-01051",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T23:52:23Z",
    "created": "2027-01-01T23:43:03Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -376,8 +402,8 @@
    "id": "9902694",
    "sequence": "2027-01-01045",
    "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T23:53:21Z",
    "created": "2027-01-01T23:41:46Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -455,7 +481,7 @@
    "sequence": "2027-01-01041",
    "type": "Property",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2027-01-01T23:52:03Z",
    "created": "2027-01-01T23:34:08Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -711,32 +737,6 @@
    "notable": false
   },
   {
-   "id": "9902619",
-   "sequence": "2027-01-00998",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T23:07:43Z",
-   "created": "2027-01-01T23:07:43Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7421 ALLEMANDE WAY",
-   "cross": "STANDIFER GAP RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "802 B",
-   "priority": "PRI 2",
-   "lat": 35.049263,
-   "lon": -85.142826,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902616",
    "sequence": "2027-01-00999",
    "type": "Search",
@@ -862,32 +862,6 @@
    "priority": "PRI 1",
    "lat": 35.107018,
    "lon": -85.157878,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902540",
-   "sequence": "2027-01-00943",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2027-01-01T23:01:20Z",
-   "created": "2027-01-01T22:14:55Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4714 RIDGECREST RD",
-   "cross": "N FOREST RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
-   "priority": "PRI 1",
-   "lat": 35.122477,
-   "lon": -85.197744,
    "units": 1,
    "stacked": false,
    "notable": false
