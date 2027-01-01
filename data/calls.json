@@ -1,19 +1,19 @@
 {
- "updated": "2027-01-01T23:35:36+00:00",
+ "updated": "2027-01-01T23:40:36+00:00",
  "counts": {
-  "year": 816,
-  "upstream_day": 816,
+  "year": 829,
+  "upstream_day": 829,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 40,
+ "raw_rows": 32,
  "incidents": [
   {
    "id": "9902685",
    "sequence": "2027-01-01042",
    "type": "Disorder",
-   "status": "Queued",
-   "status_at": "2027-01-01T23:34:45Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T23:34:10Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -23,13 +23,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "2106 BENNETT AVE",
-   "cross": "S WILLOW ST/S KELLEY ST",
+   "address": "2003 BENNETT AVE",
+   "cross": "S BEECH ST/S WILLOW ST",
    "city": "CHATTANOOGA",
    "zone": "B5",
    "priority": "PRI 3",
-   "lat": 35.028077,
-   "lon": -85.274743,
+   "lat": 35.028859,
+   "lon": -85.27681,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -37,7 +37,7 @@
   {
    "id": "9902686",
    "sequence": "2027-01-01041",
-   "type": "Domestic Disorder",
+   "type": "Property",
    "status": "Queued",
    "status_at": "2027-01-01T23:34:41Z",
    "created": "2027-01-01T23:34:08Z",
@@ -53,35 +53,9 @@
    "cross": "N HICKORY ST/SHERIDAN AVE",
    "city": "CHATTANOOGA",
    "zone": "B3",
-   "priority": "PRI 2",
+   "priority": "PRI 4",
    "lat": 35.053017,
    "lon": -85.267796,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902683",
-   "sequence": "2027-01-01039",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": "2027-01-01T23:32:24Z",
-   "created": "2027-01-01T23:32:24Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1117 E 3RD ST",
-   "cross": "CENTRAL AVE/O NEAL ST",
-   "city": "CHATTANOOGA",
-   "zone": "A8",
-   "priority": "PRI 3",
-   "lat": 35.046753,
-   "lon": -85.286955,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -142,8 +116,8 @@
    "id": "9902678",
    "sequence": "2027-01-01034",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T23:35:43Z",
    "created": "2027-01-01T23:30:49Z",
    "jurisdiction": "East Ridge FD",
    "agencies": [
@@ -247,7 +221,7 @@
    "sequence": "2027-01-01030",
    "type": "Unknown Trouble",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2027-01-01T23:39:00Z",
    "created": "2027-01-01T23:28:47Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -272,8 +246,8 @@
    "id": "9902667",
    "sequence": "2027-01-01026",
    "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2027-01-01T23:25:58Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T23:25:54Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -297,9 +271,9 @@
   {
    "id": "9902659",
    "sequence": "2027-01-01022",
-   "type": "MVC No Injuries",
-   "status": "Queued",
-   "status_at": "2027-01-01T23:23:16Z",
+   "type": "MVC No Response",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T23:21:31Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -313,7 +287,7 @@
    "cross": "COMMONS BLVD/SHALLOWFORD RD",
    "city": "CHATTANOOGA",
    "zone": "C7",
-   "priority": "PRI 3",
+   "priority": "PRI 0",
    "lat": 35.039357,
    "lon": -85.148665,
    "units": 1,
@@ -335,13 +309,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "5500 - 5516 HIGHWAY 153",
+   "address": "5510 HIGHWAY 153",
    "cross": "GADD RD/BEREAN LN",
    "city": "CHATTANOOGA",
    "zone": "A1",
    "priority": "PRI 2",
-   "lat": 35.143778,
-   "lon": -85.249045,
+   "lat": 35.143721,
+   "lon": -85.247823,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -371,58 +345,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9902654",
-   "sequence": "2027-01-01024",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2027-01-01T23:33:23Z",
-   "created": "2027-01-01T23:20:31Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "811 S MOORE RD",
-   "cross": "DELAWARE DR/MARYLAND DR",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 1",
-   "priority": "PRI 3",
-   "lat": 35.000196,
-   "lon": -85.235465,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9902649",
-   "sequence": "2027-01-01016",
-   "type": "Traffic Control",
-   "status": "Enroute",
-   "status_at": "2027-01-01T23:19:27Z",
-   "created": "2027-01-01T23:19:27Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4897 - 5039 UNIVERSITY DR",
-   "cross": "TAYLOR CIR/HARMONY LN",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE SOUTH",
-   "priority": "PRI 4",
-   "lat": 35.049713,
-   "lon": -85.049143,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9902628",
@@ -581,32 +503,6 @@
    "notable": false
   },
   {
-   "id": "9902615",
-   "sequence": "2027-01-00995",
-   "type": "Burglary",
-   "status": "Enroute",
-   "status_at": "2027-01-01T23:21:55Z",
-   "created": "2027-01-01T23:05:57Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "806 HOOKER RD",
-   "cross": "WILSON RD/EDINGBURG DR",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 4",
-   "lat": 34.992765,
-   "lon": -85.304755,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902612",
    "sequence": "2027-01-00993",
    "type": "EMS CALL",
@@ -636,8 +532,8 @@
    "id": "9902609",
    "sequence": "2027-01-00992",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2027-01-01T23:27:08Z",
+   "status": "At Hospital",
+   "status_at": "2027-01-01T23:40:20Z",
    "created": "2027-01-01T23:04:39Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -654,58 +550,6 @@
    "priority": "PRI 1",
    "lat": 34.992388,
    "lon": -85.235323,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902604",
-   "sequence": "2027-01-00987",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T23:08:03Z",
-   "created": "2027-01-01T22:55:19Z",
-   "jurisdiction": "Sequoyah VFD",
-   "agencies": [
-    "Sequoyah VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1504 GREEN POND RD",
-   "cross": "THATCHER RD/DENALI TRL",
-   "city": "HAMILTON COUNTY",
-   "zone": "SEQUOYAH FD",
-   "priority": "PRI 1",
-   "lat": 35.244767,
-   "lon": -85.14142,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902601",
-   "sequence": "2027-01-00985",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T23:11:17Z",
-   "created": "2027-01-01T22:54:48Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1504 GREEN POND RD",
-   "cross": "THATCHER RD/DENALI TRL",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 12 HC C",
-   "priority": "PRI 1",
-   "lat": 35.244767,
-   "lon": -85.14142,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -815,32 +659,6 @@
    "notable": false
   },
   {
-   "id": "9902574",
-   "sequence": "2027-01-00970",
-   "type": "MVC Unknown Injuries",
-   "status": "On Scene",
-   "status_at": "2027-01-01T22:49:49Z",
-   "created": "2027-01-01T22:40:25Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5799 BRAINERD RD",
-   "cross": "DEBRA RD/GREENWAY VIEW DR",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 1",
-   "lat": 35.013818,
-   "lon": -85.211747,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902558",
    "sequence": "2027-01-00960",
    "type": "Assault Delayed",
@@ -865,32 +683,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9902551",
-   "sequence": "2027-01-00953",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2027-01-01T22:28:21Z",
-   "created": "2027-01-01T22:22:36Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "S TERRACE / MCBRIEN RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C3 B",
-   "priority": "PRI 3",
-   "lat": 35.00457,
-   "lon": -85.227469,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9902540",
