@@ -1,13 +1,91 @@
 {
- "updated": "2027-01-01T20:30:38+00:00",
+ "updated": "2027-01-01T20:35:36+00:00",
  "counts": {
   "year": 651,
   "upstream_day": 651,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 24,
+ "raw_rows": 27,
  "incidents": [
+  {
+   "id": "9902387",
+   "sequence": "2027-01-00826",
+   "type": "Alarm Vehicle",
+   "status": "Queued",
+   "status_at": "2027-01-01T20:34:46Z",
+   "created": "2027-01-01T20:34:46Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6852 PALMS CT",
+   "cross": "GREENWAY DR/N CONCORD RD",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 3",
+   "lat": 35.020218,
+   "lon": -85.173623,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902385",
+   "sequence": "2027-01-00825",
+   "type": "Property",
+   "status": "Queued",
+   "status_at": "2027-01-01T20:34:39Z",
+   "created": "2027-01-01T20:33:22Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1812 E 3RD ST",
+   "cross": "N HAWTHORNE ST/N ORCHARD KNOB AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B4",
+   "priority": "PRI 4",
+   "lat": 35.040983,
+   "lon": -85.272837,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902384",
+   "sequence": "2027-01-00823",
+   "type": "Backup Fire Unit",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T20:32:56Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "600 - 799 OCHS HWY",
+   "cross": "SANDERS RD/OCHS HWY EXT",
+   "city": "CHATTANOOGA",
+   "zone": "A12",
+   "priority": "PRI 2",
+   "lat": 34.99466,
+   "lon": -85.338786,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9902379",
    "sequence": "2027-01-00820",
@@ -38,8 +116,8 @@
    "id": "9902378",
    "sequence": "2027-01-00819",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T20:35:30Z",
    "created": "2027-01-01T20:27:01Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -243,32 +321,6 @@
    "notable": false
   },
   {
-   "id": "9902347",
-   "sequence": "2027-01-00794",
-   "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": "2027-01-01T20:22:33Z",
-   "created": "2027-01-01T20:01:45Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2613 N ORCHARD KNOB AVE",
-   "cross": "APPLING ST/FAIRLEIGH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 3",
-   "lat": 35.069715,
-   "lon": -85.256691,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902342",
    "sequence": "2027-01-00791",
    "type": "MVC No Injuries",
@@ -298,8 +350,8 @@
    "id": "9902338",
    "sequence": "2027-01-00789",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2027-01-01T20:25:56Z",
+   "status": "At Hospital",
+   "status_at": "2027-01-01T20:32:48Z",
    "created": "2027-01-01T19:58:58Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -420,6 +472,32 @@
    "priority": "PRI 2",
    "lat": 35.035517,
    "lon": -85.161919,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902304",
+   "sequence": "2027-01-00766",
+   "type": "Well Being Check",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T19:28:53Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1264 DREAMCATCHER WAY",
+   "cross": "MILL RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 3",
+   "lat": 35.154554,
+   "lon": -85.236552,
    "units": 1,
    "stacked": false,
    "notable": false
