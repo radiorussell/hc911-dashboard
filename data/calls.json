@@ -1,13 +1,91 @@
 {
- "updated": "2027-01-01T13:20:36+00:00",
+ "updated": "2027-01-01T13:25:38+00:00",
  "counts": {
   "year": 315,
   "upstream_day": 315,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 19,
  "incidents": [
+  {
+   "id": "9901851",
+   "sequence": "2027-01-00415",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T13:24:45Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "111 SHEARER ST",
+   "cross": "DAYTON PIKE/No Cross Street",
+   "city": "SODDY DAISY",
+   "zone": "MEDIC 12 SD F",
+   "priority": "PRI 1",
+   "lat": 35.224965,
+   "lon": -85.214836,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901850",
+   "sequence": "2027-01-00414",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2027-01-01T13:24:04Z",
+   "created": "2027-01-01T13:23:07Z",
+   "jurisdiction": "Collegedale PD",
+   "agencies": [
+    "Collegedale PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4910 SWINYAR DR",
+   "cross": "FOUR CORNERS PL/MESSINGER LN",
+   "city": "COLLEGEDALE",
+   "zone": "COLLEGEDALE WEST",
+   "priority": "PRI 3",
+   "lat": 35.060281,
+   "lon": -85.070921,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901849",
+   "sequence": "2027-01-00413",
+   "type": "AFA Residential",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T13:22:08Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2304 NORTHBRIER LN",
+   "cross": "No Cross Street/NORTHBRIER CIR",
+   "city": "CHATTANOOGA",
+   "zone": "1503",
+   "priority": "PRI 1",
+   "lat": 35.061864,
+   "lon": -85.232984,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9901848",
    "sequence": "2027-01-00412",
@@ -65,7 +143,7 @@
    "sequence": "2027-01-00410",
    "type": "Alarm Distress",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2027-01-01T13:24:08Z",
    "created": "2027-01-01T13:16:45Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -168,8 +246,8 @@
    "id": "9901841",
    "sequence": "2027-01-00406",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T13:22:05Z",
    "created": "2027-01-01T13:12:03Z",
    "jurisdiction": "Soddy Daisy FD",
    "agencies": [
@@ -195,7 +273,7 @@
    "sequence": "2027-01-00403",
    "type": "Well Being Check",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2027-01-01T13:24:39Z",
    "created": "2027-01-01T13:10:55Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -347,63 +425,11 @@
    "notable": false
   },
   {
-   "id": "9901816",
-   "sequence": "2027-01-00388",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T12:51:00Z",
-   "created": "2027-01-01T12:51:00Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3573 DODSON AVE",
-   "cross": "SIMS ST/TAYLOR ST",
-   "city": "CHATTANOOGA",
-   "zone": "B1 A",
-   "priority": "PRI 3",
-   "lat": 35.079781,
-   "lon": -85.244891,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901815",
-   "sequence": "2027-01-00387",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T12:50:47Z",
-   "created": "2027-01-01T12:50:47Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3573 DODSON AVE",
-   "cross": "SIMS ST/TAYLOR ST",
-   "city": "CHATTANOOGA",
-   "zone": "404",
-   "priority": "PRI 2",
-   "lat": 35.079781,
-   "lon": -85.244891,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9901814",
    "sequence": "2027-01-00386",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T12:54:37Z",
+   "status": "Transporting",
+   "status_at": "2027-01-01T13:20:50Z",
    "created": "2027-01-01T12:49:42Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
