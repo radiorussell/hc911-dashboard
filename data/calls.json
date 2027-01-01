@@ -1,19 +1,71 @@
 {
- "updated": "2027-01-01T15:45:36+00:00",
+ "updated": "2027-01-01T15:50:57+00:00",
  "counts": {
-  "year": 427,
-  "upstream_day": 427,
+  "year": 432,
+  "upstream_day": 432,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 22,
+ "raw_rows": 19,
  "incidents": [
+  {
+   "id": "9902023",
+   "sequence": "2027-01-00545",
+   "type": "Theft",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T15:47:22Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6651 LEE HWY",
+   "cross": "CIRCLE DR/BALLARD DR",
+   "city": "CHATTANOOGA",
+   "zone": "C6",
+   "priority": "PRI 4",
+   "lat": 35.039793,
+   "lon": -85.172126,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902021",
+   "sequence": "2027-01-00547",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T15:46:52Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "HIXSON PIKE / CARTER DR",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "A3 A",
+   "priority": "PRI 3",
+   "lat": 35.101406,
+   "lon": -85.275791,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9902019",
    "sequence": "2027-01-00542",
    "type": "Backup Police",
-   "status": "Queued",
-   "status_at": "2027-01-01T15:44:31Z",
+   "status": "Enroute",
+   "status_at": "2027-01-01T15:46:15Z",
    "created": "2027-01-01T15:43:31Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -38,8 +90,8 @@
    "id": "9902012",
    "sequence": "2027-01-00538",
    "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2027-01-01T15:38:26Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T15:38:00Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +142,8 @@
    "id": "9902009",
    "sequence": "2027-01-00535",
    "type": "Assault Delayed",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T15:47:35Z",
    "created": "2027-01-01T15:35:54Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -134,32 +186,6 @@
    "priority": "PRI 3",
    "lat": 35.010586,
    "lon": -85.251644,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902002",
-   "sequence": "2027-01-00531",
-   "type": "Backup EMS Unit",
-   "status": "Enroute",
-   "status_at": "2027-01-01T15:34:59Z",
-   "created": "2027-01-01T15:26:21Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7117 SARATOGA LN",
-   "cross": "No Cross Street/BUNKER HILL DR",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 2",
-   "lat": 35.022147,
-   "lon": -85.166832,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -217,63 +243,11 @@
    "notable": false
   },
   {
-   "id": "9901975",
-   "sequence": "2027-01-00513",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T15:12:23Z",
-   "created": "2027-01-01T15:12:23Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9708 OOLTEWAH GEORGETOWN RD",
-   "cross": "ELBERMAET LN/TRIPLE J TRL",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 4",
-   "priority": "PRI 3",
-   "lat": 35.198103,
-   "lon": -85.011444,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901974",
-   "sequence": "2027-01-00511",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-01T15:12:07Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1415 CLEARPOINT DR",
-   "cross": "CLOVERDALE LOOP/CLEARPOINT CIR",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 4",
-   "lat": 35.132367,
-   "lon": -85.248339,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9901973",
    "sequence": "2027-01-00512",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T15:28:10Z",
+   "status": "Transporting",
+   "status_at": "2027-01-01T15:47:46Z",
    "created": "2027-01-01T15:11:10Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -316,58 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.199874,
    "lon": -85.194229,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901961",
-   "sequence": "2027-01-00499",
-   "type": "Property",
-   "status": "Queued",
-   "status_at": "2027-01-01T15:00:57Z",
-   "created": "2027-01-01T15:00:57Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2801 DODSON AVE",
-   "cross": "BACHMAN ST/CUSHMAN ST",
-   "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 4",
-   "lat": 35.069814,
-   "lon": -85.25168,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901957",
-   "sequence": "2027-01-00495",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2027-01-01T15:29:35Z",
-   "created": "2027-01-01T14:58:09Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "8937 DALLAS HOLLOW RD",
-   "cross": "LITTLE CREEK TRL/S WINER DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 12 HC C",
-   "priority": "PRI 1",
-   "lat": 35.209318,
-   "lon": -85.155216,
    "units": 1,
    "stacked": false,
    "notable": false
