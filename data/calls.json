@@ -1,20 +1,20 @@
 {
- "updated": "2027-01-01T00:00:39+00:00",
+ "updated": "2027-01-01T00:05:36+00:00",
  "counts": {
   "year": 412385,
   "upstream_day": 796,
-  "day": 1118,
+  "day": 1123,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 21,
  "incidents": [
   {
-   "id": "9900799",
-   "sequence": "2026-12-44627",
-   "type": "Police Assist Citizen",
+   "id": "9900808",
+   "sequence": "2026-12-44632",
+   "type": "CON Transport",
    "status": "Queued",
-   "status_at": "2027-01-01T00:00:01Z",
-   "created": "2026-12-31T23:58:19Z",
+   "status_at": "2027-01-01T00:03:46Z",
+   "created": "2027-01-01T00:03:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,50 +23,24 @@
    "agency_types": [
     "Law"
    ],
-   "address": "6800 - 7089 BONNY OAKS DR",
-   "cross": "CLAUDE RAMSEY PKWY/VOLKSWAGEN DR",
+   "address": "975 E 3RD ST",
+   "cross": "HAMPTON ST/WIEHL ST",
    "city": "CHATTANOOGA",
-   "zone": "C9",
+   "zone": "A8",
    "priority": "PRI 3",
-   "lat": 35.071524,
-   "lon": -85.156374,
+   "lat": 35.048719,
+   "lon": -85.290431,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9900798",
-   "sequence": "2026-12-44626",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2026-12-31T23:57:10Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4214 RINGGOLD RD",
-   "cross": "MARLBORO AVE/TOMBRAS AVE",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
-   "lat": 34.996637,
-   "lon": -85.242414,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900797",
-   "sequence": "2026-12-44625",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": "2026-12-31T23:59:55Z",
-   "created": "2026-12-31T23:55:22Z",
+   "id": "9900806",
+   "sequence": "2026-12-44631",
+   "type": "Auto Broken Down",
+   "status": "Queued",
+   "status_at": "2027-01-01T00:03:24Z",
+   "created": "2027-01-01T00:03:02Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -75,13 +49,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "3410 AMNICOLA HWY",
-   "cross": "RIVERPORT RD/JUDD RD",
+   "address": "160 HIGHWAY 153 NB",
+   "cross": "EXIT SHEPHERD RD OFF RAMP NB/EXIT SHEPHERD RD ON RAMP NB",
    "city": "CHATTANOOGA",
-   "zone": "B1 A",
-   "priority": "PRI 3",
-   "lat": 35.081783,
-   "lon": -85.26321,
+   "zone": "C6",
+   "priority": "PRI 4",
+   "lat": 35.042645,
+   "lon": -85.186366,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -117,7 +91,7 @@
    "sequence": "2026-12-44613",
    "type": "Harrassing Threats",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2027-01-01T00:03:46Z",
    "created": "2026-12-31T23:44:52Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -160,58 +134,6 @@
    "priority": "PRI 4",
    "lat": 35.048779,
    "lon": -85.262715,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900772",
-   "sequence": "2026-12-44608",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2026-12-31T23:43:07Z",
-   "created": "2026-12-31T23:43:07Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5305 CHRISTOPHER RD",
-   "cross": "JARRETT RD/IRVIN RD",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 3",
-   "lat": 35.090803,
-   "lon": -85.172335,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900773",
-   "sequence": "2026-12-44609",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-31T23:52:54Z",
-   "created": "2026-12-31T23:43:07Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5305 CHRISTOPHER RD",
-   "cross": "JARRETT RD/IRVIN RD",
-   "city": "CHATTANOOGA",
-   "zone": "601 A",
-   "priority": "PRI 1",
-   "lat": 35.090803,
-   "lon": -85.172335,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -425,32 +347,6 @@
    "notable": false
   },
   {
-   "id": "9900738",
-   "sequence": "2026-12-44579",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2026-12-31T23:21:01Z",
-   "created": "2026-12-31T23:09:32Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2626 WALKER RD",
-   "cross": "STANDIFER GAP RD/TYNER RD",
-   "city": "CHATTANOOGA",
-   "zone": "701 B",
-   "priority": "PRI 1",
-   "lat": 35.056528,
-   "lon": -85.13274,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9900735",
    "sequence": "2026-12-44577",
    "type": "EMS CALL",
@@ -498,32 +394,6 @@
    "priority": "PRI 1",
    "lat": 35.024226,
    "lon": -85.082624,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900723",
-   "sequence": "2026-12-44571",
-   "type": "Police Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2026-12-31T23:24:34Z",
-   "created": "2026-12-31T23:01:10Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "13350 ORVAL DR",
-   "cross": "PENNY LN/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 6",
-   "priority": "PRI 3",
-   "lat": 35.250062,
-   "lon": -85.144367,
    "units": 1,
    "stacked": false,
    "notable": false
