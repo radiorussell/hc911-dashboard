@@ -1,35 +1,61 @@
 {
- "updated": "2027-01-01T06:40:38+00:00",
+ "updated": "2027-01-01T06:45:54+00:00",
  "counts": {
   "year": 123,
   "upstream_day": 123,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 31,
+ "raw_rows": 26,
  "incidents": [
   {
-   "id": "9901480",
-   "sequence": "2027-01-00151",
-   "type": "Noise Complaint",
-   "status": "Queued",
-   "status_at": "2027-01-01T06:40:30Z",
-   "created": "2027-01-01T06:40:30Z",
-   "jurisdiction": "East Ridge PD",
+   "id": "9901478",
+   "sequence": "2027-01-00153",
+   "type": "Domestic Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T06:40:29Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "East Ridge PD"
+    "Chattanooga PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "MAPLE LN / S GERMANTOWN RD",
-   "cross": "",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 3",
-   "lat": 35.012207,
-   "lon": -85.252956,
+   "address": "1400 CHESTNUT ST",
+   "cross": "W 14TH ST/W MAIN ST",
+   "city": "CHATTANOOGA",
+   "zone": "A9",
+   "priority": "PRI 2",
+   "lat": 35.039321,
+   "lon": -85.312737,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901479",
+   "sequence": "2027-01-00152",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2027-01-01T06:40:41Z",
+   "created": "2027-01-01T06:40:25Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7010 HIGHWAY 153",
+   "cross": "BOY SCOUT RD/CASSIE LN",
+   "city": "CHATTANOOGA",
+   "zone": "A1",
+   "priority": "PRI 2",
+   "lat": 35.184238,
+   "lon": -85.246555,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +90,8 @@
    "id": "9901476",
    "sequence": "2027-01-00149",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T06:41:26Z",
    "created": "2027-01-01T06:38:56Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +116,8 @@
    "id": "9901475",
    "sequence": "2027-01-00148",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T06:45:31Z",
    "created": "2027-01-01T06:38:48Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -116,8 +142,8 @@
    "id": "9901474",
    "sequence": "2027-01-00147",
    "type": "Shots Fired",
-   "status": "Stacked",
-   "status_at": "2027-01-01T06:35:50Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T06:35:35Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -134,32 +160,6 @@
    "priority": "PRI 1",
    "lat": 35.059307,
    "lon": -85.14676,
-   "units": 1,
-   "stacked": true,
-   "notable": true
-  },
-  {
-   "id": "9901473",
-   "sequence": "2027-01-00146",
-   "type": "Shots Fired",
-   "status": "On Scene",
-   "status_at": "2027-01-01T06:39:23Z",
-   "created": "2027-01-01T06:34:17Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5112 HULK LN",
-   "cross": "THOR TRL/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 1",
-   "lat": 35.099427,
-   "lon": -85.174209,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -212,32 +212,6 @@
    "priority": "PRI 3",
    "lat": 35.046822,
    "lon": -85.309948,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901458",
-   "sequence": "2027-01-00135",
-   "type": "Smoke Investigation",
-   "status": "On Scene",
-   "status_at": "2027-01-01T06:27:53Z",
-   "created": "2027-01-01T06:17:20Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "8529 SNOW HILL RD",
-   "cross": "TWISTING CREEK LN/GREENWOOD RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 2",
-   "priority": "PRI 1",
-   "lat": 35.166477,
-   "lon": -85.058709,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -399,32 +373,6 @@
    "notable": false
   },
   {
-   "id": "9901385",
-   "sequence": "2027-01-00079",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2027-01-01T06:20:29Z",
-   "created": "2027-01-01T05:36:07Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4402 LOUISE AVE",
-   "cross": "LANOIR ST/No Cross Street",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 35.004859,
-   "lon": -85.238362,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9901383",
    "sequence": "2027-01-00076",
    "type": "Shooting/Person Shot",
@@ -581,32 +529,6 @@
    "notable": true
   },
   {
-   "id": "9901313",
-   "sequence": "2027-01-00020",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-01T05:06:25Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "26 STATION ST",
-   "cross": "MARKET ST/ROSSVILLE AVE",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 1",
-   "lat": 35.036528,
-   "lon": -85.305903,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9901306",
    "sequence": "2027-01-00015",
    "type": "Shots Fired",
@@ -711,32 +633,6 @@
    "notable": true
   },
   {
-   "id": "9901255",
-   "sequence": "2026-12-45000",
-   "type": "Missing Juv Not 21",
-   "status": "Enroute",
-   "status_at": "2027-01-01T04:50:11Z",
-   "created": "2027-01-01T04:41:03Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "408 DONALDSON RD",
-   "cross": "NAVAJO DR/FRAWLEY ST",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 1",
-   "lat": 35.017268,
-   "lon": -85.254462,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9901045",
    "sequence": "2026-12-44822",
    "type": "Police Assist Citizen",
@@ -758,32 +654,6 @@
    "priority": "PRI 3",
    "lat": 35.161911,
    "lon": -85.284219,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901032",
-   "sequence": "2026-12-44811",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": "2027-01-01T02:27:19Z",
-   "created": "2027-01-01T02:23:21Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "400 CHESTNUT ST",
-   "cross": "W 4TH ST/W 5TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 3",
-   "lat": 35.051813,
-   "lon": -85.311457,
    "units": 1,
    "stacked": false,
    "notable": false
