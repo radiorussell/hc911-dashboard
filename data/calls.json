@@ -1,35 +1,113 @@
 {
- "updated": "2027-01-01T15:55:38+00:00",
+ "updated": "2027-01-01T16:00:38+00:00",
  "counts": {
-  "year": 432,
-  "upstream_day": 432,
+  "year": 438,
+  "upstream_day": 438,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 17,
+ "raw_rows": 20,
  "incidents": [
   {
-   "id": "9902029",
-   "sequence": "2027-01-00552",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2027-01-01T15:55:12Z",
-   "created": "2027-01-01T15:54:59Z",
-   "jurisdiction": "Soddy Daisy PD",
+   "id": "9902034",
+   "sequence": "2027-01-00555",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T15:58:28Z",
+   "jurisdiction": "Tri-Community FD",
    "agencies": [
-    "Soddy Daisy PD"
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4714 HOWARDSVILLE RD",
+   "cross": "APISON PIKE/THAXTON LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "TRI-COMM FD 3 HC C",
+   "priority": "PRI 1",
+   "lat": 35.012512,
+   "lon": -84.99463,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902033",
+   "sequence": "2027-01-00554",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T15:58:28Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "1526 - 1679 HIGHWAY 27 SB",
-   "cross": "EXIT THRASHER PIKE OFF RAMP SB/EXIT HARRISON LN ON RAMP SB",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 13",
+   "address": "4714 HOWARDSVILLE RD",
+   "cross": "APISON PIKE/THAXTON LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 3 B",
    "priority": "PRI 3",
-   "lat": 35.213828,
-   "lon": -85.217143,
+   "lat": 35.012512,
+   "lon": -84.99463,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902031",
+   "sequence": "2027-01-00556",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2027-01-01T15:59:27Z",
+   "created": "2027-01-01T15:58:17Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2300 WILSON ST",
+   "cross": "DODSON AVE/ARLINGTON AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B3",
+   "priority": "PRI 3",
+   "lat": 35.049739,
+   "lon": -85.261125,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902030",
+   "sequence": "2027-01-00553",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T15:58:00Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "4714 HOWARDSVILLE RD",
+   "cross": "APISON PIKE/THAXTON LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 05 HC C",
+   "priority": "PRI 1",
+   "lat": 35.012512,
+   "lon": -84.99463,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +142,8 @@
    "id": "9902021",
    "sequence": "2027-01-00547",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T15:57:54Z",
    "created": "2027-01-01T15:46:52Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -194,8 +272,8 @@
    "id": "9902001",
    "sequence": "2027-01-00532",
    "type": "Property",
-   "status": "Queued",
-   "status_at": "2027-01-01T15:26:27Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T15:26:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -272,8 +350,8 @@
    "id": "9901966",
    "sequence": "2027-01-00503",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2027-01-01T15:40:10Z",
+   "status": "At Hospital",
+   "status_at": "2027-01-01T16:01:03Z",
    "created": "2027-01-01T15:06:18Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
