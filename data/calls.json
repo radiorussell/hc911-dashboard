@@ -1,13 +1,65 @@
 {
- "updated": "2027-01-01T19:50:37+00:00",
+ "updated": "2027-01-01T19:55:36+00:00",
  "counts": {
   "year": 625,
   "upstream_day": 625,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 20,
  "incidents": [
+  {
+   "id": "9902331",
+   "sequence": "2027-01-00785",
+   "type": "Backup Fire Unit",
+   "status": "Queued",
+   "status_at": "2027-01-01T19:51:40Z",
+   "created": "2027-01-01T19:51:40Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5102 ALABAMA AVE",
+   "cross": "W 51ST ST/W 52ND ST",
+   "city": "CHATTANOOGA",
+   "zone": "A12",
+   "priority": "PRI 2",
+   "lat": 34.992164,
+   "lon": -85.332641,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9902328",
+   "sequence": "2027-01-00784",
+   "type": "Unknown Fire",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T19:50:59Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5102 ALABAMA AVE",
+   "cross": "W 51ST ST/W 52ND ST",
+   "city": "CHATTANOOGA",
+   "zone": "1402",
+   "priority": "PRI 2",
+   "lat": 34.992164,
+   "lon": -85.332641,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9902320",
    "sequence": "2027-01-00781",
@@ -142,8 +194,8 @@
    "id": "9902312",
    "sequence": "2027-01-00774",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T19:53:26Z",
    "created": "2027-01-01T19:36:08Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
