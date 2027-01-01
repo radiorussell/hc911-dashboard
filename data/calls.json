@@ -1,19 +1,45 @@
 {
- "updated": "2027-01-01T13:50:38+00:00",
+ "updated": "2027-01-01T13:55:38+00:00",
  "counts": {
   "year": 333,
   "upstream_day": 333,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 16,
+ "raw_rows": 13,
  "incidents": [
+  {
+   "id": "9901877",
+   "sequence": "2027-01-00433",
+   "type": "Property",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T13:50:42Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2516 KIRBY AVE",
+   "cross": "BUCKLEY ST/DODDS AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B5",
+   "priority": "PRI 4",
+   "lat": 35.02783,
+   "lon": -85.267015,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9901876",
    "sequence": "2027-01-00432",
    "type": "Unknown Trouble",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T13:51:36Z",
    "created": "2027-01-01T13:47:54Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -35,37 +61,11 @@
    "notable": false
   },
   {
-   "id": "9901870",
-   "sequence": "2027-01-00430",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2027-01-01T13:46:03Z",
-   "created": "2027-01-01T13:44:52Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "120 INTERSTATE 75 SB",
-   "cross": "EXIT 185A OFF RAMP EB/EXIT 2 OFF RAMP SB",
-   "city": "CHATTANOOGA",
-   "zone": "ERPD EAST",
-   "priority": "PRI 2",
-   "lat": 34.997013,
-   "lon": -85.208819,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9901869",
    "sequence": "2027-01-00428",
    "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Queued",
+   "status_at": "2027-01-01T13:43:43Z",
    "created": "2027-01-01T13:43:43Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -82,32 +82,6 @@
    "priority": "PRI 3",
    "lat": 34.987115,
    "lon": -85.270153,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901867",
-   "sequence": "2027-01-00429",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2027-01-01T13:43:59Z",
-   "created": "2027-01-01T13:43:33Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "100 W MARTIN LUTHER KING BLVD",
-   "cross": "BROAD ST/CHESTNUT ST",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 3",
-   "lat": 35.045734,
-   "lon": -85.310455,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -134,32 +108,6 @@
    "priority": "PRI 4",
    "lat": 35.106312,
    "lon": -85.159823,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901864",
-   "sequence": "2027-01-00425",
-   "type": "Supplemental Reports",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-01T13:41:05Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7910 E BRAINERD RD",
-   "cross": "JENKINS RD/MACKEY AVE",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 4",
-   "lat": 35.006389,
-   "lon": -85.153847,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -194,8 +142,8 @@
    "id": "9901851",
    "sequence": "2027-01-00415",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T13:37:04Z",
+   "status": "Transporting",
+   "status_at": "2027-01-01T13:51:57Z",
    "created": "2027-01-01T13:24:45Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -220,8 +168,8 @@
    "id": "9901847",
    "sequence": "2027-01-00411",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2027-01-01T13:43:10Z",
+   "status": "At Hospital",
+   "status_at": "2027-01-01T13:53:20Z",
    "created": "2027-01-01T13:19:04Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -238,32 +186,6 @@
    "priority": "PRI 1",
    "lat": 35.065147,
    "lon": -85.31075,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901841",
-   "sequence": "2027-01-00406",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T13:22:05Z",
-   "created": "2027-01-01T13:12:03Z",
-   "jurisdiction": "Soddy Daisy FD",
-   "agencies": [
-    "Soddy Daisy FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "111 SHEARER ST",
-   "cross": "DAYTON PIKE/No Cross Street",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY FD 3",
-   "priority": "PRI 3",
-   "lat": 35.224965,
-   "lon": -85.214836,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -325,7 +247,7 @@
    "sequence": "2027-01-00393",
    "type": "Property",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2027-01-01T13:50:42Z",
    "created": "2027-01-01T12:55:04Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
