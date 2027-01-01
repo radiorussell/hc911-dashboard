@@ -1,13 +1,143 @@
 {
- "updated": "2027-01-01T22:40:37+00:00",
+ "updated": "2027-01-01T22:45:36+00:00",
  "counts": {
   "year": 769,
   "upstream_day": 769,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 33,
+ "raw_rows": 35,
  "incidents": [
+  {
+   "id": "9902587",
+   "sequence": "2027-01-00975",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-01T22:44:04Z",
+   "created": "2027-01-01T22:44:04Z",
+   "jurisdiction": "Highway 58 VFD",
+   "agencies": [
+    "Highway 58 VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5465 HIGHWAY 58",
+   "cross": "CLAUDE RAMSEY PKWY/JEWELL RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 1",
+   "priority": "PRI 2",
+   "lat": 35.107018,
+   "lon": -85.157878,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902585",
+   "sequence": "2027-01-00974",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T22:43:41Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5465 HIGHWAY 58",
+   "cross": "CLAUDE RAMSEY PKWY/JEWELL RD",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 03 HC B",
+   "priority": "PRI 1",
+   "lat": 35.107018,
+   "lon": -85.157878,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902586",
+   "sequence": "2027-01-00976",
+   "type": "Domestic Disorder",
+   "status": "Queued",
+   "status_at": "2027-01-01T22:44:37Z",
+   "created": "2027-01-01T22:43:39Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "923 E 17TH ST",
+   "cross": "CENTRAL AVE/FAGAN ST",
+   "city": "CHATTANOOGA",
+   "zone": "B6A",
+   "priority": "PRI 2",
+   "lat": 35.029869,
+   "lon": -85.296009,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902575",
+   "sequence": "2027-01-00971",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2027-01-01T22:41:01Z",
+   "created": "2027-01-01T22:40:32Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "511 TUNNEL BLVD",
+   "cross": "N GERMANTOWN RD/MAY ST",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
+   "priority": "PRI 3",
+   "lat": 35.036276,
+   "lon": -85.241526,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902574",
+   "sequence": "2027-01-00970",
+   "type": "MVC Unknown Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T22:40:25Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5799 BRAINERD RD",
+   "cross": "DEBRA RD/GREENWAY VIEW DR",
+   "city": "CHATTANOOGA",
+   "zone": "C3 A",
+   "priority": "PRI 1",
+   "lat": 35.013818,
+   "lon": -85.211747,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9902573",
    "sequence": "2027-01-00969",
@@ -65,7 +195,7 @@
    "sequence": "2027-01-00963",
    "type": "Disorder",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2027-01-01T22:44:45Z",
    "created": "2027-01-01T22:33:44Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -116,7 +246,7 @@
    "id": "9902558",
    "sequence": "2027-01-00960",
    "type": "Assault Delayed",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2027-01-01T22:28:42Z",
    "created": "2027-01-01T22:27:08Z",
    "jurisdiction": "Chattanooga PD",
@@ -135,7 +265,7 @@
    "lat": 35.048694,
    "lon": -85.236513,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": true
   },
   {
@@ -217,32 +347,6 @@
    "notable": false
   },
   {
-   "id": "9902550",
-   "sequence": "2027-01-00952",
-   "type": "Backup EMS Unit",
-   "status": "On Scene",
-   "status_at": "2027-01-01T22:26:34Z",
-   "created": "2027-01-01T22:20:33Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3798 QUEENS RD",
-   "cross": "KINGS RD/KINGS RD",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 2",
-   "lat": 35.09753,
-   "lon": -85.196564,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902549",
    "sequence": "2027-01-00951",
    "type": "EMS CALL",
@@ -272,8 +376,8 @@
    "id": "9902547",
    "sequence": "2027-01-00949",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T22:30:43Z",
+   "status": "Transporting",
+   "status_at": "2027-01-01T22:42:23Z",
    "created": "2027-01-01T22:20:01Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -324,8 +428,8 @@
    "id": "9902544",
    "sequence": "2027-01-00946",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T22:32:29Z",
+   "status": "Transporting",
+   "status_at": "2027-01-01T22:45:28Z",
    "created": "2027-01-01T22:18:57Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -347,63 +451,11 @@
    "notable": false
   },
   {
-   "id": "9902541",
-   "sequence": "2027-01-00944",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T22:15:15Z",
-   "created": "2027-01-01T22:15:15Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4714 RIDGECREST RD",
-   "cross": "N FOREST RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "A2",
-   "priority": "PRI 3",
-   "lat": 35.122477,
-   "lon": -85.197744,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902542",
-   "sequence": "2027-01-00945",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T22:28:59Z",
-   "created": "2027-01-01T22:15:15Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4714 RIDGECREST RD",
-   "cross": "N FOREST RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "1101",
-   "priority": "PRI 1",
-   "lat": 35.122477,
-   "lon": -85.197744,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902540",
    "sequence": "2027-01-00943",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T22:28:04Z",
+   "status": "Transporting",
+   "status_at": "2027-01-01T22:41:07Z",
    "created": "2027-01-01T22:14:55Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -428,8 +480,8 @@
    "id": "9902532",
    "sequence": "2027-01-00937",
    "type": "Shooting/Person Shot",
-   "status": "On Scene",
-   "status_at": "2027-01-01T22:16:15Z",
+   "status": "Transporting",
+   "status_at": "2027-01-01T22:40:54Z",
    "created": "2027-01-01T22:07:16Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -584,8 +636,8 @@
    "id": "9902473",
    "sequence": "2027-01-00894",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T21:36:00Z",
+   "status": "Transporting",
+   "status_at": "2027-01-01T22:43:49Z",
    "created": "2027-01-01T21:24:00Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
