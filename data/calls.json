@@ -1,45 +1,19 @@
 {
- "updated": "2027-01-01T07:50:37+00:00",
+ "updated": "2027-01-01T07:55:37+00:00",
  "counts": {
   "year": 181,
   "upstream_day": 181,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 24,
+ "raw_rows": 22,
  "incidents": [
-  {
-   "id": "9901596",
-   "sequence": "2027-01-00234",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2027-01-01T07:50:02Z",
-   "created": "2027-01-01T07:49:51Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1635 E 25TH ST",
-   "cross": "WATAUGA ST/S HICKORY ST",
-   "city": "CHATTANOOGA",
-   "zone": "B7A",
-   "priority": "PRI 3",
-   "lat": 35.018038,
-   "lon": -85.290203,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
   {
    "id": "9901595",
    "sequence": "2027-01-00233",
    "type": "Theft",
-   "status": "Queued",
-   "status_at": "2027-01-01T07:47:43Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T07:47:43Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +90,8 @@
    "id": "9901591",
    "sequence": "2027-01-00229",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T07:55:10Z",
    "created": "2027-01-01T07:45:55Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -142,8 +116,8 @@
    "id": "9901589",
    "sequence": "2027-01-00227",
    "type": "Property",
-   "status": "Queued",
-   "status_at": "2027-01-01T07:45:04Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T07:45:04Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -163,32 +137,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9901581",
-   "sequence": "2027-01-00221",
-   "type": "Assault PD Only",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-01T07:32:23Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "806 BROAD ST",
-   "cross": "W 8TH ST/W MARTIN LUTHER KING BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 3",
-   "lat": 35.046819,
-   "lon": -85.310239,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9901579",
@@ -220,7 +168,7 @@
    "id": "9901574",
    "sequence": "2027-01-00214",
    "type": "Police Assist Citizen",
-   "status": "Stacked",
+   "status": "Queued",
    "status_at": "2027-01-01T07:29:24Z",
    "created": "2027-01-01T07:29:10Z",
    "jurisdiction": "Chattanooga PD",
@@ -239,7 +187,7 @@
    "lat": 35.03688,
    "lon": -85.185023,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -399,32 +347,6 @@
    "notable": true
   },
   {
-   "id": "9901464",
-   "sequence": "2027-01-00138",
-   "type": "Unknown 911",
-   "status": "Stacked",
-   "status_at": "2027-01-01T06:27:06Z",
-   "created": "2027-01-01T06:27:03Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "807 MARKET ST",
-   "cross": "E 8TH ST/E MARTIN LUTHER KING BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 3",
-   "lat": 35.046822,
-   "lon": -85.309948,
-   "units": 1,
-   "stacked": true,
-   "notable": false
-  },
-  {
    "id": "9901414",
    "sequence": "2027-01-00103",
    "type": "MVC Unknown Injuries",
@@ -475,6 +397,32 @@
    "units": 1,
    "stacked": false,
    "notable": false
+  },
+  {
+   "id": "9901396",
+   "sequence": "2027-01-00089",
+   "type": "Shots Fired",
+   "status": "Enroute",
+   "status_at": "2027-01-01T05:41:48Z",
+   "created": "2027-01-01T05:41:48Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1819 E 4TH ST",
+   "cross": "N HAWTHORNE ST/N ORCHARD KNOB AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B4",
+   "priority": "PRI 1",
+   "lat": 35.040341,
+   "lon": -85.27252,
+   "units": 1,
+   "stacked": false,
+   "notable": true
   },
   {
    "id": "9901382",
