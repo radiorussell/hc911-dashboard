@@ -1,17 +1,43 @@
 {
- "updated": "2027-01-01T06:05:37+00:00",
+ "updated": "2027-01-01T06:10:37+00:00",
  "counts": {
-  "year": 92,
-  "upstream_day": 92,
+  "year": 100,
+  "upstream_day": 100,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 40,
+ "raw_rows": 39,
  "incidents": [
+  {
+   "id": "9901439",
+   "sequence": "2027-01-00121",
+   "type": "Noise Complaint",
+   "status": "Queued",
+   "status_at": "2027-01-01T06:06:59Z",
+   "created": "2027-01-01T06:06:59Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "507 E 5TH ST",
+   "cross": "LINDSAY ST/HOUSTON ST",
+   "city": "CHATTANOOGA",
+   "zone": "A7",
+   "priority": "PRI 3",
+   "lat": 35.050779,
+   "lon": -85.303096,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9901435",
    "sequence": "2027-01-00119",
-   "type": "Interpreter Call",
+   "type": "Assault PD Only",
    "status": "Queued",
    "status_at": "2027-01-01T06:05:30Z",
    "created": "2027-01-01T06:05:27Z",
@@ -23,16 +49,16 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1200 - 1298 E 34TH ST",
+   "address": "1211 E 34TH ST",
    "cross": "BRANNON AVE/JEROME AVE",
    "city": "CHATTANOOGA",
    "zone": "B7A",
-   "priority": "PRI 9",
-   "lat": 35.00492,
-   "lon": -85.29766,
+   "priority": "PRI 3",
+   "lat": 35.005064,
+   "lon": -85.297339,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9901436",
@@ -64,8 +90,8 @@
    "id": "9901432",
    "sequence": "2027-01-00117",
    "type": "Unknown Fire",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T06:09:52Z",
    "created": "2027-01-01T06:04:40Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -91,7 +117,7 @@
    "sequence": "2027-01-00114",
    "type": "Domestic Disorder",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2027-01-01T06:08:01Z",
    "created": "2027-01-01T06:00:51Z",
    "jurisdiction": "Soddy Daisy PD",
    "agencies": [
@@ -108,58 +134,6 @@
    "priority": "PRI 2",
    "lat": 35.231659,
    "lon": -85.215199,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901415",
-   "sequence": "2027-01-00104",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T06:02:12Z",
-   "created": "2027-01-01T05:52:55Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "345 BROAD ST",
-   "cross": "W 3RD ST/W 4TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.05286,
-   "lon": -85.311039,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901416",
-   "sequence": "2027-01-00105",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T05:52:55Z",
-   "created": "2027-01-01T05:52:55Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "345 BROAD ST",
-   "cross": "W 3RD ST/W 4TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "101 B",
-   "priority": "PRI 1",
-   "lat": 35.05286,
-   "lon": -85.311039,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -480,8 +454,8 @@
    "id": "9901357",
    "sequence": "2027-01-00057",
    "type": "Shots Fired",
-   "status": "Queued",
-   "status_at": "2027-01-01T05:22:49Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T05:22:39Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -662,8 +636,8 @@
    "id": "9901315",
    "sequence": "2027-01-00027",
    "type": "Shots Fired",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T06:09:07Z",
    "created": "2027-01-01T05:07:09Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
