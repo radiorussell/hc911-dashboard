@@ -1,20 +1,20 @@
 {
- "updated": "2027-01-01T19:30:50+00:00",
+ "updated": "2027-01-01T19:35:38+00:00",
  "counts": {
   "year": 605,
   "upstream_day": 605,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 28,
+ "raw_rows": 22,
  "incidents": [
   {
-   "id": "9902306",
-   "sequence": "2027-01-00767",
-   "type": "Missing Juv Not 21",
+   "id": "9902308",
+   "sequence": "2027-01-00769",
+   "type": "Property",
    "status": "Queued",
-   "status_at": "2027-01-01T19:30:20Z",
-   "created": "2027-01-01T19:29:49Z",
+   "status_at": "2027-01-01T19:34:19Z",
+   "created": "2027-01-01T19:34:14Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,23 +23,49 @@
    "agency_types": [
     "Law"
    ],
-   "address": "190 STILL HOLLOW LOOP",
-   "cross": "VOLKSWAGEN DR/POE RUN RD",
+   "address": "3712 CALHOUN AVE",
+   "cross": "E 37TH ST/E 38TH ST",
    "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 1",
-   "lat": 35.077656,
-   "lon": -85.125658,
+   "zone": "B9",
+   "priority": "PRI 4",
+   "lat": 35.000286,
+   "lon": -85.292928,
    "units": 1,
    "stacked": false,
-   "notable": true
+   "notable": false
+  },
+  {
+   "id": "9902307",
+   "sequence": "2027-01-00768",
+   "type": "Auto Broken Down Road",
+   "status": "Queued",
+   "status_at": "2027-01-01T19:32:04Z",
+   "created": "2027-01-01T19:31:45Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "640 HIGHWAY 153 NB",
+   "cross": "EXIT AMNICOLA HWY W ON RAMP NB/EXIT LAKE RESORT DR OFF RAMP NB",
+   "city": "CHATTANOOGA",
+   "zone": "C5",
+   "priority": "PRI 2",
+   "lat": 35.100001,
+   "lon": -85.228618,
+   "units": 1,
+   "stacked": false,
+   "notable": false
   },
   {
    "id": "9902305",
    "sequence": "2027-01-00765",
    "type": "Disorder",
-   "status": "Queued",
-   "status_at": "2027-01-01T19:29:36Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T19:29:02Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -64,8 +90,8 @@
    "id": "9902304",
    "sequence": "2027-01-00766",
    "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2027-01-01T19:29:59Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T19:28:53Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +116,8 @@
    "id": "9902303",
    "sequence": "2027-01-00764",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T19:33:49Z",
    "created": "2027-01-01T19:28:17Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -165,58 +191,6 @@
    "notable": false
   },
   {
-   "id": "9902299",
-   "sequence": "2027-01-00760",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-01T19:23:58Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2020 GUNBARREL RD",
-   "cross": "GOODWIN RD/LANDRESS DR",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 3",
-   "lat": 35.030081,
-   "lon": -85.153146,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902298",
-   "sequence": "2027-01-00759",
-   "type": "Residential Fire",
-   "status": "Enroute",
-   "status_at": "2027-01-01T19:27:59Z",
-   "created": "2027-01-01T19:23:36Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1625 BARRY RD",
-   "cross": "CLEMONS RD/MAXWELL RD",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 2",
-   "lat": 34.988746,
-   "lon": -85.230846,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9902297",
    "sequence": "2027-01-00758",
    "type": "Residential Fire",
@@ -241,32 +215,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9902294",
-   "sequence": "2027-01-00755",
-   "type": "AFA Residential",
-   "status": "On Scene",
-   "status_at": "2027-01-01T19:29:32Z",
-   "created": "2027-01-01T19:18:40Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5002 15TH AVE",
-   "cross": "E 50TH ST/E 51ST ST",
-   "city": "CHATTANOOGA",
-   "zone": "901",
-   "priority": "PRI 1",
-   "lat": 34.985352,
-   "lon": -85.283176,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9902291",
@@ -428,8 +376,8 @@
    "id": "9902274",
    "sequence": "2027-01-00746",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T19:14:39Z",
+   "status": "Transporting",
+   "status_at": "2027-01-01T19:34:56Z",
    "created": "2027-01-01T19:11:07Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -503,115 +451,11 @@
    "notable": false
   },
   {
-   "id": "9902255",
-   "sequence": "2027-01-00730",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T18:54:01Z",
-   "created": "2027-01-01T18:54:01Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1532 N CHESTER RD",
-   "cross": "MATHERLY ST/HENSLEY RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 4",
-   "priority": "PRI 3",
-   "lat": 35.208703,
-   "lon": -85.162698,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902253",
-   "sequence": "2027-01-00728",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T19:05:54Z",
-   "created": "2027-01-01T18:53:16Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1532 N CHESTER RD",
-   "cross": "MATHERLY ST/HENSLEY RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 12 HC C",
-   "priority": "PRI 1",
-   "lat": 35.208703,
-   "lon": -85.162698,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902242",
-   "sequence": "2027-01-00718",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2027-01-01T19:29:12Z",
-   "created": "2027-01-01T18:42:41Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4510 PONTIAC DR",
-   "cross": "LEE ST/No Cross Street",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
-   "lat": 34.988371,
-   "lon": -85.241484,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902227",
-   "sequence": "2027-01-00705",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2027-01-01T19:05:21Z",
-   "created": "2027-01-01T18:23:12Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3522 RHODA LN",
-   "cross": "No Cross Street/LAKE VISTA DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 03 CH A",
-   "priority": "PRI 1",
-   "lat": 35.093738,
-   "lon": -85.206177,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902212",
    "sequence": "2027-01-00693",
    "type": "Property",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2027-01-01T18:17:37Z",
    "created": "2027-01-01T18:16:42Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -629,7 +473,7 @@
    "lat": 35.052636,
    "lon": -85.270778,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
