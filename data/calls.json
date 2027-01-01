@@ -1,19 +1,45 @@
 {
- "updated": "2027-01-01T01:10:35+00:00",
+ "updated": "2027-01-01T01:15:38+00:00",
  "counts": {
   "year": 0,
   "upstream_day": 0,
-  "day": 1206,
+  "day": 1208,
   "day_basis": "midnight"
  },
- "raw_rows": 23,
+ "raw_rows": 22,
  "incidents": [
+  {
+   "id": "9900917",
+   "sequence": "2026-12-44717",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-01T01:10:37Z",
+   "created": "2027-01-01T01:10:37Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5809 N PARK RD",
+   "cross": "NORTHSHORE DR/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "1101",
+   "priority": "PRI 2",
+   "lat": 35.117435,
+   "lon": -85.213455,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9900914",
    "sequence": "2026-12-44715",
    "type": "Burglary",
-   "status": "Queued",
-   "status_at": "2027-01-01T01:10:35Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T01:09:43Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -30,6 +56,32 @@
    "priority": "PRI 4",
    "lat": 35.040629,
    "lon": -85.318157,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9900911",
+   "sequence": "2026-12-44716",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T01:08:05Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5809 N PARK RD",
+   "cross": "NORTHSHORE DR/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 04 CH A",
+   "priority": "PRI 1",
+   "lat": 35.117435,
+   "lon": -85.213455,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -168,8 +220,8 @@
    "id": "9900907",
    "sequence": "2026-12-44707",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T01:14:51Z",
    "created": "2027-01-01T01:07:18Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -194,8 +246,8 @@
    "id": "9900904",
    "sequence": "2026-12-44705",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T01:11:19Z",
    "created": "2027-01-01T01:05:54Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -238,58 +290,6 @@
    "priority": "PRI 3",
    "lat": 35.051479,
    "lon": -85.077001,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900897",
-   "sequence": "2026-12-44695",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T01:09:44Z",
-   "created": "2027-01-01T01:02:20Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1925 MYRTLE ST",
-   "cross": "BURNSIDE PL/ROSSVILLE AVE",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 1",
-   "lat": 35.027869,
-   "lon": -85.299912,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900898",
-   "sequence": "2026-12-44696",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T01:08:30Z",
-   "created": "2027-01-01T01:02:20Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1925 MYRTLE ST",
-   "cross": "BURNSIDE PL/ROSSVILLE AVE",
-   "city": "CHATTANOOGA",
-   "zone": "202",
-   "priority": "PRI 1",
-   "lat": 35.027869,
-   "lon": -85.299912,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -350,8 +350,8 @@
    "id": "9900878",
    "sequence": "2026-12-44682",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T00:58:44Z",
+   "status": "Transporting",
+   "status_at": "2027-01-01T01:12:17Z",
    "created": "2027-01-01T00:50:45Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -524,32 +524,6 @@
    "priority": "PRI 1",
    "lat": 35.295688,
    "lon": -84.989122,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900562",
-   "sequence": "2026-12-44454",
-   "type": "Open Door or Window",
-   "status": "Enroute",
-   "status_at": "2026-12-31T21:34:13Z",
-   "created": "2026-12-31T21:26:20Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1113 SHERIDAN AVE",
-   "cross": "PORTLAND ST/WILSON ST",
-   "city": "CHATTANOOGA",
-   "zone": "B3",
-   "priority": "PRI 1",
-   "lat": 35.05169,
-   "lon": -85.268665,
    "units": 1,
    "stacked": false,
    "notable": false
