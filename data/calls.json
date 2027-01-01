@@ -1,19 +1,149 @@
 {
- "updated": "2027-01-01T14:55:36+00:00",
+ "updated": "2027-01-01T15:00:37+00:00",
  "counts": {
-  "year": 376,
-  "upstream_day": 376,
+  "year": 386,
+  "upstream_day": 386,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 27,
+ "raw_rows": 28,
  "incidents": [
+  {
+   "id": "9901958",
+   "sequence": "2027-01-00496",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-01T14:58:25Z",
+   "created": "2027-01-01T14:58:25Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8937 DALLAS HOLLOW RD",
+   "cross": "LITTLE CREEK TRL/S WINER DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 4",
+   "priority": "PRI 3",
+   "lat": 35.209278,
+   "lon": -85.155185,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901959",
+   "sequence": "2027-01-00497",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T14:58:25Z",
+   "jurisdiction": "Dallas Bay VFD",
+   "agencies": [
+    "Dallas Bay VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "8937 DALLAS HOLLOW RD",
+   "cross": "LITTLE CREEK TRL/S WINER DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "DALLAS BAY FD 2",
+   "priority": "PRI 1",
+   "lat": 35.209278,
+   "lon": -85.155185,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901957",
+   "sequence": "2027-01-00495",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T14:58:09Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "8937 DALLAS HOLLOW RD",
+   "cross": "LITTLE CREEK TRL/S WINER DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 12 HC C",
+   "priority": "PRI 1",
+   "lat": 35.209278,
+   "lon": -85.155185,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901952",
+   "sequence": "2027-01-00493",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T14:57:26Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "108 COLVILLE ST",
+   "cross": "No Cross Street/FRANKLIN ST",
+   "city": "CHATTANOOGA",
+   "zone": "1202 A",
+   "priority": "PRI 3",
+   "lat": 35.069611,
+   "lon": -85.307404,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9901953",
+   "sequence": "2027-01-00491",
+   "type": "Check For A Hazard",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T14:57:19Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4496 W RD",
+   "cross": "SEAGLE DR/E BROW RD",
+   "city": "WALDEN",
+   "zone": "WEST 2 WALDEN",
+   "priority": "PRI 2",
+   "lat": 35.144283,
+   "lon": -85.315663,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9901947",
    "sequence": "2027-01-00487",
    "type": "Check For A Hazard",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T14:57:05Z",
    "created": "2027-01-01T14:54:07Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -38,8 +168,8 @@
    "id": "9901946",
    "sequence": "2027-01-00485",
    "type": "Disorder",
-   "status": "Queued",
-   "status_at": "2027-01-01T14:53:53Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T14:53:24Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -64,8 +194,8 @@
    "id": "9901945",
    "sequence": "2027-01-00484",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T14:59:53Z",
    "created": "2027-01-01T14:51:34Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -142,8 +272,8 @@
    "id": "9901939",
    "sequence": "2027-01-00479",
    "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T15:00:11Z",
    "created": "2027-01-01T14:47:03Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -217,58 +347,6 @@
    "notable": false
   },
   {
-   "id": "9901929",
-   "sequence": "2027-01-00471",
-   "type": "Fire Assist Citizen",
-   "status": "Queued",
-   "status_at": "2027-01-01T14:39:57Z",
-   "created": "2027-01-01T14:39:57Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4586 FORSYTHIA WAY",
-   "cross": "ILENE CT/SWINYAR DR",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 3",
-   "lat": 35.055051,
-   "lon": -85.072203,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9901928",
-   "sequence": "2027-01-00470",
-   "type": "Fire Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2027-01-01T14:49:15Z",
-   "created": "2027-01-01T14:39:27Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4586 FORSYTHIA WAY",
-   "cross": "ILENE CT/SWINYAR DR",
-   "city": "COLLEGEDALE",
-   "zone": "TRI-COMM FD 1-4 CO B",
-   "priority": "PRI 3",
-   "lat": 35.055051,
-   "lon": -85.072203,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9901925",
    "sequence": "2027-01-00468",
    "type": "EMS CALL",
@@ -290,32 +368,6 @@
    "priority": "PRI 1",
    "lat": 35.039068,
    "lon": -85.369366,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901926",
-   "sequence": "2027-01-00469",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T14:44:25Z",
-   "created": "2027-01-01T14:37:18Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "446 ISBILL RD",
-   "cross": "MCNABB WAY/PIONEER DR",
-   "city": "CHATTANOOGA",
-   "zone": "301",
-   "priority": "PRI 1",
-   "lat": 35.039121,
-   "lon": -85.369282,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -628,32 +680,6 @@
    "priority": "PRI 1",
    "lat": 34.998214,
    "lon": -85.215721,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901826",
-   "sequence": "2027-01-00396",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2027-01-01T13:39:25Z",
-   "created": "2027-01-01T12:58:03Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "102 WALNUT ST",
-   "cross": "No Cross Street/E AQUARIUM WAY",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.055266,
-   "lon": -85.307282,
    "units": 1,
    "stacked": false,
    "notable": false
