@@ -1,13 +1,143 @@
 {
- "updated": "2027-01-01T14:35:36+00:00",
+ "updated": "2027-01-01T14:40:36+00:00",
  "counts": {
-  "year": null,
-  "upstream_day": null,
+  "year": 366,
+  "upstream_day": 366,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 22,
+ "raw_rows": 23,
  "incidents": [
+  {
+   "id": "9901929",
+   "sequence": "2027-01-00471",
+   "type": "Fire Assist Citizen",
+   "status": "Queued",
+   "status_at": "2027-01-01T14:39:57Z",
+   "created": "2027-01-01T14:39:57Z",
+   "jurisdiction": "Collegedale PD",
+   "agencies": [
+    "Collegedale PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4586 FORSYTHIA WAY",
+   "cross": "ILENE CT/SWINYAR DR",
+   "city": "COLLEGEDALE",
+   "zone": "COLLEGEDALE WEST",
+   "priority": "PRI 3",
+   "lat": 35.055051,
+   "lon": -85.072203,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9901928",
+   "sequence": "2027-01-00470",
+   "type": "Fire Assist Citizen",
+   "status": "Queued",
+   "status_at": "2027-01-01T14:39:57Z",
+   "created": "2027-01-01T14:39:27Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4586 FORSYTHIA WAY",
+   "cross": "ILENE CT/SWINYAR DR",
+   "city": "COLLEGEDALE",
+   "zone": "TRI-COMM FD 1-4 CO B",
+   "priority": "PRI 3",
+   "lat": 35.055393,
+   "lon": -85.073061,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9901925",
+   "sequence": "2027-01-00468",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T14:37:18Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "446 ISBILL RD",
+   "cross": "MCNABB WAY/PIONEER DR",
+   "city": "CHATTANOOGA",
+   "zone": "A13 A",
+   "priority": "PRI 1",
+   "lat": 35.039121,
+   "lon": -85.369282,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901926",
+   "sequence": "2027-01-00469",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T14:37:18Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "446 ISBILL RD",
+   "cross": "MCNABB WAY/PIONEER DR",
+   "city": "CHATTANOOGA",
+   "zone": "301",
+   "priority": "PRI 1",
+   "lat": 35.039121,
+   "lon": -85.369282,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901924",
+   "sequence": "2027-01-00467",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T14:37:13Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "446 ISBILL RD",
+   "cross": "MCNABB WAY/PIONEER DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 10 CH A",
+   "priority": "PRI 1",
+   "lat": 35.039068,
+   "lon": -85.369366,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9901916",
    "sequence": "2027-01-00464",
@@ -87,37 +217,11 @@
    "notable": false
   },
   {
-   "id": "9901904",
-   "sequence": "2027-01-00455",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2027-01-01T14:12:19Z",
-   "created": "2027-01-01T14:12:07Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1906 BLACKFORD ST",
-   "cross": "N ORCHARD KNOB AVE/ROANOKE AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 3",
-   "lat": 35.042236,
-   "lon": -85.27089,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9901902",
    "sequence": "2027-01-00453",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T14:23:03Z",
+   "status": "Transporting",
+   "status_at": "2027-01-01T14:37:28Z",
    "created": "2027-01-01T14:09:52Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -132,32 +236,6 @@
    "city": "CHATTANOOGA",
    "zone": "MEDIC 04 CH A",
    "priority": "PRI 1",
-   "lat": 35.122929,
-   "lon": -85.238444,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901899",
-   "sequence": "2027-01-00452",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T14:09:23Z",
-   "created": "2027-01-01T14:09:04Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5120 HIGHWAY 153",
-   "cross": "DUPONT PKWY SB/HAMILL RD",
-   "city": "CHATTANOOGA",
-   "zone": "1901",
-   "priority": "PRI 3",
    "lat": 35.122929,
    "lon": -85.238444,
    "units": 1,
@@ -220,8 +298,8 @@
    "id": "9901898",
    "sequence": "2027-01-00449",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T14:37:57Z",
    "created": "2027-01-01T14:08:34Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -373,32 +451,6 @@
    "notable": true
   },
   {
-   "id": "9901883",
-   "sequence": "2027-01-00438",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": "2027-01-01T14:10:03Z",
-   "created": "2027-01-01T13:58:04Z",
-   "jurisdiction": "Dallas Bay VFD",
-   "agencies": [
-    "Dallas Bay VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "6646 RAPIDAN RIVER RD",
-   "cross": "JACKSON MILL DR/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "DALLAS BAY FD 1",
-   "priority": "PRI 2",
-   "lat": 35.173756,
-   "lon": -85.185876,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9901882",
    "sequence": "2027-01-00437",
    "type": "EMS CALL",
@@ -472,32 +524,6 @@
    "priority": "PRI 1",
    "lat": 34.998214,
    "lon": -85.215721,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901851",
-   "sequence": "2027-01-00415",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2027-01-01T14:06:08Z",
-   "created": "2027-01-01T13:24:45Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "111 SHEARER ST",
-   "cross": "DAYTON PIKE/No Cross Street",
-   "city": "SODDY DAISY",
-   "zone": "MEDIC 12 SD F",
-   "priority": "PRI 1",
-   "lat": 35.224965,
-   "lon": -85.214836,
    "units": 1,
    "stacked": false,
    "notable": false
