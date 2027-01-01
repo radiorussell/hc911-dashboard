@@ -1,13 +1,39 @@
 {
- "updated": "2027-01-01T14:40:36+00:00",
+ "updated": "2027-01-01T14:45:57+00:00",
  "counts": {
   "year": 366,
   "upstream_day": 366,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 23,
+ "raw_rows": 22,
  "incidents": [
+  {
+   "id": "9901934",
+   "sequence": "2027-01-00476",
+   "type": "Theft From a Vehicle",
+   "status": "Queued",
+   "status_at": "2027-01-01T14:44:22Z",
+   "created": "2027-01-01T14:44:22Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1238 PEMBROOK LN",
+   "cross": "REGENCY CT/SHALLOWFORD RD",
+   "city": "CHATTANOOGA",
+   "zone": "C7",
+   "priority": "PRI 4",
+   "lat": 35.036508,
+   "lon": -85.143554,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9901929",
    "sequence": "2027-01-00471",
@@ -38,8 +64,8 @@
    "id": "9901928",
    "sequence": "2027-01-00470",
    "type": "Fire Assist Citizen",
-   "status": "Queued",
-   "status_at": "2027-01-01T14:39:57Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T14:39:27Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -54,8 +80,8 @@
    "city": "COLLEGEDALE",
    "zone": "TRI-COMM FD 1-4 CO B",
    "priority": "PRI 3",
-   "lat": 35.055393,
-   "lon": -85.073061,
+   "lat": 35.055051,
+   "lon": -85.072203,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -90,8 +116,8 @@
    "id": "9901926",
    "sequence": "2027-01-00469",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T14:44:25Z",
    "created": "2027-01-01T14:37:18Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -321,37 +347,11 @@
    "notable": false
   },
   {
-   "id": "9901893",
-   "sequence": "2027-01-00446",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T14:02:50Z",
-   "created": "2027-01-01T14:02:50Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5501 OLD HIXSON PIKE",
-   "cross": "LONGVIEW DR/HIXSON HOME PL",
-   "city": "CHATTANOOGA",
-   "zone": "1102",
-   "priority": "PRI 2",
-   "lat": 35.151576,
-   "lon": -85.224751,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9901892",
    "sequence": "2027-01-00445",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T14:21:24Z",
+   "status": "Transporting",
+   "status_at": "2027-01-01T14:41:56Z",
    "created": "2027-01-01T14:02:05Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -399,32 +399,6 @@
    "notable": true
   },
   {
-   "id": "9901886",
-   "sequence": "2027-01-00441",
-   "type": "Shooting/Person Shot",
-   "status": "On Scene",
-   "status_at": "2027-01-01T14:07:46Z",
-   "created": "2027-01-01T13:59:18Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2001 S LYERLY ST",
-   "cross": "E 19TH ST/E 21ST ST",
-   "city": "CHATTANOOGA",
-   "zone": "502 A",
-   "priority": "PRI 1",
-   "lat": 35.018884,
-   "lon": -85.277753,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9901884",
    "sequence": "2027-01-00439",
    "type": "Shooting/Person Shot",
@@ -454,8 +428,8 @@
    "id": "9901882",
    "sequence": "2027-01-00437",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T14:13:07Z",
+   "status": "Transporting",
+   "status_at": "2027-01-01T14:40:47Z",
    "created": "2027-01-01T13:57:22Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -480,7 +454,7 @@
    "id": "9901877",
    "sequence": "2027-01-00433",
    "type": "Property",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2027-01-01T13:50:42Z",
    "created": "2027-01-01T13:50:42Z",
    "jurisdiction": "Chattanooga PD",
@@ -499,7 +473,7 @@
    "lat": 35.02783,
    "lon": -85.267015,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
