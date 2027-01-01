@@ -1,20 +1,72 @@
 {
- "updated": "2027-01-01T07:25:37+00:00",
+ "updated": "2027-01-01T07:30:38+00:00",
  "counts": {
-  "year": 155,
-  "upstream_day": 155,
+  "year": 164,
+  "upstream_day": 164,
   "day": 0,
   "day_basis": "midnight"
  },
  "raw_rows": 27,
  "incidents": [
   {
-   "id": "9901547",
-   "sequence": "2027-01-00200",
+   "id": "9901576",
+   "sequence": "2027-01-00216",
    "type": "EMS CALL",
    "status": "Enroute",
    "status_at": null,
-   "created": "2027-01-01T07:19:48Z",
+   "created": "2027-01-01T07:29:56Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1117 E 3RD ST",
+   "cross": "CENTRAL AVE/O NEAL ST",
+   "city": "CHATTANOOGA",
+   "zone": "A8",
+   "priority": "PRI 1",
+   "lat": 35.046753,
+   "lon": -85.286955,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901577",
+   "sequence": "2027-01-00217",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T07:29:56Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1117 E 3RD ST",
+   "cross": "CENTRAL AVE/O NEAL ST",
+   "city": "CHATTANOOGA",
+   "zone": "204",
+   "priority": "PRI 1",
+   "lat": 35.046753,
+   "lon": -85.286955,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901575",
+   "sequence": "2027-01-00215",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T07:29:22Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
     "Hamilton Co EMS"
@@ -23,13 +75,65 @@
    "agency_types": [
     "EMS"
    ],
-   "address": "806 BROAD ST",
-   "cross": "W 8TH ST/W MARTIN LUTHER KING BLVD",
+   "address": "1117 E 3RD ST",
+   "cross": "CENTRAL AVE/O NEAL ST",
    "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
+   "zone": "MEDIC 14 CH",
    "priority": "PRI 1",
-   "lat": 35.046819,
-   "lon": -85.310239,
+   "lat": 35.046753,
+   "lon": -85.286955,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901574",
+   "sequence": "2027-01-00214",
+   "type": "Police Assist Citizen",
+   "status": "Queued",
+   "status_at": "2027-01-01T07:29:24Z",
+   "created": "2027-01-01T07:29:10Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6240 AIRPARK DR",
+   "cross": "VANCE RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 3",
+   "lat": 35.03688,
+   "lon": -85.185023,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901560",
+   "sequence": "2027-01-00210",
+   "type": "Property",
+   "status": "Queued",
+   "status_at": "2027-01-01T07:26:13Z",
+   "created": "2027-01-01T07:26:06Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1010 MARKET ST",
+   "cross": "W 10TH ST/GEORGIA AVE",
+   "city": "CHATTANOOGA",
+   "zone": "A9",
+   "priority": "PRI 4",
+   "lat": 35.044515,
+   "lon": -85.30917,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +168,8 @@
    "id": "9901543",
    "sequence": "2027-01-00195",
    "type": "Assault EMS Needed",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T07:25:52Z",
    "created": "2027-01-01T07:19:10Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -111,32 +215,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9901541",
-   "sequence": "2027-01-00194",
-   "type": "Unknown Trouble",
-   "status": "Queued",
-   "status_at": "2027-01-01T07:19:05Z",
-   "created": "2027-01-01T07:18:43Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "804 BROAD ST",
-   "cross": "W 8TH ST/W MARTIN LUTHER KING BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 1",
-   "lat": 35.046869,
-   "lon": -85.310252,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9901537",
@@ -220,8 +298,8 @@
    "id": "9901532",
    "sequence": "2027-01-00189",
    "type": "Harassment",
-   "status": "Queued",
-   "status_at": "2027-01-01T07:12:11Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T07:11:55Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -257,65 +335,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "2700 - 2799 4TH AVE",
+   "address": "2798 4TH AVE",
    "cross": "E 27TH ST/E 28TH ST",
    "city": "CHATTANOOGA",
    "zone": "B8",
    "priority": "PRI 3",
-   "lat": 35.012114,
-   "lon": -85.282796,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901512",
-   "sequence": "2027-01-00179",
-   "type": "Police Assist Citizen",
-   "status": "On Scene",
-   "status_at": "2027-01-01T07:19:43Z",
-   "created": "2027-01-01T06:59:15Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3535 BROAD ST",
-   "cross": "TENNESSEE AVE/ST ELMO AVE",
-   "city": "CHATTANOOGA",
-   "zone": "A11",
-   "priority": "PRI 3",
-   "lat": 35.015067,
-   "lon": -85.325438,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901510",
-   "sequence": "2027-01-00176",
-   "type": "Noise Complaint",
-   "status": "Queued",
-   "status_at": "2027-01-01T06:58:03Z",
-   "created": "2027-01-01T06:58:03Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1114 TUNNEL BLVD",
-   "cross": "LA SALLE ST/HOYT ST",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 3",
-   "lat": 35.042162,
-   "lon": -85.238439,
+   "lat": 35.011356,
+   "lon": -85.283202,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -373,32 +399,6 @@
    "notable": true
   },
   {
-   "id": "9901492",
-   "sequence": "2027-01-00167",
-   "type": "Intoxicated Person",
-   "status": "On Scene",
-   "status_at": "2027-01-01T07:04:15Z",
-   "created": "2027-01-01T06:48:37Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "400 - 499 CHEROKEE BLVD",
-   "cross": "W MANNING ST/SPRING ST",
-   "city": "CHATTANOOGA",
-   "zone": "A4 A",
-   "priority": "PRI 2",
-   "lat": 35.065754,
-   "lon": -85.313558,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9901475",
    "sequence": "2027-01-00148",
    "type": "EMS CALL",
@@ -454,8 +454,8 @@
    "id": "9901464",
    "sequence": "2027-01-00138",
    "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": "2027-01-01T07:16:32Z",
+   "status": "Stacked",
+   "status_at": "2027-01-01T06:27:06Z",
    "created": "2027-01-01T06:27:03Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -473,7 +473,7 @@
    "lat": 35.046822,
    "lon": -85.309948,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
