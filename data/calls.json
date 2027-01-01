@@ -1,20 +1,46 @@
 {
- "updated": "2027-01-01T00:50:37+00:00",
+ "updated": "2027-01-01T00:55:37+00:00",
  "counts": {
   "year": 0,
   "upstream_day": 0,
-  "day": 1170,
+  "day": 1175,
   "day_basis": "midnight"
  },
- "raw_rows": 17,
+ "raw_rows": 18,
  "incidents": [
   {
-   "id": "9900875",
-   "sequence": "2026-12-44679",
-   "type": "Private Property Tow",
+   "id": "9900880",
+   "sequence": "2026-12-44684",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T00:50:58Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2842 FERNLEAF LN",
+   "cross": "AVONLEA LN/FIRETHORNE LN",
+   "city": "CHATTANOOGA",
+   "zone": "701 A",
+   "priority": "PRI 1",
+   "lat": 35.061813,
+   "lon": -85.146609,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9900879",
+   "sequence": "2026-12-44683",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2027-01-01T00:50:08Z",
-   "created": "2027-01-01T00:50:08Z",
+   "status_at": "2027-01-01T00:50:58Z",
+   "created": "2027-01-01T00:50:58Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +49,39 @@
    "agency_types": [
     "Law"
    ],
-   "address": "100 CHEROKEE BLVD",
-   "cross": "VELMA ST/SPEARS AVE",
+   "address": "2842 FERNLEAF LN",
+   "cross": "AVONLEA LN/FIRETHORNE LN",
    "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 9",
-   "lat": 35.063322,
-   "lon": -85.310717,
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.061813,
+   "lon": -85.146609,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9900878",
+   "sequence": "2026-12-44682",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T00:50:45Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2842 FERNLEAF LN",
+   "cross": "AVONLEA LN/FIRETHORNE LN",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 03 CH A",
+   "priority": "PRI 1",
+   "lat": 35.061813,
+   "lon": -85.146609,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -87,32 +139,6 @@
    "notable": false
   },
   {
-   "id": "9900843",
-   "sequence": "2026-12-44657",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T00:30:23Z",
-   "created": "2027-01-01T00:30:23Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2626 WALKER RD",
-   "cross": "STANDIFER GAP RD/TYNER RD",
-   "city": "CHATTANOOGA",
-   "zone": "701 B",
-   "priority": "PRI 2",
-   "lat": 35.056528,
-   "lon": -85.13274,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9900842",
    "sequence": "2026-12-44656",
    "type": "EMS CALL",
@@ -132,6 +158,32 @@
    "city": "CHATTANOOGA",
    "zone": "C9",
    "priority": "PRI 3",
+   "lat": 35.056528,
+   "lon": -85.13274,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9900843",
+   "sequence": "2026-12-44657",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-01T00:30:23Z",
+   "created": "2027-01-01T00:30:23Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2626 WALKER RD",
+   "cross": "STANDIFER GAP RD/TYNER RD",
+   "city": "CHATTANOOGA",
+   "zone": "701 B",
+   "priority": "PRI 2",
    "lat": 35.056528,
    "lon": -85.13274,
    "units": 1,
@@ -342,32 +394,6 @@
    "priority": "PRI 1",
    "lat": 35.295688,
    "lon": -84.989122,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900711",
-   "sequence": "2026-12-44562",
-   "type": "Theft",
-   "status": "On Scene",
-   "status_at": "2026-12-31T23:14:54Z",
-   "created": "2026-12-31T22:48:53Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3210 WILCOX BLVD",
-   "cross": "MARY WALKER PL/MOSS DR",
-   "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 4",
-   "lat": 35.047772,
-   "lon": -85.242388,
    "units": 1,
    "stacked": false,
    "notable": false
