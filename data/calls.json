@@ -1,19 +1,45 @@
 {
- "updated": "2027-01-01T04:10:36+00:00",
+ "updated": "2027-01-01T04:15:38+00:00",
  "counts": {
   "year": 0,
   "upstream_day": 0,
-  "day": 1455,
+  "day": 1459,
   "day_basis": "midnight"
  },
- "raw_rows": 16,
+ "raw_rows": 14,
  "incidents": [
+  {
+   "id": "9901217",
+   "sequence": "2026-12-44968",
+   "type": "Noise Complaint",
+   "status": "Queued",
+   "status_at": "2027-01-01T04:14:51Z",
+   "created": "2027-01-01T04:14:10Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "CENTRAL DR / NELSON RD",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "C4",
+   "priority": "PRI 3",
+   "lat": 35.020655,
+   "lon": -85.196465,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9901212",
    "sequence": "2026-12-44964",
    "type": "Intoxicated Person",
-   "status": "Queued",
-   "status_at": "2027-01-01T04:09:48Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T04:09:48Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -38,8 +64,8 @@
    "id": "9901211",
    "sequence": "2026-12-44963",
    "type": "Shots Fired",
-   "status": "Queued",
-   "status_at": "2027-01-01T04:09:24Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T04:09:19Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -64,8 +90,8 @@
    "id": "9901206",
    "sequence": "2026-12-44960",
    "type": "Shots Fired",
-   "status": "Queued",
-   "status_at": "2027-01-01T04:08:18Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T04:07:54Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -113,37 +139,11 @@
    "notable": false
   },
   {
-   "id": "9901203",
-   "sequence": "2026-12-44959",
-   "type": "Fire Assist Citizen",
-   "status": "Queued",
-   "status_at": "2027-01-01T04:07:53Z",
-   "created": "2027-01-01T04:06:24Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4515 HIXSON PIKE",
-   "cross": "HAMILL RD/BAGWELL AVE",
-   "city": "CHATTANOOGA",
-   "zone": "1602 A",
-   "priority": "PRI 3",
-   "lat": 35.120192,
-   "lon": -85.250654,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9901195",
    "sequence": "2026-12-44951",
    "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T04:15:33Z",
    "created": "2027-01-01T04:01:48Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -186,58 +186,6 @@
    "priority": "PRI 3",
    "lat": 35.007242,
    "lon": -85.20401,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901174",
-   "sequence": "2026-12-44935",
-   "type": "Well Being Check",
-   "status": "On Scene",
-   "status_at": "2027-01-01T03:56:29Z",
-   "created": "2027-01-01T03:48:15Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8433 - 8573 DAYTON PIKE",
-   "cross": "SUMMERS DR/MONTLAKE RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 13",
-   "priority": "PRI 3",
-   "lat": 35.22201,
-   "lon": -85.221208,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901171",
-   "sequence": "2026-12-44933",
-   "type": "Domestic Disorder",
-   "status": "On Scene",
-   "status_at": "2027-01-01T04:06:26Z",
-   "created": "2027-01-01T03:46:17Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7505 LEE HWY",
-   "cross": "TYNER RD/SILVERDALE RD",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 2",
-   "lat": 35.057593,
-   "lon": -85.140143,
    "units": 1,
    "stacked": false,
    "notable": false
