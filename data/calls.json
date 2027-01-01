@@ -1,13 +1,143 @@
 {
- "updated": "2027-01-01T06:10:37+00:00",
+ "updated": "2027-01-01T06:15:36+00:00",
  "counts": {
   "year": 100,
   "upstream_day": 100,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 39,
+ "raw_rows": 43,
  "incidents": [
+  {
+   "id": "9901454",
+   "sequence": "2027-01-00130",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-01T06:15:14Z",
+   "created": "2027-01-01T06:15:14Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "601 JUSTICE WAY",
+   "cross": "STANDIFER GAP RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.050831,
+   "lon": -85.133053,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901455",
+   "sequence": "2027-01-00131",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-01T06:15:14Z",
+   "created": "2027-01-01T06:15:14Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "601 JUSTICE WAY",
+   "cross": "STANDIFER GAP RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "701 B",
+   "priority": "PRI 3",
+   "lat": 35.050831,
+   "lon": -85.133053,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901453",
+   "sequence": "2027-01-00129",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-01T06:15:14Z",
+   "created": "2027-01-01T06:15:05Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "601 JUSTICE WAY",
+   "cross": "STANDIFER GAP RD/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 07 CH A",
+   "priority": "PRI 1",
+   "lat": 35.050831,
+   "lon": -85.133053,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901450",
+   "sequence": "2027-01-00128",
+   "type": "Shots Fired",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T06:13:07Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "TAYLOR ST / CHEEK ST",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "B2",
+   "priority": "PRI 1",
+   "lat": 35.062793,
+   "lon": -85.253807,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9901444",
+   "sequence": "2027-01-00126",
+   "type": "Shots Fired",
+   "status": "Queued",
+   "status_at": "2027-01-01T06:12:44Z",
+   "created": "2027-01-01T06:11:22Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "30 TUNNEL BLVD",
+   "cross": "BRAINERD RD/MONTVIEW DR",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
+   "priority": "PRI 1",
+   "lat": 35.026604,
+   "lon": -85.247707,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9901439",
    "sequence": "2027-01-00121",
@@ -163,32 +293,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9901409",
-   "sequence": "2027-01-00101",
-   "type": "Shots Fired",
-   "status": "On Scene",
-   "status_at": "2027-01-01T05:53:39Z",
-   "created": "2027-01-01T05:50:41Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1109 WHEELER AVE",
-   "cross": "WINDSOR ST/WILSON ST",
-   "city": "CHATTANOOGA",
-   "zone": "B3",
-   "priority": "PRI 1",
-   "lat": 35.047658,
-   "lon": -85.26011,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9901405",
@@ -454,8 +558,8 @@
    "id": "9901357",
    "sequence": "2027-01-00057",
    "type": "Shots Fired",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T06:14:24Z",
    "created": "2027-01-01T05:22:39Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -475,32 +579,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9901356",
-   "sequence": "2027-01-00056",
-   "type": "Check For A Hazard",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-01T05:22:21Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6819 TYNER RD",
-   "cross": "OHANA WAY/TYNER CROSSING DR",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 2",
-   "lat": 35.062484,
-   "lon": -85.155224,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9901344",
@@ -787,6 +865,32 @@
    "units": 1,
    "stacked": false,
    "notable": true
+  },
+  {
+   "id": "9901300",
+   "sequence": "2027-01-00011",
+   "type": "Animal Call",
+   "status": "Queued",
+   "status_at": "2027-01-01T06:15:18Z",
+   "created": "2027-01-01T05:03:47Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1312 SEWANEE DR",
+   "cross": "WELWORTH AVE/OAKDALE AVE",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 4",
+   "lat": 34.992491,
+   "lon": -85.220855,
+   "units": 1,
+   "stacked": false,
+   "notable": false
   },
   {
    "id": "9901289",
