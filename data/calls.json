@@ -1,13 +1,91 @@
 {
- "updated": "2027-01-01T03:20:40+00:00",
+ "updated": "2027-01-01T03:25:37+00:00",
  "counts": {
   "year": 0,
   "upstream_day": 0,
-  "day": 1380,
+  "day": 1385,
   "day_basis": "midnight"
  },
- "raw_rows": 14,
+ "raw_rows": 15,
  "incidents": [
+  {
+   "id": "9901129",
+   "sequence": "2026-12-44893",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-01T03:21:49Z",
+   "created": "2027-01-01T03:21:49Z",
+   "jurisdiction": "Red Bank PD",
+   "agencies": [
+    "Red Bank PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "403 RIDGEWAY DR",
+   "cross": "OLD TRL/No Cross Street",
+   "city": "RED BANK",
+   "zone": "RED BANK 1",
+   "priority": "PRI 3",
+   "lat": 35.139623,
+   "lon": -85.272128,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901130",
+   "sequence": "2026-12-44894",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-01T03:21:49Z",
+   "created": "2027-01-01T03:21:49Z",
+   "jurisdiction": "Red Bank FD",
+   "agencies": [
+    "Red Bank FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "403 RIDGEWAY DR",
+   "cross": "OLD TRL/No Cross Street",
+   "city": "RED BANK",
+   "zone": "RED BANK FD 2",
+   "priority": "PRI 2",
+   "lat": 35.139623,
+   "lon": -85.272128,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901126",
+   "sequence": "2026-12-44892",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T03:21:27Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "403 RIDGEWAY DR",
+   "cross": "OLD TRL/No Cross Street",
+   "city": "RED BANK",
+   "zone": "MEDIC 04 RB C",
+   "priority": "PRI 1",
+   "lat": 35.139623,
+   "lon": -85.272128,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9901123",
    "sequence": "2026-12-44889",
@@ -116,8 +194,8 @@
    "id": "9901110",
    "sequence": "2026-12-44877",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T03:21:08Z",
    "created": "2027-01-01T03:12:01Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -191,37 +269,11 @@
    "notable": false
   },
   {
-   "id": "9901097",
-   "sequence": "2026-12-44867",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2027-01-01T03:10:39Z",
-   "created": "2027-01-01T03:03:16Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "410 MARKET ST",
-   "cross": "W 4TH ST/W 5TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 3",
-   "lat": 35.051842,
-   "lon": -85.309135,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9901084",
    "sequence": "2026-12-44861",
    "type": "Auto Broken Down Road",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2027-01-01T03:24:30Z",
    "created": "2027-01-01T02:57:00Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -264,32 +316,6 @@
    "priority": "PRI 4",
    "lat": 35.107469,
    "lon": -85.291547,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901052",
-   "sequence": "2026-12-44832",
-   "type": "Well Being Check",
-   "status": "On Scene",
-   "status_at": "2027-01-01T02:49:11Z",
-   "created": "2027-01-01T02:39:54Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "885 DOUGLAS ST",
-   "cross": "E 8TH ST/E MARTIN LUTHER KING BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 3",
-   "lat": 35.044151,
-   "lon": -85.302809,
    "units": 1,
    "stacked": false,
    "notable": false
