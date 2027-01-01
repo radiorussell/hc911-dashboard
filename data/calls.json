@@ -1,19 +1,123 @@
 {
- "updated": "2027-01-01T06:25:50+00:00",
+ "updated": "2027-01-01T06:30:36+00:00",
  "counts": {
-  "year": 112,
-  "upstream_day": 112,
+  "year": 115,
+  "upstream_day": 115,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 37,
  "incidents": [
+  {
+   "id": "9901468",
+   "sequence": "2027-01-00143",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2027-01-01T06:30:25Z",
+   "created": "2027-01-01T06:29:26Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2500 WESTSIDE DR",
+   "cross": "ELDER ST/RINGGOLD RD",
+   "city": "CHATTANOOGA",
+   "zone": "B6A",
+   "priority": "PRI 2",
+   "lat": 35.010184,
+   "lon": -85.271137,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901467",
+   "sequence": "2027-01-00141",
+   "type": "Shots Fired",
+   "status": "Queued",
+   "status_at": "2027-01-01T06:28:58Z",
+   "created": "2027-01-01T06:28:49Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "23 TUNNEL BLVD",
+   "cross": "BRAINERD RD/MONTVIEW DR",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
+   "priority": "PRI 1",
+   "lat": 35.027154,
+   "lon": -85.248357,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9901462",
+   "sequence": "2027-01-00139",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2027-01-01T06:27:52Z",
+   "created": "2027-01-01T06:27:43Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2338 MCCALLIE AVE",
+   "cross": "S LYERLY ST/S WATKINS ST",
+   "city": "CHATTANOOGA",
+   "zone": "B5",
+   "priority": "PRI 3",
+   "lat": 35.032975,
+   "lon": -85.267588,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901464",
+   "sequence": "2027-01-00138",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2027-01-01T06:27:06Z",
+   "created": "2027-01-01T06:27:03Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "807 MARKET ST",
+   "cross": "E 8TH ST/E MARTIN LUTHER KING BLVD",
+   "city": "CHATTANOOGA",
+   "zone": "A7",
+   "priority": "PRI 3",
+   "lat": 35.046822,
+   "lon": -85.309948,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9901458",
    "sequence": "2027-01-00135",
    "type": "Smoke Investigation",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T06:27:53Z",
    "created": "2027-01-01T06:17:20Z",
    "jurisdiction": "Highway 58 VFD",
    "agencies": [
@@ -90,8 +194,8 @@
    "id": "9901453",
    "sequence": "2027-01-00129",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T06:26:18Z",
    "created": "2027-01-01T06:15:05Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -113,35 +217,9 @@
    "notable": false
   },
   {
-   "id": "9901451",
-   "sequence": "2027-01-00134",
-   "type": "Well Being Check",
-   "status": "On Scene",
-   "status_at": "2027-01-01T06:23:30Z",
-   "created": "2027-01-01T06:13:10Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3604 BRAINERD RD",
-   "cross": "S GERMANTOWN RD/ORIOLE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C2",
-   "priority": "PRI 3",
-   "lat": 35.023303,
-   "lon": -85.245707,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9901450",
    "sequence": "2027-01-00128",
-   "type": "Shots Fired",
+   "type": "Noise Complaint",
    "status": "On Scene",
    "status_at": "2027-01-01T06:20:39Z",
    "created": "2027-01-01T06:13:07Z",
@@ -157,35 +235,9 @@
    "cross": "",
    "city": "CHATTANOOGA",
    "zone": "B2",
-   "priority": "PRI 1",
+   "priority": "PRI 3",
    "lat": 35.062793,
    "lon": -85.253807,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9901439",
-   "sequence": "2027-01-00121",
-   "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-01T06:06:59Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "507 E 5TH ST",
-   "cross": "LINDSAY ST/HOUSTON ST",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 3",
-   "lat": 35.050779,
-   "lon": -85.303096,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -194,8 +246,8 @@
    "id": "9901435",
    "sequence": "2027-01-00119",
    "type": "Assault PD Only",
-   "status": "Queued",
-   "status_at": "2027-01-01T06:05:30Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T06:05:27Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -373,37 +425,11 @@
    "notable": false
   },
   {
-   "id": "9901379",
-   "sequence": "2027-01-00078",
-   "type": "Domestic Disorder",
-   "status": "Enroute",
-   "status_at": "2027-01-01T05:58:51Z",
-   "created": "2027-01-01T05:35:42Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "8648 AUTUMN OAK LN",
-   "cross": "ROLLING RIVER RD/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 5",
-   "priority": "PRI 2",
-   "lat": 35.175919,
-   "lon": -85.100196,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9901383",
    "sequence": "2027-01-00076",
    "type": "Shooting/Person Shot",
-   "status": "Transporting",
-   "status_at": "2027-01-01T06:15:48Z",
+   "status": "At Hospital",
+   "status_at": "2027-01-01T06:29:37Z",
    "created": "2027-01-01T05:35:17Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -454,8 +480,8 @@
    "id": "9901366",
    "sequence": "2027-01-00067",
    "type": "Shots Fired",
-   "status": "Queued",
-   "status_at": "2027-01-01T05:27:48Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T05:27:03Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -581,12 +607,12 @@
    "notable": true
   },
   {
-   "id": "9901326",
-   "sequence": "2027-01-00038",
+   "id": "9901315",
+   "sequence": "2027-01-00027",
    "type": "Shots Fired",
    "status": "On Scene",
-   "status_at": "2027-01-01T05:51:13Z",
-   "created": "2027-01-01T05:12:28Z",
+   "status_at": "2027-01-01T06:09:07Z",
+   "created": "2027-01-01T05:07:09Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -595,13 +621,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1763 UNION AVE",
-   "cross": "S HICKORY ST/S HAWTHORNE ST",
+   "address": "2709 CITICO AVE",
+   "cross": "DWIGHT AVE/LATIMORE ST",
    "city": "CHATTANOOGA",
-   "zone": "B5",
+   "zone": "B3",
    "priority": "PRI 1",
-   "lat": 35.033418,
-   "lon": -85.278279,
+   "lat": 35.041788,
+   "lon": -85.256397,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -662,8 +688,8 @@
    "id": "9901298",
    "sequence": "2027-01-00014",
    "type": "Shots Fired",
-   "status": "Queued",
-   "status_at": "2027-01-01T05:04:47Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T05:04:40Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -688,8 +714,8 @@
    "id": "9901302",
    "sequence": "2027-01-00013",
    "type": "Shots Fired",
-   "status": "Queued",
-   "status_at": "2027-01-01T05:04:33Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T05:03:50Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -740,8 +766,8 @@
    "id": "9901289",
    "sequence": "2027-01-00004",
    "type": "Shots Fired",
-   "status": "Queued",
-   "status_at": "2027-01-01T05:02:10Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T05:02:06Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -844,8 +870,8 @@
    "id": "9901255",
    "sequence": "2026-12-45000",
    "type": "Missing Juv Not 21",
-   "status": "Queued",
-   "status_at": "2027-01-01T04:42:46Z",
+   "status": "Enroute",
+   "status_at": "2027-01-01T04:50:11Z",
    "created": "2027-01-01T04:41:03Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
