@@ -1,19 +1,71 @@
 {
- "updated": "2027-01-01T01:30:36+00:00",
+ "updated": "2027-01-01T01:35:36+00:00",
  "counts": {
   "year": 0,
   "upstream_day": 0,
-  "day": 1228,
+  "day": 1232,
   "day_basis": "midnight"
  },
- "raw_rows": 22,
+ "raw_rows": 18,
  "incidents": [
+  {
+   "id": "9900943",
+   "sequence": "2026-12-44741",
+   "type": "Brush Fire",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T01:33:40Z",
+   "jurisdiction": "Signal Mountain PD",
+   "agencies": [
+    "Signal Mountain PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "201 - 229 TIMBERLINKS DR",
+   "cross": "PINEHURST LN/SUNNYBROOK TRL",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN 1",
+   "priority": "PRI 3",
+   "lat": 35.130499,
+   "lon": -85.346498,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9900940",
+   "sequence": "2026-12-44740",
+   "type": "Brush Fire",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T01:32:53Z",
+   "jurisdiction": "Signal Mountain FD",
+   "agencies": [
+    "Signal Mountain FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "201 - 229 TIMBERLINKS DR",
+   "cross": "PINEHURST LN/SUNNYBROOK TRL",
+   "city": "SIGNAL MOUNTAIN",
+   "zone": "SIGNAL MOUNTAIN FD 1",
+   "priority": "PRI 2",
+   "lat": 35.130499,
+   "lon": -85.346498,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9900938",
    "sequence": "2026-12-44737",
    "type": "Disorder Weapon Involve",
-   "status": "Queued",
-   "status_at": "2027-01-01T01:28:53Z",
+   "status": "On Scene",
+   "status_at": "2027-01-01T01:34:16Z",
    "created": "2027-01-01T01:28:35Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +90,8 @@
    "id": "9900931",
    "sequence": "2026-12-44730",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T01:33:38Z",
    "created": "2027-01-01T01:25:11Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -53,32 +105,6 @@
    "cross": "PORTVIEW CIR/AIRPORT RD",
    "city": "CHATTANOOGA",
    "zone": "C4",
-   "priority": "PRI 1",
-   "lat": 35.0244,
-   "lon": -85.20008,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900932",
-   "sequence": "2026-12-44731",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-01T01:25:11Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5912 PINELAWN DR",
-   "cross": "PORTVIEW CIR/AIRPORT RD",
-   "city": "CHATTANOOGA",
-   "zone": "1303",
    "priority": "PRI 1",
    "lat": 35.0244,
    "lon": -85.20008,
@@ -108,32 +134,6 @@
    "priority": "PRI 1",
    "lat": 35.0244,
    "lon": -85.20008,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900920",
-   "sequence": "2026-12-44720",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": "2027-01-01T01:19:50Z",
-   "created": "2027-01-01T01:14:37Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4340 RINGGOLD RD",
-   "cross": "S MOORE RD/CHOATE RD",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
-   "lat": 34.994144,
-   "lon": -85.236657,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -212,84 +212,6 @@
    "priority": "PRI 1",
    "lat": 35.117435,
    "lon": -85.213455,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900912",
-   "sequence": "2026-12-44711",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T01:16:36Z",
-   "created": "2027-01-01T01:07:59Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3025 SILVERDALE RD",
-   "cross": "OLD CLEVELAND PIKE/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "701 A",
-   "priority": "PRI 2",
-   "lat": 35.064937,
-   "lon": -85.136836,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900913",
-   "sequence": "2026-12-44712",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T01:07:59Z",
-   "created": "2027-01-01T01:07:59Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3025 SILVERDALE RD",
-   "cross": "OLD CLEVELAND PIKE/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.064937,
-   "lon": -85.136836,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900906",
-   "sequence": "2026-12-44709",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2027-01-01T01:09:00Z",
-   "created": "2027-01-01T01:07:34Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "10161 DAYTON PIKE",
-   "cross": "SEQUOYAH RD/WALDEN ST",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 3",
-   "lat": 35.255066,
-   "lon": -85.182332,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -428,8 +350,8 @@
    "id": "9900878",
    "sequence": "2026-12-44682",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2027-01-01T01:12:17Z",
+   "status": "At Hospital",
+   "status_at": "2027-01-01T01:34:25Z",
    "created": "2027-01-01T00:50:45Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -498,32 +420,6 @@
    "priority": "PRI 1",
    "lat": 35.026243,
    "lon": -85.371773,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9900761",
-   "sequence": "2026-12-44601",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2027-01-01T00:27:09Z",
-   "created": "2026-12-31T23:38:32Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "701 N GERMANTOWN RD",
-   "cross": "MENLO ST/TUNNEL BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.032991,
-   "lon": -85.242327,
    "units": 1,
    "stacked": false,
    "notable": false
