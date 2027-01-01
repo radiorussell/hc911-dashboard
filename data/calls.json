@@ -1,13 +1,39 @@
 {
- "updated": "2027-01-01T07:00:56+00:00",
+ "updated": "2027-01-01T07:05:37+00:00",
  "counts": {
   "year": 140,
   "upstream_day": 140,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 29,
+ "raw_rows": 26,
  "incidents": [
+  {
+   "id": "9901522",
+   "sequence": "2027-01-00185",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T07:05:02Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2700 - 2799 4TH AVE",
+   "cross": "E 27TH ST/E 28TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "B8",
+   "priority": "PRI 3",
+   "lat": 35.012114,
+   "lon": -85.282796,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9901512",
    "sequence": "2027-01-00179",
@@ -246,8 +272,8 @@
    "id": "9901492",
    "sequence": "2027-01-00167",
    "type": "Intoxicated Person",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T07:04:15Z",
    "created": "2027-01-01T06:48:37Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -290,32 +316,6 @@
    "priority": "PRI 1",
    "lat": 35.043833,
    "lon": -85.308817,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901478",
-   "sequence": "2027-01-00153",
-   "type": "Domestic Disorder",
-   "status": "On Scene",
-   "status_at": "2027-01-01T06:54:54Z",
-   "created": "2027-01-01T06:40:29Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1400 CHESTNUT ST",
-   "cross": "W 14TH ST/W MAIN ST",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 2",
-   "lat": 35.039321,
-   "lon": -85.312737,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -402,8 +402,8 @@
    "id": "9901453",
    "sequence": "2027-01-00129",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2027-01-01T06:33:41Z",
+   "status": "At Hospital",
+   "status_at": "2027-01-01T07:04:32Z",
    "created": "2027-01-01T06:15:05Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -529,32 +529,6 @@
    "notable": false
   },
   {
-   "id": "9901383",
-   "sequence": "2027-01-00076",
-   "type": "Shooting/Person Shot",
-   "status": "At Hospital",
-   "status_at": "2027-01-01T06:29:37Z",
-   "created": "2027-01-01T05:35:17Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "715 DAVIS AVE",
-   "cross": "BELLE VISTA AVE/WILSONIA AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.032637,
-   "lon": -85.233101,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9901382",
    "sequence": "2027-01-00075",
    "type": "Shooting/Person Shot",
@@ -659,32 +633,6 @@
    "notable": true
   },
   {
-   "id": "9901306",
-   "sequence": "2027-01-00015",
-   "type": "Shots Fired",
-   "status": "On Scene",
-   "status_at": "2027-01-01T06:58:04Z",
-   "created": "2027-01-01T05:04:44Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7166 HOLLAND LN",
-   "cross": "N CONCORD RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 1",
-   "lat": 35.011041,
-   "lon": -85.173475,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9901294",
    "sequence": "2027-01-00005",
    "type": "Shots Fired",
@@ -706,32 +654,6 @@
    "priority": "PRI 1",
    "lat": 35.113889,
    "lon": -85.125133,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9901287",
-   "sequence": "2027-01-00003",
-   "type": "Shots Fired",
-   "status": "On Scene",
-   "status_at": "2027-01-01T05:11:25Z",
-   "created": "2027-01-01T05:01:45Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4215 LAKE HAVEN LN",
-   "cross": "LAKE HAVEN DR/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 1",
-   "lat": 35.091702,
-   "lon": -85.202055,
    "units": 1,
    "stacked": false,
    "notable": true
