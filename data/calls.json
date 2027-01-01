@@ -1,13 +1,91 @@
 {
- "updated": "2027-01-01T15:05:38+00:00",
+ "updated": "2027-01-01T15:10:36+00:00",
  "counts": {
-  "year": 386,
-  "upstream_day": 386,
+  "year": 397,
+  "upstream_day": 397,
   "day": 0,
   "day_basis": "midnight"
  },
  "raw_rows": 31,
  "incidents": [
+  {
+   "id": "9901971",
+   "sequence": "2027-01-00509",
+   "type": "Property",
+   "status": "Queued",
+   "status_at": "2027-01-01T15:09:19Z",
+   "created": "2027-01-01T15:08:33Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1168 LINCOLN PARK LN",
+   "cross": "MAUDE ST/SCRUGGS ST",
+   "city": "CHATTANOOGA",
+   "zone": "A8",
+   "priority": "PRI 4",
+   "lat": 35.048598,
+   "lon": -85.284668,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901966",
+   "sequence": "2027-01-00503",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T15:06:18Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "8204 BLUE SPRUCE DR",
+   "cross": "No Cross Street/MOUNTAIN ASH DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 12 HC C",
+   "priority": "PRI 1",
+   "lat": 35.199874,
+   "lon": -85.194229,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901967",
+   "sequence": "2027-01-00504",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-01T15:06:18Z",
+   "created": "2027-01-01T15:06:18Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8204 BLUE SPRUCE DR",
+   "cross": "No Cross Street/MOUNTAIN ASH DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "WEST 4",
+   "priority": "PRI 3",
+   "lat": 35.199874,
+   "lon": -85.194229,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9901963",
    "sequence": "2027-01-00500",
@@ -142,8 +220,8 @@
    "id": "9901957",
    "sequence": "2027-01-00495",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T15:05:42Z",
    "created": "2027-01-01T14:58:09Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -555,37 +633,11 @@
    "notable": false
   },
   {
-   "id": "9901901",
-   "sequence": "2027-01-00451",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T14:08:57Z",
-   "created": "2027-01-01T14:08:57Z",
-   "jurisdiction": "Sale Creek VFD",
-   "agencies": [
-    "Sale Creek VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "15390 PANTHER LN",
-   "cross": "PATTERSON RD/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "SALE CREEK FD",
-   "priority": "PRI 1",
-   "lat": 35.384842,
-   "lon": -85.106159,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9901898",
    "sequence": "2027-01-00449",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T14:37:57Z",
+   "status": "Transporting",
+   "status_at": "2027-01-01T15:07:17Z",
    "created": "2027-01-01T14:08:34Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -651,32 +703,6 @@
    "cross": "E 19TH ST/E 21ST ST",
    "city": "CHATTANOOGA",
    "zone": "B6A",
-   "priority": "PRI 1",
-   "lat": 35.018884,
-   "lon": -85.277753,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9901884",
-   "sequence": "2027-01-00439",
-   "type": "Shooting/Person Shot",
-   "status": "At Hospital",
-   "status_at": "2027-01-01T14:31:18Z",
-   "created": "2027-01-01T13:59:11Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2001 S LYERLY ST",
-   "cross": "E 19TH ST/E 21ST ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
    "priority": "PRI 1",
    "lat": 35.018884,
    "lon": -85.277753,
@@ -761,32 +787,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9901708",
-   "sequence": "2027-01-00319",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2027-01-01T09:54:26Z",
-   "created": "2027-01-01T09:41:18Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3000 - 3099 SHOLAR AVE",
-   "cross": "STUART ST/WILDER ST",
-   "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 1",
-   "lat": 35.073151,
-   "lon": -85.253759,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9900310",
