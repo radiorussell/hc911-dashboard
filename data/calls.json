@@ -1,19 +1,123 @@
 {
- "updated": "2027-01-01T22:20:36+00:00",
+ "updated": "2027-01-01T22:25:50+00:00",
  "counts": {
   "year": 750,
   "upstream_day": 750,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 34,
+ "raw_rows": 35,
  "incidents": [
+  {
+   "id": "9902557",
+   "sequence": "2027-01-00957",
+   "type": "Civil Matter",
+   "status": "Queued",
+   "status_at": "2027-01-01T22:25:33Z",
+   "created": "2027-01-01T22:25:33Z",
+   "jurisdiction": "Soddy Daisy PD",
+   "agencies": [
+    "Soddy Daisy PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "11048 DAVENPORT RD",
+   "cross": "WARD RD/No Cross Street",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY 12",
+   "priority": "PRI 4",
+   "lat": 35.27798,
+   "lon": -85.172599,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902556",
+   "sequence": "2027-01-00956",
+   "type": "Well Being Check",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T22:24:39Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "18200 INTERSTATE 24 EB",
+   "cross": "EXIT 181A OFF RAMP EB/EXIT 183 OFF RAMP EB",
+   "city": "CHATTANOOGA",
+   "zone": "B6A",
+   "priority": "PRI 3",
+   "lat": 35.019156,
+   "lon": -85.266874,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902555",
+   "sequence": "2027-01-00955",
+   "type": "MVC Delayed",
+   "status": "Queued",
+   "status_at": "2027-01-01T22:24:11Z",
+   "created": "2027-01-01T22:23:26Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "345 BROAD ST",
+   "cross": "W 3RD ST/W 4TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A7",
+   "priority": "PRI 4",
+   "lat": 35.05286,
+   "lon": -85.311039,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902551",
+   "sequence": "2027-01-00953",
+   "type": "MVC Unknown Injuries",
+   "status": "Queued",
+   "status_at": "2027-01-01T22:22:50Z",
+   "created": "2027-01-01T22:22:36Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "S TERRACE / MCBRIEN RD",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "C3 B",
+   "priority": "PRI 1",
+   "lat": 35.00457,
+   "lon": -85.227469,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9902550",
    "sequence": "2027-01-00952",
    "type": "Backup EMS Unit",
-   "status": "Queued",
-   "status_at": "2027-01-01T22:20:33Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T22:20:33Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +194,8 @@
    "id": "9902547",
    "sequence": "2027-01-00949",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T22:20:09Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T22:20:01Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -108,32 +212,6 @@
    "priority": "PRI 1",
    "lat": 35.237273,
    "lon": -85.199801,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902546",
-   "sequence": "2027-01-00948",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T22:19:34Z",
-   "created": "2027-01-01T22:19:34Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1700 OLIVE ST",
-   "cross": "N HICKORY ST/N HAWTHORNE ST",
-   "city": "CHATTANOOGA",
-   "zone": "403",
-   "priority": "PRI 1",
-   "lat": 35.058804,
-   "lon": -85.265342,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -158,6 +236,32 @@
    "city": "CHATTANOOGA",
    "zone": "B2",
    "priority": "PRI 3",
+   "lat": 35.058804,
+   "lon": -85.265342,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902546",
+   "sequence": "2027-01-00948",
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2027-01-01T22:25:37Z",
+   "created": "2027-01-01T22:19:34Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1700 OLIVE ST",
+   "cross": "N HICKORY ST/N HAWTHORNE ST",
+   "city": "CHATTANOOGA",
+   "zone": "403",
+   "priority": "PRI 1",
    "lat": 35.058804,
    "lon": -85.265342,
    "units": 1,
@@ -264,32 +368,6 @@
    "priority": "PRI 1",
    "lat": 35.122477,
    "lon": -85.197744,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902534",
-   "sequence": "2027-01-00940",
-   "type": "Domestic Disorder",
-   "status": "On Scene",
-   "status_at": "2027-01-01T22:16:16Z",
-   "created": "2027-01-01T22:07:40Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4786 HIGHWAY 58",
-   "cross": "HAL DR/OAKWOOD DR",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 2",
-   "lat": 35.089151,
-   "lon": -85.186532,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -454,8 +532,8 @@
    "id": "9902515",
    "sequence": "2027-01-00923",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2027-01-01T22:10:14Z",
+   "status": "At Hospital",
+   "status_at": "2027-01-01T22:21:10Z",
    "created": "2027-01-01T21:48:47Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -472,32 +550,6 @@
    "priority": "PRI 1",
    "lat": 35.01649,
    "lon": -85.29334,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902508",
-   "sequence": "2027-01-00919",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T21:51:26Z",
-   "created": "2027-01-01T21:41:40Z",
-   "jurisdiction": "Mowbray VFD",
-   "agencies": [
-    "Mowbray VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "SLUDER LN / HOTWATER RD",
-   "cross": "",
-   "city": "HAMILTON COUNTY",
-   "zone": "MOWBRAY MOUNTAIN FD",
-   "priority": "PRI 3",
-   "lat": 35.281566,
-   "lon": -85.193965,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -786,32 +838,6 @@
    "lon": -85.178994,
    "units": 1,
    "stacked": true,
-   "notable": false
-  },
-  {
-   "id": "9902352",
-   "sequence": "2027-01-00796",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2027-01-01T20:38:14Z",
-   "created": "2027-01-01T20:03:45Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2613 N ORCHARD KNOB AVE",
-   "cross": "APPLING ST/FAIRLEIGH ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 14 CH",
-   "priority": "PRI 1",
-   "lat": 35.069715,
-   "lon": -85.256691,
-   "units": 1,
-   "stacked": false,
    "notable": false
   },
   {
