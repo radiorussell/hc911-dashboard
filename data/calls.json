@@ -1,20 +1,98 @@
 {
- "updated": "2027-01-01T05:15:39+00:00",
+ "updated": "2027-01-01T05:20:37+00:00",
  "counts": {
-  "year": 17,
-  "upstream_day": 17,
+  "year": 43,
+  "upstream_day": 43,
   "day": 0,
   "day_basis": "midnight"
  },
  "raw_rows": 50,
  "incidents": [
   {
-   "id": "9901331",
-   "sequence": "2027-01-00042",
+   "id": "9901346",
+   "sequence": "2027-01-00054",
+   "type": "Noise Complaint",
+   "status": "Queued",
+   "status_at": "2027-01-01T05:20:03Z",
+   "created": "2027-01-01T05:19:31Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "DONALDSON RD / CLAREMONT AVE",
+   "cross": "",
+   "city": "EAST RIDGE",
+   "zone": "ERPD WEST",
+   "priority": "PRI 3",
+   "lat": 35.009671,
+   "lon": -85.259857,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901344",
+   "sequence": "2027-01-00051",
+   "type": "Backup Other Agency",
+   "status": "Enroute",
+   "status_at": "2027-01-01T05:18:41Z",
+   "created": "2027-01-01T05:18:41Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6650 RINGGOLD RD",
+   "cross": "I-75 NB @ EXIT 1A RAMP/CAMP JORDAN PKWY",
+   "city": "EAST RIDGE",
+   "zone": "ERPD EAST",
+   "priority": "PRI 2",
+   "lat": 34.989351,
+   "lon": -85.200738,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901342",
+   "sequence": "2027-01-00048",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-01T05:17:52Z",
+   "created": "2027-01-01T05:17:52Z",
+   "jurisdiction": "Highway 58 VFD",
+   "agencies": [
+    "Highway 58 VFD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "6825 DEERWOOD DR",
+   "cross": "BUCK TRAIL DR/ANTLER LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "HIGHWAY 58 FD 1",
+   "priority": "PRI 1",
+   "lat": 35.113889,
+   "lon": -85.125133,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901340",
+   "sequence": "2027-01-00050",
    "type": "Shots Fired",
    "status": "Queued",
-   "status_at": "2027-01-01T05:14:32Z",
-   "created": "2027-01-01T05:14:18Z",
+   "status_at": "2027-01-01T05:18:02Z",
+   "created": "2027-01-01T05:17:52Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,24 +101,50 @@
    "agency_types": [
     "Law"
    ],
-   "address": "7715 ASPEN LODGE WAY",
-   "cross": "TIMBER LN/No Cross Street",
+   "address": "523 WOODCROFT DR",
+   "cross": "HIGHBURY LN/BRAMBLEWOOD DR",
    "city": "CHATTANOOGA",
-   "zone": "C8",
+   "zone": "A1",
    "priority": "PRI 1",
-   "lat": 35.008868,
-   "lon": -85.157536,
+   "lat": 35.159135,
+   "lon": -85.240992,
    "units": 1,
    "stacked": false,
    "notable": true
   },
   {
-   "id": "9901330",
-   "sequence": "2027-01-00041",
-   "type": "Shots Fired",
+   "id": "9901341",
+   "sequence": "2027-01-00047",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T05:17:51Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "6825 DEERWOOD DR",
+   "cross": "BUCK TRAIL DR/ANTLER LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "MEDIC 03 HC B",
+   "priority": "PRI 1",
+   "lat": 35.113889,
+   "lon": -85.125133,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901338",
+   "sequence": "2027-01-00046",
+   "type": "Noise Complaint",
    "status": "Queued",
-   "status_at": "2027-01-01T05:14:13Z",
-   "created": "2027-01-01T05:14:02Z",
+   "status_at": "2027-01-01T05:17:08Z",
+   "created": "2027-01-01T05:17:08Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -49,13 +153,65 @@
    "agency_types": [
     "Law"
    ],
-   "address": "7710 ASPEN LODGE WAY",
-   "cross": "TIMBER LN/No Cross Street",
+   "address": "1328 STRATTON PLACE DR",
+   "cross": "No Cross Street/STRATMAN CIR",
    "city": "CHATTANOOGA",
    "zone": "C8",
+   "priority": "PRI 3",
+   "lat": 35.008923,
+   "lon": -85.161573,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901337",
+   "sequence": "2027-01-00045",
+   "type": "Noise Complaint",
+   "status": "Queued",
+   "status_at": "2027-01-01T05:16:54Z",
+   "created": "2027-01-01T05:16:54Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "E 31ST ST / CRESCENT CIR",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "B7A",
+   "priority": "PRI 3",
+   "lat": 35.008209,
+   "lon": -85.296018,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901334",
+   "sequence": "2027-01-00043",
+   "type": "Shots Fired",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T05:15:16Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4715 BONNY OAKS DR",
+   "cross": "REDLANDS DR/POWERS CT",
+   "city": "CHATTANOOGA",
+   "zone": "C5",
    "priority": "PRI 1",
-   "lat": 35.009006,
-   "lon": -85.158147,
+   "lat": 35.078345,
+   "lon": -85.195522,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -283,42 +439,16 @@
    "agency_types": [
     "Fire"
    ],
-   "address": "2800 - 2899 4TH AVE",
-   "cross": "E 28TH ST/E 29TH ST",
+   "address": "2900 3RD AVE",
+   "cross": "E 29TH ST/E 30TH ST",
    "city": "CHATTANOOGA",
    "zone": "902",
    "priority": "PRI 1",
-   "lat": 35.011356,
-   "lon": -85.283202,
+   "lat": 35.009884,
+   "lon": -85.284967,
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9901318",
-   "sequence": "2027-01-00031",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-01T05:07:43Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2412 IVY ST",
-   "cross": "DERBY ST/KILMER ST",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 3",
-   "lat": 35.034792,
-   "lon": -85.264383,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9901317",
@@ -373,37 +503,11 @@
    "notable": true
   },
   {
-   "id": "9901316",
-   "sequence": "2027-01-00026",
-   "type": "Shots Fired",
-   "status": "Queued",
-   "status_at": "2027-01-01T05:07:28Z",
-   "created": "2027-01-01T05:07:05Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4827 JERSEY PIKE",
-   "cross": "OAKWOOD DR/HIGHWAY 58",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 1",
-   "lat": 35.0904,
-   "lon": -85.18158,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9901308",
    "sequence": "2027-01-00025",
    "type": "Shots Fired",
-   "status": "Queued",
-   "status_at": "2027-01-01T05:07:03Z",
+   "status": "On Scene",
+   "status_at": "2027-01-01T05:20:15Z",
    "created": "2027-01-01T05:06:37Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -420,58 +524,6 @@
    "priority": "PRI 1",
    "lat": 35.008699,
    "lon": -85.158303,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9901310",
-   "sequence": "2027-01-00023",
-   "type": "Shots Fired",
-   "status": "Queued",
-   "status_at": "2027-01-01T05:06:47Z",
-   "created": "2027-01-01T05:06:36Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7710 ASPEN LODGE WAY",
-   "cross": "TIMBER LN/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 1",
-   "lat": 35.008956,
-   "lon": -85.158026,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9901312",
-   "sequence": "2027-01-00024",
-   "type": "Shots Fired",
-   "status": "Queued",
-   "status_at": "2027-01-01T05:06:59Z",
-   "created": "2027-01-01T05:06:33Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7715 ASPEN LODGE WAY",
-   "cross": "TIMBER LN/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 1",
-   "lat": 35.008947,
-   "lon": -85.157552,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -633,32 +685,6 @@
    "notable": true
   },
   {
-   "id": "9901301",
-   "sequence": "2027-01-00017",
-   "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": "2027-01-01T05:14:43Z",
-   "created": "2027-01-01T05:04:15Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1408 MARLBORO AVE",
-   "cross": "COVINGTON DR/RINGGOLD RD",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 3",
-   "lat": 34.998098,
-   "lon": -85.24076,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9901303",
    "sequence": "2027-01-00012",
    "type": "Residential Fire",
@@ -673,13 +699,13 @@
    "agency_types": [
     "Fire"
    ],
-   "address": "1719 JACKSON SQUARE DR",
-   "cross": "POLLYANA LN/CATHEDRAL CT",
+   "address": "6708 POLLYANA LN",
+   "cross": "No Cross Street/JACKSON SQUARE DR",
    "city": "CHATTANOOGA",
    "zone": "1102",
    "priority": "PRI 1",
-   "lat": 35.167511,
-   "lon": -85.193941,
+   "lat": 35.167327,
+   "lon": -85.194311,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -1153,37 +1179,11 @@
    "notable": false
   },
   {
-   "id": "9901249",
-   "sequence": "2026-12-44991",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2027-01-01T05:02:19Z",
-   "created": "2027-01-01T04:36:07Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3435 AMNICOLA HWY",
-   "cross": "RIVERPORT RD/JUDD RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 14 CH",
-   "priority": "PRI 1",
-   "lat": 35.083124,
-   "lon": -85.263911,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9901246",
    "sequence": "2026-12-44988",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2027-01-01T04:59:55Z",
+   "status": "At Hospital",
+   "status_at": "2027-01-01T05:16:10Z",
    "created": "2027-01-01T04:35:05Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
