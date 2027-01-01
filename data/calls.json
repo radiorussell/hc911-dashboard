@@ -1,35 +1,61 @@
 {
- "updated": "2027-01-01T18:10:38+00:00",
+ "updated": "2027-01-01T18:15:58+00:00",
  "counts": {
   "year": 541,
   "upstream_day": 541,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 24,
  "incidents": [
   {
-   "id": "9902200",
-   "sequence": "2027-01-00683",
-   "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-01T18:08:14Z",
-   "jurisdiction": "Hamilton Co SO",
+   "id": "9902209",
+   "sequence": "2027-01-00689",
+   "type": "Property",
+   "status": "Queued",
+   "status_at": "2027-01-01T18:14:52Z",
+   "created": "2027-01-01T18:14:46Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Hamilton Co SO"
+    "Chattanooga PD"
    ],
    "agency_type": "Law",
    "agency_types": [
     "Law"
    ],
-   "address": "6293 MICASA LN",
-   "cross": "FRANKFURT RD/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 8 A",
-   "priority": "PRI 3",
-   "lat": 35.126923,
-   "lon": -85.104834,
+   "address": "3003 FOX DR",
+   "cross": "ST PAUL ST/MCCORD AVE",
+   "city": "CHATTANOOGA",
+   "zone": "C1",
+   "priority": "PRI 4",
+   "lat": 35.04756,
+   "lon": -85.247909,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902207",
+   "sequence": "2027-01-00690",
+   "type": "Property",
+   "status": "Queued",
+   "status_at": "2027-01-01T18:15:08Z",
+   "created": "2027-01-01T18:14:30Z",
+   "jurisdiction": "Red Bank PD",
+   "agencies": [
+    "Red Bank PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "120 WOLFE ST",
+   "cross": "CALIFORNIA AVE/No Cross Street",
+   "city": "RED BANK",
+   "zone": "RED BANK 2",
+   "priority": "PRI 4",
+   "lat": 35.096024,
+   "lon": -85.30915,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -142,8 +168,8 @@
    "id": "9902180",
    "sequence": "2027-01-00669",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T18:12:19Z",
    "created": "2027-01-01T17:51:49Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -246,8 +272,8 @@
    "id": "9902173",
    "sequence": "2027-01-00662",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T17:54:52Z",
+   "status": "Transporting",
+   "status_at": "2027-01-01T18:13:57Z",
    "created": "2027-01-01T17:47:31Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -264,32 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.043995,
    "lon": -85.224204,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902170",
-   "sequence": "2027-01-00661",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-01T17:44:47Z",
-   "jurisdiction": "Red Bank PD",
-   "agencies": [
-    "Red Bank PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "86 SANTEELAH ST",
-   "cross": "DAYTON BLVD/No Cross Street",
-   "city": "RED BANK",
-   "zone": "RED BANK 1",
-   "priority": "PRI 4",
-   "lat": 35.127542,
-   "lon": -85.283484,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -368,32 +368,6 @@
    "priority": "PRI 4",
    "lat": 35.065005,
    "lon": -85.312207,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902158",
-   "sequence": "2027-01-00651",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T17:33:32Z",
-   "created": "2027-01-01T17:33:32Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1815 JENKINS RD",
-   "cross": "ROSTIS LN/KRIJEN CT",
-   "city": "CHATTANOOGA",
-   "zone": "2101",
-   "priority": "PRI 1",
-   "lat": 35.019374,
-   "lon": -85.143066,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -501,32 +475,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9902103",
-   "sequence": "2027-01-00607",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2027-01-01T17:25:45Z",
-   "created": "2027-01-01T16:48:49Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "821 BROAD ST",
-   "cross": "W 8TH ST/W MARTIN LUTHER KING BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.046416,
-   "lon": -85.310741,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9902100",
