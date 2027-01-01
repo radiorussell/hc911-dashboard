@@ -1,20 +1,20 @@
 {
- "updated": "2027-01-01T20:50:37+00:00",
+ "updated": "2027-01-01T20:55:38+00:00",
  "counts": {
   "year": 676,
   "upstream_day": 676,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 32,
+ "raw_rows": 29,
  "incidents": [
   {
-   "id": "9902416",
-   "sequence": "2027-01-00849",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-01T20:49:02Z",
+   "id": "9902425",
+   "sequence": "2027-01-00855",
+   "type": "Apartment Fire",
+   "status": "Queued",
+   "status_at": "2027-01-01T20:55:35Z",
+   "created": "2027-01-01T20:55:35Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,16 +23,42 @@
    "agency_types": [
     "Law"
    ],
-   "address": "3937 JASMINE ST",
-   "cross": "CAMELLIA DR/No Cross Street",
+   "address": "953 BOYNTON DR",
+   "cross": "W MARTIN LUTHER KING BLVD/GATEWAY AVE",
    "city": "CHATTANOOGA",
-   "zone": "C1",
-   "priority": "PRI 3",
-   "lat": 35.060466,
-   "lon": -85.212257,
+   "zone": "A6",
+   "priority": "PRI 1",
+   "lat": 35.047388,
+   "lon": -85.320715,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
+  },
+  {
+   "id": "9902423",
+   "sequence": "2027-01-00854",
+   "type": "Apartment Fire",
+   "status": "Queued",
+   "status_at": "2027-01-01T20:55:35Z",
+   "created": "2027-01-01T20:55:14Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "953 BOYNTON DR",
+   "cross": "W MARTIN LUTHER KING BLVD/GATEWAY AVE",
+   "city": "CHATTANOOGA",
+   "zone": "101 A",
+   "priority": "PRI 1",
+   "lat": 35.047388,
+   "lon": -85.320715,
+   "units": 1,
+   "stacked": false,
+   "notable": true
   },
   {
    "id": "9902409",
@@ -90,8 +116,8 @@
    "id": "9902406",
    "sequence": "2027-01-00842",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T20:52:22Z",
    "created": "2027-01-01T20:45:01Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -108,32 +134,6 @@
    "priority": "PRI 1",
    "lat": 35.125708,
    "lon": -85.240251,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902408",
-   "sequence": "2027-01-00841",
-   "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": "2027-01-01T20:49:17Z",
-   "created": "2027-01-01T20:44:48Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7855 HUNTINGTON FOREST DR",
-   "cross": "HUNTINGTON CIR/HUNTINGTON CIR",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 3 B",
-   "priority": "PRI 3",
-   "lat": 35.187755,
-   "lon": -85.198861,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -194,8 +194,8 @@
    "id": "9902400",
    "sequence": "2027-01-00835",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T20:51:13Z",
    "created": "2027-01-01T20:41:50Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -272,8 +272,8 @@
    "id": "9902393",
    "sequence": "2027-01-00829",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T20:55:10Z",
    "created": "2027-01-01T20:38:01Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -298,8 +298,8 @@
    "id": "9902387",
    "sequence": "2027-01-00826",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T20:55:30Z",
    "created": "2027-01-01T20:34:46Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -373,27 +373,27 @@
    "notable": true
   },
   {
-   "id": "9902379",
-   "sequence": "2027-01-00820",
+   "id": "9902376",
+   "sequence": "2027-01-00817",
    "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2027-01-01T20:27:18Z",
-   "created": "2027-01-01T20:27:18Z",
-   "jurisdiction": "Chattanooga FD",
+   "status_at": "2027-01-01T20:26:43Z",
+   "created": "2027-01-01T20:26:43Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Chattanooga FD"
+    "Chattanooga PD"
    ],
-   "agency_type": "Fire",
+   "agency_type": "Law",
    "agency_types": [
-    "Fire"
+    "Law"
    ],
-   "address": "1 E 11TH ST",
-   "cross": "GEORGIA AVE/COLUMBIA ST",
+   "address": "4616 SUNFLOWER LN",
+   "cross": "OAKHILL RD/No Cross Street",
    "city": "CHATTANOOGA",
-   "zone": "101 B",
-   "priority": "PRI 2",
-   "lat": 35.044087,
-   "lon": -85.308884,
+   "zone": "C5",
+   "priority": "PRI 3",
+   "lat": 35.087867,
+   "lon": -85.198345,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -425,37 +425,11 @@
    "notable": false
   },
   {
-   "id": "9902376",
-   "sequence": "2027-01-00817",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T20:26:43Z",
-   "created": "2027-01-01T20:26:43Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4616 SUNFLOWER LN",
-   "cross": "OAKHILL RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 3",
-   "lat": 35.087867,
-   "lon": -85.198345,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902373",
    "sequence": "2027-01-00816",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T20:41:16Z",
+   "status": "Transporting",
+   "status_at": "2027-01-01T20:55:26Z",
    "created": "2027-01-01T20:26:15Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -503,32 +477,6 @@
    "notable": false
   },
   {
-   "id": "9902360",
-   "sequence": "2027-01-00804",
-   "type": "Property",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-01T20:08:39Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "55 STATION ST",
-   "cross": "MARKET ST/ROSSVILLE AVE",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 4",
-   "lat": 35.036891,
-   "lon": -85.305642,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902352",
    "sequence": "2027-01-00796",
    "type": "EMS CALL",
@@ -550,32 +498,6 @@
    "priority": "PRI 1",
    "lat": 35.069715,
    "lon": -85.256691,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902342",
-   "sequence": "2027-01-00791",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2027-01-01T20:00:38Z",
-   "created": "2027-01-01T20:00:38Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "HICKORY VALLEY RD / LEE HWY",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 3",
-   "lat": 35.040589,
-   "lon": -85.169316,
    "units": 1,
    "stacked": false,
    "notable": false
