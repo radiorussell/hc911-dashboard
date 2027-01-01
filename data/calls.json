@@ -1,19 +1,97 @@
 {
- "updated": "2027-01-01T20:55:38+00:00",
+ "updated": "2027-01-01T21:00:37+00:00",
  "counts": {
-  "year": 676,
-  "upstream_day": 676,
+  "year": 681,
+  "upstream_day": 681,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 29,
+ "raw_rows": 27,
  "incidents": [
+  {
+   "id": "9902428",
+   "sequence": "2027-01-00858",
+   "type": "NCIC Entry",
+   "status": "Queued",
+   "status_at": "2027-01-01T20:58:54Z",
+   "created": "2027-01-01T20:58:33Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3410 AMNICOLA HWY",
+   "cross": "RIVERPORT RD/JUDD RD",
+   "city": "CHATTANOOGA",
+   "zone": "B1 A",
+   "priority": "PRI 9",
+   "lat": 35.081783,
+   "lon": -85.26321,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902427",
+   "sequence": "2027-01-00857",
+   "type": "Alarm Distress",
+   "status": "Enroute",
+   "status_at": "2027-01-01T21:00:25Z",
+   "created": "2027-01-01T20:57:50Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4150 RINGGOLD RD",
+   "cross": "CEMETERY RD/E RIDGE AVE",
+   "city": "EAST RIDGE",
+   "zone": "ERPD CENTRAL",
+   "priority": "PRI 2",
+   "lat": 34.996398,
+   "lon": -85.245409,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902426",
+   "sequence": "2027-01-00856",
+   "type": "Harrassing Threats",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T20:57:20Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "6220 SHALLOWFORD RD",
+   "cross": "STANDIFER GAP RD/EDGMON FOREST LN",
+   "city": "CHATTANOOGA",
+   "zone": "C6",
+   "priority": "PRI 3",
+   "lat": 35.048861,
+   "lon": -85.178994,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9902425",
    "sequence": "2027-01-00855",
    "type": "Apartment Fire",
-   "status": "Queued",
-   "status_at": "2027-01-01T20:55:35Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T20:55:35Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +116,8 @@
    "id": "9902423",
    "sequence": "2027-01-00854",
    "type": "Apartment Fire",
-   "status": "Queued",
-   "status_at": "2027-01-01T20:55:35Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T20:55:14Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -64,8 +142,8 @@
    "id": "9902409",
    "sequence": "2027-01-00843",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T20:57:04Z",
    "created": "2027-01-01T20:45:50Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -217,32 +295,6 @@
    "notable": false
   },
   {
-   "id": "9902394",
-   "sequence": "2027-01-00830",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T20:39:04Z",
-   "created": "2027-01-01T20:39:04Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7730 NAUTICAL WAY",
-   "cross": "HOLIDAY HILLS CIR/BASSWOOD DR",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 3",
-   "lat": 35.08083,
-   "lon": -85.16954,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902395",
    "sequence": "2027-01-00831",
    "type": "EMS CALL",
@@ -321,32 +373,6 @@
    "notable": false
   },
   {
-   "id": "9902385",
-   "sequence": "2027-01-00825",
-   "type": "Property",
-   "status": "Enroute",
-   "status_at": "2027-01-01T20:44:50Z",
-   "created": "2027-01-01T20:33:22Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1812 E 3RD ST",
-   "cross": "N HAWTHORNE ST/N ORCHARD KNOB AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 4",
-   "lat": 35.040983,
-   "lon": -85.272837,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902384",
    "sequence": "2027-01-00823",
    "type": "Backup Fire Unit",
@@ -371,58 +397,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9902376",
-   "sequence": "2027-01-00817",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T20:26:43Z",
-   "created": "2027-01-01T20:26:43Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4616 SUNFLOWER LN",
-   "cross": "OAKHILL RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 3",
-   "lat": 35.087867,
-   "lon": -85.198345,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902377",
-   "sequence": "2027-01-00818",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T20:26:43Z",
-   "created": "2027-01-01T20:26:43Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4616 SUNFLOWER LN",
-   "cross": "OAKHILL RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "603 A",
-   "priority": "PRI 1",
-   "lat": 35.087867,
-   "lon": -85.198345,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9902373",
@@ -654,32 +628,6 @@
    "priority": "PRI 3",
    "lat": 35.017194,
    "lon": -85.231195,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902274",
-   "sequence": "2027-01-00746",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2027-01-01T19:58:11Z",
-   "created": "2027-01-01T19:11:07Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7430 SHALLOWFORD RD",
-   "cross": "GUNBARREL RD/OGLETREE AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 1",
-   "lat": 35.038,
-   "lon": -85.147349,
    "units": 1,
    "stacked": false,
    "notable": false
