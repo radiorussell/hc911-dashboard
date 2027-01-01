@@ -1,19 +1,149 @@
 {
- "updated": "2027-01-01T06:35:36+00:00",
+ "updated": "2027-01-01T06:40:38+00:00",
  "counts": {
-  "year": 115,
-  "upstream_day": 115,
+  "year": 123,
+  "upstream_day": 123,
   "day": 0,
   "day_basis": "midnight"
  },
  "raw_rows": 31,
  "incidents": [
   {
+   "id": "9901480",
+   "sequence": "2027-01-00151",
+   "type": "Noise Complaint",
+   "status": "Queued",
+   "status_at": "2027-01-01T06:40:30Z",
+   "created": "2027-01-01T06:40:30Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "MAPLE LN / S GERMANTOWN RD",
+   "cross": "",
+   "city": "EAST RIDGE",
+   "zone": "ERPD WEST",
+   "priority": "PRI 3",
+   "lat": 35.012207,
+   "lon": -85.252956,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901477",
+   "sequence": "2027-01-00150",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T06:38:56Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "7707 LEE HWY",
+   "cross": "BONNY OAKS DR/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "701 A",
+   "priority": "PRI 1",
+   "lat": 35.061835,
+   "lon": -85.133853,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901476",
+   "sequence": "2027-01-00149",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T06:38:56Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7707 LEE HWY",
+   "cross": "BONNY OAKS DR/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 1",
+   "lat": 35.061835,
+   "lon": -85.133853,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901475",
+   "sequence": "2027-01-00148",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T06:38:48Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "7707 LEE HWY",
+   "cross": "BONNY OAKS DR/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 03 CH A",
+   "priority": "PRI 1",
+   "lat": 35.061835,
+   "lon": -85.133853,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9901474",
+   "sequence": "2027-01-00147",
+   "type": "Shots Fired",
+   "status": "Stacked",
+   "status_at": "2027-01-01T06:35:50Z",
+   "created": "2027-01-01T06:35:35Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7145 TYNER RD",
+   "cross": "SHEPHERD VIEW DR/KIRKMAN RD",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 1",
+   "lat": 35.059307,
+   "lon": -85.14676,
+   "units": 1,
+   "stacked": true,
+   "notable": true
+  },
+  {
    "id": "9901473",
    "sequence": "2027-01-00146",
    "type": "Shots Fired",
-   "status": "Queued",
-   "status_at": "2027-01-01T06:34:26Z",
+   "status": "On Scene",
+   "status_at": "2027-01-01T06:39:23Z",
    "created": "2027-01-01T06:34:17Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -33,32 +163,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9901468",
-   "sequence": "2027-01-00143",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2027-01-01T06:30:25Z",
-   "created": "2027-01-01T06:29:26Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2500 WESTSIDE DR",
-   "cross": "ELDER ST/RINGGOLD RD",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 2",
-   "lat": 35.010184,
-   "lon": -85.271137,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9901467",
@@ -168,8 +272,8 @@
    "id": "9901435",
    "sequence": "2027-01-00119",
    "type": "Assault PD Only",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T06:40:20Z",
    "created": "2027-01-01T06:05:27Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -186,32 +290,6 @@
    "priority": "PRI 3",
    "lat": 35.005064,
    "lon": -85.297339,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9901436",
-   "sequence": "2027-01-00118",
-   "type": "Backup Fire Unit",
-   "status": "Queued",
-   "status_at": "2027-01-01T06:05:18Z",
-   "created": "2027-01-01T06:05:18Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "MOUNT VERNON AVE / CLARENDON ST",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A4 A",
-   "priority": "PRI 2",
-   "lat": 35.074735,
-   "lon": -85.29537,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -399,32 +477,6 @@
    "notable": true
   },
   {
-   "id": "9901366",
-   "sequence": "2027-01-00067",
-   "type": "Shots Fired",
-   "status": "On Scene",
-   "status_at": "2027-01-01T06:34:49Z",
-   "created": "2027-01-01T05:27:03Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7627 AUSTIN DR",
-   "cross": "MIDDLE DR/BONNIE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 1",
-   "lat": 35.071401,
-   "lon": -85.170794,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9901367",
    "sequence": "2027-01-00066",
    "type": "MVC No Injuries",
@@ -584,8 +636,8 @@
    "id": "9901302",
    "sequence": "2027-01-00013",
    "type": "Shots Fired",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T06:38:32Z",
    "created": "2027-01-01T05:03:50Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -605,32 +657,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9901300",
-   "sequence": "2027-01-00011",
-   "type": "Animal Call",
-   "status": "Enroute",
-   "status_at": "2027-01-01T06:18:53Z",
-   "created": "2027-01-01T05:03:47Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1312 SEWANEE DR",
-   "cross": "WELWORTH AVE/OAKDALE AVE",
-   "city": "EAST RIDGE",
-   "zone": "ERPD CENTRAL",
-   "priority": "PRI 4",
-   "lat": 34.992491,
-   "lon": -85.220855,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9901294",
@@ -680,32 +706,6 @@
    "priority": "PRI 1",
    "lat": 35.091702,
    "lon": -85.202055,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9901290",
-   "sequence": "2027-01-00006",
-   "type": "Shots Fired",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-01T05:01:37Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "6309 POTTS RD",
-   "cross": "No Cross Street/DEWAYNE RD",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 1",
-   "lat": 35.072864,
-   "lon": -85.175386,
    "units": 1,
    "stacked": false,
    "notable": true
