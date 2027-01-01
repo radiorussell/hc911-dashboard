@@ -1,38 +1,38 @@
 {
- "updated": "2027-01-01T08:30:37+00:00",
+ "updated": "2027-01-01T08:35:36+00:00",
  "counts": {
   "year": 209,
   "upstream_day": 209,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 29,
+ "raw_rows": 30,
  "incidents": [
   {
-   "id": "9901648",
-   "sequence": "2027-01-00270",
-   "type": "Assault EMS Needed",
+   "id": "9901651",
+   "sequence": "2027-01-00274",
+   "type": "Disorder",
    "status": "Queued",
-   "status_at": "2027-01-01T08:30:12Z",
-   "created": "2027-01-01T08:30:12Z",
-   "jurisdiction": "Hamilton Co EMS",
+   "status_at": "2027-01-01T08:33:03Z",
+   "created": "2027-01-01T08:31:44Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Hamilton Co EMS"
+    "Chattanooga PD"
    ],
-   "agency_type": "EMS",
+   "agency_type": "Law",
    "agency_types": [
-    "EMS"
+    "Law"
    ],
-   "address": "404 TUNNEL BLVD",
-   "cross": "RIDGESIDE RD/WINDMERE DR",
+   "address": "2282 ENCOMPASS DR",
+   "cross": "No Cross Street/SHALLOWFORD RD",
    "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.033154,
-   "lon": -85.24298,
+   "zone": "C6",
+   "priority": "PRI 3",
+   "lat": 35.053209,
+   "lon": -85.187471,
    "units": 1,
    "stacked": false,
-   "notable": true
+   "notable": false
   },
   {
    "id": "9901649",
@@ -64,7 +64,7 @@
    "id": "9901650",
    "sequence": "2027-01-00272",
    "type": "Assault EMS Needed",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2027-01-01T08:30:12Z",
    "created": "2027-01-01T08:30:12Z",
    "jurisdiction": "Chattanooga PD",
@@ -83,6 +83,32 @@
    "lat": 35.033154,
    "lon": -85.24298,
    "units": 1,
+   "stacked": true,
+   "notable": true
+  },
+  {
+   "id": "9901648",
+   "sequence": "2027-01-00270",
+   "type": "Assault EMS Needed",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T08:30:12Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "404 TUNNEL BLVD",
+   "cross": "RIDGESIDE RD/WINDMERE DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 11 CH",
+   "priority": "PRI 1",
+   "lat": 35.033154,
+   "lon": -85.24298,
+   "units": 1,
    "stacked": false,
    "notable": true
   },
@@ -90,7 +116,7 @@
    "id": "9901646",
    "sequence": "2027-01-00269",
    "type": "Assault Delayed",
-   "status": "Queued",
+   "status": "Stacked",
    "status_at": "2027-01-01T08:29:47Z",
    "created": "2027-01-01T08:28:54Z",
    "jurisdiction": "Chattanooga PD",
@@ -109,8 +135,34 @@
    "lat": 35.046819,
    "lon": -85.310239,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": true
+  },
+  {
+   "id": "9901647",
+   "sequence": "2027-01-00273",
+   "type": "Backup Other Agency",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T08:28:52Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "E MAIN ST / WASHINGTON ST",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "A10",
+   "priority": "PRI 2",
+   "lat": 35.034316,
+   "lon": -85.302555,
+   "units": 1,
+   "stacked": false,
+   "notable": false
   },
   {
    "id": "9901643",
@@ -194,8 +246,8 @@
    "id": "9901638",
    "sequence": "2027-01-00261",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2027-01-01T08:23:24Z",
    "created": "2027-01-01T08:23:24Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -213,15 +265,15 @@
    "lat": 35.045666,
    "lon": -85.14764,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
    "id": "9901632",
    "sequence": "2027-01-00258",
    "type": "Disorder",
-   "status": "Queued",
-   "status_at": "2027-01-01T08:21:02Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T08:20:56Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -272,8 +324,8 @@
    "id": "9901626",
    "sequence": "2027-01-00256",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T08:31:49Z",
    "created": "2027-01-01T08:18:00Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -394,32 +446,6 @@
    "priority": "PRI 1",
    "lat": 35.008386,
    "lon": -85.328651,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901609",
-   "sequence": "2027-01-00244",
-   "type": "Domestic Disorder",
-   "status": "On Scene",
-   "status_at": "2027-01-01T08:14:06Z",
-   "created": "2027-01-01T08:01:14Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "501 E 5TH ST",
-   "cross": "LINDSAY ST/HOUSTON ST",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 2",
-   "lat": 35.050846,
-   "lon": -85.303437,
    "units": 1,
    "stacked": false,
    "notable": false
