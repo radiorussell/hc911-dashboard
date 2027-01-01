@@ -1,19 +1,45 @@
 {
- "updated": "2027-01-01T16:55:36+00:00",
+ "updated": "2027-01-01T17:00:37+00:00",
  "counts": {
-  "year": 487,
-  "upstream_day": 487,
+  "year": 496,
+  "upstream_day": 496,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 33,
+ "raw_rows": 31,
  "incidents": [
+  {
+   "id": "9902116",
+   "sequence": "2027-01-00619",
+   "type": "Deceptive Practice",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-01T16:56:33Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "8890 RIVER COVE DR",
+   "cross": "PINEY RIVER LN/LAZY RIVER DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 5",
+   "priority": "PRI 4",
+   "lat": 35.177805,
+   "lon": -85.095923,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9902113",
    "sequence": "2027-01-00616",
    "type": "Delayed Shooting Hosp",
-   "status": "Queued",
-   "status_at": "2027-01-01T16:53:25Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T16:52:48Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +64,8 @@
    "id": "9902108",
    "sequence": "2027-01-00613",
    "type": "Harassment",
-   "status": "Queued",
-   "status_at": "2027-01-01T16:52:13Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T16:52:02Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -49,13 +75,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "6121 LEE HWY",
-   "cross": "VAN NESS RD/VANCE RD",
+   "address": "6220 SHALLOWFORD RD",
+   "cross": "STANDIFER GAP RD/TETON TRL",
    "city": "CHATTANOOGA",
-   "zone": "C4",
+   "zone": "C6",
    "priority": "PRI 4",
-   "lat": 35.029911,
-   "lon": -85.187659,
+   "lat": 35.050697,
+   "lon": -85.179345,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -63,7 +89,7 @@
   {
    "id": "9902109",
    "sequence": "2027-01-00612",
-   "type": "Missing Endangered",
+   "type": "Domestic Disorder",
    "status": "Enroute",
    "status_at": null,
    "created": "2027-01-01T16:51:41Z",
@@ -79,35 +105,9 @@
    "cross": "JEFFERSON ST/MADISON ST",
    "city": "CHATTANOOGA",
    "zone": "A10",
-   "priority": "PRI 1",
+   "priority": "PRI 2",
    "lat": 35.030807,
    "lon": -85.300018,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9902105",
-   "sequence": "2027-01-00609",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T16:49:05Z",
-   "created": "2027-01-01T16:49:05Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "821 BROAD ST",
-   "cross": "W 8TH ST/W MARTIN LUTHER KING BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "101 B",
-   "priority": "PRI 2",
-   "lat": 35.046416,
-   "lon": -85.310741,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -132,6 +132,32 @@
    "city": "CHATTANOOGA",
    "zone": "A7",
    "priority": "PRI 3",
+   "lat": 35.046416,
+   "lon": -85.310741,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902105",
+   "sequence": "2027-01-00609",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-01T16:49:05Z",
+   "created": "2027-01-01T16:49:05Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "821 BROAD ST",
+   "cross": "W 8TH ST/W MARTIN LUTHER KING BLVD",
+   "city": "CHATTANOOGA",
+   "zone": "101 B",
+   "priority": "PRI 2",
    "lat": 35.046416,
    "lon": -85.310741,
    "units": 1,
@@ -220,8 +246,8 @@
    "id": "9902100",
    "sequence": "2027-01-00604",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T16:55:44Z",
    "created": "2027-01-01T16:44:54Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -425,37 +451,11 @@
    "notable": false
   },
   {
-   "id": "9902076",
-   "sequence": "2027-01-00586",
-   "type": "Noise Complaint",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-01T16:25:41Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1607 BAILEY AVE",
-   "cross": "S HOLLY ST/S HICKORY ST",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 3",
-   "lat": 35.034948,
-   "lon": -85.279477,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902075",
    "sequence": "2027-01-00587",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2027-01-01T16:43:59Z",
+   "status": "At Hospital",
+   "status_at": "2027-01-01T16:56:14Z",
    "created": "2027-01-01T16:25:25Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -555,32 +555,6 @@
    "notable": false
   },
   {
-   "id": "9902058",
-   "sequence": "2027-01-00575",
-   "type": "Auto Improperly Parked",
-   "status": "Enroute",
-   "status_at": "2027-01-01T16:31:55Z",
-   "created": "2027-01-01T16:16:29Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "167 HAWKINS OAK LN",
-   "cross": "CENTRAL AVE/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "A12",
-   "priority": "PRI 4",
-   "lat": 34.994717,
-   "lon": -85.317143,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902059",
    "sequence": "2027-01-00572",
    "type": "EMS CALL",
@@ -633,37 +607,11 @@
    "notable": false
   },
   {
-   "id": "9902051",
-   "sequence": "2027-01-00567",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T16:11:50Z",
-   "created": "2027-01-01T16:11:50Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4614 BONNIEWAY DR",
-   "cross": "N MOORE RD/OMALEE AVE",
-   "city": "CHATTANOOGA",
-   "zone": "1506",
-   "priority": "PRI 1",
-   "lat": 35.042943,
-   "lon": -85.216052,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902049",
    "sequence": "2027-01-00565",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2027-01-01T16:44:18Z",
+   "status": "At Hospital",
+   "status_at": "2027-01-01T16:56:23Z",
    "created": "2027-01-01T16:11:23Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -818,8 +766,8 @@
    "id": "9901877",
    "sequence": "2027-01-00433",
    "type": "Property",
-   "status": "Stacked",
-   "status_at": "2027-01-01T13:50:42Z",
+   "status": "On Scene",
+   "status_at": "2027-01-01T14:32:14Z",
    "created": "2027-01-01T13:50:42Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -837,7 +785,7 @@
    "lat": 35.02783,
    "lon": -85.267015,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
