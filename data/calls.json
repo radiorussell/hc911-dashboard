@@ -1,19 +1,97 @@
 {
- "updated": "2027-01-01T07:10:54+00:00",
+ "updated": "2027-01-01T07:15:35+00:00",
  "counts": {
   "year": 150,
   "upstream_day": 150,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 27,
+ "raw_rows": 24,
  "incidents": [
+  {
+   "id": "9901536",
+   "sequence": "2027-01-00192",
+   "type": "Backup Fire Unit",
+   "status": "Queued",
+   "status_at": "2027-01-01T07:15:32Z",
+   "created": "2027-01-01T07:15:32Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3846 S QUAIL LN",
+   "cross": "N QUAIL LN/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "A5",
+   "priority": "PRI 2",
+   "lat": 35.124726,
+   "lon": -85.309427,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9901535",
+   "sequence": "2027-01-00191",
+   "type": "Dumpster Fire",
+   "status": "Queued",
+   "status_at": "2027-01-01T07:15:32Z",
+   "created": "2027-01-01T07:15:21Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "3846 S QUAIL LN",
+   "cross": "N QUAIL LN/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "1702",
+   "priority": "PRI 3",
+   "lat": 35.124726,
+   "lon": -85.309427,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9901532",
+   "sequence": "2027-01-00189",
+   "type": "Harassment",
+   "status": "Queued",
+   "status_at": "2027-01-01T07:12:11Z",
+   "created": "2027-01-01T07:11:55Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4384 ROSSVILLE BLVD",
+   "cross": "6TH AVE/E 44TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "B9",
+   "priority": "PRI 4",
+   "lat": 34.99258,
+   "lon": -85.29042,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9901528",
    "sequence": "2027-01-00187",
    "type": "MVC No Injuries",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2027-01-01T07:13:03Z",
    "created": "2027-01-01T07:07:05Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -64,8 +142,8 @@
    "id": "9901512",
    "sequence": "2027-01-00179",
    "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2027-01-01T06:59:25Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T06:59:15Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -116,8 +194,8 @@
    "id": "9901504",
    "sequence": "2027-01-00175",
    "type": "Property",
-   "status": "Queued",
-   "status_at": "2027-01-01T06:57:27Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T06:56:55Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -153,13 +231,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "BRAINERD RD / N MOORE RD",
-   "cross": "",
+   "address": "4900 BRAINERD RD",
+   "cross": "CLUB DR/S LOVELL AVE",
    "city": "CHATTANOOGA",
    "zone": "C3 A",
    "priority": "PRI 1",
-   "lat": 35.012947,
-   "lon": -85.228272,
+   "lat": 35.012235,
+   "lon": -85.227894,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -191,110 +269,6 @@
    "notable": false
   },
   {
-   "id": "9901494",
-   "sequence": "2027-01-00164",
-   "type": "Assault EMS Needed",
-   "status": "On Scene",
-   "status_at": "2027-01-01T06:59:38Z",
-   "created": "2027-01-01T06:49:08Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "812 BROAD ST",
-   "cross": "W 8TH ST/W MARTIN LUTHER KING BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 06 CH A",
-   "priority": "PRI 1",
-   "lat": 35.046685,
-   "lon": -85.310248,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9901495",
-   "sequence": "2027-01-00165",
-   "type": "Assault EMS Needed",
-   "status": "Queued",
-   "status_at": "2027-01-01T06:49:08Z",
-   "created": "2027-01-01T06:49:08Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "812 BROAD ST",
-   "cross": "W 8TH ST/W MARTIN LUTHER KING BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "101 B",
-   "priority": "PRI 1",
-   "lat": 35.046685,
-   "lon": -85.310248,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9901493",
-   "sequence": "2027-01-00162",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T06:49:02Z",
-   "created": "2027-01-01T06:49:02Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1 E 11TH ST",
-   "cross": "GEORGIA AVE/COLUMBIA ST",
-   "city": "CHATTANOOGA",
-   "zone": "101 B",
-   "priority": "PRI 2",
-   "lat": 35.043833,
-   "lon": -85.308817,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901490",
-   "sequence": "2027-01-00163",
-   "type": "Assault EMS Needed",
-   "status": "On Scene",
-   "status_at": "2027-01-01T06:53:11Z",
-   "created": "2027-01-01T06:48:44Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "812 BROAD ST",
-   "cross": "W 8TH ST/W MARTIN LUTHER KING BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 1",
-   "lat": 35.046685,
-   "lon": -85.310248,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9901492",
    "sequence": "2027-01-00167",
    "type": "Intoxicated Person",
@@ -316,32 +290,6 @@
    "priority": "PRI 2",
    "lat": 35.065754,
    "lon": -85.313558,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901491",
-   "sequence": "2027-01-00161",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T06:55:53Z",
-   "created": "2027-01-01T06:48:28Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "1 E 11TH ST",
-   "cross": "GEORGIA AVE/COLUMBIA ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.043833,
-   "lon": -85.308817,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -376,8 +324,8 @@
    "id": "9901467",
    "sequence": "2027-01-00141",
    "type": "Shots Fired",
-   "status": "Queued",
-   "status_at": "2027-01-01T06:28:58Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T06:28:49Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -498,32 +446,6 @@
    "priority": "PRI 1",
    "lat": 35.14413,
    "lon": -85.315757,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9901405",
-   "sequence": "2027-01-00099",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": "2027-01-01T05:49:30Z",
-   "created": "2027-01-01T05:46:56Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "345 BROAD ST",
-   "cross": "W 3RD ST/W 4TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A7",
-   "priority": "PRI 3",
-   "lat": 35.05286,
-   "lon": -85.311039,
    "units": 1,
    "stacked": false,
    "notable": false
