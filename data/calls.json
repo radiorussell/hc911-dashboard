@@ -1,20 +1,72 @@
 {
- "updated": "2027-01-02T05:20:36+00:00",
+ "updated": "2027-01-02T05:25:47+00:00",
  "counts": {
-  "year": 1095,
-  "upstream_day": 9,
-  "day": 20,
+  "year": 1101,
+  "upstream_day": 15,
+  "day": 27,
   "day_basis": "midnight"
  },
- "raw_rows": 25,
+ "raw_rows": 28,
  "incidents": [
   {
-   "id": "9903168",
-   "sequence": "2027-01-01392",
+   "id": "9903177",
+   "sequence": "2027-01-01400",
    "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2027-01-02T05:11:49Z",
-   "created": "2027-01-02T05:11:49Z",
+   "status_at": "2027-01-02T05:23:26Z",
+   "created": "2027-01-02T05:23:26Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "3831 WILCOX BLVD",
+   "cross": "TALLEY RD/AGAWELA DR",
+   "city": "CHATTANOOGA",
+   "zone": "1506",
+   "priority": "PRI 3",
+   "lat": 35.04428,
+   "lon": -85.224166,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9903176",
+   "sequence": "2027-01-01399",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-02T05:23:25Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "3831 WILCOX BLVD",
+   "cross": "TALLEY RD/AGAWELA DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 11 CH",
+   "priority": "PRI 2",
+   "lat": 35.04428,
+   "lon": -85.224166,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9903173",
+   "sequence": "2027-01-01398",
+   "type": "Noise Complaint",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-02T05:22:21Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +75,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "25 S GERMANTOWN RD",
-   "cross": "N GERMANTOWN RD/CHATEAU LN",
+   "address": "319 N HIGHLAND PARK AVE",
+   "cross": "E 5TH ST/E 3RD ST",
    "city": "CHATTANOOGA",
-   "zone": "C2",
+   "zone": "B4",
    "priority": "PRI 3",
-   "lat": 35.023055,
-   "lon": -85.24749,
+   "lat": 35.042348,
+   "lon": -85.278859,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -54,6 +106,32 @@
    "city": "CHATTANOOGA",
    "zone": "1507",
    "priority": "PRI 1",
+   "lat": 35.023055,
+   "lon": -85.24749,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9903168",
+   "sequence": "2027-01-01392",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-02T05:11:49Z",
+   "created": "2027-01-02T05:11:49Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "25 S GERMANTOWN RD",
+   "cross": "N GERMANTOWN RD/CHATEAU LN",
+   "city": "CHATTANOOGA",
+   "zone": "C2",
+   "priority": "PRI 3",
    "lat": 35.023055,
    "lon": -85.24749,
    "units": 1,
@@ -90,8 +168,8 @@
    "id": "9903166",
    "sequence": "2027-01-01390",
    "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2027-01-02T05:11:19Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-02T05:11:09Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -272,8 +350,8 @@
    "id": "9903151",
    "sequence": "2027-01-01382",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-02T05:22:45Z",
    "created": "2027-01-02T05:01:44Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -428,8 +506,8 @@
    "id": "9903114",
    "sequence": "2027-01-01361",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-02T04:54:06Z",
+   "status": "Transporting",
+   "status_at": "2027-01-02T05:25:34Z",
    "created": "2027-01-02T04:43:16Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
