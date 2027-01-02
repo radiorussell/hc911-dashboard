@@ -1,13 +1,65 @@
 {
- "updated": "2027-01-02T13:20:38+00:00",
+ "updated": "2027-01-02T13:25:36+00:00",
  "counts": {
-  "year": 1290,
-  "upstream_day": 203,
-  "day": 252,
+  "year": 1294,
+  "upstream_day": 207,
+  "day": 261,
   "day_basis": "midnight"
  },
- "raw_rows": 15,
+ "raw_rows": 14,
  "incidents": [
+  {
+   "id": "9903485",
+   "sequence": "2027-01-01634",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2027-01-02T13:24:21Z",
+   "created": "2027-01-02T13:22:51Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3900 JASMINE ST",
+   "cross": "CAMELLIA DR/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "C1",
+   "priority": "PRI 3",
+   "lat": 35.059625,
+   "lon": -85.212304,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9903481",
+   "sequence": "2027-01-01633",
+   "type": "Missing Juv Not 21",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-02T13:20:57Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3648 LARRY LN",
+   "cross": "JOHN SIMS RD/GLEASON DR",
+   "city": "EAST RIDGE",
+   "zone": "ERPD WEST",
+   "priority": "PRI 1",
+   "lat": 35.010584,
+   "lon": -85.251632,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9903468",
    "sequence": "2027-01-01624",
@@ -64,8 +116,8 @@
    "id": "9903465",
    "sequence": "2027-01-01623",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-02T13:20:50Z",
    "created": "2027-01-02T13:12:59Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -82,32 +134,6 @@
    "priority": "PRI 1",
    "lat": 35.000078,
    "lon": -85.228049,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9903456",
-   "sequence": "2027-01-01619",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-02T13:03:42Z",
-   "created": "2027-01-02T13:03:42Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2431 WILLIAMS ST",
-   "cross": "EXIT 178A OFF RAMP EB/W 25TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "201 B",
-   "priority": "PRI 2",
-   "lat": 35.028333,
-   "lon": -85.314374,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -165,32 +191,6 @@
    "notable": false
   },
   {
-   "id": "9903443",
-   "sequence": "2027-01-01608",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-02T12:40:18Z",
-   "created": "2027-01-02T12:40:18Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1143 HIGHLAND DR",
-   "cross": "DARTMOUTH ST/WESTWOOD AVE",
-   "city": "CHATTANOOGA",
-   "zone": "1201",
-   "priority": "PRI 2",
-   "lat": 35.072808,
-   "lon": -85.289823,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9903441",
    "sequence": "2027-01-01607",
    "type": "EMS CALL",
@@ -220,8 +220,8 @@
    "id": "9903438",
    "sequence": "2027-01-01605",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2027-01-02T13:09:43Z",
+   "status": "At Hospital",
+   "status_at": "2027-01-02T13:24:56Z",
    "created": "2027-01-02T12:33:18Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -264,32 +264,6 @@
    "priority": "PRI 3",
    "lat": 35.058793,
    "lon": -85.265139,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9903436",
-   "sequence": "2027-01-01604",
-   "type": "Well Being Check",
-   "status": "Queued",
-   "status_at": "2027-01-02T13:00:06Z",
-   "created": "2027-01-02T12:29:41Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1927 CENTRAL AVE",
-   "cross": "E 17TH ST/ROSSVILLE BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 3",
-   "lat": 35.027274,
-   "lon": -85.299142,
    "units": 1,
    "stacked": false,
    "notable": false
