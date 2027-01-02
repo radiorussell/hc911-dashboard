@@ -1,35 +1,87 @@
 {
- "updated": "2027-01-02T03:30:55+00:00",
+ "updated": "2027-01-02T03:35:52+00:00",
  "counts": {
   "year": 1012,
   "upstream_day": 0,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 27,
+ "raw_rows": 25,
  "incidents": [
   {
-   "id": "9903020",
-   "sequence": "2027-01-01291",
-   "type": "EMS CALL",
+   "id": "9903033",
+   "sequence": "2027-01-01304",
+   "type": "Disorder",
    "status": "Queued",
-   "status_at": "2027-01-02T03:30:36Z",
-   "created": "2027-01-02T03:30:36Z",
-   "jurisdiction": "Hamilton Co EMS",
+   "status_at": "2027-01-02T03:35:01Z",
+   "created": "2027-01-02T03:34:37Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Hamilton Co EMS"
+    "Chattanooga PD"
    ],
-   "agency_type": "EMS",
+   "agency_type": "Law",
    "agency_types": [
-    "EMS"
+    "Law"
    ],
-   "address": "3470 - 3483 BRAINERD RD",
-   "cross": "BELLFLOWER CIR/TUNNEL BLVD",
+   "address": "2020 GUNBARREL RD",
+   "cross": "GOODWIN RD/LANDRESS DR",
    "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.025794,
-   "lon": -85.249451,
+   "zone": "C7",
+   "priority": "PRI 3",
+   "lat": 35.030994,
+   "lon": -85.155113,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9903031",
+   "sequence": "2027-01-01302",
+   "type": "Not Endangered",
+   "status": "Queued",
+   "status_at": "2027-01-02T03:34:04Z",
+   "created": "2027-01-02T03:33:28Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "W 6TH ST / CHESTNUT ST",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "A7",
+   "priority": "PRI 2",
+   "lat": 35.049616,
+   "lon": -85.311691,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9903030",
+   "sequence": "2027-01-01301",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2027-01-02T03:33:35Z",
+   "created": "2027-01-02T03:33:06Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1005 MOUNTAIN CREEK RD",
+   "cross": "W RD/N RUNYAN DR",
+   "city": "CHATTANOOGA",
+   "zone": "A5",
+   "priority": "PRI 3",
+   "lat": 35.110022,
+   "lon": -85.326099,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +116,8 @@
    "id": "9903022",
    "sequence": "2027-01-01293",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-02T03:30:36Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-02T03:30:36Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -116,8 +168,8 @@
    "id": "9903016",
    "sequence": "2027-01-01294",
    "type": "Assault Delayed",
-   "status": "Queued",
-   "status_at": "2027-01-02T03:30:36Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-02T03:30:18Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -167,7 +219,7 @@
   {
    "id": "9903017",
    "sequence": "2027-01-01289",
-   "type": "EMS CALL",
+   "type": "Backup EMS Unit",
    "status": "Queued",
    "status_at": "2027-01-02T03:29:49Z",
    "created": "2027-01-02T03:29:43Z",
@@ -179,13 +231,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "3470 - 3483 BRAINERD RD",
-   "cross": "BELLFLOWER CIR/TUNNEL BLVD",
+   "address": "3469 BRAINERD RD",
+   "cross": "ROSEMONT DR/BELLFLOWER CIR",
    "city": "CHATTANOOGA",
    "zone": "C2",
-   "priority": "PRI 3",
-   "lat": 35.025794,
-   "lon": -85.249451,
+   "priority": "PRI 2",
+   "lat": 35.026053,
+   "lon": -85.249446,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -298,8 +350,8 @@
    "id": "9903002",
    "sequence": "2027-01-01280",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-02T03:31:01Z",
    "created": "2027-01-02T03:16:12Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -316,58 +368,6 @@
    "priority": "PRI 1",
    "lat": 35.040815,
    "lon": -85.247013,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9903000",
-   "sequence": "2027-01-01278",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": "2027-01-02T03:18:00Z",
-   "created": "2027-01-02T03:15:26Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1512 S HOLTZCLAW AVE",
-   "cross": "E MAIN ST/E 17TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 3",
-   "lat": 35.02808,
-   "lon": -85.288364,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902978",
-   "sequence": "2027-01-01260",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-02T03:03:51Z",
-   "created": "2027-01-02T03:03:51Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1001 AIRPORT RD",
-   "cross": "EXIT AIRPORT CONNECTOR OFF RAMP/LOVELL FIELD LOOP",
-   "city": "CHATTANOOGA",
-   "zone": "1303",
-   "priority": "PRI 1",
-   "lat": 35.036956,
-   "lon": -85.196937,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -394,32 +394,6 @@
    "priority": "PRI 1",
    "lat": 35.036956,
    "lon": -85.196937,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902976",
-   "sequence": "2027-01-01256",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-02T03:13:53Z",
-   "created": "2027-01-02T03:03:26Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7491 PFIZER DR",
-   "cross": "KLINGLER LN/OILSKIN DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 8 A",
-   "priority": "PRI 1",
-   "lat": 35.129905,
-   "lon": -85.099961,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -657,32 +631,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9902810",
-   "sequence": "2027-01-01135",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2027-01-02T02:22:07Z",
-   "created": "2027-01-02T00:54:35Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "204 CREAMERY WAY",
-   "cross": "DAYTON PIKE/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 02 HC A",
-   "priority": "PRI 1",
-   "lat": 35.391874,
-   "lon": -85.10826,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9900310",
