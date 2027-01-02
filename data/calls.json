@@ -1,19 +1,97 @@
 {
- "updated": "2027-01-02T09:55:36+00:00",
+ "updated": "2027-01-02T10:00:37+00:00",
  "counts": {
   "year": 1217,
   "upstream_day": 130,
-  "day": 157,
+  "day": 162,
   "day_basis": "midnight"
  },
- "raw_rows": 12,
+ "raw_rows": 15,
  "incidents": [
+  {
+   "id": "9903342",
+   "sequence": "2027-01-01534",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-02T09:56:18Z",
+   "created": "2027-01-02T09:56:18Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2426 CHAMBERLAIN AVE",
+   "cross": "S WATKINS ST/BUCKLEY ST",
+   "city": "CHATTANOOGA",
+   "zone": "B5",
+   "priority": "PRI 3",
+   "lat": 35.031033,
+   "lon": -85.267546,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9903343",
+   "sequence": "2027-01-01535",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-02T09:56:18Z",
+   "created": "2027-01-02T09:56:18Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2426 CHAMBERLAIN AVE",
+   "cross": "S WATKINS ST/BUCKLEY ST",
+   "city": "CHATTANOOGA",
+   "zone": "502 A",
+   "priority": "PRI 1",
+   "lat": 35.031033,
+   "lon": -85.267546,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9903340",
+   "sequence": "2027-01-01533",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-02T09:55:14Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2426 CHAMBERLAIN AVE",
+   "cross": "S WATKINS ST/BUCKLEY ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.031033,
+   "lon": -85.267546,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9903338",
    "sequence": "2027-01-01530",
    "type": "Unknown 911",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-02T09:59:06Z",
    "created": "2027-01-02T09:51:18Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -64,8 +142,8 @@
    "id": "9903333",
    "sequence": "2027-01-01526",
    "type": "Domestic Disorder",
-   "status": "On Scene",
-   "status_at": "2027-01-02T09:39:47Z",
+   "status": "Stacked",
+   "status_at": "2027-01-02T09:36:51Z",
    "created": "2027-01-02T09:36:11Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -83,7 +161,7 @@
    "lat": 35.03358,
    "lon": -85.273292,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
