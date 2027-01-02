@@ -1,19 +1,71 @@
 {
- "updated": "2027-01-02T16:55:36+00:00",
+ "updated": "2027-01-02T17:00:36+00:00",
  "counts": {
   "year": 1432,
   "upstream_day": 345,
-  "day": 459,
+  "day": 462,
   "day_basis": "midnight"
  },
- "raw_rows": 23,
+ "raw_rows": 22,
  "incidents": [
+  {
+   "id": "9903749",
+   "sequence": "2027-01-01835",
+   "type": "Harassment",
+   "status": "Queued",
+   "status_at": "2027-01-02T16:58:20Z",
+   "created": "2027-01-02T16:57:47Z",
+   "jurisdiction": "East Ridge PD",
+   "agencies": [
+    "East Ridge PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3824 FOUNTAIN AVE",
+   "cross": "BELVOIR HILLS DR/BELVOIR CIR",
+   "city": "EAST RIDGE",
+   "zone": "ERPD WEST",
+   "priority": "PRI 4",
+   "lat": 35.005533,
+   "lon": -85.247129,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9903747",
+   "sequence": "2027-01-01833",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-02T16:55:45Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2000 E 23RD ST",
+   "cross": "S ORCHARD KNOB AVE/S WILLOW ST",
+   "city": "CHATTANOOGA",
+   "zone": "B6A",
+   "priority": "PRI 3",
+   "lat": 35.01856,
+   "lon": -85.28253,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9903746",
    "sequence": "2027-01-01832",
    "type": "Harrassing Threats",
-   "status": "Queued",
-   "status_at": "2027-01-02T16:53:25Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-02T16:53:25Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -89,7 +141,7 @@
   {
    "id": "9903736",
    "sequence": "2027-01-01824",
-   "type": "MVC Unknown Injuries",
+   "type": "MVC No Injuries",
    "status": "Enroute",
    "status_at": "2027-01-02T16:55:19Z",
    "created": "2027-01-02T16:45:11Z",
@@ -105,90 +157,12 @@
    "cross": "EXIT 169 OFF RAMP WB/EXIT 174 ON RAMP WB",
    "city": "CHATTANOOGA",
    "zone": "A13 A",
-   "priority": "PRI 1",
+   "priority": "PRI 3",
    "lat": 35.007874,
    "lon": -85.394184,
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9903734",
-   "sequence": "2027-01-01823",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2027-01-02T16:47:44Z",
-   "created": "2027-01-02T16:43:54Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1375 BROAD ST",
-   "cross": "W 13TH ST/W MAIN ST",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 3",
-   "lat": 35.039418,
-   "lon": -85.311018,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9903733",
-   "sequence": "2027-01-01822",
-   "type": "Deceptive Practice",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-02T16:43:08Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "936 MOUNTAIN CREEK RD",
-   "cross": "W RD/N RUNYAN DR",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 4",
-   "lat": 35.106037,
-   "lon": -85.323944,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9903732",
-   "sequence": "2027-01-01821",
-   "type": "Backup Fire Unit",
-   "status": "Enroute",
-   "status_at": "2027-01-02T16:46:26Z",
-   "created": "2027-01-02T16:40:32Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3601 DODDS AVE",
-   "cross": "E 36TH ST/E 37TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B8",
-   "priority": "PRI 2",
-   "lat": 34.999632,
-   "lon": -85.282812,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9903728",
@@ -402,8 +376,8 @@
    "id": "9903707",
    "sequence": "2027-01-01801",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-02T16:39:57Z",
+   "status": "Transporting",
+   "status_at": "2027-01-02T17:00:00Z",
    "created": "2027-01-02T16:27:34Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
