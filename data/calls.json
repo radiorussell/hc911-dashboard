@@ -1,35 +1,35 @@
 {
- "updated": "2027-01-02T02:45:41+00:00",
+ "updated": "2027-01-02T02:50:36+00:00",
  "counts": {
   "year": 975,
   "upstream_day": 0,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 23,
  "incidents": [
   {
-   "id": "9902958",
-   "sequence": "2027-01-01242",
-   "type": "AFA Nursing Home",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-02T02:40:43Z",
-   "jurisdiction": "Chattanooga FD",
+   "id": "9902961",
+   "sequence": "2027-01-01247",
+   "type": "Harassment",
+   "status": "Queued",
+   "status_at": "2027-01-02T02:50:28Z",
+   "created": "2027-01-02T02:50:13Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Chattanooga FD"
+    "Chattanooga PD"
    ],
-   "agency_type": "Fire",
+   "agency_type": "Law",
    "agency_types": [
-    "Fire"
+    "Law"
    ],
-   "address": "2062 HAMILL RD",
-   "cross": "HIGHWAY 153/OLD GODSEY LN",
+   "address": "4715 TOMAHAWK TRL",
+   "cross": "N PARKDALE AVE/WOODVALE AVE",
    "city": "CHATTANOOGA",
-   "zone": "1901",
-   "priority": "PRI 1",
-   "lat": 35.123209,
-   "lon": -85.237467,
+   "zone": "C2",
+   "priority": "PRI 4",
+   "lat": 35.025782,
+   "lon": -85.224572,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -61,12 +61,38 @@
    "notable": false
   },
   {
-   "id": "9902955",
-   "sequence": "2027-01-01240",
-   "type": "Unknown 911",
+   "id": "9902956",
+   "sequence": "2027-01-01246",
+   "type": "Miscellaneous Complaint",
    "status": "Queued",
-   "status_at": "2027-01-02T02:35:51Z",
-   "created": "2027-01-02T02:35:43Z",
+   "status_at": "2027-01-02T02:48:29Z",
+   "created": "2027-01-02T02:39:58Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "HIGHWAY 58 / MAHAN GAP RD",
+   "cross": "",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 4",
+   "priority": "PRI 4",
+   "lat": 35.185739,
+   "lon": -85.059556,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902954",
+   "sequence": "2027-01-01243",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2027-01-02T02:46:27Z",
+   "created": "2027-01-02T02:37:40Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -75,13 +101,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "428 BOOTH RD",
-   "cross": "JASPER LN/RIDGESIDE RD",
+   "address": "1005 MOUNTAIN CREEK RD",
+   "cross": "W RD/N RUNYAN DR",
    "city": "CHATTANOOGA",
-   "zone": "C2",
+   "zone": "A5",
    "priority": "PRI 3",
-   "lat": 35.031865,
-   "lon": -85.243738,
+   "lat": 35.110028,
+   "lon": -85.326104,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -139,32 +165,6 @@
    "notable": false
   },
   {
-   "id": "9902948",
-   "sequence": "2027-01-01235",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-02T02:32:20Z",
-   "created": "2027-01-02T02:32:20Z",
-   "jurisdiction": "Soddy Daisy FD",
-   "agencies": [
-    "Soddy Daisy FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "10903 ZEUS CT",
-   "cross": "TROJAN RUN DR/No Cross Street",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY FD 2",
-   "priority": "PRI 2",
-   "lat": 35.265073,
-   "lon": -85.142476,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902947",
    "sequence": "2027-01-01234",
    "type": "EMS CALL",
@@ -184,6 +184,32 @@
    "city": "SODDY DAISY",
    "zone": "SODDY DAISY 12",
    "priority": "PRI 3",
+   "lat": 35.265073,
+   "lon": -85.142476,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902948",
+   "sequence": "2027-01-01235",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-02T02:32:20Z",
+   "created": "2027-01-02T02:32:20Z",
+   "jurisdiction": "Soddy Daisy FD",
+   "agencies": [
+    "Soddy Daisy FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "10903 ZEUS CT",
+   "cross": "TROJAN RUN DR/No Cross Street",
+   "city": "SODDY DAISY",
+   "zone": "SODDY DAISY FD 2",
+   "priority": "PRI 2",
    "lat": 35.265073,
    "lon": -85.142476,
    "units": 1,
@@ -219,7 +245,7 @@
   {
    "id": "9902940",
    "sequence": "2027-01-01230",
-   "type": "EMS CALL",
+   "type": "Well Being Check",
    "status": "On Scene",
    "status_at": "2027-01-02T02:42:47Z",
    "created": "2027-01-02T02:30:26Z",
@@ -269,32 +295,6 @@
    "notable": false
   },
   {
-   "id": "9902924",
-   "sequence": "2027-01-01218",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-02T02:18:04Z",
-   "created": "2027-01-02T02:18:04Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5911 SNOW HILL RD",
-   "cross": "MOUNTAIN VIEW RD/MITCHELL MILL RD",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 8 A",
-   "priority": "PRI 3",
-   "lat": 35.09006,
-   "lon": -85.066629,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902925",
    "sequence": "2027-01-01219",
    "type": "EMS CALL",
@@ -324,8 +324,8 @@
    "id": "9902921",
    "sequence": "2027-01-01217",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-02T02:27:37Z",
+   "status": "Transporting",
+   "status_at": "2027-01-02T02:48:20Z",
    "created": "2027-01-02T02:17:48Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -342,58 +342,6 @@
    "priority": "PRI 1",
    "lat": 35.09006,
    "lon": -85.066629,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902917",
-   "sequence": "2027-01-01214",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2027-01-02T02:22:10Z",
-   "created": "2027-01-02T02:17:31Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "E BRAINERD RD / GUNBARREL RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 1",
-   "lat": 35.015208,
-   "lon": -85.163695,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9902914",
-   "sequence": "2027-01-01210",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-02T02:11:11Z",
-   "created": "2027-01-02T02:11:11Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9210 APISON PIKE",
-   "cross": "LITTLE DEBBIE PKWY/SWINYAR DR",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 3",
-   "lat": 35.062053,
-   "lon": -85.073704,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -428,8 +376,8 @@
    "id": "9902913",
    "sequence": "2027-01-01209",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-02T02:25:59Z",
+   "status": "Transporting",
+   "status_at": "2027-01-02T02:46:21Z",
    "created": "2027-01-02T02:10:34Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -501,32 +449,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9902893",
-   "sequence": "2027-01-01196",
-   "type": "Property",
-   "status": "On Scene",
-   "status_at": "2027-01-02T02:08:10Z",
-   "created": "2027-01-02T01:58:25Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3342 STANDIFER DR",
-   "cross": "ROBERTS RD/KINGS POINT RD",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 4",
-   "lat": 35.092967,
-   "lon": -85.215292,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9902889",
