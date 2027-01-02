@@ -1,19 +1,45 @@
 {
- "updated": "2027-01-02T10:55:43+00:00",
+ "updated": "2027-01-02T11:00:36+00:00",
  "counts": {
   "year": 1235,
   "upstream_day": 148,
-  "day": 193,
+  "day": 195,
   "day_basis": "midnight"
  },
- "raw_rows": 17,
+ "raw_rows": 16,
  "incidents": [
+  {
+   "id": "9903385",
+   "sequence": "2027-01-01568",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2027-01-02T11:00:15Z",
+   "created": "2027-01-02T10:59:34Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3419 7TH AVE",
+   "cross": "E 34TH ST/E 35TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "B8",
+   "priority": "PRI 3",
+   "lat": 35.002363,
+   "lon": -85.284207,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9903382",
    "sequence": "2027-01-01566",
    "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2027-01-02T10:53:54Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-02T10:53:43Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -165,58 +191,6 @@
    "notable": false
   },
   {
-   "id": "9903369",
-   "sequence": "2027-01-01555",
-   "type": "Backup Fire Unit",
-   "status": "On Scene",
-   "status_at": "2027-01-02T10:54:28Z",
-   "created": "2027-01-02T10:47:31Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2717 ROSSVILLE BLVD",
-   "cross": "EXIT 180B OFF RAMP EB/E 27TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B7A",
-   "priority": "PRI 2",
-   "lat": 35.016146,
-   "lon": -85.293538,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9903365",
-   "sequence": "2027-01-01553",
-   "type": "Fire Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-02T10:45:32Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2717 ROSSVILLE BLVD",
-   "cross": "EXIT 180B OFF RAMP EB/E 27TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "904",
-   "priority": "PRI 3",
-   "lat": 35.016146,
-   "lon": -85.293538,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9903358",
    "sequence": "2027-01-01548",
    "type": "EMS CALL",
@@ -246,8 +220,8 @@
    "id": "9903352",
    "sequence": "2027-01-01543",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2027-01-02T10:42:06Z",
+   "status": "At Hospital",
+   "status_at": "2027-01-02T10:56:29Z",
    "created": "2027-01-02T10:10:08Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
