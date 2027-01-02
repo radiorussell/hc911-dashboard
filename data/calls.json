@@ -1,13 +1,91 @@
 {
- "updated": "2027-01-02T01:40:38+00:00",
+ "updated": "2027-01-02T01:45:37+00:00",
  "counts": {
   "year": 924,
   "upstream_day": 0,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 21,
+ "raw_rows": 18,
  "incidents": [
+  {
+   "id": "9902878",
+   "sequence": "2027-01-01186",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-02T01:42:03Z",
+   "created": "2027-01-02T01:42:03Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "307 E 8TH ST",
+   "cross": "LINDSAY ST/HOUSTON ST",
+   "city": "CHATTANOOGA",
+   "zone": "101 B",
+   "priority": "PRI 2",
+   "lat": 35.046639,
+   "lon": -85.305603,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902877",
+   "sequence": "2027-01-01185",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-02T01:41:36Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "307 E 8TH ST",
+   "cross": "LINDSAY ST/HOUSTON ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 06 CH A",
+   "priority": "PRI 1",
+   "lat": 35.046639,
+   "lon": -85.305603,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902876",
+   "sequence": "2027-01-01184",
+   "type": "AFA Commercial",
+   "status": "On Scene",
+   "status_at": "2027-01-02T01:44:45Z",
+   "created": "2027-01-02T01:40:53Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1 E 11TH ST",
+   "cross": "GEORGIA AVE/COLUMBIA ST",
+   "city": "CHATTANOOGA",
+   "zone": "101 B",
+   "priority": "PRI 1",
+   "lat": 35.043922,
+   "lon": -85.309345,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9902873",
    "sequence": "2027-01-01181",
@@ -87,58 +165,6 @@
    "notable": false
   },
   {
-   "id": "9902870",
-   "sequence": "2027-01-01179",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-02T01:37:44Z",
-   "created": "2027-01-02T01:37:44Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3928 CAINE LN",
-   "cross": "SHALLOWFORD RD/CREEKVIEW LN",
-   "city": "CHATTANOOGA",
-   "zone": "1504",
-   "priority": "PRI 3",
-   "lat": 35.052747,
-   "lon": -85.214289,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902869",
-   "sequence": "2027-01-01178",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-02T01:37:43Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3928 CAINE LN",
-   "cross": "SHALLOWFORD RD/CREEKVIEW LN",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 2",
-   "lat": 35.052747,
-   "lon": -85.214289,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902862",
    "sequence": "2027-01-01174",
    "type": "Unknown Trouble",
@@ -169,7 +195,7 @@
    "sequence": "2027-01-01168",
    "type": "Police Assist Citizen",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2027-01-02T01:43:01Z",
    "created": "2027-01-02T01:24:04Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -217,32 +243,6 @@
    "notable": true
   },
   {
-   "id": "9902840",
-   "sequence": "2027-01-01163",
-   "type": "MVC Entrapment",
-   "status": "On Scene",
-   "status_at": "2027-01-02T01:22:33Z",
-   "created": "2027-01-02T01:18:58Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "E 38TH ST / CENTRAL AVE",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "1401",
-   "priority": "PRI 1",
-   "lat": 35.005451,
-   "lon": -85.310634,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9902835",
    "sequence": "2027-01-01161",
    "type": "MVC Entrapment",
@@ -267,58 +267,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9902833",
-   "sequence": "2027-01-01157",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": "2027-01-02T01:28:42Z",
-   "created": "2027-01-02T01:18:05Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2300 WILSON ST",
-   "cross": "DODSON AVE/ARLINGTON AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B3",
-   "priority": "PRI 3",
-   "lat": 35.049682,
-   "lon": -85.260739,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902832",
-   "sequence": "2027-01-01154",
-   "type": "Well Being Check",
-   "status": "On Scene",
-   "status_at": "2027-01-02T01:29:57Z",
-   "created": "2027-01-02T01:12:45Z",
-   "jurisdiction": "Collegedale PD",
-   "agencies": [
-    "Collegedale PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4152 BIRDSEYE VW",
-   "cross": "ROOKWOOD CIR/ROOKWOOD CIR",
-   "city": "COLLEGEDALE",
-   "zone": "COLLEGEDALE WEST",
-   "priority": "PRI 3",
-   "lat": 35.047685,
-   "lon": -85.076798,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9902824",
@@ -373,32 +321,6 @@
    "notable": true
   },
   {
-   "id": "9902813",
-   "sequence": "2027-01-01137",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-02T00:56:06Z",
-   "created": "2027-01-02T00:56:06Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "204 CREAMERY WAY",
-   "cross": "DAYTON PIKE/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "WEST 7",
-   "priority": "PRI 3",
-   "lat": 35.391874,
-   "lon": -85.10826,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902811",
    "sequence": "2027-01-01136",
    "type": "EMS CALL",
@@ -428,8 +350,8 @@
    "id": "9902810",
    "sequence": "2027-01-01135",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-02T01:10:13Z",
+   "status": "Transporting",
+   "status_at": "2027-01-02T01:41:12Z",
    "created": "2027-01-02T00:54:35Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
