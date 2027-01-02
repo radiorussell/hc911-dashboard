@@ -1,20 +1,20 @@
 {
- "updated": "2027-01-02T16:25:37+00:00",
+ "updated": "2027-01-02T16:30:36+00:00",
  "counts": {
   "year": 1408,
   "upstream_day": 321,
-  "day": 420,
+  "day": 433,
   "day_basis": "midnight"
  },
- "raw_rows": 16,
+ "raw_rows": 18,
  "incidents": [
   {
-   "id": "9903697",
-   "sequence": "2027-01-01793",
-   "type": "Check For A Hazard",
+   "id": "9903712",
+   "sequence": "2027-01-01806",
+   "type": "Repossessed Auto",
    "status": "Queued",
-   "status_at": "2027-01-02T16:18:35Z",
-   "created": "2027-01-02T16:17:58Z",
+   "status_at": "2027-01-02T16:29:24Z",
+   "created": "2027-01-02T16:29:24Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,24 +23,128 @@
    "agency_types": [
     "Law"
    ],
-   "address": "1298 PEEPLES ST",
-   "cross": "E 12TH ST/No Cross Street",
+   "address": "4700 CUMMINGS COVE DR",
+   "cross": "OSPREY WAY/ALPINE WAY",
    "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 2",
-   "lat": 35.037743,
-   "lon": -85.300612,
+   "zone": "A13 A",
+   "priority": "PRI 9",
+   "lat": 35.018938,
+   "lon": -85.401739,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9903691",
-   "sequence": "2027-01-01790",
-   "type": "Well Being Check",
+   "id": "9903710",
+   "sequence": "2027-01-01804",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-02T16:29:04Z",
+   "created": "2027-01-02T16:29:04Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "5501 OLD HIXSON PIKE",
+   "cross": "LONGVIEW DR/HIXSON HOME PL",
+   "city": "CHATTANOOGA",
+   "zone": "1102",
+   "priority": "PRI 2",
+   "lat": 35.151576,
+   "lon": -85.224751,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9903709",
+   "sequence": "2027-01-01803",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-02T16:29:04Z",
+   "created": "2027-01-02T16:28:46Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "5501 OLD HIXSON PIKE",
+   "cross": "LONGVIEW DR/HIXSON HOME PL",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 04 CH A",
+   "priority": "PRI 1",
+   "lat": 35.151576,
+   "lon": -85.224751,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9903708",
+   "sequence": "2027-01-01802",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-02T16:27:48Z",
+   "created": "2027-01-02T16:27:48Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "4819 GLENMAR CIR",
+   "cross": "MURRAY HILLS DR/MURRAY HILLS DR",
+   "city": "CHATTANOOGA",
+   "zone": "603 A",
+   "priority": "PRI 2",
+   "lat": 35.094619,
+   "lon": -85.197762,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9903707",
+   "sequence": "2027-01-01801",
+   "type": "EMS CALL",
    "status": "Enroute",
-   "status_at": "2027-01-02T16:22:57Z",
-   "created": "2027-01-02T16:13:28Z",
+   "status_at": null,
+   "created": "2027-01-02T16:27:34Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "4819 GLENMAR CIR",
+   "cross": "MURRAY HILLS DR/MURRAY HILLS DR",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 03 CH A",
+   "priority": "PRI 1",
+   "lat": 35.094619,
+   "lon": -85.197762,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9903704",
+   "sequence": "2027-01-01799",
+   "type": "MVC Delayed",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-02T16:26:50Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -49,13 +153,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "2717 ROSSVILLE BLVD",
-   "cross": "EXIT 180B OFF RAMP EB/E 27TH ST",
+   "address": "1121 E 36TH ST",
+   "cross": "No Cross Street/BRANNON AVE",
    "city": "CHATTANOOGA",
    "zone": "B7A",
-   "priority": "PRI 3",
-   "lat": 35.016146,
-   "lon": -85.293538,
+   "priority": "PRI 4",
+   "lat": 35.002938,
+   "lon": -85.299781,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -82,32 +186,6 @@
    "priority": "PRI 4",
    "lat": 35.119905,
    "lon": -85.153347,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9903681",
-   "sequence": "2027-01-01782",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-02T16:12:39Z",
-   "created": "2027-01-02T16:06:19Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1437 HIGHLAND WAY",
-   "cross": "ANNA ST/ELY RD",
-   "city": "CHATTANOOGA",
-   "zone": "1602 A",
-   "priority": "PRI 2",
-   "lat": 35.120156,
-   "lon": -85.252282,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -212,32 +290,6 @@
    "priority": "PRI 3",
    "lat": 35.064575,
    "lon": -85.309562,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9903651",
-   "sequence": "2027-01-01759",
-   "type": "Supplemental Reports",
-   "status": "Enroute",
-   "status_at": "2027-01-02T15:54:57Z",
-   "created": "2027-01-02T15:47:50Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "PATTEN CHAPEL RD / BROWNS FERRY RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A13 A",
-   "priority": "PRI 4",
-   "lat": 35.029179,
-   "lon": -85.362871,
    "units": 1,
    "stacked": false,
    "notable": false
