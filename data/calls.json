@@ -1,19 +1,19 @@
 {
- "updated": "2027-01-02T03:35:52+00:00",
+ "updated": "2027-01-02T03:40:37+00:00",
  "counts": {
   "year": 1012,
   "upstream_day": 0,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 25,
+ "raw_rows": 21,
  "incidents": [
   {
    "id": "9903033",
    "sequence": "2027-01-01304",
    "type": "Disorder",
-   "status": "Queued",
-   "status_at": "2027-01-02T03:35:01Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-02T03:34:37Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +38,8 @@
    "id": "9903031",
    "sequence": "2027-01-01302",
    "type": "Not Endangered",
-   "status": "Queued",
-   "status_at": "2027-01-02T03:34:04Z",
+   "status": "Enroute",
+   "status_at": "2027-01-02T03:39:01Z",
    "created": "2027-01-02T03:33:28Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -87,37 +87,11 @@
    "notable": false
   },
   {
-   "id": "9903021",
-   "sequence": "2027-01-01292",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-02T03:30:36Z",
-   "created": "2027-01-02T03:30:36Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3470 - 3483 BRAINERD RD",
-   "cross": "BELLFLOWER CIR/TUNNEL BLVD",
-   "city": "CHATTANOOGA",
-   "zone": "1507",
-   "priority": "PRI 1",
-   "lat": 35.025794,
-   "lon": -85.249451,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9903022",
    "sequence": "2027-01-01293",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-02T03:40:14Z",
    "created": "2027-01-02T03:30:36Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -194,8 +168,8 @@
    "id": "9903019",
    "sequence": "2027-01-01290",
    "type": "Theft",
-   "status": "Queued",
-   "status_at": "2027-01-02T03:30:14Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-02T03:30:14Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -220,8 +194,8 @@
    "id": "9903017",
    "sequence": "2027-01-01289",
    "type": "Backup EMS Unit",
-   "status": "Queued",
-   "status_at": "2027-01-02T03:29:49Z",
+   "status": "Enroute",
+   "status_at": "2027-01-02T03:40:23Z",
    "created": "2027-01-02T03:29:43Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -246,8 +220,8 @@
    "id": "9903014",
    "sequence": "2027-01-01287",
    "type": "Shots Fired",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-02T03:38:21Z",
    "created": "2027-01-02T03:27:52Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -267,32 +241,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9903009",
-   "sequence": "2027-01-01284",
-   "type": "Backup Other Agency",
-   "status": "Enroute",
-   "status_at": "2027-01-02T03:20:39Z",
-   "created": "2027-01-02T03:20:39Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4TH AVE / E 24TH STREET PL",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "B8",
-   "priority": "PRI 2",
-   "lat": 35.015346,
-   "lon": -85.281071,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9903004",
@@ -394,58 +342,6 @@
    "priority": "PRI 1",
    "lat": 35.036956,
    "lon": -85.196937,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902974",
-   "sequence": "2027-01-01257",
-   "type": "AFA Commercial",
-   "status": "On Scene",
-   "status_at": "2027-01-02T03:07:25Z",
-   "created": "2027-01-02T03:03:20Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1340 RESERVE WAY",
-   "cross": "MEADOW CREEK WAY/ASPEN LODGE WAY",
-   "city": "CHATTANOOGA",
-   "zone": "2101",
-   "priority": "PRI 1",
-   "lat": 35.009521,
-   "lon": -85.158902,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902973",
-   "sequence": "2027-01-01255",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-02T03:15:54Z",
-   "created": "2027-01-02T03:03:11Z",
-   "jurisdiction": "Highway 58 VFD",
-   "agencies": [
-    "Highway 58 VFD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "7491 PFIZER DR",
-   "cross": "KLINGLER LN/OILSKIN DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "HIGHWAY 58 FD 1",
-   "priority": "PRI 2",
-   "lat": 35.129905,
-   "lon": -85.099961,
    "units": 1,
    "stacked": false,
    "notable": false
