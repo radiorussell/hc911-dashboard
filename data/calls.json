@@ -1,19 +1,19 @@
 {
- "updated": "2027-01-02T01:26:39+00:00",
+ "updated": "2027-01-02T01:30:37+00:00",
  "counts": {
-  "year": 911,
+  "year": 920,
   "upstream_day": 0,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 24,
+ "raw_rows": 19,
  "incidents": [
   {
    "id": "9902855",
    "sequence": "2027-01-01168",
    "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2027-01-02T01:24:26Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-02T01:24:04Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -38,8 +38,8 @@
    "id": "9902839",
    "sequence": "2027-01-01162",
    "type": "MVC Entrapment",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-02T01:28:18Z",
    "created": "2027-01-02T01:18:58Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -117,7 +117,7 @@
    "sequence": "2027-01-01159",
    "type": "Disorder",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2027-01-02T01:29:50Z",
    "created": "2027-01-02T01:18:22Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -143,7 +143,7 @@
    "sequence": "2027-01-01157",
    "type": "Police Assist Citizen",
    "status": "Enroute",
-   "status_at": null,
+   "status_at": "2027-01-02T01:28:42Z",
    "created": "2027-01-02T01:18:05Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -168,8 +168,8 @@
    "id": "9902832",
    "sequence": "2027-01-01154",
    "type": "Well Being Check",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-02T01:29:57Z",
    "created": "2027-01-02T01:12:45Z",
    "jurisdiction": "Collegedale PD",
    "agencies": [
@@ -238,58 +238,6 @@
    "priority": "PRI 1",
    "lat": 34.988101,
    "lon": -85.205348,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902826",
-   "sequence": "2027-01-01149",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-02T01:10:03Z",
-   "created": "2027-01-02T01:10:03Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "8205 IGOU GAP RD",
-   "cross": "AVAKIAN DR/OAKVALE DR",
-   "city": "CHATTANOOGA",
-   "zone": "2101",
-   "priority": "PRI 3",
-   "lat": 35.01954,
-   "lon": -85.136518,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902825",
-   "sequence": "2027-01-01148",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-02T01:20:02Z",
-   "created": "2027-01-02T01:10:02Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "8205 IGOU GAP RD",
-   "cross": "AVAKIAN DR/OAKVALE DR",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 07 CH A",
-   "priority": "PRI 2",
-   "lat": 35.01954,
-   "lon": -85.136518,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -399,32 +347,6 @@
    "notable": false
   },
   {
-   "id": "9902800",
-   "sequence": "2027-01-01131",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-02T00:54:11Z",
-   "created": "2027-01-02T00:47:02Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2709 S ORCHARD KNOB AVE",
-   "cross": "FOUST ST/E 27TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "902",
-   "priority": "PRI 2",
-   "lat": 35.013776,
-   "lon": -85.28662,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902798",
    "sequence": "2027-01-01130",
    "type": "EMS CALL",
@@ -529,32 +451,6 @@
    "notable": true
   },
   {
-   "id": "9902750",
-   "sequence": "2027-01-01097",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-02T00:18:49Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "901 E MAIN ST",
-   "cross": "CENTRAL AVE/FAGAN ST",
-   "city": "CHATTANOOGA",
-   "zone": "B5",
-   "priority": "PRI 3",
-   "lat": 35.031967,
-   "lon": -85.295869,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902707",
    "sequence": "2027-01-01059",
    "type": "MVC Injuries",
@@ -576,32 +472,6 @@
    "priority": "PRI 1",
    "lat": 35.082742,
    "lon": -85.058535,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9902531",
-   "sequence": "2027-01-00936",
-   "type": "Shooting/Person Shot",
-   "status": "On Scene",
-   "status_at": "2027-01-01T22:09:13Z",
-   "created": "2027-01-01T22:06:46Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "310 N HOWELL AVE",
-   "cross": "OLD MISSION RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "C3 A",
-   "priority": "PRI 1",
-   "lat": 35.016186,
-   "lon": -85.221982,
    "units": 1,
    "stacked": false,
    "notable": true
