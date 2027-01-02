@@ -1,19 +1,45 @@
 {
- "updated": "2027-01-02T10:50:37+00:00",
+ "updated": "2027-01-02T10:55:43+00:00",
  "counts": {
-  "year": 1233,
-  "upstream_day": 146,
-  "day": 191,
+  "year": 1235,
+  "upstream_day": 148,
+  "day": 193,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 17,
  "incidents": [
+  {
+   "id": "9903382",
+   "sequence": "2027-01-01566",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2027-01-02T10:53:54Z",
+   "created": "2027-01-02T10:53:43Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3419 7TH AVE",
+   "cross": "E 34TH ST/E 35TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "B8",
+   "priority": "PRI 3",
+   "lat": 35.002363,
+   "lon": -85.284207,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9903379",
    "sequence": "2027-01-01564",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-02T10:49:58Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-02T10:49:58Z",
    "jurisdiction": "Lookout Mountain FD",
    "agencies": [
@@ -116,8 +142,8 @@
    "id": "9903368",
    "sequence": "2027-01-01556",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-02T10:50:56Z",
    "created": "2027-01-02T10:47:34Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -142,8 +168,8 @@
    "id": "9903369",
    "sequence": "2027-01-01555",
    "type": "Backup Fire Unit",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-02T10:54:28Z",
    "created": "2027-01-02T10:47:31Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -217,32 +243,6 @@
    "notable": false
   },
   {
-   "id": "9903357",
-   "sequence": "2027-01-01547",
-   "type": "Domestic Disorder",
-   "status": "On Scene",
-   "status_at": "2027-01-02T10:20:39Z",
-   "created": "2027-01-02T10:12:02Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "101 FAWN DR",
-   "cross": "No Cross Street/FRAWLEY RD",
-   "city": "EAST RIDGE",
-   "zone": "ERPD EAST",
-   "priority": "PRI 2",
-   "lat": 35.008834,
-   "lon": -85.184692,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9903352",
    "sequence": "2027-01-01543",
    "type": "EMS CALL",
@@ -264,32 +264,6 @@
    "priority": "PRI 1",
    "lat": 35.08874,
    "lon": -85.065878,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9903334",
-   "sequence": "2027-01-01525",
-   "type": "Miscellaneous Complaint",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-02T09:36:16Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2528 BROAD ST",
-   "cross": "W 25TH ST/W 26TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A10",
-   "priority": "PRI 4",
-   "lat": 35.02783,
-   "lon": -85.315794,
    "units": 1,
    "stacked": false,
    "notable": false
