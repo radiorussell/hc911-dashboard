@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:15:36+00:00",
+ "updated": "2027-01-02T04:20:37+00:00",
  "counts": {
   "year": 1045,
   "upstream_day": 0,
@@ -9,11 +9,89 @@
  "raw_rows": 18,
  "incidents": [
   {
+   "id": "9903082",
+   "sequence": "2027-01-01334",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-02T04:17:09Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "1504 DODDS AVE",
+   "cross": "E MAIN ST/E 16TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.021668,
+   "lon": -85.269601,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9903083",
+   "sequence": "2027-01-01335",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-02T04:17:09Z",
+   "created": "2027-01-02T04:17:09Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "1504 DODDS AVE",
+   "cross": "E MAIN ST/E 16TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "502 A",
+   "priority": "PRI 2",
+   "lat": 35.021668,
+   "lon": -85.269601,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9903081",
+   "sequence": "2027-01-01333",
+   "type": "Backup Other Agency",
+   "status": "On Scene",
+   "status_at": "2027-01-02T04:18:17Z",
+   "created": "2027-01-02T04:16:31Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4TH AVE / E 28TH ST",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "B8",
+   "priority": "PRI 2",
+   "lat": 35.011356,
+   "lon": -85.283202,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
    "id": "9903079",
    "sequence": "2027-01-01332",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-02T04:18:26Z",
    "created": "2027-01-02T04:13:25Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -38,8 +116,8 @@
    "id": "9903077",
    "sequence": "2027-01-01330",
    "type": "MVC Delayed",
-   "status": "Queued",
-   "status_at": "2027-01-02T04:10:54Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-02T04:10:54Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -113,32 +191,6 @@
    "notable": false
   },
   {
-   "id": "9903064",
-   "sequence": "2027-01-01322",
-   "type": "Animal Call",
-   "status": "Enroute",
-   "status_at": "2027-01-02T04:08:23Z",
-   "created": "2027-01-02T04:00:53Z",
-   "jurisdiction": "Red Bank PD",
-   "agencies": [
-    "Red Bank PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "331 W MIDVALE AVE",
-   "cross": "SWEETLAND DR/HEDGEWOOD DR",
-   "city": "RED BANK",
-   "zone": "RED BANK 2",
-   "priority": "PRI 4",
-   "lat": 35.092398,
-   "lon": -85.316815,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9903062",
    "sequence": "2027-01-01319",
    "type": "EMS CALL",
@@ -157,32 +209,6 @@
    "cross": "No Cross Street/GRUBB RD",
    "city": "CHATTANOOGA",
    "zone": "A1",
-   "priority": "PRI 1",
-   "lat": 35.160226,
-   "lon": -85.251449,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9903061",
-   "sequence": "2027-01-01318",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-02T04:03:32Z",
-   "created": "2027-01-02T03:57:30Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "324 BRADFORD PLACE DR",
-   "cross": "No Cross Street/GRUBB RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 04 CH A",
    "priority": "PRI 1",
    "lat": 35.160226,
    "lon": -85.251449,
@@ -264,32 +290,6 @@
    "priority": "PRI 3",
    "lat": 35.030994,
    "lon": -85.155113,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9903003",
-   "sequence": "2027-01-01279",
-   "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": "2027-01-02T03:16:47Z",
-   "created": "2027-01-02T03:16:47Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "DOUGLAS ST / E MARTIN LUTHER KING BLVD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 3",
-   "lat": 35.043744,
-   "lon": -85.302885,
    "units": 1,
    "stacked": false,
    "notable": false
