@@ -1,13 +1,91 @@
 {
- "updated": "2027-01-02T06:30:36+00:00",
+ "updated": "2027-01-02T06:35:38+00:00",
  "counts": {
-  "year": 1147,
-  "upstream_day": 61,
-  "day": 82,
+  "year": 1155,
+  "upstream_day": 69,
+  "day": 88,
   "day_basis": "midnight"
  },
- "raw_rows": 21,
+ "raw_rows": 24,
  "incidents": [
+  {
+   "id": "9903255",
+   "sequence": "2027-01-01461",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-02T06:34:36Z",
+   "created": "2027-01-02T06:34:36Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "107 W MARTIN LUTHER KING BLVD",
+   "cross": "BROAD ST/CHESTNUT ST",
+   "city": "CHATTANOOGA",
+   "zone": "101 B",
+   "priority": "PRI 1",
+   "lat": 35.045972,
+   "lon": -85.311054,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9903254",
+   "sequence": "2027-01-01459",
+   "type": "Unknown 911",
+   "status": "Queued",
+   "status_at": "2027-01-02T06:34:24Z",
+   "created": "2027-01-02T06:34:13Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "40 HAWKINS OAK LN",
+   "cross": "CENTRAL AVE/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "A12",
+   "priority": "PRI 3",
+   "lat": 34.994076,
+   "lon": -85.317964,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9903251",
+   "sequence": "2027-01-01460",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-02T06:33:34Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "107 W MARTIN LUTHER KING BLVD",
+   "cross": "BROAD ST/CHESTNUT ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 06 CH A",
+   "priority": "PRI 1",
+   "lat": 35.045972,
+   "lon": -85.311054,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9903243",
    "sequence": "2027-01-01455",
@@ -64,8 +142,8 @@
    "id": "9903242",
    "sequence": "2027-01-01454",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-02T06:34:02Z",
    "created": "2027-01-02T06:24:23Z",
    "jurisdiction": "Soddy Daisy FD",
    "agencies": [
@@ -116,8 +194,8 @@
    "id": "9903238",
    "sequence": "2027-01-01451",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-02T06:34:42Z",
    "created": "2027-01-02T06:19:36Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -134,6 +212,32 @@
    "priority": "PRI 3",
    "lat": 35.044974,
    "lon": -85.305682,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9903237",
+   "sequence": "2027-01-01449",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": "2027-01-02T06:18:11Z",
+   "created": "2027-01-02T06:18:11Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "9157 STERN LN",
+   "cross": "HULL CIR/HELM LN",
+   "city": "CHATTANOOGA",
+   "zone": "C5",
+   "priority": "PRI 3",
+   "lat": 35.105767,
+   "lon": -85.16326,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -446,32 +550,6 @@
    "priority": "PRI 2",
    "lat": 35.04428,
    "lon": -85.224166,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9903167",
-   "sequence": "2027-01-01391",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2027-01-02T06:02:16Z",
-   "created": "2027-01-02T05:11:21Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "25 S GERMANTOWN RD",
-   "cross": "N GERMANTOWN RD/CHATEAU LN",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.023055,
-   "lon": -85.24749,
    "units": 1,
    "stacked": false,
    "notable": false
