@@ -1,13 +1,65 @@
 {
- "updated": "2027-01-02T00:05:36+00:00",
+ "updated": "2027-01-02T00:10:36+00:00",
  "counts": {
-  "year": 852,
+  "year": 858,
   "upstream_day": 0,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 38,
+ "raw_rows": 36,
  "incidents": [
+  {
+   "id": "9902739",
+   "sequence": "2027-01-01088",
+   "type": "Miscellaneous Complaint",
+   "status": "Stacked",
+   "status_at": "2027-01-02T00:07:15Z",
+   "created": "2027-01-02T00:07:03Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1755 GUNBARREL RD",
+   "cross": "ZIEGLER RD/CRANE RD",
+   "city": "CHATTANOOGA",
+   "zone": "C8",
+   "priority": "PRI 4",
+   "lat": 35.022566,
+   "lon": -85.160474,
+   "units": 1,
+   "stacked": true,
+   "notable": false
+  },
+  {
+   "id": "9902740",
+   "sequence": "2027-01-01086",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-02T00:06:51Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "9500 BIRCHWOOD PIKE",
+   "cross": "HYDRUS DR/MAUDE LN",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 6",
+   "priority": "PRI 3",
+   "lat": 35.201756,
+   "lon": -85.068834,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9902735",
    "sequence": "2027-01-01084",
@@ -35,63 +87,11 @@
    "notable": false
   },
   {
-   "id": "9902734",
-   "sequence": "2027-01-01082",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2027-01-02T00:04:57Z",
-   "created": "2027-01-02T00:04:34Z",
-   "jurisdiction": "Soddy Daisy PD",
-   "agencies": [
-    "Soddy Daisy PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "701 SEQUOYAH RD",
-   "cross": "SUNSET VALLEY DR/W RIDGE TRAIL RD",
-   "city": "SODDY DAISY",
-   "zone": "SODDY DAISY 11",
-   "priority": "PRI 3",
-   "lat": 35.233251,
-   "lon": -85.174425,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902733",
-   "sequence": "2027-01-01081",
-   "type": "AFA Residential",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-02T00:03:53Z",
-   "jurisdiction": "Red Bank FD",
-   "agencies": [
-    "Red Bank FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "21 HOLIDAY LN",
-   "cross": "DAYTON BLVD/No Cross Street",
-   "city": "RED BANK",
-   "zone": "RED BANK FD 2",
-   "priority": "PRI 1",
-   "lat": 35.144484,
-   "lon": -85.278626,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902732",
    "sequence": "2027-01-01080",
    "type": "Shots Fired",
-   "status": "Queued",
-   "status_at": "2027-01-01T23:59:21Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T23:58:52Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -101,13 +101,13 @@
    "agency_types": [
     "Law"
    ],
-   "address": "4025 OAKWOOD DR",
-   "cross": "WEBB RD/HIGHWAY 58",
+   "address": "LAKE VISTA LN / LAKE VISTA DR",
+   "cross": "",
    "city": "CHATTANOOGA",
    "zone": "C5",
    "priority": "PRI 1",
-   "lat": 35.091103,
-   "lon": -85.189112,
+   "lat": 35.091469,
+   "lon": -85.204523,
    "units": 1,
    "stacked": false,
    "notable": true
@@ -220,8 +220,8 @@
    "id": "9902723",
    "sequence": "2027-01-01073",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-02T00:10:05Z",
    "created": "2027-01-01T23:53:02Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -238,32 +238,6 @@
    "priority": "PRI 1",
    "lat": 35.088298,
    "lon": -85.29332,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902721",
-   "sequence": "2027-01-01071",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": "2027-01-01T23:53:49Z",
-   "created": "2027-01-01T23:50:11Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3412 S ORCHARD KNOB AVE",
-   "cross": "E 34TH ST/CLIO AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B7A",
-   "priority": "PRI 1",
-   "lat": 35.005316,
-   "lon": -85.291137,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -287,6 +261,32 @@
    "cross": "E 34TH ST/CLIO AVE",
    "city": "CHATTANOOGA",
    "zone": "902",
+   "priority": "PRI 1",
+   "lat": 35.005316,
+   "lon": -85.291137,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902721",
+   "sequence": "2027-01-01071",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": "2027-01-01T23:53:49Z",
+   "created": "2027-01-01T23:50:11Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "3412 S ORCHARD KNOB AVE",
+   "cross": "E 34TH ST/CLIO AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B7A",
    "priority": "PRI 1",
    "lat": 35.005316,
    "lon": -85.291137,
@@ -347,32 +347,6 @@
    "notable": false
   },
   {
-   "id": "9902711",
-   "sequence": "2027-01-01060",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2027-01-02T00:00:08Z",
-   "created": "2027-01-01T23:47:02Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "OOLTEWAH GEORGETOWN RD / LEE HWY",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 15 HC",
-   "priority": "PRI 1",
-   "lat": 35.082742,
-   "lon": -85.058535,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9902712",
    "sequence": "2027-01-01061",
    "type": "MVC Injuries",
@@ -391,6 +365,32 @@
    "cross": "",
    "city": "CHATTANOOGA",
    "zone": "TRI-COMM FD 23-4 CH",
+   "priority": "PRI 1",
+   "lat": 35.082742,
+   "lon": -85.058535,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9902711",
+   "sequence": "2027-01-01060",
+   "type": "MVC Injuries",
+   "status": "On Scene",
+   "status_at": "2027-01-02T00:00:08Z",
+   "created": "2027-01-01T23:47:02Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "OOLTEWAH GEORGETOWN RD / LEE HWY",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 15 HC",
    "priority": "PRI 1",
    "lat": 35.082742,
    "lon": -85.058535,
@@ -423,32 +423,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9902706",
-   "sequence": "2027-01-01057",
-   "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-01T23:46:38Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1330 E 3RD ST",
-   "cross": "N HOLTZCLAW AVE/N HIGHLAND PARK AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B4",
-   "priority": "PRI 3",
-   "lat": 35.043072,
-   "lon": -85.279331,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9902700",
@@ -581,32 +555,6 @@
    "notable": false
   },
   {
-   "id": "9902686",
-   "sequence": "2027-01-01041",
-   "type": "Property",
-   "status": "Enroute",
-   "status_at": "2027-01-01T23:52:03Z",
-   "created": "2027-01-01T23:34:08Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1726 WILSON ST",
-   "cross": "N HICKORY ST/SHERIDAN AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B3",
-   "priority": "PRI 4",
-   "lat": 35.053017,
-   "lon": -85.267796,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902674",
    "sequence": "2027-01-01032",
    "type": "EMS CALL",
@@ -636,8 +584,8 @@
    "id": "9902676",
    "sequence": "2027-01-01035",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2027-01-02T00:01:35Z",
+   "status": "At Hospital",
+   "status_at": "2027-01-02T00:10:34Z",
    "created": "2027-01-01T23:30:39Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
