@@ -1,19 +1,71 @@
 {
- "updated": "2027-01-02T15:20:47+00:00",
+ "updated": "2027-01-02T15:25:47+00:00",
  "counts": {
-  "year": 1362,
-  "upstream_day": 275,
-  "day": 360,
+  "year": 1367,
+  "upstream_day": 280,
+  "day": 362,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 19,
  "incidents": [
+  {
+   "id": "9903615",
+   "sequence": "2027-01-01734",
+   "type": "Check For A Hazard",
+   "status": "Queued",
+   "status_at": "2027-01-02T15:23:54Z",
+   "created": "2027-01-02T15:23:54Z",
+   "jurisdiction": "Collegedale PD",
+   "agencies": [
+    "Collegedale PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "9218 LEE HWY",
+   "cross": "RELOCATION WAY/HOWE LN",
+   "city": "COLLEGEDALE",
+   "zone": "COLLEGEDALE WEST",
+   "priority": "PRI 2",
+   "lat": 35.083212,
+   "lon": -85.061526,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9903614",
+   "sequence": "2027-01-01735",
+   "type": "Fire Assist Citizen",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-02T15:23:45Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "8214 PACES FERRY XING",
+   "cross": "ASHLEY MILL DR/No Cross Street",
+   "city": "CHATTANOOGA",
+   "zone": "2101",
+   "priority": "PRI 3",
+   "lat": 35.009959,
+   "lon": -85.137685,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
   {
    "id": "9903611",
    "sequence": "2027-01-01733",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-02T15:20:27Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-02T15:20:27Z",
    "jurisdiction": "Dallas Bay VFD",
    "agencies": [
@@ -37,9 +89,9 @@
   {
    "id": "9903610",
    "sequence": "2027-01-01732",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-02T15:20:27Z",
+   "type": "Backup EMS Unit",
+   "status": "On Scene",
+   "status_at": "2027-01-02T15:24:57Z",
    "created": "2027-01-02T15:20:27Z",
    "jurisdiction": "Hamilton Co SO",
    "agencies": [
@@ -53,7 +105,7 @@
    "cross": "HIXSON PIKE/No Cross Street",
    "city": "HAMILTON COUNTY",
    "zone": "WEST 4",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 35.185905,
    "lon": -85.166246,
    "units": 1,
@@ -64,8 +116,8 @@
    "id": "9903608",
    "sequence": "2027-01-01731",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-02T15:20:27Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-02T15:20:18Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -82,32 +134,6 @@
    "priority": "PRI 1",
    "lat": 35.185905,
    "lon": -85.166246,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9903607",
-   "sequence": "2027-01-01730",
-   "type": "Check For A Hazard",
-   "status": "Queued",
-   "status_at": "2027-01-02T15:18:14Z",
-   "created": "2027-01-02T15:18:14Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "LEE HWY / OOLTEWAH GEORGETOWN RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 2",
-   "lat": 35.082742,
-   "lon": -85.058535,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -272,8 +298,8 @@
    "id": "9903564",
    "sequence": "2027-01-01698",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2027-01-02T15:10:44Z",
+   "status": "At Hospital",
+   "status_at": "2027-01-02T15:23:22Z",
    "created": "2027-01-02T14:35:19Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
