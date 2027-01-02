@@ -1,13 +1,65 @@
 {
- "updated": "2027-01-02T05:30:36+00:00",
+ "updated": "2027-01-02T05:35:37+00:00",
  "counts": {
-  "year": 1101,
-  "upstream_day": 15,
-  "day": 27,
+  "year": 1106,
+  "upstream_day": 20,
+  "day": 34,
   "day_basis": "midnight"
  },
- "raw_rows": 26,
+ "raw_rows": 24,
  "incidents": [
+  {
+   "id": "9903184",
+   "sequence": "2027-01-01407",
+   "type": "Unknown Trouble",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-02T05:34:00Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2605 E 19TH ST",
+   "cross": "DODDS AVE/12TH AVE",
+   "city": "CHATTANOOGA",
+   "zone": "B6A",
+   "priority": "PRI 1",
+   "lat": 35.01803,
+   "lon": -85.271929,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9903182",
+   "sequence": "2027-01-01405",
+   "type": "Property",
+   "status": "Queued",
+   "status_at": "2027-01-02T05:30:38Z",
+   "created": "2027-01-02T05:29:24Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4006 DORRIS ST",
+   "cross": "E 40TH ST/E 41ST ST",
+   "city": "CHATTANOOGA",
+   "zone": "A12",
+   "priority": "PRI 4",
+   "lat": 35.003556,
+   "lon": -85.309738,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9903177",
    "sequence": "2027-01-01400",
@@ -194,8 +246,8 @@
    "id": "9903159",
    "sequence": "2027-01-01388",
    "type": "Backup Other Agency",
-   "status": "Stacked",
-   "status_at": "2027-01-02T05:07:24Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-02T05:06:12Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -213,7 +265,7 @@
    "lat": 35.015591,
    "lon": -85.376588,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
@@ -321,32 +373,6 @@
    "notable": false
   },
   {
-   "id": "9903153",
-   "sequence": "2027-01-01380",
-   "type": "Backup EMS Unit",
-   "status": "On Scene",
-   "status_at": "2027-01-02T05:07:04Z",
-   "created": "2027-01-02T05:01:50Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "3905 5TH AVE",
-   "cross": "E 39TH ST/E 40TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B9",
-   "priority": "PRI 2",
-   "lat": 34.998641,
-   "lon": -85.289113,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9903151",
    "sequence": "2027-01-01382",
    "type": "EMS CALL",
@@ -373,63 +399,11 @@
    "notable": false
   },
   {
-   "id": "9903148",
-   "sequence": "2027-01-01377",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-02T05:00:42Z",
-   "created": "2027-01-02T05:00:42Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3905 5TH AVE",
-   "cross": "E 39TH ST/E 40TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "902",
-   "priority": "PRI 2",
-   "lat": 34.998641,
-   "lon": -85.289113,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9903147",
-   "sequence": "2027-01-01375",
-   "type": "Well Being Check",
-   "status": "On Scene",
-   "status_at": "2027-01-02T05:12:02Z",
-   "created": "2027-01-02T05:00:04Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2414 TAYLOR ST",
-   "cross": "GLASS ST/DAISY ST",
-   "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 3",
-   "lat": 35.065177,
-   "lon": -85.252134,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9903145",
    "sequence": "2027-01-01376",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-02T05:11:21Z",
+   "status": "Transporting",
+   "status_at": "2027-01-02T05:30:49Z",
    "created": "2027-01-02T04:59:11Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -631,32 +605,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9902815",
-   "sequence": "2027-01-01142",
-   "type": "Missing Juv Not 21",
-   "status": "Enroute",
-   "status_at": "2027-01-02T02:39:32Z",
-   "created": "2027-01-02T01:02:23Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "914 PARK AVE",
-   "cross": "E MARTIN LUTHER KING BLVD/E 10TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "A9",
-   "priority": "PRI 1",
-   "lat": 35.040057,
-   "lon": -85.295065,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9900310",
