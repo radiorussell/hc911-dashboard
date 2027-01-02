@@ -1,19 +1,71 @@
 {
- "updated": "2027-01-02T16:40:49+00:00",
+ "updated": "2027-01-02T16:45:37+00:00",
  "counts": {
-  "year": 1409,
-  "upstream_day": 322,
-  "day": 448,
+  "year": 1422,
+  "upstream_day": 335,
+  "day": 450,
   "day_basis": "midnight"
  },
  "raw_rows": 22,
  "incidents": [
   {
+   "id": "9903734",
+   "sequence": "2027-01-01823",
+   "type": "Disorder",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-02T16:43:54Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "1375 BROAD ST",
+   "cross": "W 13TH ST/W MAIN ST",
+   "city": "CHATTANOOGA",
+   "zone": "A9",
+   "priority": "PRI 3",
+   "lat": 35.039418,
+   "lon": -85.311018,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9903733",
+   "sequence": "2027-01-01822",
+   "type": "Deceptive Practice",
+   "status": "Stacked",
+   "status_at": "2027-01-02T16:43:08Z",
+   "created": "2027-01-02T16:43:08Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "936 MOUNTAIN CREEK RD",
+   "cross": "W RD/N RUNYAN DR",
+   "city": "CHATTANOOGA",
+   "zone": "A5",
+   "priority": "PRI 4",
+   "lat": 35.106037,
+   "lon": -85.323944,
+   "units": 1,
+   "stacked": true,
+   "notable": false
+  },
+  {
    "id": "9903732",
    "sequence": "2027-01-01821",
-   "type": "Brush Fire",
-   "status": "Queued",
-   "status_at": "2027-01-02T16:40:32Z",
+   "type": "Backup Fire Unit",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-02T16:40:32Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -27,7 +79,7 @@
    "cross": "E 36TH ST/E 37TH ST",
    "city": "CHATTANOOGA",
    "zone": "B8",
-   "priority": "PRI 3",
+   "priority": "PRI 2",
    "lat": 34.999632,
    "lon": -85.282812,
    "units": 1,
@@ -38,8 +90,8 @@
    "id": "9903730",
    "sequence": "2027-01-01820",
    "type": "Brush Fire",
-   "status": "Queued",
-   "status_at": "2027-01-02T16:40:32Z",
+   "status": "On Scene",
+   "status_at": "2027-01-02T16:43:47Z",
    "created": "2027-01-02T16:39:29Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -90,8 +142,8 @@
    "id": "9903729",
    "sequence": "2027-01-01817",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-02T16:38:03Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-02T16:38:03Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -217,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9903712",
-   "sequence": "2027-01-01806",
-   "type": "Repossessed Auto",
-   "status": "Queued",
-   "status_at": "2027-01-02T16:29:24Z",
-   "created": "2027-01-02T16:29:24Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4700 CUMMINGS COVE DR",
-   "cross": "OSPREY WAY/ALPINE WAY",
-   "city": "CHATTANOOGA",
-   "zone": "A13 A",
-   "priority": "PRI 9",
-   "lat": 35.018938,
-   "lon": -85.401739,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9903710",
    "sequence": "2027-01-01804",
    "type": "EMS CALL",
@@ -272,8 +298,8 @@
    "id": "9903709",
    "sequence": "2027-01-01803",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-02T16:42:21Z",
    "created": "2027-01-02T16:28:46Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -368,32 +394,6 @@
    "priority": "PRI 4",
    "lat": 35.002938,
    "lon": -85.299781,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9903684",
-   "sequence": "2027-01-01785",
-   "type": "Deceptive Practice",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-02T16:09:23Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "9147 WESTMINISTER CIRCLE DR",
-   "cross": "GLOUSTER LN/COVENTRY LN",
-   "city": "HAMILTON COUNTY",
-   "zone": "EAST 5",
-   "priority": "PRI 4",
-   "lat": 35.119905,
-   "lon": -85.153347,
    "units": 1,
    "stacked": false,
    "notable": false
