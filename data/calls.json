@@ -1,13 +1,39 @@
 {
- "updated": "2027-01-02T04:50:36+00:00",
+ "updated": "2027-01-02T04:55:50+00:00",
  "counts": {
-  "year": 1064,
+  "year": 1079,
   "upstream_day": 0,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 21,
+ "raw_rows": 18,
  "incidents": [
+  {
+   "id": "9903137",
+   "sequence": "2027-01-01373",
+   "type": "Noise Complaint",
+   "status": "Queued",
+   "status_at": "2027-01-02T04:54:55Z",
+   "created": "2027-01-02T04:54:17Z",
+   "jurisdiction": "Hamilton Co SO",
+   "agencies": [
+    "Hamilton Co SO"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "7636 PASSPORT DR",
+   "cross": "SAAB DR/PFIZER DR",
+   "city": "HAMILTON COUNTY",
+   "zone": "EAST 8 A",
+   "priority": "PRI 3",
+   "lat": 35.129476,
+   "lon": -85.095004,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9903117",
    "sequence": "2027-01-01362",
@@ -64,8 +90,8 @@
    "id": "9903116",
    "sequence": "2027-01-01365",
    "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2027-01-02T04:45:11Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-02T04:43:29Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +116,8 @@
    "id": "9903114",
    "sequence": "2027-01-01361",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-02T04:54:06Z",
    "created": "2027-01-02T04:43:16Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -142,8 +168,8 @@
    "id": "9903111",
    "sequence": "2027-01-01359",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-02T04:50:48Z",
    "created": "2027-01-02T04:42:32Z",
    "jurisdiction": "Tri-Community FD",
    "agencies": [
@@ -168,8 +194,8 @@
    "id": "9903108",
    "sequence": "2027-01-01357",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-02T04:53:58Z",
    "created": "2027-01-02T04:41:49Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -243,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9903100",
-   "sequence": "2027-01-01349",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-02T04:42:11Z",
-   "created": "2027-01-02T04:35:27Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2304 WINDSOR ST",
-   "cross": "DODSON AVE/ARLINGTON AVE",
-   "city": "CHATTANOOGA",
-   "zone": "401",
-   "priority": "PRI 1",
-   "lat": 35.046938,
-   "lon": -85.261916,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9903098",
    "sequence": "2027-01-01347",
    "type": "EMS CALL",
@@ -290,32 +290,6 @@
    "priority": "PRI 1",
    "lat": 35.046938,
    "lon": -85.261916,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9903091",
-   "sequence": "2027-01-01344",
-   "type": "Auto Broken Down",
-   "status": "On Scene",
-   "status_at": "2027-01-02T04:36:51Z",
-   "created": "2027-01-02T04:28:15Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "17558 INTERSTATE 24 EB",
-   "cross": "EXIT 175 ON RAMP EB/EXIT 178A OFF RAMP EB",
-   "city": "CHATTANOOGA",
-   "zone": "A13 A",
-   "priority": "PRI 4",
-   "lat": 35.028882,
-   "lon": -85.357481,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -394,58 +368,6 @@
    "priority": "PRI 4",
    "lat": 35.045229,
    "lon": -85.32022,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9903033",
-   "sequence": "2027-01-01304",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2027-01-02T03:43:34Z",
-   "created": "2027-01-02T03:34:37Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2020 GUNBARREL RD",
-   "cross": "GOODWIN RD/LANDRESS DR",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 3",
-   "lat": 35.030994,
-   "lon": -85.155113,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902972",
-   "sequence": "2027-01-01254",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2027-01-02T04:14:48Z",
-   "created": "2027-01-02T03:02:24Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "7491 PFIZER DR",
-   "cross": "KLINGLER LN/OILSKIN DR",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 15 HC",
-   "priority": "PRI 1",
-   "lat": 35.129905,
-   "lon": -85.099961,
    "units": 1,
    "stacked": false,
    "notable": false
