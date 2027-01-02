@@ -1,19 +1,71 @@
 {
- "updated": "2027-01-02T00:45:36+00:00",
+ "updated": "2027-01-02T00:50:36+00:00",
  "counts": {
-  "year": 882,
+  "year": 892,
   "upstream_day": 0,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 30,
+ "raw_rows": 26,
  "incidents": [
+  {
+   "id": "9902800",
+   "sequence": "2027-01-01131",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-02T00:47:02Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2709 S ORCHARD KNOB AVE",
+   "cross": "FOUST ST/E 27TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "902",
+   "priority": "PRI 2",
+   "lat": 35.013776,
+   "lon": -85.28662,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902798",
+   "sequence": "2027-01-01130",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-02T00:46:30Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2709 S ORCHARD KNOB AVE",
+   "cross": "FOUST ST/E 27TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.013776,
+   "lon": -85.28662,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9902795",
    "sequence": "2027-01-01128",
    "type": "Sex Offense",
-   "status": "Queued",
-   "status_at": "2027-01-02T00:43:54Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-02T00:43:45Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -64,8 +116,8 @@
    "id": "9902793",
    "sequence": "2027-01-01126",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-02T00:48:23Z",
    "created": "2027-01-02T00:43:13Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -90,8 +142,8 @@
    "id": "9902791",
    "sequence": "2027-01-01125",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-02T00:49:02Z",
    "created": "2027-01-02T00:41:59Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -160,32 +212,6 @@
    "priority": "PRI 4",
    "lat": 35.065182,
    "lon": -85.314022,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902781",
-   "sequence": "2027-01-01116",
-   "type": "AFA Residential",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-02T00:33:51Z",
-   "jurisdiction": "Tri-Community FD",
-   "agencies": [
-    "Tri-Community FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "2408 BENDING OAK DR",
-   "cross": "BIRCH DR/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "TRI-COMM FD 5 F",
-   "priority": "PRI 1",
-   "lat": 35.03822,
-   "lon": -85.11653,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -454,8 +480,8 @@
    "id": "9902739",
    "sequence": "2027-01-01088",
    "type": "Miscellaneous Complaint",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2027-01-02T00:07:15Z",
    "created": "2027-01-02T00:07:03Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -473,7 +499,7 @@
    "lat": 35.022566,
    "lon": -85.160474,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -555,32 +581,6 @@
    "notable": false
   },
   {
-   "id": "9902688",
-   "sequence": "2027-01-01047",
-   "type": "Assault Delayed",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-01T23:39:29Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2615 ORTON ST",
-   "cross": "APPLING ST/FAIRLEIGH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B2",
-   "priority": "PRI 4",
-   "lat": 35.068943,
-   "lon": -85.254669,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9902676",
    "sequence": "2027-01-01035",
    "type": "EMS CALL",
@@ -602,58 +602,6 @@
    "priority": "PRI 1",
    "lat": 35.167965,
    "lon": -85.248402,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902675",
-   "sequence": "2027-01-01031",
-   "type": "EMS Standby With FD",
-   "status": "On Scene",
-   "status_at": "2027-01-01T23:45:24Z",
-   "created": "2027-01-01T23:30:20Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "SLUDER LN / HOTWATER RD",
-   "cross": "",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 02 HC A",
-   "priority": "PRI 1",
-   "lat": 35.281566,
-   "lon": -85.193965,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902667",
-   "sequence": "2027-01-01026",
-   "type": "MVC No Injuries",
-   "status": "On Scene",
-   "status_at": "2027-01-02T00:36:23Z",
-   "created": "2027-01-01T23:25:54Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "GUNBARREL RD / E BRAINERD RD",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "C8",
-   "priority": "PRI 3",
-   "lat": 35.015208,
-   "lon": -85.163695,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -685,32 +633,6 @@
    "notable": false
   },
   {
-   "id": "9902616",
-   "sequence": "2027-01-00999",
-   "type": "Search",
-   "status": "Enroute",
-   "status_at": "2027-01-01T23:33:01Z",
-   "created": "2027-01-01T23:07:22Z",
-   "jurisdiction": "Hamilton Co SO",
-   "agencies": [
-    "Hamilton Co SO"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "35°17'43.90\"N / 085°10'40.47\"W",
-   "cross": "",
-   "city": "",
-   "zone": "WEST 8",
-   "priority": "PRI 3",
-   "lat": 35.295528,
-   "lon": -85.177907,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902531",
    "sequence": "2027-01-00936",
    "type": "Shooting/Person Shot",
@@ -732,32 +654,6 @@
    "priority": "PRI 1",
    "lat": 35.016186,
    "lon": -85.221982,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9902443",
-   "sequence": "2027-01-00868",
-   "type": "Shooting/Person Shot",
-   "status": "On Scene",
-   "status_at": "2027-01-01T21:10:25Z",
-   "created": "2027-01-01T21:07:58Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2375 GALE LN",
-   "cross": "SHALLOWFORD RD/SHALLOWFORD RD",
-   "city": "CHATTANOOGA",
-   "zone": "C6",
-   "priority": "PRI 1",
-   "lat": 35.053867,
-   "lon": -85.175422,
    "units": 1,
    "stacked": false,
    "notable": true
