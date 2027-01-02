@@ -1,46 +1,98 @@
 {
- "updated": "2027-01-02T02:10:39+00:00",
+ "updated": "2027-01-02T02:15:36+00:00",
  "counts": {
-  "year": null,
-  "upstream_day": null,
+  "year": 943,
+  "upstream_day": 0,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 24,
+ "raw_rows": 22,
  "incidents": [
   {
-   "id": "9902912",
-   "sequence": "2027-01-01207",
-   "type": "EMS CALL",
+   "id": "9902916",
+   "sequence": "2027-01-01212",
+   "type": "Unknown Trouble",
    "status": "Queued",
-   "status_at": "2027-01-02T02:10:24Z",
-   "created": "2027-01-02T02:10:24Z",
-   "jurisdiction": "Chattanooga FD",
+   "status_at": "2027-01-02T02:15:35Z",
+   "created": "2027-01-02T02:14:59Z",
+   "jurisdiction": "Chattanooga PD",
    "agencies": [
-    "Chattanooga FD"
+    "Chattanooga PD"
    ],
-   "agency_type": "Fire",
+   "agency_type": "Law",
    "agency_types": [
-    "Fire"
+    "Law"
    ],
-   "address": "3928 CAINE LN",
-   "cross": "SHALLOWFORD RD/CREEKVIEW LN",
+   "address": "4025 OAKWOOD DR",
+   "cross": "WEBB RD/HIGHWAY 58",
    "city": "CHATTANOOGA",
-   "zone": "1504",
-   "priority": "PRI 3",
-   "lat": 35.052747,
-   "lon": -85.214289,
+   "zone": "C5",
+   "priority": "PRI 1",
+   "lat": 35.091103,
+   "lon": -85.189112,
    "units": 1,
    "stacked": false,
    "notable": false
   },
   {
-   "id": "9902911",
-   "sequence": "2027-01-01206",
+   "id": "9902914",
+   "sequence": "2027-01-01210",
    "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2027-01-02T02:10:24Z",
-   "created": "2027-01-02T02:10:24Z",
+   "status_at": "2027-01-02T02:11:11Z",
+   "created": "2027-01-02T02:11:11Z",
+   "jurisdiction": "Collegedale PD",
+   "agencies": [
+    "Collegedale PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "9210 APISON PIKE",
+   "cross": "LITTLE DEBBIE PKWY/SWINYAR DR",
+   "city": "COLLEGEDALE",
+   "zone": "COLLEGEDALE WEST",
+   "priority": "PRI 3",
+   "lat": 35.062053,
+   "lon": -85.073704,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902915",
+   "sequence": "2027-01-01211",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-02T02:11:11Z",
+   "created": "2027-01-02T02:11:11Z",
+   "jurisdiction": "Tri-Community FD",
+   "agencies": [
+    "Tri-Community FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "9210 APISON PIKE",
+   "cross": "LITTLE DEBBIE PKWY/SWINYAR DR",
+   "city": "COLLEGEDALE",
+   "zone": "TRI-COMM FD 1-4 CO B",
+   "priority": "PRI 2",
+   "lat": 35.062053,
+   "lon": -85.073704,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902913",
+   "sequence": "2027-01-01209",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-02T02:10:34Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
     "Hamilton Co EMS"
@@ -49,13 +101,13 @@
    "agency_types": [
     "EMS"
    ],
-   "address": "3928 CAINE LN",
-   "cross": "SHALLOWFORD RD/CREEKVIEW LN",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 2",
-   "lat": 35.052747,
-   "lon": -85.214289,
+   "address": "9210 APISON PIKE",
+   "cross": "LITTLE DEBBIE PKWY/SWINYAR DR",
+   "city": "COLLEGEDALE",
+   "zone": "MEDIC 05 CO B",
+   "priority": "PRI 1",
+   "lat": 35.062053,
+   "lon": -85.073704,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -64,8 +116,8 @@
    "id": "9902906",
    "sequence": "2027-01-01204",
    "type": "AFA Apartment",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-02T02:12:11Z",
    "created": "2027-01-02T02:08:14Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -87,11 +139,11 @@
    "notable": false
   },
   {
-   "id": "9902905",
-   "sequence": "2027-01-01203",
+   "id": "9902903",
+   "sequence": "2027-01-01201",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Queued",
+   "status_at": "2027-01-02T02:07:50Z",
    "created": "2027-01-02T02:07:50Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -113,11 +165,11 @@
    "notable": false
   },
   {
-   "id": "9902903",
-   "sequence": "2027-01-01201",
+   "id": "9902905",
+   "sequence": "2027-01-01203",
    "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-02T02:07:50Z",
+   "status": "On Scene",
+   "status_at": "2027-01-02T02:12:58Z",
    "created": "2027-01-02T02:07:50Z",
    "jurisdiction": "Chattanooga FD",
    "agencies": [
@@ -168,8 +220,8 @@
    "id": "9902897",
    "sequence": "2027-01-01198",
    "type": "Assault PD Only",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-02T02:11:38Z",
    "created": "2027-01-02T02:02:54Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -243,32 +295,6 @@
    "notable": false
   },
   {
-   "id": "9902891",
-   "sequence": "2027-01-01194",
-   "type": "Disorder",
-   "status": "On Scene",
-   "status_at": "2027-01-02T01:59:06Z",
-   "created": "2027-01-02T01:55:49Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "7505 LEE HWY",
-   "cross": "TYNER RD/SILVERDALE RD",
-   "city": "CHATTANOOGA",
-   "zone": "C9",
-   "priority": "PRI 3",
-   "lat": 35.057593,
-   "lon": -85.140143,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902890",
    "sequence": "2027-01-01193",
    "type": "EMS CALL",
@@ -316,32 +342,6 @@
    "priority": "PRI 1",
    "lat": 35.025291,
    "lon": -85.176782,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902883",
-   "sequence": "2027-01-01188",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": "2027-01-02T01:52:48Z",
-   "created": "2027-01-02T01:48:08Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1806 CARSON AVE",
-   "cross": "N HAWTHORNE ST/N ORCHARD KNOB AVE",
-   "city": "CHATTANOOGA",
-   "zone": "B3",
-   "priority": "PRI 3",
-   "lat": 35.047226,
-   "lon": -85.269648,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -402,8 +402,8 @@
    "id": "9902871",
    "sequence": "2027-01-01180",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-02T01:47:32Z",
+   "status": "At Hospital",
+   "status_at": "2027-01-02T02:14:54Z",
    "created": "2027-01-02T01:38:53Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -420,32 +420,6 @@
    "priority": "PRI 1",
    "lat": 35.057077,
    "lon": -85.144305,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902855",
-   "sequence": "2027-01-01168",
-   "type": "Police Assist Citizen",
-   "status": "Queued",
-   "status_at": "2027-01-02T02:06:48Z",
-   "created": "2027-01-02T01:24:04Z",
-   "jurisdiction": "East Ridge PD",
-   "agencies": [
-    "East Ridge PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "1001 MCHANN DR",
-   "cross": "INDIAN TRL/WIMBERLY LN",
-   "city": "EAST RIDGE",
-   "zone": "ERPD WEST",
-   "priority": "PRI 3",
-   "lat": 35.002295,
-   "lon": -85.254292,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -576,32 +550,6 @@
    "priority": "PRI 1",
    "lat": 35.013776,
    "lon": -85.28662,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902795",
-   "sequence": "2027-01-01128",
-   "type": "Sex Offense",
-   "status": "On Scene",
-   "status_at": "2027-01-02T00:53:07Z",
-   "created": "2027-01-02T00:43:45Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2220 HAMILTON PLACE BLVD",
-   "cross": "BAMS DR/PINE GROVE DR",
-   "city": "CHATTANOOGA",
-   "zone": "C7",
-   "priority": "PRI 3",
-   "lat": 35.03851,
-   "lon": -85.15428,
    "units": 1,
    "stacked": false,
    "notable": false
