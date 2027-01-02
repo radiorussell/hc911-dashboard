@@ -1,20 +1,20 @@
 {
- "updated": "2027-01-02T02:25:38+00:00",
+ "updated": "2027-01-02T02:30:36+00:00",
  "counts": {
   "year": 952,
   "upstream_day": 0,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 24,
+ "raw_rows": 25,
  "incidents": [
   {
-   "id": "9902933",
-   "sequence": "2027-01-01223",
-   "type": "Animal Call",
+   "id": "9902940",
+   "sequence": "2027-01-01230",
+   "type": "EMS CALL",
    "status": "Queued",
-   "status_at": "2027-01-02T02:23:53Z",
-   "created": "2027-01-02T02:23:43Z",
+   "status_at": "2027-01-02T02:30:26Z",
+   "created": "2027-01-02T02:30:26Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
     "Chattanooga PD"
@@ -23,13 +23,65 @@
    "agency_types": [
     "Law"
    ],
-   "address": "18200 INTERSTATE 24 WB",
-   "cross": "EXIT 181A ON RAMP WB/EXIT 183 ON RAMP WB",
+   "address": "2009 CHAMBERLAIN AVE",
+   "cross": "S BEECH ST/S WILLOW ST",
    "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 4",
-   "lat": 35.019333,
-   "lon": -85.267296,
+   "zone": "B5",
+   "priority": "PRI 3",
+   "lat": 35.03358,
+   "lon": -85.273292,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902941",
+   "sequence": "2027-01-01231",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-02T02:30:26Z",
+   "created": "2027-01-02T02:30:26Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2009 CHAMBERLAIN AVE",
+   "cross": "S BEECH ST/S WILLOW ST",
+   "city": "CHATTANOOGA",
+   "zone": "501",
+   "priority": "PRI 1",
+   "lat": 35.03358,
+   "lon": -85.273292,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902937",
+   "sequence": "2027-01-01229",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-02T02:30:26Z",
+   "created": "2027-01-02T02:29:21Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2009 CHAMBERLAIN AVE",
+   "cross": "S BEECH ST/S WILLOW ST",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 09 + 13 CH",
+   "priority": "PRI 1",
+   "lat": 35.03358,
+   "lon": -85.273292,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -116,8 +168,8 @@
    "id": "9902921",
    "sequence": "2027-01-01217",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-02T02:27:37Z",
    "created": "2027-01-02T02:17:48Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -141,7 +193,7 @@
   {
    "id": "9902917",
    "sequence": "2027-01-01214",
-   "type": "MVC No Injuries",
+   "type": "MVC Injuries",
    "status": "On Scene",
    "status_at": "2027-01-02T02:22:10Z",
    "created": "2027-01-02T02:17:31Z",
@@ -157,12 +209,12 @@
    "cross": "",
    "city": "CHATTANOOGA",
    "zone": "C8",
-   "priority": "PRI 3",
+   "priority": "PRI 1",
    "lat": 35.015208,
    "lon": -85.163695,
    "units": 1,
    "stacked": false,
-   "notable": false
+   "notable": true
   },
   {
    "id": "9902916",
@@ -246,8 +298,8 @@
    "id": "9902913",
    "sequence": "2027-01-01209",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-02T02:25:59Z",
    "created": "2027-01-02T02:10:34Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -298,8 +350,8 @@
    "id": "9902902",
    "sequence": "2027-01-01200",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-02T02:20:16Z",
+   "status": "Transporting",
+   "status_at": "2027-01-02T02:29:49Z",
    "created": "2027-01-02T02:07:49Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -402,8 +454,8 @@
    "id": "9902889",
    "sequence": "2027-01-01192",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2027-01-02T02:19:10Z",
+   "status": "At Hospital",
+   "status_at": "2027-01-02T02:28:17Z",
    "created": "2027-01-02T01:55:12Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -576,32 +628,6 @@
    "priority": "PRI 1",
    "lat": 35.391874,
    "lon": -85.10826,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902798",
-   "sequence": "2027-01-01130",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2027-01-02T01:48:27Z",
-   "created": "2027-01-02T00:46:30Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "2709 S ORCHARD KNOB AVE",
-   "cross": "FOUST ST/E 27TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.013776,
-   "lon": -85.28662,
    "units": 1,
    "stacked": false,
    "notable": false
