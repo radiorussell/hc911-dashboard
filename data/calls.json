@@ -1,19 +1,149 @@
 {
- "updated": "2027-01-02T01:35:36+00:00",
+ "updated": "2027-01-02T01:40:38+00:00",
  "counts": {
-  "year": 920,
+  "year": 924,
   "upstream_day": 0,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 18,
+ "raw_rows": 21,
  "incidents": [
+  {
+   "id": "9902873",
+   "sequence": "2027-01-01181",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-02T01:39:04Z",
+   "created": "2027-01-02T01:39:04Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2717 STONE TRACE DR",
+   "cross": "No Cross Street/TYNER RD",
+   "city": "CHATTANOOGA",
+   "zone": "C9",
+   "priority": "PRI 3",
+   "lat": 35.057077,
+   "lon": -85.144305,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902874",
+   "sequence": "2027-01-01182",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-02T01:39:04Z",
+   "created": "2027-01-02T01:39:04Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2717 STONE TRACE DR",
+   "cross": "No Cross Street/TYNER RD",
+   "city": "CHATTANOOGA",
+   "zone": "701 A",
+   "priority": "PRI 1",
+   "lat": 35.057077,
+   "lon": -85.144305,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902871",
+   "sequence": "2027-01-01180",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-02T01:38:53Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "2717 STONE TRACE DR",
+   "cross": "No Cross Street/TYNER RD",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 03 CH A",
+   "priority": "PRI 1",
+   "lat": 35.057077,
+   "lon": -85.144305,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902870",
+   "sequence": "2027-01-01179",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-02T01:37:44Z",
+   "created": "2027-01-02T01:37:44Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "3928 CAINE LN",
+   "cross": "SHALLOWFORD RD/CREEKVIEW LN",
+   "city": "CHATTANOOGA",
+   "zone": "1504",
+   "priority": "PRI 3",
+   "lat": 35.052747,
+   "lon": -85.214289,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902869",
+   "sequence": "2027-01-01178",
+   "type": "EMS CALL",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-02T01:37:43Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "3928 CAINE LN",
+   "cross": "SHALLOWFORD RD/CREEKVIEW LN",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 11 CH",
+   "priority": "PRI 2",
+   "lat": 35.052747,
+   "lon": -85.214289,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9902862",
    "sequence": "2027-01-01174",
    "type": "Unknown Trouble",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-02T01:40:31Z",
    "created": "2027-01-02T01:33:15Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -38,8 +168,8 @@
    "id": "9902855",
    "sequence": "2027-01-01168",
    "type": "Police Assist Citizen",
-   "status": "Stacked",
-   "status_at": "2027-01-02T01:24:26Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-02T01:24:04Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -57,15 +187,15 @@
    "lat": 35.002295,
    "lon": -85.254292,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": false
   },
   {
    "id": "9902839",
    "sequence": "2027-01-01162",
    "type": "MVC Entrapment",
-   "status": "On Scene",
-   "status_at": "2027-01-02T01:28:18Z",
+   "status": "Transporting",
+   "status_at": "2027-01-02T01:38:43Z",
    "created": "2027-01-02T01:18:58Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -191,37 +321,11 @@
    "notable": false
   },
   {
-   "id": "9902830",
-   "sequence": "2027-01-01152",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-02T01:11:37Z",
-   "created": "2027-01-02T01:11:37Z",
-   "jurisdiction": "East Ridge FD",
-   "agencies": [
-    "East Ridge FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "1502 MCDONALD RD",
-   "cross": "RINGGOLD RD/GARNER ST",
-   "city": "EAST RIDGE",
-   "zone": "EAST RIDGE FD 2",
-   "priority": "PRI 2",
-   "lat": 34.988101,
-   "lon": -85.205348,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902824",
    "sequence": "2027-01-01151",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-02T01:24:47Z",
+   "status": "Transporting",
+   "status_at": "2027-01-02T01:37:28Z",
    "created": "2027-01-02T01:10:07Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -350,8 +454,8 @@
    "id": "9902798",
    "sequence": "2027-01-01130",
    "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-02T01:00:45Z",
+   "status": "Transporting",
+   "status_at": "2027-01-02T01:38:57Z",
    "created": "2027-01-02T00:46:30Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -397,32 +501,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9902767",
-   "sequence": "2027-01-01107",
-   "type": "MVC Injuries",
-   "status": "At Hospital",
-   "status_at": "2027-01-02T01:18:32Z",
-   "created": "2027-01-02T00:24:12Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "501 - 599 OCHS HWY",
-   "cross": "GUILD TRL/SANDERS RD",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 10 CH A",
-   "priority": "PRI 1",
-   "lat": 34.99688,
-   "lon": -85.33641,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9902707",
