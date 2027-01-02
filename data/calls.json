@@ -1,13 +1,65 @@
 {
- "updated": "2027-01-01T23:55:38+00:00",
+ "updated": "2027-01-02T00:00:57+00:00",
  "counts": {
-  "year": 839,
-  "upstream_day": 839,
+  "year": 852,
+  "upstream_day": 0,
   "day": 0,
   "day_basis": "midnight"
  },
  "raw_rows": 38,
  "incidents": [
+  {
+   "id": "9902732",
+   "sequence": "2027-01-01080",
+   "type": "Shots Fired",
+   "status": "Queued",
+   "status_at": "2027-01-01T23:59:21Z",
+   "created": "2027-01-01T23:58:52Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "4025 OAKWOOD DR",
+   "cross": "WEBB RD/HIGHWAY 58",
+   "city": "CHATTANOOGA",
+   "zone": "C5",
+   "priority": "PRI 1",
+   "lat": 35.091103,
+   "lon": -85.189112,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9902729",
+   "sequence": "2027-01-01079",
+   "type": "MVC No Injuries",
+   "status": "Enroute",
+   "status_at": "2027-01-01T23:56:30Z",
+   "created": "2027-01-01T23:56:30Z",
+   "jurisdiction": "Collegedale PD",
+   "agencies": [
+    "Collegedale PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "5200 OOLTEWAH RINGGOLD RD",
+   "cross": "CAVALIER WAY/TITUS LN",
+   "city": "COLLEGEDALE",
+   "zone": "COLLEGEDALE WEST",
+   "priority": "PRI 3",
+   "lat": 35.066243,
+   "lon": -85.06474,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9902725",
    "sequence": "2027-01-01074",
@@ -64,8 +116,8 @@
    "id": "9902724",
    "sequence": "2027-01-01076",
    "type": "Domestic Disorder",
-   "status": "Queued",
-   "status_at": "2027-01-01T23:53:58Z",
+   "status": "Enroute",
+   "status_at": "2027-01-02T00:00:41Z",
    "created": "2027-01-01T23:53:19Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -113,32 +165,6 @@
    "notable": false
   },
   {
-   "id": "9902722",
-   "sequence": "2027-01-01072",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T23:55:37Z",
-   "created": "2027-01-01T23:50:11Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3412 S ORCHARD KNOB AVE",
-   "cross": "E 34TH ST/CLIO AVE",
-   "city": "CHATTANOOGA",
-   "zone": "902",
-   "priority": "PRI 1",
-   "lat": 35.005316,
-   "lon": -85.291137,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902721",
    "sequence": "2027-01-01071",
    "type": "EMS CALL",
@@ -157,6 +183,32 @@
    "cross": "E 34TH ST/CLIO AVE",
    "city": "CHATTANOOGA",
    "zone": "B7A",
+   "priority": "PRI 1",
+   "lat": 35.005316,
+   "lon": -85.291137,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902722",
+   "sequence": "2027-01-01072",
+   "type": "EMS CALL",
+   "status": "On Scene",
+   "status_at": "2027-01-01T23:55:37Z",
+   "created": "2027-01-01T23:50:11Z",
+   "jurisdiction": "Chattanooga FD",
+   "agencies": [
+    "Chattanooga FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "3412 S ORCHARD KNOB AVE",
+   "cross": "E 34TH ST/CLIO AVE",
+   "city": "CHATTANOOGA",
+   "zone": "902",
    "priority": "PRI 1",
    "lat": 35.005316,
    "lon": -85.291137,
@@ -194,8 +246,8 @@
    "id": "9902718",
    "sequence": "2027-01-01069",
    "type": "MVC No Injuries",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T23:59:26Z",
    "created": "2027-01-01T23:48:45Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -217,32 +269,6 @@
    "notable": false
   },
   {
-   "id": "9902711",
-   "sequence": "2027-01-01060",
-   "type": "MVC Injuries",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-01T23:47:02Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "OOLTEWAH GEORGETOWN RD / LEE HWY",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 15 HC",
-   "priority": "PRI 1",
-   "lat": 35.082742,
-   "lon": -85.058535,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9902712",
    "sequence": "2027-01-01061",
    "type": "MVC Injuries",
@@ -261,6 +287,32 @@
    "cross": "",
    "city": "CHATTANOOGA",
    "zone": "TRI-COMM FD 23-4 CH",
+   "priority": "PRI 1",
+   "lat": 35.082742,
+   "lon": -85.058535,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9902711",
+   "sequence": "2027-01-01060",
+   "type": "MVC Injuries",
+   "status": "On Scene",
+   "status_at": "2027-01-02T00:00:08Z",
+   "created": "2027-01-01T23:47:02Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "OOLTEWAH GEORGETOWN RD / LEE HWY",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 15 HC",
    "priority": "PRI 1",
    "lat": 35.082742,
    "lon": -85.058535,
@@ -376,8 +428,8 @@
    "id": "9902695",
    "sequence": "2027-01-01049",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T23:58:34Z",
    "created": "2027-01-01T23:42:04Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -399,37 +451,11 @@
    "notable": false
   },
   {
-   "id": "9902694",
-   "sequence": "2027-01-01045",
-   "type": "Domestic Disorder",
-   "status": "On Scene",
-   "status_at": "2027-01-01T23:53:21Z",
-   "created": "2027-01-01T23:41:46Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "5760 HIGHWAY 153",
-   "cross": "CARMACK RD/GWYN RD",
-   "city": "CHATTANOOGA",
-   "zone": "A1",
-   "priority": "PRI 2",
-   "lat": 35.154797,
-   "lon": -85.245542,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902688",
    "sequence": "2027-01-01047",
    "type": "Assault Delayed",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2027-01-01T23:42:27Z",
    "created": "2027-01-01T23:39:29Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -447,7 +473,7 @@
    "lat": 35.068943,
    "lon": -85.254669,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": true
   },
   {
@@ -532,8 +558,8 @@
    "id": "9902674",
    "sequence": "2027-01-01032",
    "type": "EMS CALL",
-   "status": "Transporting",
-   "status_at": "2027-01-01T23:49:02Z",
+   "status": "At Hospital",
+   "status_at": "2027-01-01T23:57:51Z",
    "created": "2027-01-01T23:30:41Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -818,8 +844,8 @@
    "id": "9902593",
    "sequence": "2027-01-00979",
    "type": "Disorder",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-01T23:57:36Z",
    "created": "2027-01-01T22:51:01Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -865,32 +891,6 @@
    "units": 1,
    "stacked": false,
    "notable": false
-  },
-  {
-   "id": "9902532",
-   "sequence": "2027-01-00937",
-   "type": "Shooting/Person Shot",
-   "status": "At Hospital",
-   "status_at": "2027-01-01T22:54:55Z",
-   "created": "2027-01-01T22:07:16Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "310 N HOWELL AVE",
-   "cross": "OLD MISSION RD/No Cross Street",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 11 CH",
-   "priority": "PRI 1",
-   "lat": 35.016186,
-   "lon": -85.221982,
-   "units": 1,
-   "stacked": false,
-   "notable": true
   },
   {
    "id": "9902531",
