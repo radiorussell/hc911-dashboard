@@ -1,19 +1,45 @@
 {
- "updated": "2027-01-02T01:30:37+00:00",
+ "updated": "2027-01-02T01:35:36+00:00",
  "counts": {
   "year": 920,
   "upstream_day": 0,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 19,
+ "raw_rows": 18,
  "incidents": [
+  {
+   "id": "9902862",
+   "sequence": "2027-01-01174",
+   "type": "Unknown Trouble",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-02T01:33:15Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "548 CHEROKEE BLVD",
+   "cross": "CHILHOWIE ST/GURLEY ST",
+   "city": "CHATTANOOGA",
+   "zone": "A5",
+   "priority": "PRI 1",
+   "lat": 35.06808,
+   "lon": -85.31677,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9902855",
    "sequence": "2027-01-01168",
    "type": "Police Assist Citizen",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "Stacked",
+   "status_at": "2027-01-02T01:24:26Z",
    "created": "2027-01-02T01:24:04Z",
    "jurisdiction": "East Ridge PD",
    "agencies": [
@@ -31,7 +57,7 @@
    "lat": 35.002295,
    "lon": -85.254292,
    "units": 1,
-   "stacked": false,
+   "stacked": true,
    "notable": false
   },
   {
@@ -111,32 +137,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9902836",
-   "sequence": "2027-01-01159",
-   "type": "Disorder",
-   "status": "Enroute",
-   "status_at": "2027-01-02T01:29:50Z",
-   "created": "2027-01-02T01:18:22Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2712 6TH AVE",
-   "cross": "E 25TH STREET CT/E 28TH ST",
-   "city": "CHATTANOOGA",
-   "zone": "B8",
-   "priority": "PRI 3",
-   "lat": 35.011798,
-   "lon": -85.280926,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9902833",
@@ -394,32 +394,6 @@
    "priority": "PRI 3",
    "lat": 35.03851,
    "lon": -85.15428,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902791",
-   "sequence": "2027-01-01125",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2027-01-02T01:11:11Z",
-   "created": "2027-01-02T00:41:59Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "959 BOYNTON DR",
-   "cross": "W MARTIN LUTHER KING BLVD/GATEWAY AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.046528,
-   "lon": -85.320609,
    "units": 1,
    "stacked": false,
    "notable": false
