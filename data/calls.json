@@ -1,13 +1,39 @@
 {
- "updated": "2027-01-02T00:10:36+00:00",
+ "updated": "2027-01-02T00:15:36+00:00",
  "counts": {
   "year": 858,
   "upstream_day": 0,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 36,
+ "raw_rows": 32,
  "incidents": [
+  {
+   "id": "9902748",
+   "sequence": "2027-01-01090",
+   "type": "Well Being Check",
+   "status": "Queued",
+   "status_at": "2027-01-02T00:14:20Z",
+   "created": "2027-01-02T00:13:35Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "HIGHWAY 153 NB / EXIT LEE HWY OFF RAMP NB",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "C6",
+   "priority": "PRI 3",
+   "lat": 35.028886,
+   "lon": -85.177191,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9902739",
    "sequence": "2027-01-01088",
@@ -61,37 +87,11 @@
    "notable": false
   },
   {
-   "id": "9902735",
-   "sequence": "2027-01-01084",
-   "type": "Unknown 911",
-   "status": "Queued",
-   "status_at": "2027-01-02T00:05:36Z",
-   "created": "2027-01-02T00:04:38Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "4827 JERSEY PIKE",
-   "cross": "OAKWOOD DR/HIGHWAY 58",
-   "city": "CHATTANOOGA",
-   "zone": "C5",
-   "priority": "PRI 3",
-   "lat": 35.090296,
-   "lon": -85.183047,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902732",
    "sequence": "2027-01-01080",
    "type": "Shots Fired",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-02T00:12:55Z",
    "created": "2027-01-01T23:58:52Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -139,32 +139,6 @@
    "notable": false
   },
   {
-   "id": "9902726",
-   "sequence": "2027-01-01075",
-   "type": "EMS CALL",
-   "status": "Queued",
-   "status_at": "2027-01-01T23:53:55Z",
-   "created": "2027-01-01T23:53:55Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2589 AVALON CIR",
-   "cross": "AVALON PL/ALTAMONT RD",
-   "city": "CHATTANOOGA",
-   "zone": "A3 A",
-   "priority": "PRI 3",
-   "lat": 35.088298,
-   "lon": -85.29332,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902725",
    "sequence": "2027-01-01074",
    "type": "EMS CALL",
@@ -184,6 +158,32 @@
    "city": "CHATTANOOGA",
    "zone": "1601",
    "priority": "PRI 2",
+   "lat": 35.088298,
+   "lon": -85.29332,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902726",
+   "sequence": "2027-01-01075",
+   "type": "EMS CALL",
+   "status": "Queued",
+   "status_at": "2027-01-01T23:53:55Z",
+   "created": "2027-01-01T23:53:55Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2589 AVALON CIR",
+   "cross": "AVALON PL/ALTAMONT RD",
+   "city": "CHATTANOOGA",
+   "zone": "A3 A",
+   "priority": "PRI 3",
    "lat": 35.088298,
    "lon": -85.29332,
    "units": 1,
@@ -238,32 +238,6 @@
    "priority": "PRI 1",
    "lat": 35.088298,
    "lon": -85.29332,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902722",
-   "sequence": "2027-01-01072",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T23:55:37Z",
-   "created": "2027-01-01T23:50:11Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "3412 S ORCHARD KNOB AVE",
-   "cross": "E 34TH ST/CLIO AVE",
-   "city": "CHATTANOOGA",
-   "zone": "902",
-   "priority": "PRI 1",
-   "lat": 35.005316,
-   "lon": -85.291137,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -347,6 +321,32 @@
    "notable": false
   },
   {
+   "id": "9902711",
+   "sequence": "2027-01-01060",
+   "type": "MVC Injuries",
+   "status": "Transporting",
+   "status_at": "2027-01-02T00:14:43Z",
+   "created": "2027-01-01T23:47:02Z",
+   "jurisdiction": "Hamilton Co EMS",
+   "agencies": [
+    "Hamilton Co EMS"
+   ],
+   "agency_type": "EMS",
+   "agency_types": [
+    "EMS"
+   ],
+   "address": "OOLTEWAH GEORGETOWN RD / LEE HWY",
+   "cross": "",
+   "city": "CHATTANOOGA",
+   "zone": "MEDIC 15 HC",
+   "priority": "PRI 1",
+   "lat": 35.082742,
+   "lon": -85.058535,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
    "id": "9902712",
    "sequence": "2027-01-01061",
    "type": "MVC Injuries",
@@ -365,32 +365,6 @@
    "cross": "",
    "city": "CHATTANOOGA",
    "zone": "TRI-COMM FD 23-4 CH",
-   "priority": "PRI 1",
-   "lat": 35.082742,
-   "lon": -85.058535,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
-   "id": "9902711",
-   "sequence": "2027-01-01060",
-   "type": "MVC Injuries",
-   "status": "On Scene",
-   "status_at": "2027-01-02T00:00:08Z",
-   "created": "2027-01-01T23:47:02Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "OOLTEWAH GEORGETOWN RD / LEE HWY",
-   "cross": "",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 15 HC",
    "priority": "PRI 1",
    "lat": 35.082742,
    "lon": -85.058535,
@@ -451,32 +425,6 @@
    "notable": false
   },
   {
-   "id": "9902701",
-   "sequence": "2027-01-01051",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-01T23:52:23Z",
-   "created": "2027-01-01T23:43:03Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "4905 CENTRAL AVE",
-   "cross": "W 47TH ST/HAWKINS OAK  LN",
-   "city": "CHATTANOOGA",
-   "zone": "1402",
-   "priority": "PRI 1",
-   "lat": 34.994277,
-   "lon": -85.317044,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902695",
    "sequence": "2027-01-01049",
    "type": "EMS CALL",
@@ -506,8 +454,8 @@
    "id": "9902688",
    "sequence": "2027-01-01047",
    "type": "Assault Delayed",
-   "status": "Stacked",
-   "status_at": "2027-01-01T23:42:27Z",
+   "status": "Enroute",
+   "status_at": null,
    "created": "2027-01-01T23:39:29Z",
    "jurisdiction": "Chattanooga PD",
    "agencies": [
@@ -525,7 +473,7 @@
    "lat": 35.068943,
    "lon": -85.254669,
    "units": 1,
-   "stacked": true,
+   "stacked": false,
    "notable": true
   },
   {
@@ -685,32 +633,6 @@
    "notable": true
   },
   {
-   "id": "9902653",
-   "sequence": "2027-01-01017",
-   "type": "Vehicle Fire",
-   "status": "On Scene",
-   "status_at": "2027-01-01T23:25:30Z",
-   "created": "2027-01-01T23:20:32Z",
-   "jurisdiction": "Chattanooga FD",
-   "agencies": [
-    "Chattanooga FD"
-   ],
-   "agency_type": "Fire",
-   "agency_types": [
-    "Fire"
-   ],
-   "address": "5500 - 5517 HIGHWAY 153",
-   "cross": "GADD RD/BEREAN LN",
-   "city": "CHATTANOOGA",
-   "zone": "1902",
-   "priority": "PRI 1",
-   "lat": 35.141814,
-   "lon": -85.24873,
-   "units": 1,
-   "stacked": false,
-   "notable": true
-  },
-  {
    "id": "9902620",
    "sequence": "2027-01-01000",
    "type": "Search",
@@ -782,32 +704,6 @@
    "city": "EAST RIDGE",
    "zone": "ERPD CENTRAL",
    "priority": "PRI 3",
-   "lat": 34.992388,
-   "lon": -85.235323,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902609",
-   "sequence": "2027-01-00992",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2027-01-01T23:40:20Z",
-   "created": "2027-01-01T23:04:39Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "5310 CLEMONS RD",
-   "cross": "MCBRIEN RD/No Cross Street",
-   "city": "EAST RIDGE",
-   "zone": "MEDIC 16 ER",
-   "priority": "PRI 1",
    "lat": 34.992388,
    "lon": -85.235323,
    "units": 1,
