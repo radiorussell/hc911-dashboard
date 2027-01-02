@@ -1,13 +1,91 @@
 {
- "updated": "2027-01-02T01:00:37+00:00",
+ "updated": "2027-01-02T01:05:36+00:00",
  "counts": {
   "year": 898,
   "upstream_day": 0,
   "day": 0,
   "day_basis": "midnight"
  },
- "raw_rows": 27,
+ "raw_rows": 24,
  "incidents": [
+  {
+   "id": "9902817",
+   "sequence": "2027-01-01141",
+   "type": "Gas Leak",
+   "status": "Queued",
+   "status_at": "2027-01-02T01:02:49Z",
+   "created": "2027-01-02T01:02:49Z",
+   "jurisdiction": "Red Bank PD",
+   "agencies": [
+    "Red Bank PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "2205 JAMES AVE",
+   "cross": "KILDARE ST/MEMORIAL DR",
+   "city": "RED BANK",
+   "zone": "RED BANK 2",
+   "priority": "PRI 2",
+   "lat": 35.09084,
+   "lon": -85.305963,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
+  {
+   "id": "9902815",
+   "sequence": "2027-01-01142",
+   "type": "Missing Juv Not 21",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-02T01:02:23Z",
+   "jurisdiction": "Chattanooga PD",
+   "agencies": [
+    "Chattanooga PD"
+   ],
+   "agency_type": "Law",
+   "agency_types": [
+    "Law"
+   ],
+   "address": "914 PARK AVE",
+   "cross": "E MARTIN LUTHER KING BLVD/E 10TH ST",
+   "city": "CHATTANOOGA",
+   "zone": "A9",
+   "priority": "PRI 1",
+   "lat": 35.040057,
+   "lon": -85.295065,
+   "units": 1,
+   "stacked": false,
+   "notable": true
+  },
+  {
+   "id": "9902816",
+   "sequence": "2027-01-01140",
+   "type": "Gas Leak",
+   "status": "Enroute",
+   "status_at": null,
+   "created": "2027-01-02T01:02:20Z",
+   "jurisdiction": "Red Bank FD",
+   "agencies": [
+    "Red Bank FD"
+   ],
+   "agency_type": "Fire",
+   "agency_types": [
+    "Fire"
+   ],
+   "address": "2205 JAMES AVE",
+   "cross": "KILDARE ST/MEMORIAL DR",
+   "city": "RED BANK",
+   "zone": "RED BANK FD 1",
+   "priority": "PRI 2",
+   "lat": 35.09084,
+   "lon": -85.305963,
+   "units": 1,
+   "stacked": false,
+   "notable": false
+  },
   {
    "id": "9902813",
    "sequence": "2027-01-01137",
@@ -116,8 +194,8 @@
    "id": "9902798",
    "sequence": "2027-01-01130",
    "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
+   "status": "On Scene",
+   "status_at": "2027-01-02T01:00:45Z",
    "created": "2027-01-02T00:46:30Z",
    "jurisdiction": "Hamilton Co EMS",
    "agencies": [
@@ -165,32 +243,6 @@
    "notable": false
   },
   {
-   "id": "9902793",
-   "sequence": "2027-01-01126",
-   "type": "EMS CALL",
-   "status": "On Scene",
-   "status_at": "2027-01-02T00:48:23Z",
-   "created": "2027-01-02T00:43:13Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "959 BOYNTON DR",
-   "cross": "W MARTIN LUTHER KING BLVD/GATEWAY AVE",
-   "city": "CHATTANOOGA",
-   "zone": "A6",
-   "priority": "PRI 1",
-   "lat": 35.046528,
-   "lon": -85.320609,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902791",
    "sequence": "2027-01-01125",
    "type": "EMS CALL",
@@ -212,58 +264,6 @@
    "priority": "PRI 1",
    "lat": 35.046528,
    "lon": -85.320609,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902785",
-   "sequence": "2027-01-01120",
-   "type": "Miscellaneous Complaint",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-02T00:37:00Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "2001 S LYERLY ST",
-   "cross": "E 19TH ST/E 21ST ST",
-   "city": "CHATTANOOGA",
-   "zone": "B6A",
-   "priority": "PRI 4",
-   "lat": 35.019227,
-   "lon": -85.276281,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
-   "id": "9902783",
-   "sequence": "2027-01-01119",
-   "type": "Theft",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-02T00:36:13Z",
-   "jurisdiction": "Chattanooga PD",
-   "agencies": [
-    "Chattanooga PD"
-   ],
-   "agency_type": "Law",
-   "agency_types": [
-    "Law"
-   ],
-   "address": "328 CHEROKEE BLVD",
-   "cross": "SOMERVILLE AVE/W MANNING ST",
-   "city": "CHATTANOOGA",
-   "zone": "A5",
-   "priority": "PRI 4",
-   "lat": 35.065182,
-   "lon": -85.314022,
    "units": 1,
    "stacked": false,
    "notable": false
@@ -477,32 +477,6 @@
    "notable": false
   },
   {
-   "id": "9902757",
-   "sequence": "2027-01-01099",
-   "type": "EMS CALL",
-   "status": "Enroute",
-   "status_at": null,
-   "created": "2027-01-02T00:19:40Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "6745 GRAZING LN",
-   "cross": "BULL RUN/No Cross Street",
-   "city": "HAMILTON COUNTY",
-   "zone": "MEDIC 01 HC",
-   "priority": "PRI 1",
-   "lat": 35.271455,
-   "lon": -85.036409,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902750",
    "sequence": "2027-01-01097",
    "type": "Disorder",
@@ -555,32 +529,6 @@
    "notable": false
   },
   {
-   "id": "9902720",
-   "sequence": "2027-01-01070",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2027-01-02T00:25:32Z",
-   "created": "2027-01-01T23:49:56Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "3412 S ORCHARD KNOB AVE",
-   "cross": "E 34TH ST/CLIO AVE",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 09 + 13 CH",
-   "priority": "PRI 1",
-   "lat": 35.005316,
-   "lon": -85.291137,
-   "units": 1,
-   "stacked": false,
-   "notable": false
-  },
-  {
    "id": "9902707",
    "sequence": "2027-01-01059",
    "type": "MVC Injuries",
@@ -605,32 +553,6 @@
    "units": 1,
    "stacked": false,
    "notable": true
-  },
-  {
-   "id": "9902695",
-   "sequence": "2027-01-01049",
-   "type": "EMS CALL",
-   "status": "At Hospital",
-   "status_at": "2027-01-02T00:31:33Z",
-   "created": "2027-01-01T23:42:04Z",
-   "jurisdiction": "Hamilton Co EMS",
-   "agencies": [
-    "Hamilton Co EMS"
-   ],
-   "agency_type": "EMS",
-   "agency_types": [
-    "EMS"
-   ],
-   "address": "4905 CENTRAL AVE",
-   "cross": "W 47TH ST/HAWKINS OAK  LN",
-   "city": "CHATTANOOGA",
-   "zone": "MEDIC 10 CH A",
-   "priority": "PRI 1",
-   "lat": 34.994277,
-   "lon": -85.317044,
-   "units": 1,
-   "stacked": false,
-   "notable": false
   },
   {
    "id": "9902620",
